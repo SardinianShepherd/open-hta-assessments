@@ -1,0 +1,722 @@
+{
+  "summary": {
+    "product": "Agamree",
+    "indication": "Duchenne muscular dystrophy · ages 2 to under 4",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 3
+  },
+  "record_id": "DE-GBA-2026-06-15-D-1345",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Agamree",
+    "active_substance_de": "Vamorolon",
+    "company": "Santhera Pharmaceuticals GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Duchenne muscular dystrophy",
+    "population": "Patients aged 2 to <4 years with Duchenne muscular dystrophy",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2026-05-29",
+    "authorisation_date": "2026-05-29",
+    "regimen": "Vamorolone",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Agamree wird angewendet für die Behandlung von Duchenne-Muskeldystrophie (DMD) bei Patienten ab 2 Jahren.",
+    "decision_scope_de": "Agamree wird angewendet für die Behandlung von Duchenne-Muskeldystrophie (DMD) bei Patienten ab 2 bis < 4 Jahren."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1345",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8157/",
+    "scope": "Orphan assessment of magnitude",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "hearing_date": "2026-10-26"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged 2 to <4 years with Duchenne muscular dystrophy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 18,
+        "high": 31,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT05185622"
+      ],
+      "lead_trial_ids": [
+        "NCT05185622"
+      ],
+      "lead_trial_basis": "Only the licensed-dose subgroup supplied the assessment data.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The open-label, single-arm design offered no comparative estimate.",
+          "Age-inappropriate motor norms could overestimate function. PODCI and PARS-III did not meet the measurement requirements.",
+          "Expanded access harms could be underreported and dose-specific growth data were unavailable."
+        ],
+        "decision_drivers": [
+          "Absence of comparative evidence prevented quantification.",
+          "High study-level risk of bias limited certainty to a hint."
+        ],
+        "decision_rationale": "For Duchenne muscular dystrophy at ages 2 to under 4, orphan authorisation established added benefit by law without a formal comparator. In the open-label VBP15-006 study, the G-BA considered only the ten boys aged 2 to under 4 who received the licensed 6 mg/kg daily for 12 weeks. The lower dose was tested in a separate sequential cohort. There was no control group to establish the size of any benefit.\n\nMean Bayley-III gross motor score rose by 2.50 points (SD 1.72) from 5.40 at baseline in those ten boys. The G-BA treated this result as supplementary. At baseline 5/10 children and at week 12 8/10 exceeded the scale’s 42-month age limit. Applying norms for ages 39–42 months to older children could overstate motor performance.\n\nThe G-BA excluded two parent-reported measures. PODCI global function lacked sensitivity to change, and PARS-III omitted physical health and lacked validation under age 4. No evaluable quality-of-life result remained.\n\nNo deaths occurred from consent through 30 days after the last study dose. During the study, 9/10 (90%) had an adverse event, with no serious events, no severe events (CTCAE grade ≥3) and no adverse event leading to vamorolone discontinuation. Median height and weight z-scores changed by +0.09 and +0.13 over 12 weeks. The G-BA excluded longer-term expanded access data because unsystematic reporting could miss harms.\n\nThe G-BA judged the uncontrolled study at high risk of bias. It could neither estimate a comparative effect nor quantify the statutory added benefit and concluded that the evidence supported a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Orphan assessment and dose selection",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  2,
+                  4,
+                  5,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Age limits on motor testing",
+            "role": "limitation",
+            "evidence_paths": [
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "topic": "Proxy instruments",
+            "role": "limitation",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "topic": "Short-term safety and limits of follow-up",
+            "role": "context",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "topic": "Judgment",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              2,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable. No comparative evidence.",
+          "morbidity": "Not assessable. No comparative evidence.",
+          "health_related_quality_of_life": "No evaluable data. The G-BA excluded PARS-III.",
+          "adverse_effects": "Not assessable. No comparative evidence."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              2,
+              4,
+              7,
+              8
+            ]
+          }
+        ],
+        "legal_basis": "Orphan authorisation establishes added benefit by law under § 35a(1) sentence 11 SGB V. The G-BA assessed magnitude and certainty without a formal comparator."
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1345-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT05185622",
+      "name": "VBP15-006",
+      "evidence_status": "descriptive_only",
+      "role": "Uncontrolled orphan-drug assessment",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Glucocorticoid-naive boys aged 2 to under 4 with Duchenne muscular dystrophy in the relevant cohort.",
+        "data_cutoff": null,
+        "intervention": "Vamorolone 6 mg/kg",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null,
+        "analysed_n": 10,
+        "treatment_weeks": 12
+      },
+      "primary_endpoints": [
+        "Safety, including adverse events, height and weight z-scores"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Mortality",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "Consent to 30 days after the last dose",
+          "intervention": "No deaths",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Bayley-III gross motor score",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "Baseline to week 12",
+          "intervention": "Mean baseline 5.40 (SD 1.84), change +2.50 (SD 1.72). Age norms limited interpretation.",
+          "control": null,
+          "contrast": null,
+          "role": "supplementary",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Adverse events",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "During the study",
+          "intervention": "Serious 0/10, severe (CTCAE grade ≥3) 0/10 and withdrawals due to adverse events 0/10.",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "severe_event_minimum_ctcae_grade": 3
+        },
+        {
+          "endpoint": "Height z-score",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "Baseline to week 12",
+          "intervention": "Median change +0.09 (−0.13 to 0.46)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Weight z-score",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "Baseline to week 12",
+          "intervention": "Median change +0.13 (−0.67 to 0.53)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Any adverse event",
+          "population": "Ten boys aged 2 to under 4 in the licensed-dose cohort",
+          "timing": "During the study",
+          "intervention": "9/10 (90%)",
+          "control": null,
+          "contrast": null,
+          "role": "supplementary",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "instrument": "PODCI global function",
+          "respondent": "Parent or caregiver proxy",
+          "role": "excluded",
+          "reason": "Insufficient sensitivity to change",
+          "result": null,
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "instrument": "PARS-III",
+          "respondent": "Parent or caregiver proxy",
+          "role": "excluded",
+          "reason": "No physical health component and no validation below age 4",
+          "result": null,
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13225237/",
+        "registry": "https://clinicaltrials.gov/study/NCT05185622",
+        "verification_access": "full_text",
+        "use": "Bibliographic identification only"
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "The G-BA excluded longer-term expanded access safety evidence because reporting was unsystematic.",
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-15-D-1345-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-10-15",
+      "comparator": null,
+      "intervention": {
+        "name": "Vamorolone",
+        "amount": null,
+        "low": 27023.34,
+        "high": 34744.3,
+        "reported_consumption": {
+          "annual_by_age": {
+            "2_years": "365 × 2.1 mL",
+            "3_years": "365 × 2.7 mL"
+          },
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        }
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory health insurance service costs included.",
+      "basis": "Annual costs after statutory rebates. No formal comparator for this orphan assessment.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-15-D-1345-severe-event-grade",
+      "category": "clinical",
+      "issue": "Severe adverse event definition",
+      "status": "documented",
+      "note": "The table heading gives CTCAE grade 3. The written reasons specify grade ≥3. Both report zero severe events.",
+      "handling": "Use CTCAE grade ≥3. Preserve the 0/10 severe events and the separate 0/10 serious events.",
+      "field_paths": [
+        "/trials/0/safety/0"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-15-D-1345-vamorolone-cost-inputs",
+      "category": "cost",
+      "issue": "Weight assumptions in annual costs",
+      "status": "documented",
+      "note": "The stated average weights of 15.3 and 17.6 kg at 6 mg/kg do not reproduce the 84–108 mg range in the consumption table.",
+      "handling": "Retain €27,023.34–€34,744.30 annually and the original age-specific consumption figures.",
+      "field_paths": [
+        "/economic_evidence/0/intervention"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-15-D-1345-hearing-date",
+      "category": "date",
+      "issue": "Hearing date",
+      "status": "verified_against_source",
+      "note": "The narrative gives 26 October 2026 and the timetable gives 27 October. The final decision date is unaffected.",
+      "handling": "G-BA stenographic transcript, date of the oral hearing on the cover. Confirmed date 2026-10-26.",
+      "field_paths": [
+        "/assessment/hearing_date"
+      ],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "confirmation_source": {
+        "url": "https://www.g-ba.de/downloads/91-1031-1366/2026-10-26_Wortprotokoll_Vamorolon_D-1345.pdf",
+        "pages": 6,
+        "sha256": "e29b1b8f687fde7f93fa74f8775673ad75ca58c6a3ec03bebd834326df4977e8"
+      },
+      "confirmation_pdf_page": 1
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1366/",
+      "sha256": "73f1b8b5525192dd3fd7c2feab9ef8fab1c553ae48ea555ec63c112fda4cf53e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8157/2026-12-03_AM-RL-XII_Vamorolon_D-1345.pdf",
+      "sha256": "fc63ef294b7077472aca3e63758ea149902b83569d612014a1be132cbb35ddc8",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13174/2026-12-03_AM-RL-XII_Vamorolon_D-1345_TrG.pdf",
+      "sha256": "2a5aa5e71698159e14a9ee449b4b06ad125333f97c70ead6f1f174833f3fbc7a",
+      "pages": 12
+    }
+  }
+}

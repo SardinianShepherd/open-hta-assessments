@@ -1,0 +1,692 @@
+{
+  "summary": {
+    "product": "Namuscla",
+    "indication": "Non-dystrophic myotonia · ages 6–17",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 1
+  },
+  "record_id": "DE-GBA-2026-06-15-D-1322",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Namuscla",
+    "active_substance_de": "Mexiletin",
+    "company": "Lupin Europe GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Non-dystrophic myotonic disorders",
+    "population": "Children aged 6–11 years weighing ≥20 kg and adolescents aged 12–17 years with non-dystrophic myotonia",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2026-05-28",
+    "authorisation_date": "2026-05-28",
+    "regimen": "Mexiletine for symptomatic treatment of myotonia",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Namuscla ist für die symptomatische Behandlung von Myotonie bei Kindern im Alter von 6 bis 11 Jahren mit einem Gewicht von mindestens 20 kg, Jugendlichen im Alter von 12 bis 17 Jahren und erwachsenen Patienten ab 18 Jahren mit nicht-dystrophen myotonischen Erkrankungen indiziert.",
+    "decision_scope_de": "Namuscla ist für die symptomatische Behandlung von Myotonie bei Kindern im Alter von 6 bis 11 Jahren mit einem Gewicht von mindestens 20 kg und Jugendlichen im Alter von 12 bis 17 Jahren mit nicht-dystrophen myotonischen Erkrankungen indiziert."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1322",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8156/",
+    "scope": "Orphan assessment of magnitude",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "assessment_publication_date": "2026-09-15"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 6–11 years weighing ≥20 kg and adolescents aged 12–17 years with non-dystrophic myotonia",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 100,
+        "note": "Approximate statutory health insurance count. Possible underestimate.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT04624750"
+      ],
+      "lead_trial_ids": [
+        "NCT04624750"
+      ],
+      "lead_trial_basis": "Pivotal single-arm study for the orphan assessment.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No control arm, open design, short follow-up and ten eligible participants.",
+          "Only myotonia congenita and paramyotonia congenita were represented. Actual maintenance doses were unavailable.",
+          "The G-BA excluded the Myotonia Behavior Scale for validation and implementation problems, including unsuitability for paramyotonia, and excluded the separate eyelid and handgrip tests for unclear methods and validity."
+        ],
+        "decision_drivers": [
+          "Single-arm evidence prevented quantification across all four domains.",
+          "High risk of bias, short duration and small sample limited certainty to a hint."
+        ],
+        "decision_rationale": "For symptomatic treatment of non-dystrophic myotonia in children aged 6–11 weighing at least 20 kg and adolescents aged 12–17, orphan authorisation established added benefit by law. The G-BA set no formal comparator. It assessed 10 of 12 participants in MEX-NM-301 who had the indicated disorder. This open-label study had no control group, so the magnitude of benefit could not be determined.\n\nDuring eight weeks, children aged 8 or older reported improvements of at least 15% on a visual analogue scale for stiffness in 7/8 (87.5%), pain in 2/8 (25%) and combined weakness and fatigue in 6/8 (75%). Below age 8, the G-BA retained only pain on the Faces Pain Scale–Revised. At the 15% scale threshold, 1/2 (50%) improved and 2/2 (100%) worsened during follow-up. These counts allow changes in both directions and do not establish sustained relief.\n\nBy day 56, mean hand relaxation time fell by 0.09 seconds (SD 0.17, n=9) and Timed Up and Go time by 0.34 seconds (SD 2.45, n=10). On the self-reported PedsQL 4.0 Generic Core, 5/10 (50%) improved by at least 15% overall and 7/10 (70%) in physical functioning. The G-BA could not attribute those changes to treatment without a control group.\n\nDuring the eight-week study, 6/10 (60%) reported an adverse event. There were no deaths, serious events, CTCAE grade 3 or higher events or adverse events leading to mexiletine withdrawal. The G-BA judged the open, uncontrolled design highly susceptible to bias. The small sample and short study further limited confidence, resulting in a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Orphan assessment and missing comparison",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Age-specific symptom reports",
+            "role": "context",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/patient_reported_outcomes/2",
+              "/trials/0/patient_reported_outcomes/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "topic": "Function and quality of life",
+            "role": "context",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2",
+              "/trials/0/patient_reported_outcomes/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "topic": "Safety and judgment",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/safety/0",
+              "/patient_groups/0/hta_conclusion",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              2,
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable. No comparative evidence.",
+          "morbidity": "Not assessable. No comparative evidence.",
+          "health_related_quality_of_life": "Not assessable. No comparative evidence.",
+          "adverse_effects": "Not assessable. No comparative evidence."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              2,
+              4,
+              7
+            ]
+          }
+        ],
+        "legal_basis": "Orphan authorisation establishes added benefit by law under § 35a(1) sentence 11 SGB V. The G-BA assessed magnitude and certainty without a formal comparator."
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1322-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT04624750",
+      "name": "MEX-NM-301",
+      "evidence_status": "descriptive_only",
+      "role": "Uncontrolled orphan-drug assessment",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Age 6–17 years. Of 12 enrolled, 10 with non-dystrophic myotonia were assessed.",
+        "data_cutoff": null,
+        "intervention": "Mexiletine",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null,
+        "analysed_n": 10,
+        "treatment_weeks": 8
+      },
+      "primary_endpoints": [
+        "Safety and clinical efficacy among co-primary outcomes"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Quality of life"
+      ],
+      "results": [
+        {
+          "endpoint": "Mortality",
+          "population": "Ten participants with non-dystrophic myotonia",
+          "timing": "Eight weeks",
+          "intervention": "No deaths",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Handgrip relaxation",
+          "population": "Nine with evaluable data",
+          "timing": "Change by day 56",
+          "intervention": "−0.09 seconds (SD 0.17)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Timed Up and Go",
+          "population": "Ten participants with non-dystrophic myotonia",
+          "timing": "Change by day 56",
+          "intervention": "−0.34 seconds (SD 2.45)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Adverse events",
+          "population": "Ten participants with non-dystrophic myotonia",
+          "timing": "Eight weeks",
+          "intervention": "Serious 0/10, grade ≥3 0/10 and withdrawals due to adverse events 0/10.",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Any adverse event",
+          "population": "Ten participants with non-dystrophic myotonia",
+          "timing": "Eight weeks",
+          "intervention": "6/10 (60%)",
+          "control": null,
+          "contrast": null,
+          "role": "supplementary",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Visual analogue scale · stiffness",
+          "population": "Eight aged 8 years or older",
+          "timing": "During eight weeks",
+          "intervention": "Improvement ≥15% in 7/8 (87.5%)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Visual analogue scale · pain",
+          "population": "Eight aged 8 years or older",
+          "timing": "During eight weeks",
+          "intervention": "Improvement ≥15% in 2/8 (25%)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Visual analogue scale · weakness and fatigue",
+          "population": "Eight aged 8 years or older",
+          "timing": "During eight weeks",
+          "intervention": "Improvement ≥15% in 6/8 (75%)",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Faces Pain Scale–Revised",
+          "population": "Two under age 8",
+          "timing": "During eight weeks",
+          "intervention": "≥15% improvement in 1/2 (50%) and worsening in 2/2 (100%). Counts at any time can overlap.",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "PedsQL Generic Core, self-reported",
+          "population": "Ten participants with non-dystrophic myotonia",
+          "timing": "Baseline to end of study",
+          "intervention": "≥15% improvement in total 5/10, physical 7/10, emotional 3/10, social 5/10 and school 5/10.",
+          "control": null,
+          "contrast": null,
+          "role": "descriptive",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "registry": "https://clinicaltrials.gov/study/NCT04624750",
+        "verification_access": "registry_only",
+        "use": "Bibliographic identification only"
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-15-D-1322-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-10-15",
+      "comparator": null,
+      "intervention": {
+        "name": "Mexiletine",
+        "amount": null,
+        "low": 2101.12,
+        "high": 16755.47
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory health insurance service costs included.",
+      "basis": "Annual costs after statutory rebates. No formal comparator for this orphan assessment.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-15-D-1322-assessment-publication-date",
+      "category": "date",
+      "issue": "Assessment publication date",
+      "status": "verified_against_source",
+      "note": "The decision footnote gives 2 November 2026. The written reasons and public procedure page give 15 September 2026. The final decision date is 3 December 2026 in both sources.",
+      "handling": "Original G-BA assessment, publication date on the cover. Confirmed date 2026-09-15.",
+      "field_paths": [
+        "/assessment/assessment_publication_date"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3,
+            11
+          ]
+        }
+      ],
+      "confirmation_source": {
+        "url": "https://www.g-ba.de/downloads/92-975-9977/2026-09-15_Nutzenbewertung-GBA_Mexiletin_D-1322.pdf",
+        "pages": 32,
+        "sha256": "272797a1ef2aa3def6d30bd78864c224ce9b3f29a9b988dfa486571894f3229b"
+      },
+      "confirmation_pdf_page": 1
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1365/",
+      "sha256": "e531eb772338c67dd18197b4f9cedfa5d4498cc42ed60aaad6135777f7e6b23f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8156/2026-12-03_AM-RL-XII_Mexiletin_D-1322.pdf",
+      "sha256": "396879860784f07543c6541e0072228ab4d530b1c4acf9c8f4b71ca2e18fe23e",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13175/2026-12-03_AM-RL-XII_Mexiletin_D-1322_TrG.pdf",
+      "sha256": "4979e345c966b20b7fde0b4efe72ea4b58b4c14207c72f22cb171f334616b7c8",
+      "pages": 12
+    }
+  }
+}

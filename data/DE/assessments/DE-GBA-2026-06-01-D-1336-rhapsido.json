@@ -1,0 +1,453 @@
+{
+  "summary": {
+    "product": "Rhapsido",
+    "indication": "Chronic spontaneous urticaria",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 3
+  },
+  "record_id": "DE-GBA-2026-06-01-D-1336",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Rhapsido",
+    "active_substance_de": "Remibrutinib",
+    "company": "Novartis Pharma GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Chronic spontaneous urticaria",
+    "population": "Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Inadequate response to H1 antihistamines",
+    "indication_extension_date": null,
+    "authorisation_date": "2026-04-23",
+    "regimen": "Remibrutinib",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Rhapsido wird angewendet zur Behandlung der chronischen spontanen Urtikaria (csU) bei Erwachsenen mit unzureichendem Ansprechen auf eine Behandlung mit H1-Antihistaminika.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1336",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8117/",
+    "scope": "Initial assessment",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines",
+      "agency_comparators": [
+        {
+          "name": "Omalizumab plus a second-generation H1 antihistamine",
+          "rationale": "Guidelines recommend adding omalizumab if symptoms persist on a second-generation H1 antihistamine after dose escalation. The G-BA recognised escalation up to four times the licensed antihistamine dose as off-label standard care after standard-dose failure. It considered the place of dupilumab uncertain and reserved systemic glucocorticoids for acute exacerbations.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10900,
+        "high": 10900,
+        "note": "Approximate statutory health insurance count. The G-BA considered it an underestimate.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No study supported the required comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The applicant submitted no comparison with omalizumab plus a second-generation H1 antihistamine.",
+          "None of the four endpoint categories had data for this comparison."
+        ],
+        "decision_drivers": [
+          "No data submitted against omalizumab plus a second-generation H1 antihistamine."
+        ],
+        "decision_rationale": "For adults with chronic spontaneous urticaria who responded inadequately to H1 antihistamines, the G-BA required a comparison of remibrutinib with omalizumab plus a second-generation H1 antihistamine. The applicant submitted no data for that comparison.\n\nThe G-BA assessed one adult population. It had no comparative data on mortality, morbidity, health-related quality of life or adverse effects. Added benefit therefore remained unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Missing comparison",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Conclusion",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Omalizumab plus a second-generation H1 antihistamine",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1336-01"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1336-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Omalizumab plus a second-generation H1 antihistamine",
+      "intervention": {
+        "name": "Remibrutinib",
+        "amount": 21130.05,
+        "low": null,
+        "high": null,
+        "optional_add_on": {
+          "name": "Second-generation H1 antihistamine",
+          "amount": null,
+          "low": 62.01,
+          "high": 690.73
+        },
+        "reported_consumption": {
+          "duration_table": {
+            "treatment_days": 365,
+            "frequency": "Twice daily"
+          },
+          "consumption_table": {
+            "treatment_days": 35,
+            "per_treatment_day": "1 × 25 mg",
+            "daily_amount": "50 mg",
+            "annual_quantity": "730 × 25 mg"
+          },
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      },
+      "comparator_cost": {
+        "name": "Omalizumab",
+        "amount": 10234.12,
+        "low": null,
+        "high": null,
+        "required_add_on": {
+          "name": "Second-generation H1 antihistamine",
+          "amount": null,
+          "low": 62.01,
+          "high": 690.73
+        }
+      },
+      "additional_statutory_services": "None. The G-BA found no routine difference in additional statutory health insurance services.",
+      "basis": "Annual costs after statutory rebates. The adjunct is optional for remibrutinib and required for omalizumab. Base costs exclude it.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_population": {
+        "population": "Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines",
+        "application": "Standard annual costs for the full assessed population.",
+        "written_reasons": "The cost discussion refers to moderate to severe disease.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              3,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-01-D-1336-urticaria-cost-population",
+      "category": "scope",
+      "issue": "Urticaria severity",
+      "status": "documented",
+      "note": "The reasons describe moderate to severe disease in the costing discussion. The decision’s indication and cost table cover adults who responded inadequately to H1 antihistamines.",
+      "handling": "Apply the published standard annual costs to the full assessed population. Keep the narrower wording as context.",
+      "field_paths": [
+        "/patient_groups/0/population",
+        "/economic_evidence/0/cost_population"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-01-D-1336-remibrutinib-consumption",
+      "category": "cost",
+      "issue": "Remibrutinib annual consumption",
+      "status": "documented",
+      "note": "The duration table lists 365 days. The consumption row lists 35 days, one 25 mg tablet per day, 50 mg daily and 730 tablets per year.",
+      "handling": "Retain €21,130.05 per year and the separate consumption and duration entries as printed.",
+      "field_paths": [
+        "/economic_evidence/0/intervention"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-01-D-1336-antihistamine-net-price",
+      "category": "cost",
+      "issue": "Levocetirizine pack price",
+      "status": "documented",
+      "note": "The printed net pack price of €16.32 does not reconcile with €21.98 less the displayed rebates of €1.10 and €3.89.",
+      "handling": "Use the published annual antihistamine range of €62.01–€690.73. The add-on is optional with remibrutinib and required with omalizumab.",
+      "field_paths": [
+        "/economic_evidence/0/intervention/optional_add_on",
+        "/economic_evidence/0/comparator_cost/required_add_on"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1359/",
+      "sha256": "4bea9519fef521a24f7829e7e64c005f1cf00ed3d0e0aaa86963a68dca8a648e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8117/2026-11-19_AM-RL-XII_Remibrutinib_D-1336.pdf",
+      "sha256": "8ee74c099a2dd31202c93756ed4f13eede5ffbfb02b716fff09953edbd4f35a6",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13115/2026-11-19_AM-RL-XII_Remibrutinib_D-1336_TrG.pdf",
+      "sha256": "07f3c5c4ae7d8f2822da7c474d5e47fcb36305e322c47cafd5fea3a8cc864bc7",
+      "pages": 13
+    }
+  }
+}

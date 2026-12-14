@@ -1,0 +1,1131 @@
+{
+  "summary": {
+    "product": "Hympavzi",
+    "indication": "Haemophilia B with inhibitors",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 1
+  },
+  "record_id": "DE-GBA-2026-06-01-D-1334",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Hympavzi",
+    "active_substance_de": "Marstacimab",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Haemophilia B (congenital factor IX deficiency)",
+    "population": "Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia B and factor IX inhibitors who require routine prophylaxis of bleeding episodes.",
+    "biomarker": "Factor IX inhibitors",
+    "stage": null,
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2026-05-12",
+    "authorisation_date": "2026-05-12",
+    "regimen": "Routine bleeding prophylaxis with marstacimab",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Hympavzi wird angewendet für die Routineprophylaxe von Blutungsepisoden bei Patienten ab einem Alter von 12 Jahren mit einem Körpergewicht von mindestens 35 kg mit - Hämophilie B (angeborener Faktor-IX-Mangel): mit Faktor-IX-Inhibitoren.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1334",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8114/",
+    "scope": "New indication",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia B and factor IX inhibitors who require routine prophylaxis of bleeding episodes.",
+      "agency_comparators": [
+        {
+          "name": "Individualised therapy with on-demand activated prothrombin complex concentrate or eptacog alfa, or routine prophylaxis with recombinant or plasma-derived factor IX or concizumab",
+          "rationale": "Given limited evidence, the physician should choose according to inhibitor titre, bleeding history and risk, tolerability and previous response. All patients need access to treatment for acute bleeds.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ],
+          "options": [
+            {
+              "name": "On-demand activated prothrombin complex concentrate (human plasma fraction enriched in factor VIII inhibitor bypassing activity)",
+              "rationale": "An option for high factor IX inhibitor titres without prior factor IX allergy. This preparation contains factor IX."
+            },
+            {
+              "name": "On-demand eptacog alfa (activated factor VII)",
+              "rationale": "An option for high inhibitor titres with prior factor IX allergy, when products containing factor IX are unsuitable."
+            },
+            {
+              "name": "Routine prophylaxis with recombinant or plasma-derived factor IX",
+              "rationale": "An option with low inhibitor titres and no prior allergic reactions."
+            },
+            {
+              "name": "Concizumab prophylaxis",
+              "rationale": "Despite the lack of a guideline recommendation, the G-BA cited specialist input and its earlier finding of a hint of considerable added benefit for concizumab in patients for whom on-demand bypassing treatment alone was appropriate."
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 12,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT03938792"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No study supported the required comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No direct comparison with the required individualised treatment strategy. BASIS observed each participant on previous care before giving marstacimab, with no concurrent comparator."
+        ],
+        "decision_drivers": [
+          "The G-BA judged the single-arm before-and-after analysis unsuitable for assessing added benefit over individualised therapy."
+        ],
+        "decision_rationale": "For patients aged 12 years or older weighing at least 35 kg with haemophilia B and factor IX inhibitors, the G-BA required individualised care. Depending on inhibitor titre, bleeding history and risk, and tolerability, physicians could choose on-demand activated prothrombin complex concentrate or eptacog alfa, or prophylaxis with factor IX or concizumab. BASIS followed previous care with 12 months of marstacimab in the same participants. The G-BA rejected the before-and-after analysis because it lacked the required concurrent comparison.\n\nThe G-BA could not evaluate any of the four outcome categories. Added benefit over individualised therapy remained unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Missing comparison",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Conclusion",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised therapy with on-demand activated prothrombin complex concentrate or eptacog alfa, or routine prophylaxis with recombinant or plasma-derived factor IX or concizumab",
+        "comparative_endpoint_status": {
+          "mortality": "Not evaluable (n.b.)",
+          "morbidity": "Not evaluable (n.b.)",
+          "health_related_quality_of_life": "Not evaluable (n.b.)",
+          "adverse_effects": "Not evaluable (n.b.)"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "population_wording": {
+        "formal_decision": "Haemophilia B with factor IX inhibitors, no additional severity threshold.",
+        "written_reasons": "The concluding passages use “severe haemophilia B”.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT03938792",
+      "name": "BASIS",
+      "evidence_status": "excluded",
+      "role": "Uncontrolled before-and-after comparison",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Males aged 12 or over with haemophilia A or B and weight of at least 35 kg.",
+        "data_cutoff": null,
+        "intervention": "Marstacimab",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null,
+        "treatment_months": 12
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13054428/",
+        "registry": "https://clinicaltrials.gov/study/NCT03938792",
+        "verification_access": "full_text",
+        "use": "Bibliographic identification only"
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "On-demand activated prothrombin complex concentrate (FEIBA)",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "On-demand activated prothrombin complex concentrate (FEIBA)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Patient-specific (patientenindividuell unterschiedlich)",
+        "age_strata": []
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "On-demand eptacog alfa",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "On-demand eptacog alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Patient-specific (patientenindividuell unterschiedlich)",
+        "age_strata": []
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Albutrepenonacog alfa",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Albutrepenonacog alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 234616.2,
+            "high": 325144.2
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 128296.25,
+            "high": 287107.55
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Eftrenonacog alfa",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Eftrenonacog alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 254944.06,
+            "high": 345189.63
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 141955.31,
+            "high": 295906.23
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Nonacog alfa",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Nonacog alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 330091.5,
+            "high": 440001.48
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 189423.76,
+            "high": 375294.81
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Nonacog beta pegol",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Nonacog beta pegol",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": 317564.61,
+            "low": null,
+            "high": null
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 181570.06,
+            "high": 270879.88
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Nonacog gamma",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Nonacog gamma",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 355394.38,
+            "high": 711202.64
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 203813.56,
+            "high": 611801.72
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            14,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Plasma-derived factor IX (Alphanine)",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Plasma-derived factor IX (Alphanine)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 157812.05,
+            "high": 368754.66
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 78906.03,
+            "high": 315537.68
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1334-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Concizumab",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Concizumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 532162.51,
+            "high": 900582.7
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 287031.6,
+            "high": 777775.97
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-01-D-1334-haemophilia-b-severity",
+      "category": "scope",
+      "issue": "Haemophilia B severity",
+      "status": "documented",
+      "note": "The written reasons refer to severe haemophilia B. The final decision has no separate severity threshold.",
+      "handling": "Keep both descriptions. The formal population remains the basis for analysis. The word “severe” stays in the explanatory note.",
+      "field_paths": [
+        "/patient_groups/0/population",
+        "/patient_groups/0/population_wording"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1357/",
+      "sha256": "d2724a30a03579dddd62480455ddc78587a7a24c7927241495a7bcd8c07cec74"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8114/2026-11-19_AM-RL-XII_Marstacimab_D-1334.pdf",
+      "sha256": "5868bc903745930a88b96d7cc744a04791f2b058db2fdf5b786bf1e4ba0ef8f5",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13112/2026-11-19_AM-RL-XII_Marstacimab_D-1334_TrG.pdf",
+      "sha256": "efae04687debdb74fbfda73b30dee674b1185bcb32b4a037af6bcabd2c99aa76",
+      "pages": 18
+    }
+  }
+}

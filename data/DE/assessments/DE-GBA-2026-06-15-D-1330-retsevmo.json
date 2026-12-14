@@ -1,0 +1,574 @@
+{
+  "summary": {
+    "product": "Retsevmo",
+    "indication": "Advanced RET-mutant medullary thyroid cancer · ages 2 to under 12",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 1
+  },
+  "record_id": "DE-GBA-2026-06-15-D-1330",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Retsevmo",
+    "active_substance_de": "Selpercatinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Medullary thyroid carcinoma",
+    "population": "Children aged 2 to <12 years with advanced RET-mutant medullary thyroid carcinoma",
+    "biomarker": "RET mutation",
+    "stage": "Advanced",
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2026-06-04",
+    "authorisation_date": "2026-06-04",
+    "regimen": "Selpercatinib monotherapy",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Erwachsenen und Kindern ab 2 Jahren mit fortgeschrittenem RET-mutierten medullären Schilddrüsenkarzinom (MTC).",
+    "decision_scope_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Kindern ab 2 bis < 12 Jahren mit fortgeschrittenem RET-mutierten medullären Schilddrüsenkarzinom (MTC)."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1330",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8155/",
+    "scope": "New indication",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 2 to <12 years with advanced RET-mutant medullary thyroid carcinoma",
+      "agency_comparators": [
+        {
+          "name": "Vandetanib",
+          "rationale": "Individualised treatment for ages 2 to <12. Licensed from age 5. The G-BA accepted off-label use at ages 2 to <5 as standard care given guideline recommendations, clinical opinion and the lack of licensed alternatives in that age range. Symptoms warrant systemic therapy and curative or local options are exhausted.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cabozantinib",
+          "rationale": "Only for ages 2 to <5. Licensed for adults in MTC, accepted exceptionally as an off-label standard in these children on the same guideline and clinical evidence. Vandetanib is licensed from age 5.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 1,
+        "note": "Approximately one statutorily insured patient, possibly more.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT03899792",
+        "NCT04211337"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No study supported the required comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No comparison against the agency strategy in the target age group.",
+          "No separate results for the five eligible children. The G-BA also found basic reporting on characteristics, treatment duration and trial course inadequate."
+        ],
+        "decision_drivers": [
+          "Missing subgroup data prevented assessment of extrapolation.",
+          "No controlled evidence in the assessed age group."
+        ],
+        "decision_rationale": "For children aged 2 to under 12 with advanced RET-mutant medullary thyroid carcinoma, the G-BA required an individualised comparison with vandetanib or, only below age 5, cabozantinib. No direct study met that requirement. LIBRETTO-121 had no control arm, and the randomised LIBRETTO-531 enrolled only patients aged 12 or older. Only five of the 14 participants with RET-mutant medullary thyroid cancer in LIBRETTO-121 were in the assessed age range. Without results for those five, the G-BA could not assess whether the evidence from the older population applied.\n\nThe G-BA had no evaluable comparative data for any outcome category in children aged 2 to under 12 and found added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Missing comparison",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/1/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Conclusion",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised therapy with vandetanib or, only for ages 2 to <5 years, cabozantinib.",
+        "comparative_endpoint_status": {
+          "mortality": "No evaluable data for ages 2 to <12 years.",
+          "morbidity": "No evaluable data for ages 2 to <12 years.",
+          "health_related_quality_of_life": "No evaluable data for ages 2 to <12 years.",
+          "adverse_effects": "No evaluable data for ages 2 to <12 years."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1330-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT03899792",
+      "name": "LIBRETTO-121",
+      "evidence_status": "excluded",
+      "role": "No separate outcomes for the target age group",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Paediatric and young adult patients with RET-altered tumours.",
+        "data_cutoff": "2024-11-08",
+        "intervention": "Selpercatinib",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Phase 2 objective response rate"
+      ],
+      "secondary_endpoints": [
+        "Mortality",
+        "Morbidity",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13819858/",
+        "registry": "https://clinicaltrials.gov/study/NCT03899792",
+        "verification_access": "full_text",
+        "use": "Bibliographic identification only"
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "NCT04211337",
+      "name": "LIBRETTO-531",
+      "evidence_status": "excluded",
+      "role": "Transfer to children under 12 could not be evaluated.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Patients aged 12 and older with advanced RET-mutant medullary thyroid carcinoma.",
+        "data_cutoff": null,
+        "intervention": "Selpercatinib",
+        "trial_control_arms": [
+          "Cabozantinib or vandetanib"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37870969/",
+        "registry": "https://clinicaltrials.gov/study/NCT04211337",
+        "verification_access": "abstract",
+        "use": "Bibliographic identification only"
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Extrapolation from the older population could not be judged without age-specific outcomes.",
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-15-D-1330-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-10-01",
+      "comparator": "Vandetanib",
+      "intervention": {
+        "name": "Selpercatinib",
+        "amount": null,
+        "low": 17615.55,
+        "high": 46728.73
+      },
+      "comparator_cost": {
+        "name": "Vandetanib",
+        "amount": null,
+        "low": 25534.04,
+        "high": 52886.53,
+        "period": "First year",
+        "subsequent_year": {
+          "name": "Vandetanib",
+          "amount": null,
+          "low": 27655.56,
+          "high": 55311.13
+        }
+      },
+      "additional_statutory_services": "No additional statutory health insurance service costs included.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-15-D-1330-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-10-01",
+      "comparator": "Cabozantinib",
+      "intervention": {
+        "name": "Selpercatinib",
+        "amount": null,
+        "low": 17615.55,
+        "high": 46728.73
+      },
+      "comparator_cost": {
+        "name": "Cabozantinib",
+        "amount": 56600.43,
+        "low": null,
+        "high": null,
+        "reported_consumption": {
+          "population": "Ages 2 to under 5",
+          "annual_quantity": "365 × 20 mg to 365 × 40 mg",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16
+              ]
+            }
+          ]
+        }
+      },
+      "additional_statutory_services": "No additional statutory health insurance service costs included.",
+      "basis": "Annual costs after statutory rebates. Cabozantinib is only a comparator from age 2 to under 5.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-15-D-1330-cabozantinib-cost-inputs",
+      "category": "cost",
+      "issue": "Cabozantinib cost inputs for ages 2 to under 5",
+      "status": "documented",
+      "note": "The stated body surface area at age four of 1.08 m² and the cost model assumption of 40 mg/m² do not reproduce the listed 30 mg upper bound.",
+      "handling": "Retain the G-BA annual cost of €56,600.43 and published consumption for this comparator only at ages 2 to under 5.",
+      "field_paths": [
+        "/economic_evidence/1/comparator_cost"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1362/",
+      "sha256": "5ed37e6cbcef2376b2da069ee1c9079bf280dc93dd752bf7e81010cc2ee735bf"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8155/2026-12-03_AM-RL-XII_Selpercatinib_D-1330.pdf",
+      "sha256": "e4bf060f721c7cf3f6d122ed5d1775f9321f155113a82382941a45c3fb1657ed",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13173/2026-12-03_AM-RL-XII_Selpercatinib_D-1330_TrG.pdf",
+      "sha256": "8dfa8355d8eb9158054175a7e59069183cc5fd593dc534441525199e3f85c578",
+      "pages": 19
+    }
+  }
+}

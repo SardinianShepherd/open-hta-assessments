@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "product": "Hympavzi",
+    "indication": "Haemophilia A with inhibitors",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0
+  },
+  "record_id": "DE-GBA-2026-06-01-D-1333",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Hympavzi",
+    "active_substance_de": "Marstacimab",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Haemophilia A (congenital factor VIII deficiency)",
+    "population": "Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia A and factor VIII inhibitors who require routine prophylaxis of bleeding episodes.",
+    "biomarker": "Factor VIII inhibitors",
+    "stage": null,
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2026-05-12",
+    "authorisation_date": "2026-05-12",
+    "regimen": "Routine bleeding prophylaxis with marstacimab",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "Hympavzi wird angewendet für die Routineprophylaxe von Blutungsepisoden bei Patienten ab einem Alter von 12 Jahren mit einem Körpergewicht von mindestens 35 kg mit - Hämophilie A (angeborener Faktor-VIII-Mangel): mit Faktor-VIII-Inhibitoren.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1333",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8112/",
+    "scope": "New indication",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia A and factor VIII inhibitors who require routine prophylaxis of bleeding episodes.",
+      "agency_comparators": [
+        {
+          "name": "Emicizumab",
+          "rationale": "The evidence review and medical societies supported emicizumab prophylaxis for factor VIII inhibitors. Bypassing agents were recommended for acute bleeds or surgery. On-demand therapy alone was inadequate for this question, although all study arms had to allow additional treatment for acute bleeds. Concizumab had shown no established added benefit over emicizumab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 125,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No study supported the required comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No direct study compared marstacimab with emicizumab. The search for other studies yielded no relevant evidence."
+        ],
+        "decision_drivers": [
+          "The required prophylaxis comparison with emicizumab was missing in every endpoint category."
+        ],
+        "decision_rationale": "For patients aged 12 years or older weighing at least 35 kg with haemophilia A and factor VIII inhibitors, the G-BA required a comparison with emicizumab prophylaxis. On-demand treatment alone was insufficient, although both arms had to permit treatment of acute bleeds. No relevant comparative study was identified.\n\nThe G-BA reported no data for mortality, morbidity, health-related quality of life or adverse effects. Added benefit over emicizumab therefore remained unproven. The absence of comparative evidence leaves the relative effects unknown.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Missing comparison",
+            "role": "evidence_gap",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Conclusion",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Emicizumab",
+        "comparative_endpoint_status": {
+          "mortality": "No data (∅)",
+          "morbidity": "No data (∅)",
+          "health_related_quality_of_life": "No data (∅)",
+          "adverse_effects": "No data (∅)"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1333-01"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1333-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Emicizumab",
+      "intervention": {
+        "name": "Marstacimab",
+        "amount": null,
+        "low": 320968.82,
+        "high": 641937.65
+      },
+      "comparator_cost": {
+        "name": "Emicizumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "cost_status": "Reported separately by age",
+        "age_strata": [
+          {
+            "population": "Adults ≥18 years",
+            "amount": null,
+            "low": 315062.02,
+            "high": 329000.04
+          },
+          {
+            "population": "Adolescents 12 to <18 years",
+            "amount": null,
+            "low": 180635.26,
+            "high": 293114.6
+          }
+        ]
+      },
+      "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1356/",
+      "sha256": "28c859d7c0c5118aeaf82ce2e2c30ccd0469654c629f341bb037ea461527293d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8112/2026-11-19_AM-RL-XII_Marstacimab_D-1333.pdf",
+      "sha256": "27d6ef37288398cd7a54512b83f9b2f9dc4c916a4c8061c2159493054c493938",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13110/2026-11-19_AM-RL-XII_Marstacimab_D-1333_TrG.pdf",
+      "sha256": "b3f18a7e83f17fc10aec878984898e1c356b609570cd6c4ed156ef24ac8648fe",
+      "pages": 12
+    }
+  }
+}

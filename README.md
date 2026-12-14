@@ -1,0 +1,80 @@
+# Open HTA Assessments
+
+Independent, source-linked summaries of European health technology assessments (HTA), organised by medicine **and indication**. The project gives researchers, patients and analysts a way to explore the evidence behind a decision using plain JSON and the original public documents.
+
+**German pilot · 10 indications · 8 medicines · 1 agency**
+The German Federal Joint Committee (G-BA) made these decisions on 19 November and 3 December 2026. This is a selected sample. All ten summaries are AI-assisted drafts awaiting independent human verification against the sources.
+
+[JSON index](data/index.json) · [All ten records](data/DE/assessments) · [Workflow and agent roles](docs/workflow.md) · [Data dictionary](docs/data-dictionary.md) · [Source inconsistencies](docs/source-inconsistencies.md)
+
+## Why the indication matters
+
+For Blincyto, the G-BA found an **indication of major added benefit** in children with a high-risk first relapse and a **hint of considerable added benefit** in newly diagnosed adults. The populations, comparators and levels of confidence differ. Each assessment gets a separate file. Patient groups within one assessment keep their own comparators, evidence and conclusions.
+
+[Follow the adult survival result from the JSON to the G-BA tables](docs/workflow.md#worked-example)
+
+## Explore the pilot
+
+Each medicine links to its JSON. The last column opens the official decision page. The table abbreviates eligibility criteria. Use the full population in each record for analysis.
+
+| Medicine | Assessed indication | G-BA added benefit | Official decision |
+|---|---|---|---|
+| [Blincyto](data/DE/assessments/DE-GBA-2026-06-01-D-1327-blincyto.json) | Children from 1 month of age with high-risk first relapse of ALL, consolidation | Major · indication | [19 Nov 2026](https://www.g-ba.de/beschluesse/8125/) |
+| [Blincyto](data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json) | Adults with newly diagnosed ALL, consolidation | Considerable · hint | [19 Nov 2026](https://www.g-ba.de/beschluesse/8120/) |
+| [Hympavzi](data/DE/assessments/DE-GBA-2026-06-01-D-1333-hympavzi.json) | Haemophilia A with factor VIII inhibitors, prophylaxis from age 12 and 35 kg | Unproven | [19 Nov 2026](https://www.g-ba.de/beschluesse/8112/) |
+| [Hympavzi](data/DE/assessments/DE-GBA-2026-06-01-D-1334-hympavzi.json) | Haemophilia B with factor IX inhibitors, prophylaxis from age 12 and 35 kg | Unproven | [19 Nov 2026](https://www.g-ba.de/beschluesse/8114/) |
+| [Myqorzo](data/DE/assessments/DE-GBA-2026-06-01-D-1321-myqorzo.json) | Adults with symptomatic obstructive hypertrophic cardiomyopathy, NYHA II–III | Unproven | [19 Nov 2026](https://www.g-ba.de/beschluesse/8111/) |
+| [Rhapsido](data/DE/assessments/DE-GBA-2026-06-01-D-1336-rhapsido.json) | Adults with chronic spontaneous urticaria after inadequate response to H1 antihistamines | Unproven | [19 Nov 2026](https://www.g-ba.de/beschluesse/8117/) |
+| [Winlevi](data/DE/assessments/DE-GBA-2026-06-01-D-1335-winlevi.json) | Facial acne in adolescents aged 12–17 and acne in adults | Unproven | [19 Nov 2026](https://www.g-ba.de/beschluesse/8113/) |
+| [Agamree](data/DE/assessments/DE-GBA-2026-06-15-D-1345-agamree.json) | Duchenne muscular dystrophy, ages 2 to under 4 | Non-quantifiable · hint | [3 Dec 2026](https://www.g-ba.de/beschluesse/8157/) |
+| [Namuscla](data/DE/assessments/DE-GBA-2026-06-15-D-1322-namuscla.json) | Non-dystrophic myotonia, ages 6–11 at ≥20 kg or ages 12–17 | Non-quantifiable · hint | [3 Dec 2026](https://www.g-ba.de/beschluesse/8156/) |
+| [Retsevmo](data/DE/assessments/DE-GBA-2026-06-15-D-1330-retsevmo.json) | Advanced RET-mutant medullary thyroid cancer, ages 2 to under 12 | Unproven | [3 Dec 2026](https://www.g-ba.de/beschluesse/8155/) |
+
+ALL means acute lymphoblastic leukaemia. The two ALL assessments concern Philadelphia chromosome-negative, CD19-positive B-cell precursor disease.
+
+**How to read the findings**
+
+- **Unproven** means the evidence did not establish added benefit for the comparison. It does not establish equivalence.
+- **Non-quantifiable** in these two orphan-drug procedures means authorisation established benefit under German law, but the G-BA could not determine its magnitude.
+- **Major** and **considerable** describe magnitude. **Indication** and **hint** describe the strength of the evidence. The original German wording is in each file.
+
+An added-benefit decision alone does not establish reimbursement, cost effectiveness or a treatment recommendation. Check the official documents before relying on an interpretation. This independent project has no affiliation with the G-BA.
+
+## Use the data
+
+Select **Code → Download ZIP** on GitHub and extract the archive. From its root, run this example with Python 3.10 or later. It groups findings by patient group and retains each indication separately.
+
+```python
+from collections import Counter
+import json
+from pathlib import Path
+
+index = json.loads(Path("data/index.json").read_text(encoding="utf-8"))
+counts = Counter()
+for entry in index:
+    record = json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+    for group in record["patient_groups"]:
+        result = group["hta_conclusion"]
+        counts[result["extent"]] += 1
+        print(entry["product"], group["population"], result["rating_de"])
+print(counts)
+```
+
+The pilot contains six unproven findings, two non-quantifiable findings, one major finding and one considerable finding. Each currently has one assessed group. These proportions describe only this sample.
+
+For direct access, open the [index](data/index.json) and select **Raw**. Each `path` is relative to the repository root. To cite a reproducible snapshot, use the commit-specific link for the file, its `record_id` and the G-BA decision date.
+
+## How a record is made
+
+1. Collect the G-BA decision and its written reasons. Record the URLs, document hashes and page numbers.
+2. Extract data for the exact assessed population. A second agent reads the primary sources independently. A publication reviewer checks how study papers relate to the assessed analysis.
+3. Compare the outputs, explain what drove the decision and link each paragraph to supporting results and pages.
+4. Run consistency checks. Document any differences between sources. A human still needs to verify each record before it is designated as reviewed.
+
+The [workflow diagram](docs/workflow.md) distinguishes agent work from software checks. The [inconsistency register](docs/source-inconsistencies.md) shows how each difference was handled.
+
+## Coverage and contributions
+
+Germany is the first jurisdiction. The next step is to expand German coverage, then work through France, Italy, England and Spain one country at a time. National rating systems will retain their original terminology. No decisions from those four additional jurisdictions are included yet.
+
+[Suggest a correction or a new indication](CONTRIBUTING.md) with a link to the relevant official document and page. For reuse, cite both the record and the agency source. The original documents remain with their publishers. No separate reuse licence has been selected for this pilot.

@@ -1,0 +1,959 @@
+{
+  "summary": {
+    "product": "Blincyto",
+    "indication": "Newly diagnosed adult ALL",
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 3
+  },
+  "record_id": "DE-GBA-2026-06-01-D-1328",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Blincyto",
+    "active_substance_de": "Blinatumomab",
+    "company": "Amgen GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "B-cell precursor acute lymphoblastic leukaemia (ALL)",
+    "population": "Adults with newly diagnosed Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation",
+    "biomarker": "Philadelphia chromosome-negative, CD19-positive",
+    "stage": "Newly diagnosed, consolidation",
+    "prior_therapy_condition": null,
+    "indication_extension_date": "2025-01-23",
+    "authorisation_date": "2025-01-23",
+    "regimen": "Blinatumomab monotherapy alternating with chemotherapy for consolidation",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          9
+        ]
+      }
+    ],
+    "approved_wording_de": "Blincyto wird als Monotherapie angewendet zur Behandlung von erwachsenen Patienten mit neu diagnostizierter Philadelphia-Chromosom-negativer, CD19-positiver B-Zell-Vorläufer-ALL im Rahmen der Konsolidierungstherapie.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1328",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8120/",
+    "scope": "Reassessment after orphan turnover threshold",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with newly diagnosed Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation",
+      "agency_comparators": [
+        {
+          "name": "GMALL multi-agent consolidation, intensive treatment feasible and/or age <55 years",
+          "rationale": "Clinical experts identified the GMALL sequences as standard German consolidation. The G-BA replaced its broader initial list, which included regimens used for induction or uncommon in Germany. It accepted off-label components and expected transplant to be considered when feasible. Rituximab is restricted to CD20-positive disease.",
+          "sequence": [
+            "I – dexamethasone, vindesine, methotrexate, etoposide, cytarabine ± rituximab",
+            "II – mercaptopurine, methotrexate, pegaspargase ± rituximab",
+            "Reinduction – vindesine, doxorubicin, prednisolone, pegaspargase ± rituximab",
+            "III – cytarabine, cyclophosphamide",
+            "IV – repeat II",
+            "V – repeat III",
+            "VI – repeat II"
+          ],
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "GMALL multi-agent consolidation, reduced-dose treatment feasible and/or age >55 years",
+          "rationale": "Clinical experts identified the GMALL sequences as standard German consolidation. The G-BA replaced its broader initial list, which included regimens used for induction or uncommon in Germany. It accepted off-label components and expected transplant to be considered when feasible. Rituximab is restricted to CD20-positive disease.",
+          "sequence": [
+            "I – methotrexate, pegaspargase ± rituximab",
+            "II – cytarabine ± rituximab",
+            "Reinduction – vincristine, idarubicin, dexamethasone, cyclophosphamide, cytarabine ± rituximab",
+            "III – repeat I",
+            "IV – repeat II",
+            "V – repeat I"
+          ],
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 160,
+        "high": 280,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT02003222"
+      ],
+      "lead_trial_ids": [
+        "NCT02003222"
+      ],
+      "lead_trial_basis": "Accepted consolidation population in E1910.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "The control sufficiently implemented the GMALL comparator despite regimen differences.",
+          "Relapse-free survival adequately approximated failure of treatment intended to cure.",
+          "The focused neurological toxicity query was suitable."
+        ],
+        "limitations": [
+          "High study-level risk of bias due to open design and additional uncertainty from non-random MRD-positive assignments.",
+          "No trial data for adults under 30 or over 70.",
+          "Potentially incomplete capture of relapse, including non-CNS extramedullary relapse, and substantial early censoring.",
+          "No health-related quality-of-life data. Serious events and treatment discontinuation due to adverse events could not be assessed reliably."
+        ],
+        "decision_drivers": [
+          "Clear gain in overall survival",
+          "Fewer relapses or deaths and longer relapse-free survival",
+          "Excess severe neurological toxicity",
+          "Study limitations and missing outcomes reduced confidence"
+        ],
+        "decision_rationale": "In newly diagnosed adults, E1910 compared four blinatumomab cycles alternating with four chemotherapy cycles against the same four chemotherapy cycles alone. Despite differences in block count, drugs and doses, the G-BA accepted the intensive age-adjusted control as sufficiently representative of German GMALL consolidation. It evaluated all 286 Step 3 participants, including those with measurable residual disease (MRD).\n\nAt the 23 June 2023 interim cut-off, 30/152 (19.7%) participants assigned to blinatumomab alternating with chemotherapy and 53/134 (39.6%) assigned to chemotherapy alone had died. Neither arm had reached median survival. Time to death from Step 3 assignment favoured blinatumomab (HR 0.47, 95% CI 0.30–0.74, p < 0.001). The G-BA judged the survival gain a clear improvement.\n\nThe G-BA accepted first relapse or death after remission as a measure of failure of curative treatment, since cure becomes less likely after relapse. The marrow criterion for relapse was >5% otherwise unexplained blasts. By cut-off, 36/152 (23.7%) versus 56/134 (41.8%) had an event (RR 0.57, 95% CI 0.40–0.80, p = 0.001), including 23 versus 42 relapses. Relapse-free survival from Step 3 assignment also improved (HR 0.53, 95% CI 0.35–0.81, p = 0.003). The G-BA judged both gains clear, with uncertainty from possible missed relapses and substantial censoring before the high-risk period ended.\n\nMedian safety observation was 8.9 versus 5.3 months. Severe events (CTCAE grade ≥3) occurred in 139/147 (94.6%) versus 125/128 (97.7%) treated patients (RR 0.97, 95% CI 0.82–1.15, p = 0.730). The G-BA accepted the risk analysis because severe events were nearly universal and chemotherapy toxicity could occur later with alternating treatment. It found no significant overall difference, but grade ≥3 neurological toxicity was more frequent with blinatumomab, 42/147 (28.6%) versus 14/128 (10.9%) (RR 2.65, 95% CI 1.52–4.62, p < 0.001). For blood and lymphatic system disorders and for metabolism and nutrition disorders, the trial recorded only grades 4 and 5.\n\nThe G-BA judged the open study at high risk of bias. Some participants with measurable residual disease entered the intervention arm without randomisation. The resulting imbalance reduced comparability. Only ages 30–70 were represented. Quality of life was unmeasured, overall adverse events were selectively collected and serious events had different reporting rules by arm. The data could not establish complete capture of discontinuations due to adverse events.\n\nThe G-BA judged the survival gain and reduction in treatment failure sufficient for considerable added benefit over GMALL consolidation despite excess severe neurological toxicity. The limitations in comparability, generalisability, relapse assessment and safety data restricted confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Comparator and analysis set",
+            "role": "context",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Overall survival",
+            "role": "driver",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "topic": "Failure of curative treatment",
+            "role": "driver",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "topic": "Severe adverse events and neurological toxicity",
+            "role": "tradeoff",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "topic": "Missing outcomes and risk of bias",
+            "role": "limitation",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/patient_groups/0/agency_critique/limitations",
+              "/patient_groups/0/hta_conclusion/comparative_endpoint_status"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  12,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 6,
+            "topic": "Overall benefit",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Polychemotherapie-Regime gemäß GMALL",
+        "comparative_endpoint_status": {
+          "mortality": "↑↑ Overall survival advantage.",
+          "morbidity": "↑ Less failure of curative treatment and longer relapse-free survival.",
+          "health_related_quality_of_life": "∅ No data collected.",
+          "adverse_effects": "↔ No relevant difference in severe events overall. More severe neurological toxicity. No evaluable serious event or adverse-event discontinuation data."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1328-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT02003222",
+      "name": "E1910",
+      "evidence_status": "accepted_direct",
+      "role": "Trial used for the clinical benefit decision",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Newly diagnosed Ph-negative B-cell precursor ALL, ages 30–70 at trial entry.",
+        "data_cutoff": "2023-06-23",
+        "intervention": "Four cycles of blinatumomab alternating with four chemotherapy cycles",
+        "trial_control_arms": [
+          "Four chemotherapy cycles"
+        ],
+        "randomised_n": null,
+        "treated_n": 275,
+        "analysed_n": 286,
+        "allocation_note": "Step 3 included non-random assignment of some MRD-positive patients after an amendment. The G-BA reports that these account for 6.3% of 286."
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "E1910 consolidation population, 152 versus 134, including non-random assignments",
+          "timing": "Consolidation assignment to interim cut-off on 23 June 2023",
+          "intervention": "30/152 deaths (19.7%), median not reached",
+          "control": "53/134 deaths (39.6%), median not reached",
+          "contrast": "Stratified Cox analysis favoured blinatumomab alternating with chemotherapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "effect": {
+            "measure": "hazard_ratio",
+            "estimate": 0.47,
+            "ci95": [
+              0.3,
+              0.74
+            ],
+            "p_value": 0.001,
+            "p_operator": "<"
+          }
+        },
+        {
+          "endpoint": "Failure of curative treatment, proportion with relapse or death",
+          "population": "E1910 consolidation population, 152 versus 134, including non-random assignments",
+          "timing": "Consolidation assignment to interim cut-off on 23 June 2023",
+          "intervention": "36/152 (23.7%)",
+          "control": "56/134 (41.8%)",
+          "contrast": "First qualifying events. Relapse after complete remission with or without full count recovery meant recurrent or persistent blood blasts, otherwise unexplained marrow blasts >5% or isolated CNS relapse.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "components": {
+            "relapse": [
+              "23/152 (15.1%)",
+              "42/134 (31.3%)"
+            ],
+            "death": [
+              "13/152 (8.6%)",
+              "14/134 (10.4%)"
+            ]
+          },
+          "effect": {
+            "measure": "risk_ratio",
+            "estimate": 0.57,
+            "ci95": [
+              0.4,
+              0.8
+            ],
+            "p_value": 0.001,
+            "p_operator": "="
+          },
+          "marrow_blast_threshold": {
+            "operator": ">",
+            "value": 5,
+            "unit": "percent",
+            "condition": "Otherwise unexplained bone marrow blasts",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "endpoint": "Relapse-free survival",
+          "population": "E1910 consolidation population, 152 versus 134, including non-random assignments",
+          "timing": "Consolidation assignment to interim cut-off on 23 June 2023",
+          "intervention": "36/152 (23.7%), median not reached",
+          "control": "56/134 (41.8%), median not reached",
+          "contrast": "Time to first relapse or death. Early censoring limited interpretation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                14
+              ]
+            }
+          ],
+          "effect": {
+            "measure": "hazard_ratio",
+            "estimate": 0.53,
+            "ci95": [
+              0.35,
+              0.81
+            ],
+            "p_value": 0.003,
+            "p_operator": "="
+          }
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Severe adverse events, CTCAE grade ≥3",
+          "population": "Step 3 safety set, 147 versus 128 who received at least one protocol dose",
+          "timing": "Median observation of 8.9 versus 5.3 months",
+          "intervention": "139/147 (94.6%)",
+          "control": "125/128 (97.7%)",
+          "contrast": "No statistically significant overall difference. Blood and lymphatic system disorders and metabolism and nutrition disorders were recorded only at grades 4 and 5.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "accepted_by_agency": true,
+          "effect": {
+            "measure": "risk_ratio",
+            "estimate": 0.97,
+            "ci95": [
+              0.82,
+              1.15
+            ],
+            "p_value": 0.73,
+            "p_operator": "="
+          },
+          "minimum_ctcae_grade": 3,
+          "grade_exceptions": [
+            {
+              "system_organ_class": "Blood and lymphatic system disorders",
+              "grades_captured": [
+                4,
+                5
+              ]
+            },
+            {
+              "system_organ_class": "Metabolism and nutrition disorders",
+              "grades_captured": [
+                4,
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "endpoint": "Severe neurological toxicity, CTCAE grade ≥3",
+          "population": "Step 3 safety set, 147 versus 128 who received at least one protocol dose",
+          "timing": "Median observation of 8.9 versus 5.3 months",
+          "intervention": "42/147 (28.6%)",
+          "control": "14/128 (10.9%)",
+          "contrast": "The G-BA found a significant disadvantage for blinatumomab.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "accepted_by_agency": true,
+          "effect": {
+            "measure": "risk_ratio",
+            "estimate": 2.65,
+            "ci95": [
+              1.52,
+              4.62
+            ],
+            "p_value": 0.001,
+            "p_operator": "<"
+          },
+          "minimum_ctcae_grade": 3
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11334054/",
+        "registry": "https://clinicaltrials.gov/study/NCT02003222",
+        "verification_access": "full_text",
+        "use": "Bibliographic identification only"
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1328-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "GMALL multi-agent consolidation, intensive treatment feasible and/or age <55 years",
+      "intervention": {
+        "name": "Blinatumomab",
+        "amount": null,
+        "low": 74185.44,
+        "high": 296741.76
+      },
+      "comparator_cost": {
+        "name": "GMALL multi-agent consolidation, intensive treatment feasible and/or age <55 years",
+        "amount": null,
+        "low": 20670.81,
+        "high": 33000.81,
+        "reported_consumption": {
+          "component": "Etoposide, intensive GMALL consolidation I",
+          "quantity": "2 × 500 mg",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17,
+                21
+              ]
+            }
+          ]
+        }
+      },
+      "additional_statutory_services": "No additional required GKV services costed. Off-label comparators prevent a reliable label-based comparison of service use. Parenteral preparation surcharges are shown separately.",
+      "basis": "Annual consolidation costs after statutory rebates. The intervention figure covers the blinatumomab component alone. Comparator bounds exclude and include rituximab, respectively. Preparation fees are separate.",
+      "intervention_preparation_fees_eur": [
+        2800,
+        11200
+      ],
+      "comparator_preparation_fees_note": "Individual fees are listed separately in the decision. No derived totals.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            12,
+            13,
+            14,
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            27
+          ]
+        }
+      ]
+    },
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1328-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "GMALL multi-agent consolidation, reduced-dose treatment feasible and/or age >55 years",
+      "intervention": {
+        "name": "Blinatumomab",
+        "amount": null,
+        "low": 74185.44,
+        "high": 296741.76
+      },
+      "comparator_cost": {
+        "name": "GMALL multi-agent consolidation, reduced-dose treatment feasible and/or age >55 years",
+        "amount": null,
+        "low": 15222.54,
+        "high": 30018.54
+      },
+      "additional_statutory_services": "No additional required GKV services costed. Off-label comparators prevent a reliable label-based comparison of service use. Parenteral preparation surcharges are shown separately.",
+      "basis": "Annual consolidation costs after statutory rebates. The intervention figure covers the blinatumomab component alone. Comparator bounds exclude and include rituximab, respectively. Preparation fees are separate.",
+      "intervention_preparation_fees_eur": [
+        2800,
+        11200
+      ],
+      "comparator_preparation_fees_note": "Individual fees are listed separately in the decision. No derived totals.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            27
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-06-01-D-1328-intensive-gmall-annual-cost",
+      "category": "cost",
+      "issue": "Intensive GMALL chemotherapy",
+      "status": "documented",
+      "note": "The seven stage totals exceed each annual bound by €393.78. The etoposide line shows €787.56 while the reasons list two 500 mg vials at €196.89 each.",
+      "handling": "Retain the published annual comparator total of €20,670.81–€33,000.81. Keep the stated consumption separately.",
+      "field_paths": [
+        "/economic_evidence/0/comparator_cost"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            17,
+            21,
+            26
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-01-D-1328-relapse-marrow-threshold",
+      "category": "clinical",
+      "issue": "Relapse definition",
+      "status": "documented",
+      "note": "The decision says >5% otherwise unexplained marrow blasts. The reasons say 5% without an inequality.",
+      "handling": "Use >5% for the marrow component of relapse. The other relapse criteria remain unchanged.",
+      "field_paths": [
+        "/trials/0/results/1/marrow_blast_threshold",
+        "/trials/0/results/2"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DE-GBA-2026-06-01-D-1328-severe-event-grade",
+      "category": "clinical",
+      "issue": "Severe adverse event definition",
+      "status": "documented",
+      "note": "The table heading says CTCAE grade 3 or 4. The written reasons use grade ≥3. The decision footnote specifies grade ≥3 for neurological toxicity.",
+      "handling": "Use CTCAE grade ≥3. For blood and lymphatic system disorders and for metabolism and nutrition disorders the trial captured only grades 4 and 5. Keep the published counts.",
+      "field_paths": [
+        "/trials/0/safety/0",
+        "/trials/0/safety/1"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1354/",
+      "sha256": "668cfcf99ae1e9c51d94d89f2504b9e932436ce44d77c68deea6e330f2c62630"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf",
+      "sha256": "ac2990c50d57b4d3782a5947595c6e6466464cdf8d710579a45ab670a3321f17",
+      "pages": 18
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf",
+      "sha256": "bf568c32691a6a07174e2a9315619dcdd813f28c228f5b87a9da490b5ad9d474",
+      "pages": 29
+    }
+  }
+}

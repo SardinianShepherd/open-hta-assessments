@@ -1,0 +1,777 @@
+{
+  "summary": {
+    "product": "Myqorzo",
+    "indication": "Symptomatic obstructive hypertrophic cardiomyopathy",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0
+  },
+  "record_id": "DE-GBA-2026-06-01-D-1321",
+  "schema_version": "0.3-gba-pilot",
+  "review_status": "draft_pending_human_verification",
+  "checked_on": "2026-12-14",
+  "product": {
+    "brand": "Myqorzo",
+    "active_substance_de": "Aficamten",
+    "company": "Cytokinetics Germany GmbH",
+    "metadata_source": "procedure"
+  },
+  "indication": {
+    "disease": "Obstructive hypertrophic cardiomyopathy",
+    "population": "Adults with symptomatic obstructive hypertrophic cardiomyopathy in NYHA class II or III.",
+    "biomarker": null,
+    "stage": "NYHA II–III",
+    "prior_therapy_condition": null,
+    "indication_extension_date": null,
+    "authorisation_date": "2026-02-12",
+    "regimen": "Aficamten",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ],
+    "approved_wording_de": "MYQORZO wird angewendet zur Behandlung der symptomatischen (New York Heart Association, NYHA, Klasse II-III) hypertrophen obstruktiven Kardiomyopathie (HOCM) bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung."
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1321",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8111/",
+    "scope": "Initial assessment",
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with symptomatic obstructive hypertrophic cardiomyopathy in NYHA class II or III.",
+      "agency_comparators": [
+        {
+          "name": "Mavacamten",
+          "rationale": "The G-BA considered the prior added-benefit finding for mavacamten and current treatment evidence.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 18900,
+        "high": 19500,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NCT05186818",
+        "NCT03470545"
+      ],
+      "lead_trial_ids": [
+        "NCT05186818",
+        "NCT03470545"
+      ],
+      "lead_trial_basis": "Both trials contributed to the accepted indirect comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Sufficient similarity for a placebo-anchored Bucher comparison."
+        ],
+        "limitations": [
+          "No head-to-head trial.",
+          "Sparse mortality data and incompatible outcome assessments."
+        ],
+        "decision_drivers": [
+          "No informative mortality advantage",
+          "Other outcome categories unevaluable"
+        ],
+        "decision_rationale": "The G-BA accepted a placebo-linked indirect comparison because patient characteristics and background therapy were sufficiently similar. In SEQUOIA-HCM, deaths through week 28 were 0/142 on aficamten and 0/140 on placebo. In EXPLORER-HCM, deaths through week 38 were 0/123 on mavacamten and 1/128 (0.8%) on placebo. With just one death, the G-BA found no relevant mortality difference. No numerical comparison between the active drugs was reported.\n\nThe G-BA excluded exercise and symptom outcomes because protocols or measurements differed. Differences in risk of bias prevented comparison of EQ-5D health status and KCCQ quality of life. The trials also counted disease-related events differently, so serious adverse events and discontinuations could not establish a comparative safety effect.\n\nThe mortality findings and the lack of usable comparative evidence on symptoms, quality of life and harms left added benefit over mavacamten unproven. The G-BA did not establish equivalence.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "topic": "Indirect comparison and mortality",
+            "role": "limitation",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "topic": "Exercise, health status and harms",
+            "role": "limitation",
+            "evidence_paths": [
+              "/trials/0/safety/1",
+              "/trials/1/safety/1",
+              "/trials/0/patient_reported_outcomes",
+              "/trials/1/patient_reported_outcomes",
+              "/trials/0/safety/2",
+              "/trials/1/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "topic": "Decision",
+            "role": "conclusion",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Mavacamten",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Not evaluable",
+          "health_related_quality_of_life": "Not evaluable",
+          "adverse_effects": "Not evaluable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1321-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NCT05186818",
+      "name": "SEQUOIA-HCM",
+      "role": "Intervention study of the accepted indirect comparison",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Adults with symptomatic obstructive hypertrophic cardiomyopathy, NYHA II–III and LVEF ≥60%.",
+        "data_cutoff": null,
+        "intervention": "Aficamten",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 282,
+        "treated_n": null,
+        "treatment_weeks": 24
+      },
+      "primary_endpoints": [
+        "Change in peak oxygen uptake (mL/kg/min) at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "All-cause mortality from fatal adverse events",
+          "population": "All randomised",
+          "timing": "Through week 28",
+          "intervention": "0/142 (0%)",
+          "control": "0/140 (0%)",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            }
+          ],
+          "role": "within_trial_only"
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Any adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 28",
+          "intervention": "105/142 (73.9%)",
+          "control": "99/140 (70.7%)",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "Serious adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 28",
+          "intervention": "8/142 (5.6%)",
+          "control": "13/140 (9.3%)",
+          "contrast": "Risk ratio 0.60 (95% CI 0.26–1.42), p = 0.245",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "Discontinued trial therapy due to an adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 28",
+          "intervention": "1/142 (0.7%)",
+          "control": "2/140 (1.4%)",
+          "contrast": "Risk ratio 0.48 (95% CI 0.04–5.25), p = 0.545",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EQ-5D VAS health status change in points",
+          "population": "Within trial only",
+          "timing": "Week 24",
+          "intervention": "10.6 (N=142)",
+          "control": "5.76 (N=140)",
+          "contrast": "4.85 (95% CI 1.95–7.74), p = 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "KCCQ-OSS quality of life change in points",
+          "population": "Within trial only",
+          "timing": "Week 24",
+          "intervention": "13.0 (N=142)",
+          "control": "4.99 (N=140)",
+          "contrast": "8.02 (95% CI 4.93–11.10), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "instrument": "PGIC",
+          "domain": "Overall health at week 24",
+          "indirect_contrast": null,
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "evidence_status": "accepted_indirect_mortality_only",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38739079/",
+        "registry": "https://clinicaltrials.gov/study/NCT05186818",
+        "verification_access": "abstract",
+        "use": "Bibliographic identification only"
+      }
+    },
+    {
+      "trial_id": "NCT03470545",
+      "name": "EXPLORER-HCM",
+      "role": "Comparator study of the accepted indirect comparison",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Adults with symptomatic obstructive hypertrophic cardiomyopathy, NYHA II–III and LVEF ≥55%.",
+        "data_cutoff": null,
+        "intervention": "Mavacamten",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 251,
+        "treated_n": null,
+        "treatment_weeks": 30
+      },
+      "primary_endpoints": [
+        "Composite clinical response"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "All-cause mortality from fatal adverse events",
+          "population": "All randomised",
+          "timing": "Through week 38",
+          "intervention": "0/123 (0%)",
+          "control": "1/128 (0.8%)",
+          "contrast": "p = 0.515, effect not informative",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            }
+          ],
+          "role": "within_trial_only"
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Any adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 38",
+          "intervention": "108/123 (87.8%)",
+          "control": "104/128 (81.3%)",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "Serious adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 38",
+          "intervention": "14/123 (11.4%)",
+          "control": "12/128 (9.4%)",
+          "contrast": "Risk ratio 1.21 (95% CI 0.58–2.53), p = 0.609",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "Discontinued trial therapy due to an adverse event",
+          "population": "Within trial only",
+          "timing": "Through week 38",
+          "intervention": "2/123 (1.6%)",
+          "control": "1/128 (0.8%)",
+          "contrast": "Risk ratio 2.19 (95% CI 0.18–26.21), p = 0.535",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EQ-5D VAS health status change in points",
+          "population": "Within trial only",
+          "timing": "Week 30",
+          "intervention": "9.2 (N=100)",
+          "control": "0.4 (N=97)",
+          "contrast": "8.77 (95% CI 4.17–13.38), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "endpoint": "KCCQ-OSS quality of life change in points",
+          "population": "Within trial only",
+          "timing": "Week 30",
+          "intervention": "15.3 (N=98)",
+          "control": "6.2 (N=96)",
+          "contrast": "9.13 (95% CI 5.46–12.80), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        },
+        {
+          "instrument": "PGIC",
+          "domain": "Repeated symptom assessments",
+          "indirect_contrast": null,
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "role": "supplementary_excluded_from_indirect_comparison"
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "evidence_status": "accepted_indirect_mortality_only",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32871100/",
+        "registry": "https://clinicaltrials.gov/study/NCT03470545",
+        "verification_access": "abstract",
+        "use": "Bibliographic identification only"
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-06-01-D-1321-01",
+      "currency": "EUR",
+      "unit": "per_patient_per_year",
+      "price_date": "2026-09-15",
+      "comparator": "Mavacamten",
+      "intervention": {
+        "name": "Aficamten",
+        "amount": 20459.59,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Mavacamten",
+        "amount": 21085.86,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "CYP2C19 genotyping for mavacamten, €82.00 listed separately.",
+      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ]
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "source_inconsistencies": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1350/",
+      "sha256": "240c45e57e0c5a72b10c11e74580bfa440735f0f0ed650d8fc0f44e23c6b366d"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8111/2026-11-19_AM-RL-XII_Aficamten_D-1321.pdf",
+      "sha256": "70439e7163c472ebb8a41dde101d179a70edb198ddaa92a4746e02b9ed18f843",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf",
+      "sha256": "bb131d1954272ae8f76595fd1f4089e56dff91a8422fca5e8fa044aa3391046b",
+      "pages": 14
+    }
+  }
+}
