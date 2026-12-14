@@ -20,12 +20,13 @@ flowchart TD
     G -->|Unclear| I["Leave the field blank or log conflicting sources"]
     I --> H
     H --> J["Validate records and build the index"]
-    J --> K["Pilot examples"]
-    K --> L["Human review against the source pages"]
-    L --> M["Reviewed release"]
+    J --> P["Maintainer review and publication approval"]
+    P --> K["Published pilot"]
+    K --> L["Independent human review against the source pages"]
+    L --> M["Source-verified release"]
 ```
 
-The diagram describes responsibilities. In this pilot, software handled document collection and repeatable checks. AI agents handled extraction and review. The coordinator also performed extraction on one case, reconciled findings and edited the rationales. The public examples stop at **pilot examples**. Human verification and a reviewed release remain future work.
+In this pilot, software handled document collection and repeatable checks. AI agents handled extraction and review. The coordinator also performed extraction on one case, reconciled findings and edited the rationales. The maintainer reviewed the ten public pilot summaries and approved publication on 15 December 2026. Independent human verification against the source pages remains pending.
 
 | Role | Input and task | Output and limits |
 |---|---|---|
@@ -35,7 +36,8 @@ The diagram describes responsibilities. In this pilot, software handled document
 | Publication reviewer | Check trial identity, population, analysis set, dates and results using the accessible paper or registry. | Bibliographic links and an access label. A broader cohort or later follow-up cannot replace the analysis used by the G-BA. |
 | Coordinator and rationale writer | Resolve differences at the cited source pages. Explain the clinical trade-offs and link each paragraph to the relevant fields. | One draft per assessed indication. Unresolved questions stay visible. |
 | Validation software | Check record links, study roles, page bounds, review status and selected numerical statements. | A reproducible index and register. Software cannot decide clinical relevance. |
-| Human reviewer | Verify each claim against the original document and record corrections. | Required for reviewed status. The pilot remains pending. |
+| Project maintainer | Review the summaries and decide whether to publish them. | Publication approval and date for each approved record. |
+| Independent human reviewer | Verify each claim against the original document and record corrections. | Required for a source-verified release. |
 
 The repository includes the data and public validation scripts. Recreating the entire extraction run also requires the source materials and separate agent passes.
 

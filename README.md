@@ -3,7 +3,9 @@
 Independent, source-linked summaries of European health technology assessments (HTA), organised by medicine **and indication**. The project gives researchers, patients and analysts a way to explore the evidence behind a decision using plain JSON and the original public documents.
 
 **German pilot · 10 indications · 8 medicines · 1 agency**
-The German Federal Joint Committee (G-BA) made these decisions on 19 November and 3 December 2026. This is a selected sample. All ten summaries are AI-assisted drafts awaiting independent human verification against the sources.
+The German Federal Joint Committee (G-BA) made these decisions on 19 November and 3 December 2026. This pilot covers a selected sample.
+
+**Approved for publication on 15 December 2026.** The project maintainer reviewed all ten AI-assisted summaries and approved them for publication. Independent verification of each claim against the original documents remains pending.
 
 [JSON index](data/index.json) · [All ten records](data/DE/assessments) · [Workflow and agent roles](docs/workflow.md) · [Data dictionary](docs/data-dictionary.md) · [Source inconsistencies](docs/source-inconsistencies.md)
 
@@ -69,7 +71,7 @@ For direct access, open the [index](data/index.json) and select **Raw**. Each `p
 1. Collect the G-BA decision and its written reasons. Record the URLs, document hashes and page numbers.
 2. Extract data for the exact assessed population. A second agent reads the primary sources independently. A publication reviewer checks how study papers relate to the assessed analysis.
 3. Compare the outputs, explain what drove the decision and link each paragraph to supporting results and pages.
-4. Run consistency checks. Document any differences between sources. A human still needs to verify each record before it is designated as reviewed.
+4. Run consistency checks and document any differences between sources. Record the maintainer’s publication approval separately from independent source verification.
 
 The [workflow diagram](docs/workflow.md) distinguishes agent work from software checks. The [inconsistency register](docs/source-inconsistencies.md) shows how each difference was handled.
 

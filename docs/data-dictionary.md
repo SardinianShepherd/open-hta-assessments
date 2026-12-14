@@ -16,6 +16,7 @@ Each JSON file represents one assessed indication in a specific procedure. The G
 | Location | Meaning |
 |---|---|
 | `summary` | Short display label, benefit magnitude, confidence and counts of source notes and open flags. Use group conclusions for analysis. |
+| `review_status` | `approved_for_publication` means the maintainer reviewed the summary and approved publication. A draft awaiting approval uses `draft_pending_human_verification`. |
 | `product` | Brand name, active substance in German and company identified by the procedure. |
 | `indication` | Disease, eligibility, biomarker, stage, treatment setting and authorised wording. The assessed scope may cover only part of the authorised use. |
 | `assessment` | Jurisdiction, agency, procedure identifier, type of assessment, dates and decision link. |
@@ -27,8 +28,10 @@ Each JSON file represents one assessed indication in a specific procedure. The G
 | `economic_evidence[]` | Costs by group and alternative, with currency, time unit, price date and assumptions. Individual rows may contain age ranges, subsequent years or additional treatments. |
 | `reimbursement` | Separate funding or coverage decision. The pilot did not check these decisions. |
 | `source_inconsistencies[]` | Differences across documents, editorial handling, affected fields and source pages. |
-| `publication_check` | Unresolved questions, human verification status and eligibility for a reviewed release. `released: false` indicates pilot status even if a draft is publicly accessible. |
+| `publication_check` | Open questions, maintainer approval date (`publication_approved_on`) and independent human review of source documents (`human_source_verification`). The index exposes both fields. |
 | `sources` | Official procedure URL, final decision, reasons, SHA-256 hashes and PDF lengths. The index separately gives a hash of each JSON file. |
+
+The pilot is public. The `released` flag is reserved for inclusion in a release that has undergone independent human source verification. It remains `false` for these ten approved pilot records. The approval date is separate from the extraction date and the G-BA decision date.
 
 ## Benefit and evidence
 

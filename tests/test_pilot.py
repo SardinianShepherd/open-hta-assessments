@@ -19,6 +19,32 @@ class PilotTests(unittest.TestCase):
         for output, text in catalogs().items():
             self.assertEqual(output.read_text(encoding="utf-8"), text)
 
+    def test_publication_approval_is_separate_from_source_verification(self):
+        doc = sample(1328)
+        review = doc["publication_check"]
+        self.assertEqual(doc["review_status"], "approved_for_publication")
+        self.assertEqual(review["publication_approved_on"], "2026-12-15")
+        self.assertEqual(review["human_source_verification"], "pending")
+        self.assertFalse(review["released"])
+        review["released"] = True
+        with self.assertRaisesRegex(ValueError, "source verification"):
+            check(doc)
+
+    def test_draft_and_approval_dates(self):
+        doc = sample(1328)
+        review = doc["publication_check"]
+        review["publication_approved_on"] = "2026-12-01"
+        with self.assertRaisesRegex(ValueError, "predates"):
+            check(doc)
+        del review["publication_approved_on"]
+        with self.assertRaisesRegex(ValueError, "approval date required"):
+            check(doc)
+        doc["review_status"] = "draft_pending_human_verification"
+        check(doc)
+        review["publication_approved_on"] = "2026-12-15"
+        with self.assertRaisesRegex(ValueError, "approval date"):
+            check(doc)
+
     def test_distinct_blincytos(self):
         child = sample(1327)
         adult = sample(1328)

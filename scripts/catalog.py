@@ -1,5 +1,6 @@
 """Validate public pilot files and regenerate the catalogues without network access."""
 from collections import Counter
+from datetime import date
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlsplit
@@ -43,10 +44,18 @@ def check(doc):
     assessment = doc["assessment"]
     require(doc["record_id"] == "DE-GBA-" + assessment["procedure"], "procedure ID mismatch")
     require(assessment["jurisdiction"] == "DE", "this validator covers Germany")
-    require(doc["review_status"] == "draft_pending_human_verification", "unexpected pilot status")
     review = doc["publication_check"]
+    approved_on = review.get("publication_approved_on")
+    if doc["review_status"] == "approved_for_publication":
+        require(isinstance(approved_on, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", approved_on),
+                "publication approval date required")
+        require(date.fromisoformat(approved_on) >= date.fromisoformat(doc["checked_on"]),
+                "publication approval predates the extraction check")
+    else:
+        require(doc["review_status"] == "draft_pending_human_verification" and approved_on is None,
+                "unexpected pilot status or approval date")
     require(review["released"] is False and review["human_source_verification"] == "pending",
-            "pilot records must retain their verification status")
+            "publication approval alone cannot establish source verification")
     require(doc["reimbursement"]["status"] is None, "coverage was not evaluated")
     for key in ("procedure", "decision", "reasons"):
         source = doc["sources"][key]
@@ -131,6 +140,8 @@ def catalogs():
             "decision_date": doc["assessment"]["decision_date"],
             "decision_url": doc["assessment"]["decision_url"],
             "review_status": doc["review_status"],
+            "publication_approved_on": doc["publication_check"].get("publication_approved_on"),
+            "human_source_verification": doc["publication_check"]["human_source_verification"],
             "groups": [{k: group["hta_conclusion"][k] for k in ("extent", "certainty_grade")}
                        | {"group_id": group["group_id"]} for group in doc["patient_groups"]],
             "source_inconsistencies": len(doc["source_inconsistencies"]),

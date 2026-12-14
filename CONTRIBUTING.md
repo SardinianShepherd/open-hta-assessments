@@ -8,7 +8,8 @@ To suggest a correction, open an issue with the record ID, affected population, 
 - Record the agency’s comparator, the trial control and the costed alternatives separately. Retain native-language ratings. Separate added benefit from reimbursement.
 - For each decision driver, identify the relevant endpoint, analysis set, result, timing, uncertainty and agency interpretation. Keep the English rationale and the compact driver list together.
 - Explain rejected evidence. Leave comparative results empty when the required comparison is missing. Link to the paper where available and label the access level.
-- Log conflicting source statements, the chosen value and the relevant pages. Keep the published headline costs. A reviewer should verify the original evidence independently before a record is marked reviewed.
+- Log conflicting source statements, the chosen value and the relevant pages. Keep the published headline costs.
+- Start new assessments as drafts. Record the maintainer’s publication approval and date only for the summaries they reviewed. Keep independent human verification of the source documents separate.
 
 ## Local checks
 
