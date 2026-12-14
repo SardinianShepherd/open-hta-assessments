@@ -77,4 +77,8 @@ The [workflow diagram](docs/workflow.md) distinguishes agent work from software 
 
 Germany is the first jurisdiction. The next step is to expand German coverage, then work through France, Italy, England and Spain one country at a time. National rating systems will retain their original terminology. No decisions from those four additional jurisdictions are included yet.
 
-[Suggest a correction or a new indication](CONTRIBUTING.md) with a link to the relevant official document and page. For reuse, cite both the record and the agency source. The original documents remain with their publishers. No separate reuse licence has been selected for this pilot.
+[Suggest a correction or a new indication](CONTRIBUTING.md) with a link to the relevant official document and page.
+
+## Licence and citation
+
+The project uses the [MIT licence](LICENSE). When using these summaries in an analysis, please cite the record and the original agency decision. Linked G-BA documents and journal articles remain subject to their publishers’ terms.
