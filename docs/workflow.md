@@ -2,71 +2,91 @@
 
 [Overview](../README.md) · [Field guide](data-dictionary.md) · [Source register](source-inconsistencies.md)
 
-The pilot asks one question per patient group. What did the G-BA conclude about this treatment, against which comparator, and what evidence led to that finding?
+**Method 2026.2 · Germany · 15 December 2026**
+
+A record answers one question per G-BA patient group. Against which comparator did the agency assess the medicine, which results influenced its judgment and how certain was that judgment?
 
 ## Agent architecture
 
 ```mermaid
 flowchart TD
-    A["G-BA procedure, decision and written reasons"] --> B["Collect files and record source hashes"]
-    B --> C["Extract by indication and patient group"]
-    B --> D["Independent review of the originals"]
-    B --> E["Check trial publications and registries"]
-    C --> F["Compare findings and check sources"]
+    A["Collector · procedure ID and versioned G-BA files"] --> B["Clinical extraction by group"]
+    A --> C["Independent source reviewer · no draft"]
+    A --> D["Economic reviewer · table and calculation period"]
+    A --> E["Publication reviewer · separate study log"]
+    B --> F["Coordinator · reconcile groups and results"]
+    C --> F
     D --> F
-    E --> F
-    F --> G{"Evidence supports the field?"}
-    G -->|Yes| H["Write the rationale and link the evidence"]
-    G -->|Unclear| I["Leave the field blank or log conflicting sources"]
-    I --> H
-    H --> J["Validate records and build the index"]
-    J --> P["Maintainer review and publication approval"]
-    P --> K["Published pilot"]
-    K --> L["Independent human review against the source pages"]
-    L --> M["Source-verified release"]
+    E -. "Flag external differences only" .-> F
+    F --> G["Rationale writer · cited findings only"]
+    G --> H["Independent claim reviewer · six checks"]
+    H --> I{"Software · review complete and sources match?"}
+    I -->|No| J{"One correction available?"}
+    J -->|Yes| K["Revise affected fields and recheck"]
+    K --> H
+    J -->|No| L["Hold this record and continue the batch"]
+    I -->|Yes| M["Human verification against original pages"]
+    M --> N["Maintainer checks exact revision and approves publication"]
 ```
 
-In this pilot, software handled document collection and repeatable checks. AI agents handled extraction and review. The coordinator also performed extraction on one case, reconciled findings and edited the rationales. The maintainer reviewed the ten public pilot summaries and approved publication on 15 December 2026. Independent human verification against the source pages remains pending.
+This diagram specifies the process for new drafts. The original pilot followed an earlier sequence. The coordinator checks handoffs. It cannot supply a missing clinical fact. A source-first assessment and a subsequent review of the draft serve separate purposes. The first lets the reviewer form a judgment before seeing the draft. The second can catch unsupported wording introduced during summarisation.
 
-| Role | Input and task | Output and limits |
-|---|---|---|
-| Collector | Locate the completed procedure, decision, reasons and supporting documents. Record document versions and page counts. | A local source set. The public dataset links to the official PDFs and records their hashes. |
-| Extraction agents | Read the materials for assigned indications. Separate patient groups, comparators, analysis sets, outcomes and cost alternatives. | Structured drafts. An applicant’s proposal alone cannot establish the agency finding. |
-| Independent assessment reviewer | Read the agency documents without seeing the extraction drafts. Identify the groups, comparator, exact rating, key reasons, studies and costs. | A second source-based account for comparison. This is an independent AI pass, not independent human review. |
-| Publication reviewer | Check trial identity, population, analysis set, dates and results using the accessible paper or registry. | Bibliographic links and an access label. A broader cohort or later follow-up cannot replace the analysis used by the G-BA. |
-| Coordinator and rationale writer | Resolve differences at the cited source pages. Explain the clinical trade-offs and link each paragraph to the relevant fields. | One draft per assessed indication. Unresolved questions stay visible. |
-| Validation software | Check record links, study roles, page bounds, review status and selected numerical statements. | A reproducible index and register. Software cannot decide clinical relevance. |
-| Project maintainer | Review the summaries and decide whether to publish them. | Publication approval and date for each approved record. |
-| Independent human reviewer | Verify each claim against the original document and record corrections. | Required for a source-verified release. |
+| Role | Receives | Returns |
+| --- | --- | --- |
+| Collector | One G-BA procedure number and date | Procedure page, decision, reasons and applicable amendments with URLs, page counts and SHA-256 hashes |
+| Clinical extractor | A fresh packet for one indication | Groups, agency comparators, study roles, actual controls, populations, estimates, timing and source pages |
+| Independent source reviewer | The same originals without the draft or another agent's answers | Separate account of groups, accepted evidence, comparator, original rating, magnitude, certainty and reasons |
+| Economic reviewer | Cost table plus the calculation section and amendments | Headline amounts, costing period, actual course, components, date and fee schedule for each component |
+| Publication reviewer | Registry and paper IDs, matching cohorts, dates and analyses | Separate access and discrepancy log. No journal-only replacements in the assessment |
+| Coordinator | Independent accounts and document versions | Reconciled facts, unresolved differences and the original and proposed values of changed fields |
+| Rationale writer | Reconciled facts for one group | Short drivers and prose linked to endpoint objects, result estimates and physical PDF pages |
+| Claim reviewer | Original pages first, then the exact draft | Review of the six controls below, with evidence, JSON paths and corrections or holds. The author cannot sign off their own draft |
+| Validation software | Draft, versioned evidence and reviewer outputs | Missing or stale handoffs, broken links, inconsistent values, review queue and counts |
+| Human reviewer and maintainer | Draft, change history and source pages | Independent verification of each assertion, then separate dated permission for the exact revision |
 
-The repository includes the data and public validation scripts. Recreating the entire extraction run also requires the source materials and separate agent passes.
+## Six controls before sign-off
+
+1. **Endpoint interpretation.** Check each endpoint, trial, domain and observation time separately. Distinguish an uncollected outcome, an unusable comparison, an excluded analysis, a supplementary result and a statistically inconclusive effect. Only label an endpoint primary or secondary if the source explicitly assigns the role. For [Myqorzo](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=7), maximum exercise time had different protocols. SEQUOIA-HCM lacked HCMSQ, symptom PGIC, PGIS and Borg exertion. Its general-health PGIC measured a different concept.
+2. **Observation and isolation.** Use a fresh context per procedure, with a separate group identifier for every outcome. Confirm follow-up, cut-off, exposure and ascertainment for each arm. A hazard ratio alone cannot explain why the model was used. Paediatric Blincyto uses treatment start to treatment end plus 30 days. The adult medians of 8.9 and 5.3 months belong to D-1328.
+3. **Pricing dates.** Compare the decision, calculation text, drug table, additional services and amendments. Retain separate medicine, service pack and fee schedule dates. A difference between components is context. A conflict within a component needs a source note with both pages. For Myqorzo the September 2026 drug basis differs from the September 2025 and Q3 2025 service inputs.
+4. **Methods and populations.** Require explicit support for models, stratification, time origin and exposure definitions. Keep enrolled, randomised, treated, analysed and endpoint-specific counts separate. In adult Blincyto the safety denominators are 147 and 128. Their sum cannot establish a dose criterion. Record the survival definition from randomisation and the allocation exception separately.
+5. **Cost period.** Check the table heading against the actual calculation. Preserve a finite course within an annual estimate when the agency explicitly uses one course per year. Where the agency explicitly excludes annualisation, use its actual period. The adult Blincyto result covers a consolidation phase, the paediatric one a single consolidation cycle. Do not rescale agency amounts.
+6. **Comparator interpretation.** Keep agency strategy, trial controls, cost rows and required background treatments separate. Record price components and actual eligibility constraints. Do not infer mutual exclusivity. Do not add repeated intervention costs across rows. In haemophilia B the G-BA requires access to on-demand treatment for bleeds regardless of the selected strategy.
 
 ## Which sources control each field?
 
-| Field | Controlling source |
-|---|---|
-| Population, appropriate comparator, rating and headline costs | The G-BA’s final decision, or *Beschluss*. |
-| Acceptance of a study or analysis, weighting, limitations and confidence | The written reasons, or *Tragende Gründe*, interpreted alongside the decision. |
-| Trial publication and registry links | The identified paper or registry. A link alone does not establish which trial results informed the decision. |
-| Conflicting administrative dates | The dated original assessment or hearing transcript where available. Both original statements remain traceable. |
+| Field | Controlling evidence |
+| --- | --- |
+| Scope, comparators, German rating and headline figures | Final G-BA decision and any applicable amendment. Retain the date, effect and scope of the amendment |
+| Evidence selection, interpretation and costing assumptions | Written reasons with the matching decision tables and footnotes |
+| Administrative metadata | Official procedure register. Resolve conflicting dates with the dated original where available |
+| External analysis | Publication or registry in the separate study audit. Record the level of access |
 
-A manufacturer’s analysis enters the assessment only when the G-BA adopts it or demonstrably uses it. A rejected trial can explain an evidence gap. Its numerical outcomes remain empty. Supplementary results shown by the agency are labelled separately.
+Include a manufacturer's claim only where the G-BA expressly adopts or uses it. For rejected studies retain the reason for rejection and leave comparative estimates empty. Never manufacture a reason, exposure count, grade threshold or cost assumption to complete a field. Keep reimbursement separate from added benefit.
 
-Where two agency documents differ, the record retains the published figure and documents the choice. For instance, the annual intensive chemotherapy total for adult Blincyto remains the official amount even though the treatment stages add to a different sum. The [source register](source-inconsistencies.md) links to both passages. Numbers in costing tables describe economic assumptions and should never be used as prescribing instructions.
+## Corrections and publication
+
+Preserve the input, the method revision, the source hashes and the original field values. Route an unsupported extraction to a correction log. Route inconsistent official statements to `source_inconsistencies`, including the competing statements, both pages, affected paths and proposed handling. Keep existing open notes until individually resolved. Track a journal discrepancy separately. Do not count a flag twice.
+
+On the first failed check, return only the affected record for correction. Recheck its group, related results, narrative, cost entries and notes. Hold unresolved cases after that correction and continue the remaining records. Changed content requires a new review. An empty queue, matching model outputs or a successful script cannot grant human verification or publication approval.
 
 ## Worked example
 
-Open the [adult Blincyto record](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json). The G-BA assessed newly diagnosed adults undergoing consolidation for Philadelphia chromosome-negative, CD19-positive B-cell precursor acute lymphoblastic leukaemia.
+For [adult Blincyto](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json), follow the underlying evidence from the G-BA.
 
-1. **Read the question.** The G-BA accepted the E1910 chemotherapy arm as sufficiently representative of German GMALL consolidation. The study compared blinatumomab alternating with chemotherapy against chemotherapy alone. See the [reasons, pages 9–10](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=9).
-2. **Follow a claim.** The second rationale paragraph links to `/trials/0/results/0`. By 23 June 2023, 30 of 152 participants (19.7%) in the intervention arm and 53 of 134 (39.6%) in the comparator arm had died. The overall survival hazard ratio was 0.47 (95% CI 0.30–0.74, p < 0.001). These proportions are observed events at the cut-off. The hazard ratio uses time to death. See the [decision, page 5](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=5).
-3. **Check the harms separately.** The treated safety population had different denominators and unequal median observation times of 8.9 and 5.3 months. Severe neurological toxicity occurred in 42/147 (28.6%) versus 14/128 (10.9%), with a risk ratio of 2.65 (95% CI 1.52–4.62, p < 0.001). See the [decision, page 7](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=7) and [reasons, pages 11–13](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=11).
-4. **Read the judgment.** The survival gain and fewer relapses or deaths outweighed the neurological harm. Non-random assignment of some participants, age limits and gaps in outcome assessment reduced confidence. The conclusion was a hint of considerable added benefit. See the [reasons, pages 13–14](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=13).
+- [Reasons pp. 9–11](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=9) describe some non-random assignments and define overall and relapse-free survival from randomisation. The exact handling of the non-randomised subset's time origin is unspecified.
+- [Decision p. 5](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=5) reports 30/152 versus 53/134 deaths, HR 0.47, 95% CI 0.30–0.74, p < 0.001. The ratio and the event proportions are different measures.
+- [Decision pp. 6–7](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=6) reports severe neurological toxicity in 42/147 versus 14/128, RR 2.65, 95% CI 1.52–4.62, p < 0.001. The G-BA weighed this disadvantage against better survival and fewer relapses or deaths and found a hint of considerable added benefit.
+- [Reasons pp. 16–17](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=16) describe one to four blinatumomab cycles, excluding later phases. Retain the official amounts and identify the calculation period.
 
-## Checks and limits
+## Running a batch
 
-The first batch compared the extracted number of groups, German verdict, extent, confidence, study list, population estimates and published costs against an independent review. The source checks included three text readings of each decision PDF. Those readings test robustness to document layout. They do not constitute three independent clinical assessments.
+Use the date of the final G-BA decision for the reporting year. For new batches, order final procedures by descending decision date and then descending numeric procedure code. Keep ten indications per batch and preserve the last partial batch. Retain any existing batch assignments and log later additions separately. Count groups within an indication. Distinguish reassessments from duplicates and attach corrections to the procedure they modify. Exclude generics and biosimilars, retain originator biologics and flag unclear product status for review.
 
-The [public checks](../scripts/catalog.py) run offline. They test the included files, including paragraph links, selected numerical conventions and page bounds. Verifying that an estimate belongs to the correct endpoint and population requires reading the original source. A passing check cannot settle that question.
+Record each candidate, inclusion decision, exclusion reason and held item. Compare the count of eligible procedures with the distinct drafts, list missing IDs and report the cutoff. Recheck the reference examples when the extraction instructions, model or source layout changes. Use fresh contexts and record versions. A recurring error should lead to a new regression example and a review of affected records.
 
-For subsequent batches, keep previous versions and repeat the same checks. Add test cases for new study designs, different subgroup conclusions or recurring mistakes. Retain the agency’s exact language when expanding to other jurisdictions.
+## Version and limits
+
+The pilot used AI-assisted extraction, a separate source review and coordinator reconciliation. The coordinator also extracted one case and edited rationales. Repeated PDF readings tested layout sensitivity. Independent human verification remains pending. The ten pilot summaries were approved for publication on 15 December 2026 before this revision. That approval did not certify each source claim. Older records can still show legacy labels. In particular, the adult Blincyto annual unit conflicts with the calculation section. The new checks identify legacy cases without silently changing the approved files.
+
+Clinical review, costing judgments and evidence collection involve separate agents. The [catalogue](../scripts/catalog.py) and [rationale checks](../scripts/check_rationales.py) test links, page ranges, statuses and selected numerical statements. The [handoff checker](../scripts/source_review.cjs) checks file hashes, group coverage, review entries and a small set of known wording problems. Reviewers still check the actual report pages and every cost component. A number on the right page can still belong to the wrong row. The [source review skill](../.agents/skills/hta-source-review/SKILL.md) explains how to run and interpret the checks.

@@ -68,12 +68,14 @@ For direct access, open the [index](data/index.json) and select **Raw**. Each `p
 
 ## How a record is made
 
-1. Collect the G-BA decision and its written reasons. Record the URLs, document hashes and page numbers.
-2. Extract data for the exact assessed population. A second agent reads the primary sources independently. A publication reviewer checks how study papers relate to the assessed analysis.
-3. Compare the outputs, explain what drove the decision and link each paragraph to supporting results and pages.
-4. Run consistency checks and document any differences between sources. Record the maintainer’s publication approval separately from independent source verification.
+[Method 2026.2 and agent workflow](docs/workflow.md) · [Agent instructions](.agents/skills/hta-source-review/SKILL.md) · [Source review checks](scripts/source_review.cjs)
 
-The [workflow diagram](docs/workflow.md) distinguishes agent work from software checks. The [inconsistency register](docs/source-inconsistencies.md) shows how each difference was handled.
+1. Collect the final G-BA decision, written reasons and relevant amendments for one indication. Record the document versions.
+2. Extract results for each patient group. An independent reviewer reads the same originals before seeing the draft. Separate reviewers check cost assumptions and study publications.
+3. Reconcile the findings, write an endpoint-specific rationale and check the finished text against the original pages. Review each calculation period and price component.
+4. Validate the review files, return unsupported claims for correction and hold unresolved cases. The revised process calls for human source verification followed by separate publication approval.
+
+The ten public records predate this revision. The [field guide](docs/data-dictionary.md#missing-values-and-costs) explains the adult Blincyto cost period and other pilot caveats. The [source register](docs/source-inconsistencies.md) records differences within official materials.
 
 ## Coverage and contributions
 

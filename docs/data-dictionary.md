@@ -53,7 +53,9 @@ Where available, `effect` supplies the measure, estimate, confidence interval, p
 
 - `null` indicates that the field has no recorded value. An empty list indicates that no items were retained. The accompanying reason, role or availability field explains what is known. Neither means zero.
 - Read `amount` for a point estimate and `low` and `high` for a range. Check `age_strata`, `subsequent_year`, `optional_add_on` and `required_add_on` where present.
-- The paediatric Blincyto example reports a single consolidation cycle. Other records give annual quantities. Compare like periods.
+- Verify the calculation period even when the table heading refers to annual costs. Paediatric Blincyto covers a single consolidation cycle. **Adult Blincyto D-1328 covers the consolidation phase.** The pilot JSON still says `per_patient_per_year`. Interpret the figures as `per_patient_per_consolidation_phase` under the [G-BA calculation on pp. 16–17](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=16). Preserve the published amounts.
+- Keep medicine prices, ancillary service prices and fee schedules separate. For Myqorzo check [reasons pp. 10–13](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=10). Page 13 alone cannot establish the medicine price date.
+- Some pilot cost rows carry a standard exclusivity sentence. Verify actual restrictions and required background treatment in the decision. A separate row alone establishes no eligibility rule.
 - The intervention may repeat for each alternative. Do not sum alternatives or add a repeated intervention cost. The adult Blincyto figure covers the blinatumomab component. Preparation fees appear separately.
 - Published treatment costs and reported consumption are distinct fields. This pilot supplies no cost-effectiveness ratio or modelled budget impact. Missing values remain blank.
 
