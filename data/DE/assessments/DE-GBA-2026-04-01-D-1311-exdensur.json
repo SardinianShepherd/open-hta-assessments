@@ -1,0 +1,627 @@
+{
+  "record_id": "DE-GBA-2026-04-01-D-1311",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Exdensur",
+    "indication": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Exdensur",
+    "active_substance_de": "Depemokimab",
+    "company": "GlaxoSmithKline GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance": "Depemokimab"
+  },
+  "indication": {
+    "disease": "Severe chronic rhinosinusitis with nasal polyps",
+    "regimen": "Depemokimab added to intranasal corticosteroids",
+    "population": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both.",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Insufficient control after systemic corticosteroids, surgery or both.",
+    "approved_wording_de": "Chronische Rhinosinusitis mit Nasenpolypen (Chronic rhinosinusitis with nasal polyps, CRSwNP) EXDENSUR ist angezeigt als Zusatztherapie mit intranasalen Kortikosteroiden zur Behandlung von erwachsenen Patienten mit schwerer CRSwNP, die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-02-12",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-04-01-D-1311",
+    "procedure_start": "2026-04-01",
+    "decision_date": "2026-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/8043/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both.",
+      "agency_comparators": [
+        {
+          "name": "Dupilumab plus intranasal budesonide or mometasone furoate",
+          "rationale": "All three are recommended add-on biologics. Both intranasal corticosteroids are acceptable maintenance options.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Mepolizumab plus intranasal budesonide or mometasone furoate",
+          "rationale": "All three are recommended add-on biologics. Both intranasal corticosteroids are acceptable maintenance options.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Omalizumab plus intranasal budesonide or mometasone furoate",
+          "rationale": "All three are recommended add-on biologics. Both intranasal corticosteroids are acceptable maintenance options.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 23500,
+        "high": 23500,
+        "note": "Approximate statutory health insurance population. The G-BA considered the order of magnitude plausible. The interval used to identify previous sinus surgery introduces uncertainty.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ANCHOR-1",
+        "ANCHOR-2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "All three comparator biologics prohibited before and during both trials."
+        ],
+        "decision_drivers": [
+          "No comparison with an accepted add-on biologic"
+        ],
+        "decision_rationale": "The G-BA required a comparison against any one of dupilumab, mepolizumab or omalizumab added to intranasal budesonide or mometasone furoate. Both 52-week ANCHOR trials compared depemokimab with placebo and barred all three biologics before entry and throughout treatment.\n\nNeither study could establish how outcomes would differ from active add-on treatment. The G-BA found added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Control treatment",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role",
+              "/trials/1/design",
+              "/trials/1/role"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Dupilumab plus intranasal budesonide or mometasone furoate | Mepolizumab plus intranasal budesonide or mometasone furoate | Omalizumab plus intranasal budesonide or mometasone furoate",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-04-01-D-1311-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ANCHOR-1",
+      "name": "ANCHOR-1",
+      "evidence_status": "excluded",
+      "role": "Placebo comparison. All three required biologic alternatives were prohibited.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": "Adults with a nasal polyp score ≥5/8 and ≥2 per nostril, severe nasal polyp symptoms, at least two chronic rhinosinusitis symptoms for over 12 weeks and one or more of previous nasal polyp surgery, systemic corticosteroids for nasal polyps for at least three consecutive days in the previous two years or a medical contraindication to them.",
+        "data_cutoff": null,
+        "intervention": "Depemokimab",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 276,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "duration": "52 weeks",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40037388/",
+        "publication_title": "Efficacy and safety of twice per year depemokimab in chronic rhinosinusitis with nasal polyps (ANCHOR-1 and ANCHOR-2): phase 3, randomised, double-blind, parallel trials",
+        "registry_id": "NCT05274750",
+        "registry": "https://clinicaltrials.gov/study/NCT05274750",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "ANCHOR-2",
+      "name": "ANCHOR-2",
+      "evidence_status": "excluded",
+      "role": "Placebo comparison. All three required biologic alternatives were prohibited.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": "Adults with a nasal polyp score ≥5/8 and ≥2 per nostril, severe nasal polyp symptoms, at least two chronic rhinosinusitis symptoms for over 12 weeks and one or more of previous nasal polyp surgery, systemic corticosteroids for nasal polyps for at least three consecutive days in the previous two years or a medical contraindication to them.",
+        "data_cutoff": null,
+        "intervention": "Depemokimab",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 264,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "duration": "52 weeks",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40037388/",
+        "publication_title": "Efficacy and safety of twice per year depemokimab in chronic rhinosinusitis with nasal polyps (ANCHOR-1 and ANCHOR-2): phase 3, randomised, double-blind, parallel trials",
+        "registry_id": "NCT05281523",
+        "registry": "https://clinicaltrials.gov/study/NCT05281523",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Dupilumab + intranasal corticosteroids",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab + intranasal corticosteroids",
+        "amount": null,
+        "low": 18921.74,
+        "high": 19110.63
+      },
+      "comparator_cost": {
+        "name": "Dupilumab + intranasal corticosteroids",
+        "amount": null,
+        "low": 16046.47,
+        "high": 16235.36
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Both totals include intranasal corticosteroids (€62.96–251.85).",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1311-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Mepolizumab + intranasal corticosteroids",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab + intranasal corticosteroids",
+        "amount": null,
+        "low": 18921.74,
+        "high": 19110.63
+      },
+      "comparator_cost": {
+        "name": "Mepolizumab + intranasal corticosteroids",
+        "amount": null,
+        "low": 16230.32,
+        "high": 16419.21
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Both totals include intranasal corticosteroids (€62.96–251.85).",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1311-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Omalizumab + intranasal corticosteroids",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab + intranasal corticosteroids",
+        "amount": null,
+        "low": 18921.74,
+        "high": 19110.63
+      },
+      "comparator_cost": {
+        "name": "Omalizumab + intranasal corticosteroids",
+        "amount": null,
+        "low": 5180.02,
+        "high": 41345.78
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Both totals include intranasal corticosteroids (€62.96–251.85).",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1311-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung des Verbrauchs für Omalizumab wurden Dosierungen in Abhängigkeit des\nKörpergewichts (KG) wurden die durchschnittlichen Körpermaße aus der amtlichen\nRepräsentativstatistik „Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt\n(durchschnittliche Körpergröße: 1,73 m, durchschnittliches Körpergewicht: 78,3 kg) 3.\n\n    Bezeichnung der     Dosierung/      Dosis/          Verbrauch        Behand-       Jahresdurch-\n    Therapie            Anwendung       Patientin       nach             lungstage/    schnitts-\n                                        bzw. Patient/   Wirkstärke/      Patientin     verbrauch\n                                        Behand-         Behandlungs-     bzw.          nach\n                                        lungstage       tag              Patient/      Wirkstärke\n                                                                         Jahr\n\n    Zu bewertendes Arzneimittel\n    Depemokimab         100 mg          100 mg          1 x 100 mg       2,0           2 x 100 mg\n    in Kombination mit intranasalen Kortikosteroiden\n    Budesonid           0,1 mg –        0,2 mg –        4 x 0,05 mg –    365,0         1 460 Hübe à\n                        0,2 mg          0,4 mg          8 x 0,05 mg                    0,05 mg –\n                                                                                       2 920 Hübe à\n                                                                                       0,05 mg\n    Mometason           0,1 mg –        0,1 mg –        2 x 0,05 mg –    365,0         730 Hübe à\n                        0,4 mg          0,4 mg          8 x 0,05 mg                    0,05 mg –\n                                                                                       2 920 Hübe à\n                                                                                       0,05 mg\n\n    Zweckmäßige Vergleichstherapie\n    Dupilumab oder Omalizumab oder Mepolizumab, jeweils in Kombination mit intranasalen\n    Kortikosteroiden (Budesonid oder Mometasonfuroat)\n    Dupilumab           300 mg          300 mg          1 x 300 mg       26,1          26,1 x 300 mg\n    Mepolizumab         100 mg          100 mg          1 x 100 mg       13,0          13 x 100 mg\n    Omalizumab          150 mg –        150 mg –        1 x 150 mg – 4   13,0 – 26,1   13 x 150 mg –\n                        600 mg          600 mg          x 150 mg                       104,4 x\n                                                                                       150 mg\n    jeweils in Kombination mit intranasalen Kortikosteroiden\n    Budesonid           0,1 mg –        0,2 mg –        4 x 0,05 mg –    365,0         1 460 Hübe à\n                        0,2 mg          0,4 mg          8 x 0,05 mg                    0,05 mg –\n                                                                                       2 920 Hübe à\n                                                                                       0,05 mg\n    Mometason           0,1 mg –        0,1 mg –        2 x 0,05 mg –    365,0         730 Hübe à\n                        0,4 mg          0,4 mg          8 x 0,05 mg                    0,05 mg –\n                                                                                       2 920 Hübe à\n                                                                                       0,05 mg\n\n\n\n3\n    Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\n    Geschlechter), www.gbe-bund.de"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1333/",
+      "sha256": "6663acb983b83624e6dce7a7186347b9f30dba51606c829b3d268727f99817e8"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8043/2026-10-01_AM-RL-XII_Depemokimab_D-1311_BAnz.pdf",
+      "sha256": "d6df1479b048a4df645a6d814052fd4a5f400f17370a52af4d317f58b31433b4",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12995/2026-10-01_AM-RL-XII_Depemokimab_D-1311_TrG.pdf",
+      "sha256": "03b12ac3847359f41e427fd6836bdca3d9a6c9b6b7e6798daa8e02f8fa88e21b",
+      "pages": 13
+    }
+  }
+}

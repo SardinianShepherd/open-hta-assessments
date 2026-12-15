@@ -1,0 +1,557 @@
+{
+  "record_id": "DE-GBA-2026-06-01-D-1318",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dovprela",
+    "indication": "Adults with rifampicin-resistant pulmonary tuberculosis, with or without isoniazid resistance. Group b additionally requires fluoroquinolone resistance.",
+    "added_benefit": null,
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 2
+  },
+  "product": {
+    "brand": "Dovprela",
+    "active_substance_de": "Pretomanid",
+    "company": "Viatris Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Pretomanid"
+  },
+  "indication": {
+    "disease": "Drug-resistant pulmonary tuberculosis",
+    "regimen": "Pretomanid with bedaquiline and linezolid plus moxifloxacin in group a, without moxifloxacin in group b",
+    "population": "Adults with rifampicin-resistant pulmonary tuberculosis, with or without isoniazid resistance. Group b additionally requires fluoroquinolone resistance.",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Dovprela wird angewendet in Kombination mit Bedaquilin, Linezolid und Moxifloxacin zur Behandlung von - Erwachsenen mit pulmonaler Tuberkulose (TB) durch Mycobacterium tuberculosis mit Resistenz gegen Rifampicin, mit oder ohne Resistenz gegen Isoniazid. Dovprela wird angewendet in Kombination mit Bedaquilin und Linezolid zur Behandlung von - Erwachsenen mit pulmonaler TB durch M. tuberculosis mit Resistenz gegen Rifampicin und ein Fluorchinolon, mit oder ohne Resistenz gegen Isoniazid. Die offiziellen Leitlinien zur angemessenen Anwendung von Antibiotika sind zu beachten.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-01-19",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1318",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8109/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "reserve_antibiotic",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dovprela",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with pulmonary tuberculosis caused by Mycobacterium tuberculosis resistant to rifampicin, with or without isoniazid resistance",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate for groups a and b. The G-BA did not publish separate counts. Do not sum across groups. The range reflects variation between 2010 and 2024.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 60,
+          "high": 210,
+          "group_ids": [
+            "DE-GBA-2026-06-01-D-1318-01",
+            "DE-GBA-2026-06-01-D-1318-02"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study identified for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The statutory exemption rules out grading the extent and therapeutic importance of added benefit."
+        ],
+        "decision_drivers": [
+          "Reserve antibiotic exemption under § 35a(1c) SGB V."
+        ],
+        "decision_rationale": "For adults with pulmonary tuberculosis resistant to rifampicin, the decision covers pretomanid, bedaquiline, linezolid and moxifloxacin. On 7 August 2025 the G-BA exempted pretomanid from the comparative evidence requirements for this reserve antibiotic. It therefore set no comparator and assessed no comparative clinical endpoints.\n\nUnder § 35a(1c) SGB V, added benefit is deemed established for the four-drug regimen. The G-BA did not grade its magnitude or therapeutic importance. It specified conditions for specialist oversight and measures to limit antimicrobial resistance.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Legal basis for the absence of a comparison",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations",
+              "/patient_groups/0/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Statutory finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": null,
+          "morbidity": null,
+          "health_related_quality_of_life": null,
+          "adverse_effects": null
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1318-01"
+    },
+    {
+      "population": "Adults with pulmonary tuberculosis caused by Mycobacterium tuberculosis resistant to rifampicin and a fluoroquinolone, with or without isoniazid resistance",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate for groups a and b. The G-BA did not publish separate counts. Do not sum across groups. The range reflects variation between 2010 and 2024.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 60,
+          "high": 210,
+          "group_ids": [
+            "DE-GBA-2026-06-01-D-1318-01",
+            "DE-GBA-2026-06-01-D-1318-02"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study identified for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The statutory exemption rules out grading the extent and therapeutic importance of added benefit."
+        ],
+        "decision_drivers": [
+          "Reserve antibiotic exemption under § 35a(1c) SGB V."
+        ],
+        "decision_rationale": "For adults with pulmonary tuberculosis resistant to rifampicin and a fluoroquinolone, the decision covers pretomanid, bedaquiline and linezolid. On 7 August 2025 the G-BA exempted pretomanid from the comparative evidence requirements for this reserve antibiotic. It therefore set no comparator and assessed no comparative clinical endpoints.\n\nUnder § 35a(1c) SGB V, added benefit is deemed established for the three-drug regimen. The G-BA did not grade its magnitude or therapeutic importance. It specified conditions for specialist oversight and measures to limit antimicrobial resistance.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Legal basis for the absence of a comparison",
+            "evidence_paths": [
+              "/patient_groups/1/agency_critique/limitations",
+              "/patient_groups/1/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Statutory finding",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": null,
+          "morbidity": null,
+          "health_related_quality_of_life": null,
+          "adverse_effects": null
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1318-02"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pretomanid + bedaquiline + linezolid + moxifloxacin",
+        "amount": 73151.75,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Published combination total. One 26-week course.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-01-D-1318-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": null,
+      "price_date": "2026-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pretomanid + bedaquiline + linezolid",
+        "amount": 72610.43,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Published combination total. One 26-week course.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-01-D-1318-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n\n Bezeichnung der Dosierung/          Dosis/      Verbrauch    Behand-       Jahresdurch-\n Therapie                            Patientin   nach         lungstage/    schnitts-\n                 Anwendung\n                                     bzw.        Wirkstärke/ Patientin      verbrauch\n                                     Patient/    Behandlungs- bzw. Patient/ nach\n                                     Behand-     tag                        Wirkstärke\n                                     lungstage                Jahr\n\n Zu bewertendes Arzneimittel\n\nPatientenpopulation a) und b)\n\nPretomanid          1 x 200 mg       1 x 200 mg 1 x 200 mg       182        182 x 200 mg\n\n                    Woche 1 und 2:\nBedaquilin          1 x 400 mg       1 x 400 mg 4 x 100 mg       14,0       56 x 100 mg +\n\n                    Woche 3- 26:     1 x 200 mg 2 x 100 mg       96,0       192 x 100 mg"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": " Bezeichnung der Dosierung/            Dosis/      Verbrauch    Behand-       Jahresdurch-\n Therapie                              Patientin   nach         lungstage/    schnitts-\n                 Anwendung\n                                       bzw.        Wirkstärke/ Patientin      verbrauch\n                                       Patient/    Behandlungs- bzw. Patient/ nach\n                                       Behand-     tag                        Wirkstärke\n                                       lungstage                Jahr\n\n                    1 x 200 mg\n\n Linezolid          1 x 600 mg         1 x 600 mg 1 x 600 mg     182           182 x 600 mg\n\n Patientenpopulation a)\n\n Moxifloxacin       1 x 400 mg         1 x 400 mg 1 x 400 mg     182           182 x 400 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1361/",
+      "sha256": "cc332b01d6b447dff01420f68b45740e206b604269e6c03db5594da7552a18b7"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8109/2026-11-19_AM-RL-XII_Pretomanid_D-1318.pdf",
+      "sha256": "bc9940865d53a6f442587edd1ce24754ae2060a3076680e82e20beeacb90d2d3",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13107/2026-11-19_AM-RL-XII_Pretomanid_D-1318_TrG.pdf",
+      "sha256": "31ea4c192d2258c6ccea90a23ac6ebd104cfe13be0ca70cf4488d6e87ea0e8f3",
+      "pages": 12
+    }
+  }
+}

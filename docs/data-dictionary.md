@@ -4,7 +4,7 @@
 
 ## Units and identifiers
 
-Each JSON file represents one assessed indication in a specific procedure. The 2020–2025 summaries use `0.4-gba-evidence`. The ten original 2026 pilot records use `0.3-gba-pilot`. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
+Each JSON file represents one assessed indication in a specific procedure. All 2020–2025 assessments and 50 from 2026 use `0.4-gba-evidence`. The other 52 from 2026 use `0.3-gba-pilot`, including the ten revised pilot files. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
 
 - Use `record_id` to identify a procedure. Keep later reassessments separately.
 - Use `group_id` to join a patient group to its economic evidence in the same record.
@@ -33,13 +33,14 @@ Each JSON file represents one assessed indication in a specific procedure. The 2
 
 The `released` flag is reserved for inclusion in a release that has undergone independent human source verification. It remains `false` for all current public records. The approval date is separate from the extraction date and the G-BA decision date.
 
-## Reading the 2020–2025 records
+## Reading the two JSON formats
 
-The year in the [directory](assessments.md) is the G-BA decision year. `assessment.historical_only` identifies a historical decision. Read `related_procedures` and `amendment_summary` where provided. The index uses `null` if the older pilot schema did not capture historical status.
+The year in the [directory](assessments.md) is the G-BA decision year. `assessment.historical_only` identifies a historical decision. Read `related_procedures` and `amendment_summary` where provided. The index lists each record’s `schema_version` and `historical_only` status.
 
 * Start with `patient_groups` and the group's `hta_conclusion`. A summary of `see_patient_groups` means the conclusions are recorded individually.
-* Look up study evidence in `trials` and `additional_evidence`. The German `decision_results` tables provide context, including supplementary estimates. Presence in the tables does not establish that a result drove the decision.
-* For costs, use the entry in `economic_evidence` matching the group. The intervention and comparator each have an `options` list. Its zero-based `line_index` points into `cost_lines`. A single headline value may be absent when the G-BA presents several options. Check `row_source`, `row_page`, `unit`, `period_de` and the population. Keep `service_rows` and `reported_consumption` separate. `superseded_rows` preserve the earlier amounts for audit.
+* Look up study evidence in `trials` and `additional_evidence`. In version 0.4, the German `decision_results` tables provide context, including supplementary estimates. Presence in the tables does not establish that a result drove the decision.
+* In version 0.3, filter `economic_evidence` by `group_id` and check each comparator or stratum separately. Read amounts from `intervention` and `comparator_cost`. Where present, `price_basis_references` gives the source pages for pricing dates.
+* In version 0.4, find the matching group in `economic_evidence`. The intervention and comparator each have an `options` list. Its zero-based `line_index` points into `cost_lines`. A single headline value may be absent when the G-BA presents several options. Check `row_source`, `row_page`, `unit`, `period_de` and the population. Keep `service_rows` and `reported_consumption` separate. `superseded_rows` preserve the earlier amounts for audit.
 * When an official amendment changes a group heading, `comparison_heading_de` reflects the correction and `original_comparison_heading_de` retains the earlier wording. See [Mounjaro group d1](../data/DE/assessments/DE-GBA-2023-11-15-D-987-mounjaro.json). Treatment arms, clinical results and benefit ratings remain separate.
 * Where the G-BA reports population estimates by susceptibility to different variants, see `population_estimates_by_variant`. Each scenario has its own eligibility conditions.
 * For every warning ID, read the matching entry in `source_inconsistencies` before using the affected figure. Source links and corrections accompany the data. The `extraction_errors` log records corrections made by the project.
@@ -68,17 +69,17 @@ Where available, `effect` supplies the measure, estimate, confidence interval, p
 
 - `null` indicates that the field has no recorded value. An empty list indicates that no items were retained. The accompanying reason, role or availability field explains what is known. Neither means zero.
 - Read `amount` for a point estimate and `low` and `high` for a range. Check `age_strata`, `subsequent_year`, `optional_add_on` and `required_add_on` where present.
-- Verify the calculation period even when the table heading refers to annual costs. Paediatric Blincyto covers a single consolidation cycle. **Adult Blincyto D-1328 covers the consolidation phase.** The pilot JSON still says `per_patient_per_year`. Interpret the figures as `per_patient_per_consolidation_phase` under the [G-BA calculation on pp. 16–17](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=16). Preserve the published amounts.
+- Verify the calculation period even when the table heading refers to annual costs. Paediatric Blincyto covers a single consolidation cycle. **Adult Blincyto D-1328 covers the consolidation phase.** The revised record uses `per_patient_per_consolidation_phase` following the [G-BA calculation on pp. 16–17](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=16). Preserve the published amounts.
 - Keep medicine prices, ancillary service prices and fee schedules separate. For Myqorzo check [reasons pp. 10–13](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=10). Page 13 alone cannot establish the medicine price date.
-- Some pilot cost rows carry a standard exclusivity sentence. Verify actual restrictions and required background treatment in the decision. A separate row alone establishes no eligibility rule.
+- Verify eligibility restrictions and required background treatment in the decision. A separate row alone establishes no eligibility rule.
 - The intervention may repeat for each alternative. Do not sum alternatives or add a repeated intervention cost. The adult Blincyto figure covers the blinatumomab component. Preparation fees appear separately.
-- Published treatment costs and reported consumption are distinct fields. This pilot supplies no cost-effectiveness ratio or modelled budget impact. Missing values remain blank.
+- Published treatment costs and reported consumption are distinct fields. A cost table alone provides no estimate of cost effectiveness or budget impact.
 
 ## Following the source
 
 The `rationale_evidence` list uses a one-based paragraph number. The `evidence_paths` and source-note `field_paths` are JSON Pointers with zero-based array indices. For example, `/trials/0/results/0` points to the first result in the first trial. Match each reference’s `source` to the same key under `sources` and open the indicated PDF pages. Page numbering includes the cover.
 
-Source-note status is independent of the clinical finding. The 2020–2025 records use [inconsistency policy 1.0](inconsistency-handling.md) alongside the original pilot fields.
+Source-note status is independent of the clinical finding. Both formats use [inconsistency policy 1.0](inconsistency-handling.md).
 
 | Field | Use |
 | --- | --- |

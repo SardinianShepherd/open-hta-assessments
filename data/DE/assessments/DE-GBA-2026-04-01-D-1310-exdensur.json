@@ -1,0 +1,1439 @@
+{
+  "record_id": "DE-GBA-2026-04-01-D-1310",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Exdensur",
+    "indication": "People aged 12 or older with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 2,
+    "patient_groups": 2
+  },
+  "product": {
+    "brand": "Exdensur",
+    "active_substance_de": "Depemokimab",
+    "company": "GlaxoSmithKline GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance": "Depemokimab"
+  },
+  "indication": {
+    "disease": "Severe asthma with type 2 inflammation",
+    "regimen": "Depemokimab as add-on maintenance treatment",
+    "population": "People aged 12 or older with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug.",
+    "biomarker": "Elevated blood eosinophils",
+    "stage": null,
+    "prior_therapy_condition": "High-dose inhaled corticosteroids plus another maintenance drug",
+    "approved_wording_de": "Exdensur ist angezeigt als zusätzliche Erhaltungstherapie für Erwachsene und Jugendliche ab 12 Jahren mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch die Anzahl der Eosinophilen im Blut, das trotz hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren Arzneimittel zur Asthma-Erhaltungstherapie unzureichend kontrolliert ist.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-02-12",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-04-01-D-1310",
+    "procedure_start": "2026-04-01",
+    "decision_date": "2026-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/8038/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "source_version_note": "G-BA listed replacement reasons on 5 November 2026.",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/exdensur",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adolescents aged 12–17 with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug.",
+      "agency_comparators": [
+        {
+          "name": "Individualised treatment with high-dose ICS plus LABA and LAMA, or high-dose ICS plus LABA with optional LAMA and omalizumab, dupilumab or mepolizumab (the latter only when neither omalizumab nor dupilumab criteria are met)",
+          "rationale": "Individualise the treatment class according to previous treatment, phenotype and comorbidities.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2100,
+        "high": 2300,
+        "note": "Approximate statutory health insurance population. The G-BA found the order of magnitude plausible but noted uncertainty in the proportion with type 2 inflammation.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SWIFT-1",
+        "SWIFT-2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Existing treatment continued despite poor control. All comparator biologics were prohibited."
+        ],
+        "decision_drivers": [
+          "No individualised escalation in the placebo arms"
+        ],
+        "decision_rationale": "For adolescents, the G-BA required individualised treatment with high-dose inhaled corticosteroids and a long-acting beta-2 agonist as a common backbone. Options included a long-acting muscarinic antagonist or a biologic with or without that antagonist. Omalizumab and dupilumab took precedence over mepolizumab, which was reserved for those ineligible for both.\n\nSWIFT-1 and SWIFT-2 compared depemokimab with placebo for 52 weeks in adolescents and adults together. Participants continued their existing maintenance treatment despite poor control. The trials prohibited the comparator biologics before entry and during treatment. Neither study implemented individualised escalation to the specified options.\n\nNeither trial answered the comparison for adolescents. With no quality-of-life data and no assessable findings in the remaining domains, the G-BA found added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Age-specific treatment options",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Maintenance treatment left unchanged",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role",
+              "/trials/1/design",
+              "/trials/1/role"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised treatment with high-dose ICS plus LABA and LAMA, or high-dose ICS plus LABA with optional LAMA and omalizumab, dupilumab or mepolizumab (the latter only when neither omalizumab nor dupilumab criteria are met)",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-04-01-D-1310-01"
+    },
+    {
+      "population": "Adults with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug.",
+      "agency_comparators": [
+        {
+          "name": "Individualised treatment with high-dose ICS plus LABA and LAMA, or high-dose ICS plus LABA with optional LAMA and omalizumab, mepolizumab, reslizumab, benralizumab or dupilumab",
+          "rationale": "Individualise the treatment class according to previous treatment, phenotype and comorbidities.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 28700,
+        "high": 60100,
+        "note": "Approximate statutory health insurance population. The G-BA found the order of magnitude plausible but noted uncertainty in the proportion with type 2 inflammation.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SWIFT-1",
+        "SWIFT-2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Existing treatment continued despite poor control. All comparator biologics were prohibited."
+        ],
+        "decision_drivers": [
+          "No individualised escalation in the placebo arms"
+        ],
+        "decision_rationale": "For adults the G-BA required a choice based on prior therapy, phenotype and comorbidities. High-dose inhaled corticosteroids and a long-acting beta-2 agonist could be combined with a long-acting muscarinic antagonist or with omalizumab, mepolizumab, reslizumab, benralizumab or dupilumab, with or without that antagonist.\n\nSWIFT-1 and SWIFT-2 compared depemokimab with placebo for 52 weeks in adolescents and adults together. Participants continued their existing maintenance treatment despite poor control. The trials prohibited the comparator biologics before entry and during treatment. Neither study implemented individualised escalation to the specified options.\n\nNeither trial answered the comparison for adults. With no quality-of-life data and no assessable findings in the remaining domains, the G-BA found added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Age-specific treatment options",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Maintenance treatment left unchanged",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role",
+              "/trials/1/design",
+              "/trials/1/role"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised treatment with high-dose ICS plus LABA and LAMA, or high-dose ICS plus LABA with optional LAMA and omalizumab, mepolizumab, reslizumab, benralizumab or dupilumab",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-04-01-D-1310-02"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SWIFT-1",
+      "name": "SWIFT-1",
+      "evidence_status": "excluded",
+      "role": "Supplementary multicentre trial in both age groups. No escalation in the control arm.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Age ≥12 with asthma for ≥2 years, at least two exacerbations requiring systemic steroids in the previous year despite medium- or high-dose ICS, additional maintenance treatment for ≥3 months and ≥300 eosinophils/µL in the previous year or ≥150/µL at screening.",
+        "data_cutoff": null,
+        "intervention": "Depemokimab plus existing maintenance therapy",
+        "trial_control_arms": [
+          "Placebo plus existing maintenance therapy"
+        ],
+        "randomised_n": 395,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "duration": "52 weeks",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39248309/",
+        "publication_title": "Twice-Yearly Depemokimab in Severe Asthma with an Eosinophilic Phenotype",
+        "registry_id": "NCT04719832",
+        "registry": "https://clinicaltrials.gov/study/NCT04719832",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "SWIFT-2",
+      "name": "SWIFT-2",
+      "evidence_status": "excluded",
+      "role": "Supplementary multicentre trial in both age groups. No escalation in the control arm.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Age ≥12 with asthma for ≥2 years, at least two exacerbations requiring systemic steroids in the previous year despite medium- or high-dose ICS, additional maintenance treatment for ≥3 months and ≥300 eosinophils/µL in the previous year or ≥150/µL at screening.",
+        "data_cutoff": null,
+        "intervention": "Depemokimab plus existing maintenance therapy",
+        "trial_control_arms": [
+          "Placebo plus existing maintenance therapy"
+        ],
+        "randomised_n": 397,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "duration": "52 weeks",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39248309/",
+        "publication_title": "Twice-Yearly Depemokimab in Severe Asthma with an Eosinophilic Phenotype",
+        "registry_id": "NCT04718103",
+        "registry": "https://clinicaltrials.gov/study/NCT04718103",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "High-dose ICS + LABA + LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "High-dose ICS + LABA + LAMA",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/formoterol at €264.50.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Dupilumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Dupilumab",
+        "amount": 15983.51,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/formoterol at €264.50.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Mepolizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Mepolizumab",
+        "amount": 16167.36,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/formoterol at €264.50. In adolescents, mepolizumab is an option only if the criteria for both omalizumab and dupilumab are unmet.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Omalizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Omalizumab",
+        "amount": null,
+        "low": 5117.06,
+        "high": 41093.93
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/formoterol at €264.50.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "High-dose ICS + LABA + LAMA",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Dupilumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Dupilumab",
+        "amount": 15983.51,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Mepolizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Mepolizumab",
+        "amount": 16167.36,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Omalizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Omalizumab",
+        "amount": null,
+        "low": 5117.06,
+        "high": 41093.93
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Benralizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Benralizumab",
+        "amount": 15988.18,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "High-dose ICS + LABA + Reslizumab with optional LAMA",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Depemokimab",
+        "amount": 18858.78,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Reslizumab",
+        "amount": 16361.22,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included. The separate reslizumab preparation charge is €1,300.",
+      "basis": "After statutory rebates. Initial induction is excluded. Component costs only. Mometasone furoate is €295.77 with depemokimab and €311.22 on the comparator side. Formoterol is €325.96–626.18 and €313.09–626.18 respectively. Both sides list tiotropium at €756.48 and fixed fluticasone/salmeterol at €342.69 and indacaterol/glycopyrronium/mometasone furoate at €1,086.65.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1310-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\na) Jugendliche im Alter von 12 bis 17 Jahren mit schwerem Asthma mit Typ-2-Inflammation,\n   gekennzeichnet durch erhöhte Blut-Eosinophile, das trotz hochdosierter inhalativer\n   Kortikosteroide und eines weiteren Arzneimittels zur Erhaltungstherapie unzureichend\n   kontrolliert ist\n Bezeichnung der      Dosierung/ Dosis/        Verbrauch          Behand-        Jahresdurch-\n Therapie             Anwendung Patientin bzw. nach               lungstage/     schnitts-\n                                 Patient/      Wirkstärke/        Patientin bzw. verbrauch nach\n                                 Behand-       Behandlungs-       Patient/       Wirkstärke\n                                 lungstage     tag                Jahr\n\n Zu bewertendes Arzneimittel\nDepemokimab           100 mg        100 mg         1 x 100 mg     2,0           2 x 100 mg\nhochdosiertes inhalatives Kortikosteroid (ICS)\nMometason-            400 µg        800 µg         2 Hübe         365,0         730 Hübe\nfuroat                                             à 400 µg                     à 400 µg\nLangwirksames Beta-2- Sympathomimetikum (LABA)"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Bezeichnung der     Dosierung/ Dosis/        Verbrauch          Behand-        Jahresdurch-\nTherapie            Anwendung Patientin bzw. nach               lungstage/     schnitts-\n                               Patient/      Wirkstärke/        Patientin bzw. verbrauch nach\n                               Behand-       Behandlungs-       Patient/       Wirkstärke\n                               lungstage     tag                Jahr\nFormoterol          12 µg – 24 µg 24 µg– 48 µg 2 x 12 µg - 4 x 365,0          730 x 12 µg –\n                                               12 µg                          1 460 x 12 µg\nLangwirksames Anticholinergikum (LAMA)\nTiotropium          5 µg           5 µg          2 x 2,5 µg     365,0         730 x 2,5 µg\nHochdosiertes ICS + LABA Fixkombination\nFluticason (ICS)/   250 µg/10 µg 500 µg/20 µg 4 x               365,0         1 460 x\nFormoterol                                    125 µg/5 µg                     125 µg/5 µg\n(LABA)\n\nZweckmäßige Vergleichstherapie\nhochdosiertes inhalatives Kortikosteroid (ICS)\nMometason-          400 µg         800 µg        2 Hübe         365,0         730 Hübe\nfuroat                                           à 400 µg                     à 400 µg\nLangwirksames Beta-2- Sympathomimetikum (LABA)\nFormoterol          12 µg – 24 µg 24 µg– 48 µg 2 x 12 µg - 4 x 365,0          730 x 12 µg –\n                                               12 µg                          1 460 x 12 µg\nLangwirksames Anticholinergikum (LAMA)\nTiotropium          5 µg           5 µg          2 x 2,5 µg     365,0         730 x 2,5 µg\nHochdosiertes ICS + LABA Fixkombination\nFluticason (ICS)    250 µg/10 µg 500 µg/20 µg 4 x               365,0         1 460 x\n+ Formoterol                                  125 µg/5 µg                     125 µg/5 µg\n(LABA)\nMonoklonare Antikörper\nDupilumab           300 mg         300 mg        1 x 300 mg     26,1          26,1 x 300 mg\nMepolizumab         100 mg         100 mg        1 x 100 mg     13,0          13 x 100 mg\nOmalizumab          150 mg         150 mg        1 x 150 mg     13,0 – 26,1   13 x 150 mg\n                    – 600 mg       – 600 mg      – 4 x 150 mg                 –\n                                                                              104,4 x\n                                                                              150 mg"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": "b) Erwachsene mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch\n   erhöhte Blut-Eosinophile, das trotz hochdosierter inhalativer Kortikosteroide und eines\n   weiteren Arzneimittels zur Erhaltungstherapie unzureichend kontrolliert ist\n Bezeichnung der    Dosierung/ Dosis/        Verbrauch         Behand-        Jahresdurch-\n Therapie           Anwendung Patientin bzw. nach              lungstage/     schnitts-\n                               Patient/      Wirkstärke/       Patientin bzw. verbrauch nach\n                               Behand-       Behandlungs-      Patient/       Wirkstärke\n                               lungstage     tag               Jahr\n\n Zu bewertendes Arzneimittel\nDepemokimab         100 mg         100 mg        1 x 100 mg    2,0           2 x 100 mg\nhochdosiertes inhalatives Kortikosteroid (ICS)\nMometason-          400 µg         800 µg        2 Hübe        365,0         730 Hübe\nfuroat                                           à 400 µg                    à 400 µg\nLangwirksames Beta-2- Sympathomimetikum (LABA)\nFormoterol          12 µg – 24 µg 24 µg– 48 µg 2 x 12 µg - 4 x 365,0         730 x 12 µg –\n                                               12 µg                         1 460 x 12 µg\nLangwirksames Anticholinergikum (LAMA)\nTiotropium          5 µg           5 µg          2 x 2,5 µg    365,0         730 x 2,5 µg\nHochdosiertes ICS + LABA Fixkombination\nFluticason (ICS)/ 500 µg/50 µg 1 000 µg/         2x           365,0          730 x\nSalmeterol (LABA)              100 µg            500 µg/50 µg                500 µg/50 µg\nHochdosiertes ICS + LABA + LAMA Fixkombination\nIndacaterol         114 μg/      114 μg/      1 x 114 μg/  365,0             365 x\n(LABA)/             46 μg/136 μg 46 μg/136 μg 46 μg/136 μg                   114 μg/46 μg/\nGlycopyrronium                                                               136 μg\n(LAMA)/\nMometason-\nfuroat (ICS)\n\n Zweckmäßige Vergleichstherapie\nhochdosiertes inhalatives Kortikosteroid (ICS)\nMometason-          400 µg         800 µg        2 Hübe à      365,0         730 Hübe à\nfuroat                                           400 µg                      400 µg\nLangwirksames Beta-2- Sympathomimetikum (LABA)\nFormoterol          12 µg – 24 µg 24 µg– 48 µg 2 x 12 µg - 4 x 365,0         730 x 12 µg –\n                                               12 µg                         1 460 x 12 µg\nLangwirksames Anticholinergikum (LAMA)\nTiotropium          5 µg           5 µg          2 x 2,5 µg    365,0         730 x 2,5 µg\nHochdosiertes ICS + LABA Fixkombination\nFluticason (ICS)/ 500 µg/50 µg 1 000 µg/         2 x 500 µg/   365,0         730 x\nSalmeterol (LABA)              100 µg            50 µg                       500 µg/50 µg"
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": " Bezeichnung der   Dosierung/ Dosis/        Verbrauch           Behand-        Jahresdurch-\n Therapie          Anwendung Patientin bzw. nach                lungstage/     schnitts-\n                              Patient/      Wirkstärke/         Patientin bzw. verbrauch nach\n                              Behand-       Behandlungs-        Patient/       Wirkstärke\n                              lungstage     tag                 Jahr\nHochdosiertes ICS + LABA + LAMA Fixkombination\nIndacaterol        114 μg/      114 μg/      1 x 114 μg/  365,0               365 x\n(LABA)/            46 μg/136 μg 46 μg/136 μg 46 μg/136 μg                     114 μg/46 μg/\nGlycopyrronium                                                                136 μg\n(LAMA)/\nMometason-\nfuroat (ICS)\nMonoklonare Antikörper\nBenralizumab       30 mg         30 mg           1 x 30 mg      6,5           6,5 x 30 mg\nDupilumab          300 mg        300 mg          1 x 300 mg     26,1          26,1 x 300 mg\nMepolizumab        100 mg        100 mg          1 x 100 mg     13,0          13 x 100 mg\nOmalizumab         150 mg        150 mg          1 x 150 mg     13,0 – 26,1   13 x 150 mg\n                   – 600 mg      – 600 mg        – 4 x 150 mg                 –\n                                                                              104,4 x\n                                                                              150 mg\nReslizumab         225 mg        225 mg          2 x 100 mg     13,0          26 x 100 mg\n                                                 + 1 x 25 mg                  + 13 x 25 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Inhaler costs differ between arms",
+      "note": "Decision pp. 5–6 lists different annual costs for mometasone furoate (€295.77 vs €311.22) and formoterol (€325.96–626.18 vs €313.09–626.18), despite identical consumption and pack prices across arms in the reasons pp. 14–16, 18. Both values are retained.",
+      "handling": "Retain the published decision figures without recalculation.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            18
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-04-01-D-1310-S01",
+      "category": "cost",
+      "status": "documented",
+      "field_paths": [
+        "/economic_evidence"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain the published decision figures without recalculation.",
+      "previous_field_paths": [
+        "/economic_evidence"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Inhaler costs differ between arms",
+      "input_sha256": "e6046958337653aa95c4d601eb89b4802ec212c11211b1e03bd4a0bf352509a3"
+    },
+    {
+      "issue": "Fluticasone and salmeterol strengths",
+      "note": "Reasons p. 16 gives fluticasone/salmeterol 500/50 µg for consumption, while p. 18 gives 50/500 µg for pack pricing. Decision p. 6 supplies the annual amount as printed.",
+      "handling": "Retain the published decision figures without recalculation.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-04-01-D-1310-S02",
+      "category": "cost",
+      "status": "documented",
+      "field_paths": [
+        "/economic_evidence"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain the published decision figures without recalculation.",
+      "previous_field_paths": [
+        "/economic_evidence"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Fluticasone and salmeterol strengths",
+      "input_sha256": "e6046958337653aa95c4d601eb89b4802ec212c11211b1e03bd4a0bf352509a3"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-04-01-D-1310-S01",
+      "DE-GBA-2026-04-01-D-1310-S02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1332/",
+      "sha256": "3e6917c2e44d0978e21d1ea544d6fe703682e74841f80455255d41f1268d2423"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8038/2026-10-01_AM-RL-XII_Depemokimab_D-1310_BAnz.pdf",
+      "sha256": "322e1d3a8855ab45a4b0321c64ae45e89c88dcfa65097429260b0f6aa2822b0b",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf",
+      "sha256": "a95edc2549c9b24807bbc6dd10a343ab32895e075c9c8a34911661eeb02cdc13",
+      "pages": 21
+    }
+  }
+}

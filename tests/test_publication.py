@@ -39,6 +39,19 @@ class PublicationTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unresolved holds"):
             public_summary(self.doc, self.approval)
 
+    def test_pilot_export_preserves_the_approved_revision(self):
+        path = next((ROOT / "data/DE/assessments").glob("*-D-1328-*.json"))
+        expected = json.loads(path.read_bytes())
+        draft = json.loads(path.read_bytes())
+        draft["review_status"] = "draft_pending_human_verification"
+        approval = {"record_id": draft["record_id"],
+                    "publication_approved_on": draft["publication_check"].pop("publication_approved_on")}
+        draft["run"] = {"status": "review_draft"}
+        self.assertEqual(public_summary(draft, approval), expected)
+        draft["schema_version"] = "unknown"
+        with self.assertRaisesRegex(ValueError, "unknown draft schema"):
+            public_summary(draft, approval)
+
     def test_mismatched_approval_or_revision(self):
         with self.assertRaisesRegex(ValueError, "unapproved revision"):
             prepare(self.path, dict(self.approval, sha256="0"*64))
@@ -53,6 +66,8 @@ class PublicationTests(unittest.TestCase):
     def test_whole_euro_ranges(self):
         self.assertTrue(amount_on_page("426 020 – 852 040 €", 426020))
         self.assertTrue(amount_on_page("1.200, 45 €", 1200.45))
+        self.assertTrue(amount_on_page("4 333 ,71 €", 4333.71))
+        self.assertFalse(amount_on_page("4 333\n,71 €", 4333.71))
         self.assertFalse(amount_on_page("1.200,45 €", 1200))
 
     def test_amended_intervention_and_original_heading(self):

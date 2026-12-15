@@ -1,0 +1,357 @@
+{
+  "record_id": "DE-GBA-2026-06-15-D-1359",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Zemcelpro",
+    "indication": "Adults with a haematological malignancy requiring allogeneic haematopoietic stem cell transplantation after myeloablative conditioning when no other suitable donor cells are available.",
+    "added_benefit": "non_quantifiable",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Zemcelpro",
+    "active_substance_de": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur",
+    "company": "Cordex Biologics International Ltd",
+    "metadata_source": "procedure",
+    "active_substance": "Dorocubicel/nicht-expandierte allogene CD34-Zellen aus der Nabelschnur"
+  },
+  "indication": {
+    "disease": "Haematological malignancies",
+    "regimen": "Dorocubicel and non-expanded allogeneic umbilical cord cells (Zemcelpro, described as CD34-Zellen in the decision)",
+    "population": "Adults with a haematological malignancy requiring allogeneic haematopoietic stem cell transplantation after myeloablative conditioning when no other suitable donor cells are available.",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Zemcelpro wird angewendet zur Behandlung von erwachsenen Patienten mit hämatologischer maligner Erkrankung, bei denen eine allogene hämatopoetische Stammzelltransplantation nach myeloablativer Konditionierung erforderlich ist und für die keine anderen geeigneten Spenderzellen zur Verfügung stehen.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-08-25",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1359",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8160/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "orphan_magnitude",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zemcelpro",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with a haematological malignancy requiring allogeneic haematopoietic stem cell transplantation after myeloablative conditioning when no other suitable donor cells are available.",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 5,
+        "note": "Approximate annual statutory health insurance population. Estimated from German cord blood transplants. The match between registry cases and the authorised population is unclear.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study identified for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No benefit dossier filed by the due date",
+          "No clinical endpoint data"
+        ],
+        "decision_drivers": [
+          "Orphan designation establishes added benefit by law",
+          "Missing dossier prevents quantification"
+        ],
+        "decision_rationale": "The manufacturer did not file a benefit dossier by the due date. The G-BA reported no data on mortality, morbidity, quality of life or adverse effects for adults requiring a transplant who lack other suitable donor cells.\n\nUnder the orphan drug provision in §35a(1) sentence 11 SGB V, marketing authorisation established added benefit without the need to demonstrate an effect against a designated comparator. The G-BA classified its extent as non-quantifiable because the required evidence was incomplete.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Missing dossier",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              3,
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Nicht quantifizierbarer Zusatznutzen, weil die erforderlichen Nachweise nicht vollständig sind.",
+        "extent": "non_quantifiable",
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              3,
+              4,
+              6
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1359-01"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-10-01",
+      "unit": "per_patient_once",
+      "intervention": {
+        "name": "Dorocubicel and non-expanded allogeneic cord blood CD34 cells",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The G-BA could not quantify additional services.",
+      "basis": "One administration. The G-BA could not quantify the cost because the product was unlisted in the Lauer-Taxe and no dossier was submitted.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-15-D-1359-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\nFür das zu bewertende Arzneimittel Zemcelpro wird der Verbrauch entsprechend den Angaben\nder Zusammenfassung der Merkmale des Arzneimittels Zemcelpro1 dargestellt.\nDie Zieldosis beträgt 0,4 bis 7,5 × 106 lebensfähige CD34+-Zellen/kg in der Komponente der\nexpandierten CD34+-Zellen (Dorocubicel) und ≥ 0,52 × 106 lebensfähige CD3+-Zellen/kg in der\nKomponente der nicht expandierten CD34-Zellen. Die Behandlung besteht aus einer Einzeldosis\nzur Infusion, die eine Infusionsdispersion von expandierten CD34+-Zellen in 1 bis 4 Infusions-\nbeuteln und von nicht expandierten CD34-Zellen in 4 Infusionsbeuteln enthält. Zur Vervoll-\nständigung einer Einzeldosis Zemcelpro muss die verordnete Anzahl an Beuteln mit Dorocubicel\n(1 bis 4 Beutel) und nicht expandierten CD34-Zellen (immer 4 Beutel) infundiert werden. Die\nGesamtanzahl der zu verwendenden Infusionsbeutel ist anhand der patientenspezifischen\nInformationen in der Bescheinigung der Freigabe für die Infusion (RfIC) zu bestätigen.\n Bezeichnung der       Dosierung/      Dosis/         Verbrauch nach   Behand-       Jahresdurch-\n Therapie              Anwendung       Patientin      Wirkstärke/      lungstage/    schnitts-\n                                       bzw.           Behandlungstag   Patientin     verbrauch\n                                       Patient/                        bzw.          nach\n                                       Behand-                         Patient/      Wirkstärke\n                                       lungstage                       Jahr\n\n Zu bewertendes Arzneimittel\nDorocubicel / nicht- ≥ 0,23 × 106      expandierte       Einzeldosis zur 1           Einzeldosis zur\nexpandierte allogene lebensfähige      CD34+-Zellen; Infusion                        Infusion\nCD34-Zellen aus der CD34+-             Dorocubicel: expandierte                      expandierte\nNabelschnur          Zellen/ml /       0,4 bis 7,5 × 106 CD34+-Zellen;               CD34+-Zellen;\n                     ≥ 0,53 × 106      lebensfähige Dorocubicel:                     Dorocubicel:\n                     lebensfähige      CD34+-            1–4 Infusions-              1–4 Infusions-\n                     CD3+-             Zellen/kg         beutel                      beutel\n                     Zellen/ml         nicht             nicht                       nicht\n                     Infusions-        expandierte       expandierte                 expandierte\n                     dispersion        CD34-Zellen: CD34-Zellen:                     CD34-Zellen:\n                                       ≥ 0,52 × 106 4 Infusions-                     4 Infusions-\n                                       lebensfähige beutel                           beutel\n                                       CD3+-Zellen/kg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8
+        ]
+      }
+    ]
+  },
+  "price_basis_references": [
+    {
+      "source": "decision",
+      "page": 4,
+      "date": "2026-10-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. Oktober 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 9,
+      "date": "2026-09-15",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe vom 15. September 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 9,
+      "date": "2026/Q3",
+      "kind": "EBM",
+      "anchor": "EBM 2026/Q3"
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1377/",
+      "sha256": "c7f5493364c37560c7858ef92f16475599851204e86d469d712b6ae9f3824b36"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8160/2026-12-03_AM-RL-XII_Dorocubicel_D-1359.pdf",
+      "sha256": "6b5336166f6c23570fb23b174baa4011eb059121b80cb9c2be6b485f25d49972",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13182/2026-12-03_AM-RL-XII_Dorocubicel_D-1359_TrG.pdf",
+      "sha256": "0cee1b64559d12ee02cab937af9288fab51fa9fcf8011a3ca5da5478568e0943",
+      "pages": 11
+    }
+  }
+}

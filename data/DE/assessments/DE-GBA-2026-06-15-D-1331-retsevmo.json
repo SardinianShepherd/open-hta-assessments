@@ -1,0 +1,416 @@
+{
+  "record_id": "DE-GBA-2026-06-15-D-1331",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Retsevmo",
+    "indication": "Children aged 2 to under 18 with advanced RET fusion-positive solid tumours when non-RET-directed options offer limited clinical benefit or have been exhausted. Separate NSCLC and thyroid cancer indications are excluded.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Retsevmo",
+    "active_substance_de": "Selpercatinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Selpercatinib"
+  },
+  "indication": {
+    "disease": "Solid tumours",
+    "regimen": "Selpercatinib monotherapy",
+    "population": "Children aged 2 to under 18 with advanced RET fusion-positive solid tumours when non-RET-directed options offer limited clinical benefit or have been exhausted. Separate NSCLC and thyroid cancer indications are excluded.",
+    "biomarker": "RET fusion-positive",
+    "stage": "Advanced",
+    "prior_therapy_condition": "Non-RET-directed options offer limited clinical benefit or have been exhausted.",
+    "approved_wording_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Erwachsenen und Kindern ab 2 Jahren mit: − fortgeschrittenen RET-Fusions-positiven soliden Tumoren, wenn Behandlungs- optionen, die nicht auf RET abzielen, nur begrenzten klinischen Nutzen bieten oder ausgeschöpft sind.",
+    "decision_scope_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Kindern ab 2 Jahren bis < 18 Jahren mit: − fortgeschrittenen RET-Fusions-positiven soliden Tumoren, wenn Behandlungs- optionen, die nicht auf RET abzielen, nur begrenzten klinischen Nutzen bieten oder ausgeschöpft sind.",
+    "authorisation_date": "2026-06-04",
+    "indication_extension_date": "2026-06-04",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          5
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1331",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8163/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 2 to under 18 with advanced RET fusion-positive solid tumours when non-RET-directed options offer limited clinical benefit or have been exhausted. Separate NSCLC and thyroid cancer indications are excluded.",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": "No remaining option with demonstrated benefit. Supportive care is tailored to relieve symptoms and improve quality of life.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 1,
+        "note": "Approximate statutory health insurance population. Uncertainty arises from using receipt of at least second-line therapy as a proxy for limited options and from transferring adult proportions to children.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "LIBRETTO-121"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Single-arm design",
+          "No transfer of adult evidence assessed"
+        ],
+        "decision_drivers": [
+          "No comparison with best supportive care"
+        ],
+        "decision_rationale": "The G-BA specified individually optimised supportive care because options with demonstrated clinical benefit were unavailable or exhausted. Among six children aged 5 to 15 with RET-altered solid tumours described for LIBRETTO-121, three had a RET fusion. The trial assessed objective response in phase 2 with no supportive-care control arm. The dossier did not address extrapolation from adults.\n\nWithout comparative evidence for survival, morbidity, quality of life or adverse effects, the G-BA found no proven added benefit for children aged 2 to under 18 in this indication.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Tumour-agnostic evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1331-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "LIBRETTO-121",
+      "name": "LIBRETTO-121",
+      "evidence_status": "excluded",
+      "role": "No best supportive care arm. The G-BA rejected the single-arm study for comparison.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Age 6 months to 21 years with locally advanced or metastatic solid tumours or primary CNS tumours with activating RET alterations and relapse, progression or non-response, with no standard or curative systemic option.",
+        "data_cutoff": "2024-11-08",
+        "intervention": "Selpercatinib",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Objective response rate (phase 2)"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/42874021/",
+        "publication_title": "Selpercatinib in Pediatric and Adolescent Patients With RET-Altered Solid Tumors: Safety and Efficacy Results From the Phase I/II LIBRETTO-121 Study",
+        "registry_id": "NCT03899792",
+        "registry": "https://clinicaltrials.gov/study/NCT03899792",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null,
+      "reported_endpoints_rank_unspecified": [
+        "Mortality",
+        "Morbidity",
+        "Adverse events"
+      ]
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Best supportive care",
+      "price_date": "2026-10-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Selpercatinib",
+        "amount": null,
+        "low": 17615.55,
+        "high": 46728.73
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Drug cost only. Background care on both sides varies by patient. Selpercatinib dosing uses body surface area at ages 2–11 and a 50 kg weight threshold at ages 12–17.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-15-D-1331-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nPatientinnen und Patienten ab 2 Jahren bis < 18 Jahren mit einem fortgeschrittenen RET-\nFusions-positiven soliden Tumor, bei denen Behandlungsoptionen, die nicht auf RET abzielen,\nnur begrenzten klinischen Nutzen bieten oder ausgeschöpft sind\n\n Bezeichnung       Dosierung/              Dosis/         Verbrauch     Behand-      Jahresdurch-\n der Therapie      Anwendung               Patientin      nach          lungstage/   schnitts-\n                                           bzw.           Wirkstärke/   Patientin    verbrauch\n                                           Patient/       Behand-       bzw.         nach\n                                           Behand-        lungstag      Patient/     Wirkstärke\n                                           lungstage                    Jahr\n Zu bewertendes Arzneimittel\n Selpercatinib     Patientinnen und Patienten von 2 bis < 12 Jahren\n                   KOF 0,45 bis 0,65 m²:   120 mg         3 x 40 mg     365,0        1 095 x\n                   40 mg                                                             40 mg\n                   KOF 0,66 bis 1,08 m²:   160 mg         2 x 80 mg     365,0        730 x 80 mg\n                   80 mg\n                   KOF 1,09 bis 1,52 m²:   240 mg         2 x 40 mg +   365,0        730 x 40 mg\n                   120 mg                                 2 x 80 mg                  +\n                                                                                     730 x 80 mg\n                   KOF ≥ 1,53 m²:          320 mg         2 x 160 mg    365,0        730 x 160 mg\n                   160 mg\n                   Patientinnen und Patienten von 12 bis < 18 Jahren\n                   < 50 kg: 120 mg         240 mg         2 x 40 mg +   365,0        730 x 40 mg\n                                                          2 x 80 mg                  +\n                                                                                     730 x 80 mg\n                   ≥ 50 kg: 160 mg         320 mg         2 x 160 mg    365,0        730 x 160 mg\n Zweckmäßige Vergleichstherapie\n Best-Supportive-Care\n Best-\n                   patientenindividuell unterschiedlich\n Supportive-Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1363/",
+      "sha256": "4f4172b31a63b9036559b6e57d5b2618ecba3bc671dd3b9e1e611b1f4cfc10dd"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8163/2026-12-03_AM-RL-XII_Selpercatinib_D-1331.pdf",
+      "sha256": "40a319dc7792d2eec3aca9c8c18c9b31a257b05609722cff30fc2362f76a03a5",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13185/2026-12-03_AM-RL-XII_Selpercatinib_D-1331_TrG.pdf",
+      "sha256": "711831a0afd70861b3d3774cc52f414f76ed2cedd6959b487c977d913a064945",
+      "pages": 12
+    }
+  }
+}

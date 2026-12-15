@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-01-D-1335",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Winlevi",
-    "indication": "Facial acne in adolescents and acne in adults",
+    "indication": "Adolescents aged 12 to under 18 with facial acne vulgaris and adults with acne vulgaris",
     "added_benefit": "added_benefit_not_proven",
     "certainty": null,
     "review_flags": 0,
-    "source_inconsistencies": 1
+    "source_inconsistencies": 1,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-01-D-1335",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Winlevi",
     "active_substance_de": "Clascoteron",
     "company": "InfectoPharm Arzneimittel und Consilium GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Clascoteron"
   },
   "indication": {
     "disease": "Acne vulgaris",
@@ -45,7 +48,15 @@
     "decision_date": "2026-11-19",
     "decision_url": "https://www.g-ba.de/beschluesse/8113/",
     "scope": "Initial assessment",
-    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/winlevi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -386,7 +397,7 @@
         "cost_status": "Patient-specific"
       },
       "additional_statutory_services": "None. The G-BA found no routine difference in additional statutory health insurance services.",
-      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "basis": "Published costs after statutory rebates.",
       "cost_effectiveness": {
         "availability": "not_reported_in_gba_decision_or_reasons",
         "model_type": null,
@@ -485,7 +496,7 @@
         "cost_status": "Patient-specific"
       },
       "additional_statutory_services": "None. The G-BA found no routine difference in additional statutory health insurance services.",
-      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "basis": "Published costs after statutory rebates.",
       "cost_effectiveness": {
         "availability": "not_reported_in_gba_decision_or_reasons",
         "model_type": null,
@@ -584,7 +595,7 @@
         "cost_status": "Patient-specific"
       },
       "additional_statutory_services": "None. The G-BA found no routine difference in additional statutory health insurance services.",
-      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "basis": "Published costs after statutory rebates.",
       "cost_effectiveness": {
         "availability": "not_reported_in_gba_decision_or_reasons",
         "model_type": null,
@@ -636,6 +647,29 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/      Dosis/           Verbrauch         Behand-       Jahresdurchsc\n Therapie           Anwendung       Patientin        nach              lungstage/    hnitts-\n                                    bzw. Patient/    Wirkstärke/       Patientin     verbrauch\n                                    Behand-          Behandlungs-      bzw.          nach\n                                    lungstage        tag               Patient/      Wirkstärke\n                                                                       Jahr\n\n Zu bewertendes Arzneimittel\n Clascoteron        Jugendliche 12 bis < 18 Jahren\n                                                       20 mg ≙ 2 g                      365 x 2 g\n                        10 mg            20 mg                              365\n                                                         Creme                           Creme\n                    Erwachsene ab 18\n                                                                                        365 x 2 g\n                        10 mg            20 mg       20 mg – 50 mg                       Crème\n                          –                –                ≙               365            –\n                        25 mg            50 mg       2 g – 5 g Creme                    365 x 5 g\n                                                                                         Creme"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": "    Bezeichnung der     Dosierung/       Dosis/            Verbrauch          Behand-         Jahresdurchsc\n    Therapie            Anwendung        Patientin         nach               lungstage/      hnitts-\n                                         bzw. Patient/     Wirkstärke/        Patientin       verbrauch\n                                         Behand-           Behandlungs-       bzw.            nach\n                                         lungstage         tag                Patient/        Wirkstärke\n                                                                              Jahr\n\n    Zweckmäßige Vergleichstherapie\n    eine topische Kombinationstherapie aus Adapalen + Benzoylperoxid\n    oder aus Clindamycin + Benzoylperoxid oder aus Clindamycin + Tretinoin\n    Adapalen +\n                        1 x täglich für 365 Tage           patientenindividuell unterschiedlich\n    Benzoylperoxid\n    Clindamycin +\n                        1 x täglich für 84 Tage            patientenindividuell unterschiedlich\n    Benzoylperoxid\n    Clindamycin +\n                        1 x täglich für 84 Tage            patientenindividuell unterschiedlich\n    Tretinoin"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -647,6 +681,7 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [
     {
       "id": "DE-GBA-2026-06-01-D-1335-winlevi-annual-cost",
@@ -674,14 +709,33 @@
             10
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Retain €1,069.68 annually for adolescents and €1,069.68–€2,711.34 for adults. Each topical comparator remains patient-specific.",
+      "previous_field_paths": [
+        "/economic_evidence/0/intervention",
+        "/economic_evidence/1/intervention",
+        "/economic_evidence/2/intervention"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Annual cream cost",
+      "input_sha256": "127e46a7c63e7bbea615462b4b69377fa767213d0a2b1610034077d632a92925"
     }
   ],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-06-01-D-1335-winlevi-annual-cost"
+    ],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

@@ -1,0 +1,598 @@
+{
+  "record_id": "DE-GBA-2026-02-15-D-1295",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Teizeild",
+    "indication": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Teizeild",
+    "active_substance_de": "Teplizumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Teplizumab"
+  },
+  "indication": {
+    "disease": "Type 1 diabetes",
+    "regimen": "Teplizumab to delay progression to stage 3",
+    "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+    "biomarker": null,
+    "stage": "Stage 2",
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Teizeild ist indiziert bei Erwachsenen, Jugendlichen und Kindern ab 8 Jahren mit Typ-1- Diabetes (T1D) im Stadium 2 zur Verzögerung des Fortschreitens des T1D in das Stadium 3.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-01-08",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-02-15-D-1295",
+    "procedure_start": "2026-02-15",
+    "decision_date": "2026-08-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7951/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/teizeild",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 57000,
+        "high": 57000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "TN-10"
+      ],
+      "lead_trial_ids": [
+        "TN-10"
+      ],
+      "lead_trial_basis": "Placebo with monitoring represented watchful waiting.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Imbalanced small trial with unexpectedly early progression in controls.",
+          "Family history, diagnosis, dose and observation after onset limit transferability."
+        ],
+        "decision_drivers": [
+          "Delayed clinical onset",
+          "More severe events",
+          "Uncertain size and generalisability"
+        ],
+        "decision_rationale": "TN-10 assigned participants to 14 days of teplizumab or placebo and followed them until diagnosis or study end. The G-BA accepted progression to stage 3 as patient-relevant, but there were no separate results for ketoacidosis or clinical symptoms. Clinical diabetes developed in 20/44 (45.5%) versus 23/32 (71.9%). Median onset was 49.5 versus 24.9 months, a delay of 24.6 months, hazard ratio 0.41 (95% CI 0.22 to 0.78, p = 0.007). The G-BA considered this delay an advantage over watchful waiting.\n\nClinical onset ended observation earlier in controls, so the G-BA used time-to-event analyses for the overall severe-event comparison. By the end of observation, grade 3 or higher events occurred in 26/44 (59.1%) versus 3/32 (9.4%), hazard ratio 8.24 (95% CI 2.48 to 27.36, p < 0.001). Severe lymphopenia affected 21/44 (47.7%) versus 0/32. With no control events, the G-BA reported IQWiG’s fallback RR 31.53, 95% CI 1.98–502.04, p < 0.001. Skin and subcutaneous tissue disorders affected 20/44 (45.5%) versus 3/32 (9.4%), HR 6.52, 95% CI 1.92–22.09, p < 0.001. The G-BA weighed these harms against delayed onset.\n\nThe small groups differed at baseline, and unusually early progression in the control arm made the size of the delay uncertain. Family history, diagnostic criteria, dosing differences and follow-up ending at diagnosis limited confidence. The G-BA found a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Time to stage 3",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Severe toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Size and certainty",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Watchful waiting",
+        "comparative_endpoint_status": {
+          "mortality": "No deaths",
+          "morbidity": "Delayed onset",
+          "health_related_quality_of_life": "Not measured",
+          "adverse_effects": "More grade ≥3 events"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1295-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "TN-10",
+      "name": "TN-10",
+      "evidence_status": "accepted_direct",
+      "role": "Randomised comparison with observation under placebo.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Age ≥8 years, stage 2 type 1 diabetes with abnormal glucose tolerance and at least two diabetes-associated autoantibodies confirmed on two independent measurements, and a relative with type 1 diabetes. Enrolled participants were 8 to 49.5 years old.",
+        "data_cutoff": null,
+        "intervention": "Teplizumab, 14 days",
+        "trial_control_arms": [
+          "Placebo, 14 days"
+        ],
+        "randomised_n": 76,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Time to clinical type 1 diabetes"
+      ],
+      "secondary_endpoints": [
+        "Adverse effects"
+      ],
+      "results": [
+        {
+          "endpoint": "Time to stage 3 type 1 diabetes. Criteria included marked hyperglycaemia with ketoacidosis, clinical symptoms with random plasma glucose ≥200 mg/dL, fasting plasma glucose ≥126 mg/dL or two-hour plasma glucose ≥200 mg/dL.",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "Until clinical onset or trial end",
+          "intervention": "20/44 (45.5%), median 49.5 months",
+          "control": "23/32 (71.9%), median 24.9 months",
+          "contrast": "Hazard ratio 0.41 (95% CI 0.22 to 0.78, p = 0.007)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4,
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "CTCAE grade ≥3 events",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "Until clinical onset or trial end",
+          "intervention": "26/44 (59.1%)",
+          "control": "3/32 (9.4%)",
+          "contrast": "Hazard ratio 8.24 (95% CI 2.48 to 27.36, p < 0.001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ]
+        },
+        {
+          "endpoint": "Grade ≥3 lymphopenia",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "Until clinical onset or trial end",
+          "intervention": "21/44 (47.7%)",
+          "control": "0/32",
+          "contrast": "Risk ratio 31.53 (95% CI 1.98 to 502.04, p < 0.001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ],
+          "effect": {
+            "measure": "risk_ratio",
+            "estimate": 31.53,
+            "ci95": [
+              1.98,
+              502.04
+            ],
+            "p_operator": "<",
+            "p_value": "0.001"
+          }
+        },
+        {
+          "endpoint": "Skin and subcutaneous tissue disorders",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "Until clinical onset or trial end",
+          "intervention": "20/44 (45.5%)",
+          "control": "3/32 (9.4%)",
+          "contrast": "Hazard ratio 6.52 (95% CI 1.92 to 22.09, p < 0.001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ],
+          "effect": {
+            "measure": "hazard_ratio",
+            "estimate": 6.52,
+            "ci95": [
+              1.92,
+              22.09
+            ],
+            "p_operator": "<",
+            "p_value": "0.001"
+          }
+        },
+        {
+          "endpoint": "Serious events",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "Until clinical onset or trial end",
+          "intervention": "7/44 (15.9%)",
+          "control": "1/32 (3.1%)",
+          "contrast": "Hazard ratio 4.76 (95% CI 0.57 to 39.76, p = 0.112)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "Children and adults aged ≥8 with stage 2 type 1 diabetes before clinical manifestation",
+          "timing": "14-day treatment period",
+          "intervention": "1/44 (2.3%)",
+          "control": "2/32 (6.3%)",
+          "contrast": "Risk ratio 0.36 (95% CI 0.03 to 3.99, p = 0.408)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1295-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            12
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31180194/",
+        "publication_title": "An Anti-CD3 Antibody, Teplizumab, in Relatives at Risk for Type 1 Diabetes",
+        "registry_id": "NCT01030861",
+        "registry": "https://clinicaltrials.gov/study/NCT01030861",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Watchful waiting",
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Teplizumab",
+        "amount": 160269.06,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included. Preparation is listed separately at €1,400.",
+      "basis": "After statutory rebates. The annual figure covers a 14-day course. The G-BA could not quantify the cost of watchful waiting.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1295-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt (Erwachsene:\ndurchschnittliche Körpergröße: 1,73 m, durchschnittliches Körpergewicht: 78,3 kg; 8-jähriges\nKind: durchschnittliche Körpergröße: 1,34 m, durchschnittliches Körpergewicht: 30,7 kg).\nHieraus berechnet sich eine Körperoberfläche von 1,92 m² für Erwachsene und 1,07 m² für\nKinder im Alter von 8 Jahren (Berechnung nach Du Bois 1916)13.\n\n Bezeichnung            Dosierung/ Dosis/        Verbrauch    Behand-       Jahresdurch-\n der Therapie           Anwendung Patientin      nach         lungstage/    schnitts-\n                                   bzw. Patient/ Wirkstärke/ Patientin      verbrauch\n                                   Behand-       Behandlungs- bzw. Patient/ nach\n                                   lungstage     tag          Jahr          Wirkstärke\n Zu bewertendes Arzneimittel\n Teplizumab             Kinder ab 8 Jahre\n                        Tag 1:            Tag 1:         Tag 1:         1              1 x 2 mg\n                        65 µg/m2          69,6µg         1 x 2 mg\n\n                        Tag 2:            Tag 2:         Tag 2:                        +\n                        125 µg/m2         133,8µg        1 x 2 mg                      1 x 2 mg\n\n                        Tag 3:            Tag 3:         Tag 3:                        +\n                        250 µg/m2         267,5 µg       1 x 2 mg                      1 x 2 mg\n\n\n\n\n13\n     Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\n     Geschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung       Dosierung/ Dosis/        Verbrauch    Behand-       Jahresdurch-\n der Therapie      Anwendung Patientin      nach         lungstage/    schnitts-\n                              bzw. Patient/ Wirkstärke/ Patientin      verbrauch\n                              Behand-       Behandlungs- bzw. Patient/ nach\n                              lungstage     tag          Jahr          Wirkstärke\n                   Tag 4:         Tag 4:        Tag 4:                       +\n                   500 µg/m2      535 µg        1 x 2 mg                     1 x 2 mg\n\n                   Tag 5 - 14: Tag 5 - 14:      Tag 5 - 14:                  +\n                   1 030 µg/m2 1 102,1 µg       1 x 2 mg                     10 x 2 mg\n                   Erwachsene\n                   Tag 1:         Tag 1:        Tag 1:         1             1 x 2 mg\n                   65 µg/m2       124,8 µg      1 x 2 mg\n\n                   Tag 2:         Tag 2:        Tag 2:                       +\n                   125 µg/m2      240 µg        1 x 2 mg                     1 x 2 mg\n\n                   Tag 3:         Tag 3:        Tag 3:                       +\n                   250 µg/m2      480 µg        1 x 2 mg                     1 x 2 mg\n\n                   Tag 4:         Tag 4:        Tag 4:                       +\n                   500 µg/m2      960 µg        1 x 2 mg                     1 x 2 mg\n\n                   Tag 5 - 14:   Tag 5 - 14:    Tag 5 - 14:                  +\n                   1 030 µg/m 1 977,6 µg\n                               2                1 x 2 mg                     10 x 2 mg\n\n Zweckmäßige Vergleichstherapie\nBeobachtendes      nicht bezifferbar\nAbwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1310/",
+      "sha256": "3e56cd18a2e18a6497cfeeebd4ff11b8833486f5318e3015aac284959ceae7f5"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7951/2026-08-06_AM-RL-XII_Teplizumab_D-1295_BAnz.pdf",
+      "sha256": "e3a3d3da33bd873a1c9eeef4057cfeb8bf0380bdf0e2651dcff918f47954b037",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12838/2026-08-06_AM-RL-XII_Teplizumab_D-1295_TrG.pdf",
+      "sha256": "3f2aa73fa91e1f10f43816153bd8d8a82010b95f4d2cb070b58cb40300810c6d",
+      "pages": 19
+    }
+  }
+}

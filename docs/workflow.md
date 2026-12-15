@@ -92,7 +92,11 @@ Record each candidate, inclusion decision, exclusion reason and held item. Compa
 
 ## Publication history
 
-On 15 December 2026 the maintainer authorised publication of the 2023–2025 summaries under the same rule. Each procedure with an open level 4 claim remains private, including any other groups in that procedure.
+The 2026 collection covers decisions through 15 December 2026. The maintainer approved 102 of 120 assessments for publication on that date. The update adds 92 assessments and revises the ten pilot files at their existing URLs. The published records include 11 audit notes, five official amendments and 70 warnings. The remaining 18 assessments have 20 unresolved level 4 issues.
+
+The [Tavneos assessment](../data/DE/assessments/DE-GBA-2025-09-15-D-1232-tavneos.json) remains in the 2026 decision history. The [G-BA revoked it on 17 September 2026](https://www.g-ba.de/beschluesse/8021/). Exclude records with `historical_only` set to `true` when analysing current decisions.
+
+On 15 December 2026 the maintainer also authorised publication of the 2023–2025 summaries. Each procedure with an open level 4 claim remains private, including any other groups in that procedure.
 
 | Decision year | Inventory | Published | Held | Published patient groups |
 | --- | ---: | ---: | ---: | ---: |
@@ -111,6 +115,6 @@ The target workflow above reserves a fully verified release for records that hav
 
 ## Version and limits
 
-The pilot used AI-assisted extraction, a separate source review and coordinator reconciliation. The coordinator also extracted one case and edited rationales. Repeated PDF readings tested layout sensitivity. Independent human verification remains pending. The ten pilot summaries were approved for publication on 15 December 2026 before this revision. That approval did not certify each source claim. Older records can still show legacy labels. In particular, the adult Blincyto annual unit conflicts with the calculation section. The new checks identify legacy cases without silently changing the approved files.
+The pilot used AI-assisted extraction, a separate source review and coordinator reconciliation. The coordinator also extracted one case and edited rationales. Repeated PDF readings tested layout sensitivity. Independent human verification remains pending. The revised pilot files follow inconsistency policy 1.0. The adult Blincyto record now uses the consolidation phase as the cost period and retains the G-BA’s published amounts.
 
 Clinical review, costing judgments and evidence collection involve separate agents. The [catalogue](../scripts/catalog.py) and [rationale checks](../scripts/check_rationales.py) test links, page ranges, statuses and selected numerical statements. For edited summaries, the [offline PDF scanner](../scripts/source_review.py) checks the original file hashes and looks for the rating and cost figures on the cited pages. The [handoff checker](../scripts/source_review.cjs) checks file hashes, group coverage, review entries and a small set of known wording problems. Reviewers still check the actual report pages and every cost component. A number on the right page can still belong to the wrong row. The [source review skill](../.agents/skills/hta-source-review/SKILL.md) explains how to run and interpret the checks.

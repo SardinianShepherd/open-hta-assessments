@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-01-D-1333",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Hympavzi",
-    "indication": "Haemophilia A with inhibitors",
+    "indication": "Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia A and factor VIII inhibitors who require routine prophylaxis of bleeding episodes.",
     "added_benefit": "added_benefit_not_proven",
     "certainty": null,
     "review_flags": 0,
-    "source_inconsistencies": 0
+    "source_inconsistencies": 0,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-01-D-1333",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Hympavzi",
     "active_substance_de": "Marstacimab",
     "company": "Pfizer Pharma GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Marstacimab"
   },
   "indication": {
     "disease": "Haemophilia A (congenital factor VIII deficiency)",
@@ -45,7 +48,15 @@
     "decision_date": "2026-11-19",
     "decision_url": "https://www.g-ba.de/beschluesse/8112/",
     "scope": "New indication",
-    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hympavzi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -243,7 +254,7 @@
         ]
       },
       "additional_statutory_services": "None. The G-BA found no routine differences in required services.",
-      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "basis": "Published costs after statutory rebates.",
       "cost_effectiveness": {
         "availability": "not_reported_in_gba_decision_or_reasons",
         "model_type": null,
@@ -294,6 +305,29 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\nIst in der Fachinformation keine maximale Therapiedauer angegeben, wird als\nBehandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche\nTherapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für\ndie Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen\nBehandlungen und für die maximale Therapiedauer, sofern in der Fachinformation\nangegeben, wird die Zeiteinheit „Tage“ verwendet.\nDer Verbrauch wird gemäß der jeweiligen Fachinformation pro Injektion für die relevanten\nAltersgruppen (Jugendliche ab 12 bis unter 18 Jahre und Erwachsene) berechnet."
+      },
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Für die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden die\ndurchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2025\n– Körpermaße der Bevölkerung“ 2 zugrunde gelegt. Für das Körpergewicht wird deshalb das\ndurchschnittliche Gewicht eines männlichen Erwachsenen ab 18 Jahren von 86,5 kg\nangenommen. Für das zugrundeliegende Gewicht in den jeweiligen männlichen Altersgruppen\nwurden die Spannen von 12 bis unter 18 Jahren (49,0 kg – 74,2 kg) bestimmt.\nGemäß Fachinformation ist die Erhaltungsdosis von Emicizumab entweder 1,5 mg/kg einmal\nwöchentlich, 3 mg/kg alle zwei Wochen oder 6 mg/kg alle vier Wochen. Für die Spanne der\nJahrestherapiekosten wird das kostengünstigste und kostenintensivste Behandlungsschema\ndargestellt.\n    Bezeichnung der     Dosierung/       Dosis/       Verbrauch nach       Behand-         Jahresdurch-\n    Therapie            Anwendung        Patientin    Wirkstärke/          lungstage/      schnitts-\n                                         bzw.         Behandlungstag       Patientin       verbrauch\n                                         Patient/                          bzw.            nach\n                                         Behand-                           Patient/        Wirkstärke\n                                         lungstage                         Jahr\n    Zu bewertendes Arzneimittel\n    Marstacimab       150 mg oder        Erwachsene und Jugendliche ab 12 Jahren\n                      300 mg\n                                         ≥ 35 kg\n                                           150 mg         1 x 150 mg         52,1        52,1 x 150 mg\n                                         ≥ 50 kg\n                                           150 mg         1 x 150 mg         52,1        52,1 x 150 mg\n                                             –                 –                                –\n                                           300 mg         2 x 150 mg                     104,2 x 150 mg\n\n    Zweckmäßige Vergleichstherapie\n\n    Emicizumab        1,5 mg/kg,         Erwachsene\n                      3 mg/kg oder\n                                         6 mg/kg =     3 x 150 mg +          13,0       39,0 x 150 mg +\n                      6 mg/kg\n                                         519,0 mg      1 x 60 mg +                      13,0 x 60 mg +\n                                                       1 x 12 mg                        13,0 x 12 mg\n                                         1,5 mg/kg = 1 x 105 mg +            52,1       52,1 x 105 mg +\n                                         129,8 mg    1 x 30 mg                          52,1 x 30 mg\n                                         Jugendliche 12 bis < 18 Jahre\n                                         6 mg/kg =     2 x 150 mg            13,0       26,0 x 150 mg\n                                         294 mg\n                                         1,5 mg/kg = 2 x 60 mg               52,1       104,2 x 60 mg\n                                         111,3 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -305,12 +339,18 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

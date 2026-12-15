@@ -1,0 +1,473 @@
+{
+  "record_id": "DE-GBA-2026-01-15-D-1272",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Loqtorzi",
+    "indication": "Adults with recurrent disease unsuitable for surgery or radiotherapy, or metastatic disease, receiving first-line treatment",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 1,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Loqtorzi",
+    "active_substance_de": "Toripalimab",
+    "company": "LEO Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Toripalimab"
+  },
+  "indication": {
+    "disease": "Nasopharyngeal carcinoma",
+    "regimen": "Toripalimab with cisplatin and gemcitabine",
+    "population": "Adults with recurrent disease unsuitable for surgery or radiotherapy, or metastatic disease, receiving first-line treatment",
+    "biomarker": null,
+    "stage": "Recurrent or metastatic",
+    "prior_therapy_condition": "First line",
+    "approved_wording_de": "Loqtorzi wird angewendet in Kombination mit Cisplatin und Gemcitabin für die Erstlinienbehandlung erwachsener Patienten mit rezidivierendem, für eine Operation oder Strahlentherapie nicht infrage kommendem, oder metastasiertem Nasopharynxkarzinom.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-09-19",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-01-15-D-1272",
+    "procedure_start": "2026-01-15",
+    "decision_date": "2026-07-02",
+    "decision_url": "https://www.g-ba.de/beschluesse/7903/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "amendments": [
+      {
+        "date": "2026-11-19",
+        "effective_date": "2026-11-19",
+        "change": "The G-BA lifted the original 15 January 2027 expiry. The clinical finding stands.",
+        "references": [
+          {
+            "source": "amendment",
+            "pdf_pages": [
+              1,
+              2
+            ]
+          },
+          {
+            "source": "amendment_reasons",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/loqtorzi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with recurrent disease unsuitable for surgery or radiotherapy, or metastatic disease, receiving first-line treatment",
+      "agency_comparators": [
+        {
+          "name": "Tislelizumab with cisplatin and gemcitabine",
+          "rationale": "Checkpoint inhibition plus chemotherapy had become standard practice.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 70,
+        "high": 120,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "JUPITER-02"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "The G-BA excluded the submitted comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "JUPITER-02 used chemotherapy alone as control."
+        ],
+        "decision_drivers": [
+          "Comparator changed during assessment",
+          "No evaluable comparison against tislelizumab"
+        ],
+        "decision_rationale": "JUPITER-02 randomised 289 adults to toripalimab plus cisplatin and gemcitabine or to chemotherapy alone. During the procedure, the G-BA selected tislelizumab plus the same chemotherapy as the comparator following its assessment of tislelizumab and consultation with clinicians. JUPITER-02 could not answer that comparison.\n\nWithout an evaluable comparison for survival, morbidity, quality of life or adverse effects, the G-BA found no proof of added benefit for first-line toripalimab in this population.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparator change",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Tislelizumab with cisplatin and gemcitabine",
+        "comparative_endpoint_status": {
+          "mortality": "No evaluable comparative data",
+          "morbidity": "No evaluable comparative data",
+          "health_related_quality_of_life": "No evaluable comparative data",
+          "adverse_effects": "No evaluable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-01-15-D-1272-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "JUPITER-02",
+      "name": "JUPITER-02",
+      "evidence_status": "excluded",
+      "role": "The chemotherapy-only arm lacked tislelizumab.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with recurrent or metastatic disease and no prior systemic therapy for that setting",
+        "data_cutoff": null,
+        "intervention": "Toripalimab + cisplatin + gemcitabine",
+        "trial_control_arms": [
+          "Cisplatin + gemcitabine"
+        ],
+        "randomised_n": 289,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38015220/",
+        "publication_title": "Toripalimab Plus Chemotherapy for Recurrent or Metastatic Nasopharyngeal Carcinoma: The JUPITER-02 Randomized Clinical Trial",
+        "registry_id": "NCT03581786",
+        "registry": "https://clinicaltrials.gov/study/NCT03581786",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Tislelizumab + cisplatin + gemcitabine",
+      "price_date": "2026-05-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Toripalimab + cisplatin + gemcitabine",
+        "amount": 107395.07,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Tislelizumab + cisplatin + gemcitabine",
+        "amount": 68546.44,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included. Separate preparation charges are €1,740 for toripalimab, €1,740 or €870 for tislelizumab, €1,740 for cisplatin and €3,480 for gemcitabine.",
+      "basis": "After statutory rebates. First treatment year.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-01-15-D-1272-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF) der\nerwachsenen Patientinnen und Patienten wurden die durchschnittlichen Körpermaße aus der\namtlichen Repräsentativstatistik „Mikrozensus 2021 – Körpermaße der Bevölkerung“\nzugrunde gelegt (durchschnittliche Körpergröße: 1,72 m, durchschnittliches Körpergewicht:\n77,7 kg). Hieraus berechnet sich eine Körperoberfläche von 1,91 m² (Berechnung nach Du Bois\n1916)5.\n\n\n\n\n5\n    Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n    Geschlechter, ab 15 Jahren), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Erwachsene mit rezidivierendem, für eine Operation oder Strahlentherapie nicht infrage\nkommendem oder metastasiertem Nasopharynxkarzinom; Erstlinienbehandlung\n Bezeichnung der Dosierung/       Dosis/        Verbrauch       Behand-      Jahresdurch-\n Therapie        Anwendung        Patientin     nach            lungstage/   schnitts-\n                                  bzw.          Wirkstärke/     Patientin    verbrauch\n                                  Patient/      Behandlungs-    bzw.         nach\n                                  Behand-       tag             Patient/     Wirkstärke\n                                  lungstage                     Jahr\n\n Zu bewertendes Arzneimittel\nToripalimab in Kombination mit Cisplatin und Gemcitabin\nToripalimab        240 mg         240 mg        1 x 240 mg      17,4         17,4 x 240 mg\nCisplatin          80 mg/m2       152,8 mg      1x 100 mg +     17,4         17,4 x 100 mg\n                   = 152,8 mg                   1 x 50 mg +                  +\n                                                1 x 10 mg                    17,4 x 50 mg\n                                                                             +\n                                                                             17,4 x 10 mg\nGemcitabin         1 000 mg/m2 1 910 mg         2 x 1 000 mg    34,8         69,6 x 1 000\n                   = 1 910 mg                                                mg\n\n Zweckmäßige Vergleichstherapie\nTislelizumab in Kombination Cisplatin und Gemcitabin\nTislelizumab       200 mg         200 mg        2 x 100 mg      17,4\n                   oder           oder          oder            oder         34,8 x 100 mg\n                   400 mg         400 mg        4 x 100 mg      8,7\nCisplatin          80 mg/m2       152,8 mg      1x 100 mg +     17,4         17,4 x 100 mg\n                   = 152,8 mg                   1 x 50 mg +                  +\n                                                1 x 10 mg                    17,4 x 50 mg\n                                                                             +\n                                                                             17,4 x 10 mg\nGemcitabin         1 000 mg/m2 1 910 mg         2 x 1 000 mg    34,8         69,6 x 1 000\n                   = 1 910 mg                                                mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2026-01-15-D-1272-AM01",
+      "category": "official_action",
+      "issue": "Loqtorzi validity period",
+      "note": "The 19 November amendment removes the 15 January 2027 expiry in the 2 July decision for nasopharyngeal carcinoma.",
+      "status": "verified_against_source",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "amendment",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "field_paths": [
+        "/assessment/amendments/0/change",
+        "/assessment/amendments/0/effective_date"
+      ],
+      "handling": "Use the revised validity period for this indication only. Preserve the original clinical finding.",
+      "previous_status": "open",
+      "previous_handling": "Use the revised validity period for this indication only. Preserve the original clinical finding.",
+      "previous_field_paths": [
+        "/assessment/amendments/0/change",
+        "/assessment/amendments/0/effective_date"
+      ],
+      "origin": "source_inconsistency",
+      "level": 2,
+      "action": "applied_amendment",
+      "scope": "Loqtorzi validity period",
+      "input_sha256": "ac73df0b04147c7b960db4b3cc118980d14b40141fec8a7ee10e70225f8ee696",
+      "applied_values": {
+        "/assessment/amendments/0/change": "The G-BA lifted the original 15 January 2027 expiry. The clinical finding stands.",
+        "/assessment/amendments/0/effective_date": "2026-11-19"
+      }
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1304/",
+      "sha256": "d3a35d969b6e90a1c0d4316ed44f92e6a430386f9bdeba7e62b1bbbe5746d10c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7903/2026-07-02_AM-RL-XII_Toripalimab_D-1272_BAnz.pdf",
+      "sha256": "52e85f04a2e5c2dcfa4fb2b55ae7d249f0624c974d8d2a413136e1cb6f4955e5",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12760/2026-07-02_AM-RL-XII_Toripalimab_D-1272_TrG.pdf",
+      "sha256": "b902d0ea002fea77c699a43b1c1e97074136449dfa9910958b5b3aec4ee0daa4",
+      "pages": 20
+    },
+    "amendment_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13116/2026-11-19_AM-RL-XII_Toripalimab_D-1272_TrG.pdf",
+      "sha256": "e0882fa2052275193f1920aed61b1a4998fd4bbc72df84fc145a76137b372a00",
+      "pages": 3
+    },
+    "amendment": {
+      "url": "https://www.g-ba.de/downloads/39-261-8118/2026-11-19_AM-RL-XII_Toripalimab_D-1272.pdf",
+      "sha256": "4651e17b6c0289b1056dae41b9290b7eda682a7106507536a3689c63cb8c220b",
+      "pages": 2
+    }
+  }
+}

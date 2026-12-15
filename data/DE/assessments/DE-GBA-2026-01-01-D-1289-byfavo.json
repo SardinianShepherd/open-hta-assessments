@@ -1,0 +1,1592 @@
+{
+  "record_id": "DE-GBA-2026-01-01-D-1289",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Byfavo",
+    "indication": "Adults requiring general anaesthesia",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Byfavo",
+    "active_substance": "Remimazolam",
+    "company": "Paion Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Remimazolam"
+  },
+  "indication": {
+    "population": "Adults requiring general anaesthesia",
+    "approved_wording_de": "Remimazolam 50 mg wird angewendet bei Erwachsenen zur intravenösen Einleitung und Aufrechterhaltung einer Allgemeinanästhesie.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Remimazolam (Einleitung und Aufrechterhaltung der allgemeinen Anästhesie)",
+    "disease": "General anaesthesia",
+    "regimen": "Intravenous remimazolam for induction and maintenance",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-01-01-D-1289",
+    "decision_date": "2026-06-18",
+    "procedure_start": "2026-01-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7868/",
+    "scope": "market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/byfavo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults requiring general anaesthesia",
+      "agency_comparators": [
+        {
+          "name": "Individual choice of propofol, etomidate or thiopental for induction followed by propofol, isoflurane, desflurane or sevoflurane for maintenance",
+          "rationale": "The type and duration of the procedure inform selection for both phases.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 12000000,
+        "high": 12000000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CNS7056-011",
+        "CNS7056-022",
+        "ONO-2745-05",
+        "CNS7056-010"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No usable analysis for either propofol or the propofol-to-sevoflurane regimen."
+        ],
+        "decision_drivers": [
+          "Missing evidence for individualised general anaesthesia"
+        ],
+        "decision_rationale": "Three registration trials used propofol as control. CNS7056-010 paired propofol induction with sevoflurane maintenance. Although the manufacturer questioned whether fixed comparators met the individualised strategy, the G-BA considered the trials potentially informative for patients suited to those regimens.\n\nThe manufacturer described CNS7056-022 and ONO-2745-05 without preparing the relevant analyses. No such analyses followed during consultation, and further propofol evidence identified by IQWiG was absent. Added benefit was unproven for induction and maintenance.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1",
+              "/trials/2",
+              "/trials/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individual choice of propofol, etomidate or thiopental for induction followed by propofol, isoflurane, desflurane or sevoflurane for maintenance",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2026-01-01-D-1289-01",
+      "label": "a",
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen",
+      "agency_comparator_de": "Individualisierte Therapie unter Auswahl von − Propofol, Etomidat und Thiopental (zur Einleitung der Anästhesie) − Propofol, Isofluran, Desfluran und Sevofluran (zur Aufrechterhaltung der Anästhesie)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Remimazolam gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CNS7056-011",
+      "name": "CNS7056-011",
+      "evidence_status": "excluded",
+      "role": "Potentially informative comparison without a prepared analysis of patients suited to the control regimen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Remimazolam",
+        "trial_control_arms": [
+          "Propofol"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02523859",
+        "registry": "https://clinicaltrials.gov/study/NCT02523859",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CNS7056-022",
+      "name": "CNS7056-022",
+      "evidence_status": "excluded",
+      "role": "Potentially informative comparison without a prepared analysis of patients suited to the control regimen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Remimazolam",
+        "trial_control_arms": [
+          "Propofol"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT03661489",
+        "registry": "https://clinicaltrials.gov/study/NCT03661489",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ONO-2745-05",
+      "name": "ONO-2745-05",
+      "evidence_status": "excluded",
+      "role": "Potentially informative comparison without a prepared analysis of patients suited to the control regimen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Remimazolam",
+        "trial_control_arms": [
+          "Propofol"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CNS7056-010",
+      "name": "CNS7056-010",
+      "evidence_status": "excluded",
+      "role": "Potentially informative comparison without a prepared analysis of patients suited to the control regimen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Remimazolam",
+        "trial_control_arms": [
+          "Propofol for induction followed by sevoflurane for maintenance"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT01937767",
+        "registry": "https://clinicaltrials.gov/study/NCT01937767",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2026-01-01-D-1289-01",
+      "comparator": "Individual choice of propofol, etomidate or thiopental for induction followed by propofol, isoflurane, desflurane or sevoflurane for maintenance",
+      "currency": "EUR",
+      "price_date": "2026-04-15",
+      "unit": "per_patient_once",
+      "intervention": {
+        "name": "Intravenous remimazolam for induction and maintenance",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Einleitung der Anästhesie",
+            "label_de": "Remimazolam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 24.99,
+            "high": 57.57,
+            "value_de": "24,99 € - 57,57 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Aufrechterhaltung der Anästhesie",
+            "label_de": "Remimazolam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individual choice of propofol, etomidate or thiopental for induction followed by propofol, isoflurane, desflurane or sevoflurane for maintenance",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Einleitung der Anästhesie",
+            "label_de": "Etomidat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2.75,
+            "high": 8.24,
+            "value_de": "2,75 € - 8,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Einleitung der Anästhesie",
+            "label_de": "Propofol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3.39,
+            "low": null,
+            "high": null,
+            "value_de": "3,39 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Einleitung der Anästhesie",
+            "label_de": "Thiopental",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3.09,
+            "low": null,
+            "high": null,
+            "value_de": "3,09 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Aufrechterhaltung der Anästhesie",
+            "label_de": "Desfluran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Aufrechterhaltung der Anästhesie",
+            "label_de": "Isofluran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Aufrechterhaltung der Anästhesie",
+            "label_de": "Propofol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Aufrechterhaltung der Anästhesie",
+            "label_de": "Sevofluran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs per treatment per patient. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Einleitung der Anästhesie",
+      "label_de": "Remimazolam",
+      "subheading_de": null,
+      "row_de": "Remimazolam                                  24,99 € - 57,57 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 24.99,
+      "high": 57.57,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "24,99 € - 57,57 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Aufrechterhaltung der Anästhesie",
+      "label_de": "Remimazolam",
+      "subheading_de": null,
+      "row_de": "Remimazolam                                  patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Einleitung der Anästhesie",
+      "label_de": "Etomidat",
+      "subheading_de": null,
+      "row_de": "Etomidat                                     2,75 € - 8,24 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2.75,
+      "high": 8.24,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2,75 € - 8,24 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Einleitung der Anästhesie",
+      "label_de": "Propofol",
+      "subheading_de": null,
+      "row_de": "Propofol                                     3,39 €",
+      "row_type": "price_line",
+      "amount": 3.39,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3,39 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Einleitung der Anästhesie",
+      "label_de": "Thiopental",
+      "subheading_de": null,
+      "row_de": "Thiopental                                   3,09 €",
+      "row_type": "price_line",
+      "amount": 3.09,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3,09 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Aufrechterhaltung der Anästhesie",
+      "label_de": "Desfluran",
+      "subheading_de": null,
+      "row_de": "Desfluran                                    patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Aufrechterhaltung der Anästhesie",
+      "label_de": "Isofluran",
+      "subheading_de": null,
+      "row_de": "Isofluran                                    patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Aufrechterhaltung der Anästhesie",
+      "label_de": "Propofol",
+      "subheading_de": null,
+      "row_de": "Propofol                                     patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": "Aufrechterhaltung der Anästhesie",
+      "label_de": "Sevofluran",
+      "subheading_de": null,
+      "row_de": "Sevofluran                                   patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2026-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2026-01-01-D-1289-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, die eine allgemeine Anästhesie benötigen Therapiekosten pro Behandlung / Patientin bzw.",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 34,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2021 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliches\nKörpergewicht: 77,7 kg) 2.\n\n\n\n\n2\n    Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n    Geschlechter, ab 15 Jahren ), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": "    Bezeichnung      Dosierung/         Dosis/        Verbrauch Behand-               Jahresdurch-\n    der Therapie     Anwendung          Patientin     nach        lungstage/          schnitts-\n                                        bzw. Patient/ Wirkstärke/ Patientin           verbrauch nach\n                                        Behand-       Behand-     bzw.                Wirkstärke\n                                        lungstage     lungstag    Patient/\n                                                                  Jahr\n\n    Zu bewertendes Arzneimittel\n    Einleitung der Anästhesie\n    Remimazolam 6 mg/min –              10 mg –          1 x 10 mg – 1                 1 x 10 mg –\n                12 mg/min               40 mg            1 x 40 mg                     1 x 40 mg\n    Aufrechterhaltung der Anästhesie\n    Remimazolam 0,1 mg/min –            patientenindividuell            1              patienten-\n                2,5 mg/min              unterschiedlich                                individuell\n                                                                                       unterschiedlich\n\n    Zweckmäßige Vergleichstherapie\n    Einleitung der Anästhesie\n    Etomidat        0,15 mg/kg          11,66 mg –       1 x 20 mg – 1                 1 x 20 mg –\n                    = 11,66 mg          60 mg            3 x 20 mg                     3 x 20 mg\n                    – 60 mg\n    Thiopental      5 mg/kg             388,50 mg        1 x 388,50     1              1 x 388,50 mg\n                    = 388,50 mg                          mg\n\n    Propofol        1,5 mg/kg –         116,55 mg -      1 x 200 mg 1                  1 x 200 mg\n                    2,5 mg/kg           194,25 mg\n                    = 116,55 mg –\n                    194,25 mg\n    Aufrechterhaltung der Anästhesie\n    Desfluran       11,9 ml - 40,5 ml 3 patientenindividuell            1              patienten-\n                    oder                unterschiedlich                                individuell\n                    9,5 ml – 28,6 ml 4                                                 unterschiedlich\n    Isofluran       5 ml – 12,5 ml 5    patientenindividuell            1              patienten-\n                    oder                unterschiedlich                                individuell\n                    2,5 ml - 5 ml 6                                                    unterschiedlich\n    Propofol        4 mg/kg KG/h        patientenindividuell            1              patienten-\n                    -                   unterschiedlich                                individuell\n                    12 mg/kg KG/h                                                      unterschiedlich\n\n\n3\n  Desfluran-Konzentration gemäß Fachinformation bei Mischung reinem Sauerstoff oder Sauerstoff-Luft-\n  Gemisch\n4\n  Desfluran-Konzentration gemäß Fachinformation bei gleichzeitiger Anwendung mit Lachgas\n5\n  Isofluran-Konzetration bei gleichzeitiger Anwendung mit 70 % Lachgas und Sauerstoff laut Fachinformation\n6\n  Isofluran-Konzetration bei gleichzeitiger Anwendung mit niedriger Lachgaskonzentration oder alleiniger\n  Beatmung mit Sauerstoff oder einem Sauerstoff/Raumluftgemisch laut Fachinformation"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": "    Bezeichnung     Dosierung/        Dosis/        Verbrauch Behand-               Jahresdurch-\n    der Therapie    Anwendung         Patientin     nach        lungstage/          schnitts-\n                                      bzw. Patient/ Wirkstärke/ Patientin           verbrauch nach\n                                      Behand-       Behand-     bzw.                Wirkstärke\n                                      lungstage     lungstag    Patient/\n                                                                Jahr\n    Sevofluran      2,8 ml –           patientenindividuell           1             patienten-\n                    16,7 ml 7          unterschiedlich                              individuell\n                                                                                    unterschiedlich"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2026-04-15"
+    ],
+    "reasons_medicine_dates": [
+      "2026-04-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2026-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2026)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2026-04-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. April 2026). Für die Berechnung der Therapiekosten wird in der Regel",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2026-04-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. April 2026",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_once",
+    "assessment": "explicit_period",
+    "interpretation": "The G-BA reports costs per treatment per patient.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Therapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Therapiekosten pro Behandlung / Patientin bzw.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "single_administration"
+        ],
+        "anchor_de": "Die dargestellten Kosten beziehen sich auf eine einzelne Behandlung.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiekosten pro Behandlung / Patientin bzw.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "einmalige Anwendung zugrunde gelegt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Remimazolam Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Remimazolam Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etomidat Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Thiopental Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Propofol Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Desfluran Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Isofluran Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Propofol Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Sevofluran Einmalanwendung 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren ), www.gbe-bund.de 9",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Thiopental 5 mg/kg 388,50 mg 1 x 388,50 1 1 x 388,50 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1298-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2026-01-01-D-1289-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1298-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2026-01-01-D-1289-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1298/",
+      "sha256": "41d0affb4937b4fa1531f1fb327245e9f1fdb4659c45cdfa89045fcb87f7f065"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7868/2026-06-18_AM-RL-XII_Remimazolam_D-1289_BAnz.pdf",
+      "sha256": "5c0e383a33b6954ce45534de5e80b2e8ff22b4981a880006fc96e20ccb3a6b3d",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12715/2026-06-18_AM-RL-XII_Remimazolam_D-1289_TrG.pdf",
+      "sha256": "c825fa1789a04ce4e9839d2bc5a1f90f67dc03c0b7665a4ee31734e6c61ee763",
+      "pages": 17
+    }
+  }
+}

@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-15-D-1330",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Retsevmo",
-    "indication": "Advanced RET-mutant medullary thyroid cancer · ages 2 to under 12",
+    "indication": "Children aged 2 to <12 years with advanced RET-mutant medullary thyroid carcinoma",
     "added_benefit": "added_benefit_not_proven",
     "certainty": null,
     "review_flags": 0,
-    "source_inconsistencies": 1
+    "source_inconsistencies": 1,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-15-D-1330",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Retsevmo",
     "active_substance_de": "Selpercatinib",
     "company": "Lilly Deutschland GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Selpercatinib"
   },
   "indication": {
     "disease": "Medullary thyroid carcinoma",
@@ -45,7 +48,15 @@
     "decision_date": "2026-12-03",
     "decision_url": "https://www.g-ba.de/beschluesse/8155/",
     "scope": "New indication",
-    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -261,11 +272,7 @@
       "primary_endpoints": [
         "Phase 2 objective response rate"
       ],
-      "secondary_endpoints": [
-        "Mortality",
-        "Morbidity",
-        "Adverse events"
-      ],
+      "secondary_endpoints": [],
       "results": [],
       "safety": [],
       "patient_reported_outcomes": [],
@@ -285,7 +292,12 @@
         "verification_access": "full_text",
         "use": "Bibliographic identification only"
       },
-      "comparative_effect": null
+      "comparative_effect": null,
+      "reported_endpoints_rank_unspecified": [
+        "Mortality",
+        "Morbidity",
+        "Adverse events"
+      ]
     },
     {
       "trial_id": "NCT04211337",
@@ -370,7 +382,7 @@
         }
       },
       "additional_statutory_services": "No additional statutory health insurance service costs included.",
-      "basis": "Published costs after statutory rebates. Alternatives are mutually exclusive.",
+      "basis": "Published costs after statutory rebates.",
       "cost_effectiveness": {
         "availability": "not_reported_in_gba_decision_or_reasons",
         "model_type": null,
@@ -510,6 +522,34 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nPatientinnen und Patienten ab 2 Jahren bis < 12 Jahren mit einem fortgeschrittenen\nmedullären, RET Rezeptor-Tyrosinkinase (rearranged during transfection - RET)-mutierten\nSchilddrüsenkarzinom\n Bezeichnung       Dosierung/          Dosis/           Verbrauch         Behand-       Jahresdurchs\n der Therapie      Anwendung           Patientin        nach              lungstage/    chnitts-\n                                       bzw.             Wirkstärke/       Patientin     verbrauch\n                                       Patient/         Behandlungs-      bzw.          nach\n                                       Behand-          tag               Patient/      Wirkstärke\n                                       lungstage                          Jahr\n\n Zu bewertendes Arzneimittel\n Selpercatinib     KOF 0,45 bis        120 mg           3 x 40 mg         365,0         1 095 x 40 mg\n                   0,65 m²:\n                   40 mg\n\n\n                   KOF 0,66 bis        160 mg           2 x 80 mg         365,0         730 x 80 mg\n                   1,08 m²:\n                   80 mg\n                   KOF 1,09 bis        240 mg           2 x 40 mg +       365,0         730 x 40 mg +\n                   1,52 m²:                             2 x 80 mg                       730 x 80 mg\n                   120 mg\n                   KOF ≥ 1,53 m²:      320 mg           2 x 160 mg        365,0         730 x 160 mg"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Bezeichnung       Dosierung/       Dosis/      Verbrauch      Behand-      Jahresdurchs\nder Therapie      Anwendung        Patientin   nach           lungstage/   chnitts-\n                                   bzw.        Wirkstärke/    Patientin    verbrauch\n                                   Patient/    Behandlungs-   bzw.         nach\n                                   Behand-     tag            Patient/     Wirkstärke\n                                   lungstage                  Jahr\n                  160 mg\n\nZweckmäßige Vergleichstherapie\nIndividualisierte Therapie unter Auswahl von\nVandetanib\n                  1. Behandlungsjahr\nVandetanib        100 mg           100 mg      1 x 100 mg     337,0        337 x 100 mg\nKOF (m²):\n0,7 bis < 0,9     Folgejahr\n                  100 mg           100 mg      1 x 100 mg     365,0        365 x 100 mg\n                  1. Behandlungsjahr\n                  8-wöchige\n                  Anfangsdosis:\n                                   100 mg      1 x 100 mg     56           56 x 100 mg\n                  100 mg\n                  ab Woche 9:\n                  7-Tage-Plan:\n                  100 mg/\n                                               1 x 100 mg/\n                  200 mg im        100 mg/     2 x 100 mg\nVandetanib        Wechsel          200 mg im                  309,0        441 x 100 mg\n                  (100-200-100-                (10 x 100 mg\nKOF (m²):                          Wechsel\n                  200-100 200-                 pro Woche)\n0,9 bis < 1,2\n                  100)\n                  Folgejahr\n                  7-Tage-Plan:\n                  100 mg/                      1 x 100 mg/\n                  200 mg im        100 mg/     2 x 100 mg\n                  Wechsel          200 mg im                  365,0        521 x 100 mg\n                                   Wechsel     (10 x 100 mg\n                  (100-200-100-                pro Woche)\n                  200-100 200-\n                  100)\n                  1. Behandlungsjahr\n                  8-wöchige\nVandetanib        Anfangsdosis:\n                                               1 x 100 mg/\nKOF (m²):         7-Tage-Plan:     100 mg/     2 x 100 mg\n1,2 bis < 1,6     (100-200-100-    200 mg im                  56           80 x 100 mg\n                  200-100 200-     Wechsel     (10 x 100 mg\n                  100)                         pro Woche)"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung       Dosierung/       Dosis/          Verbrauch         Behand-        Jahresdurchs\n der Therapie      Anwendung        Patientin       nach              lungstage/     chnitts-\n                                    bzw.            Wirkstärke/       Patientin      verbrauch\n                                    Patient/        Behandlungs-      bzw.           nach\n                                    Behand-         tag               Patient/       Wirkstärke\n                                    lungstage                         Jahr\n                   100 mg/\n                   200 mg im\n                   Wechsel\n                   Ab Woche 9:\n\n                   200 mg           200 mg          2 x 100 mg        309,0          618 x 100 mg\n                   Folgejahr\n                   200 mg           200 mg          2 x 100 mg        365,0          730 x 100 mg\n Cabozantinib (kommt nur für Patientinnen und Patienten im Alter von 2 bis < 5 Jahren infrage)\n Cabozantinib      40 mg/m² =       24 – 30 mg      1 x 20 mg –       365,0          365 x 20 mg –\n                   24 – 30 mg                       1 x 40 mg                        365 x 40mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -521,6 +561,7 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [
     {
       "id": "DE-GBA-2026-06-15-D-1330-cabozantinib-cost-inputs",
@@ -547,6 +588,46 @@
             16
           ]
         }
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Retain the G-BA annual cost of €56,600.43 and published consumption for this comparator only at ages 2 to under 5.",
+      "previous_field_paths": [
+        "/economic_evidence/1/comparator_cost"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Cabozantinib cost inputs for ages 2 to under 5",
+      "input_sha256": "ea7ba7a235721c163a8c8ee9259f1345ae054ce022059d00c8db7977ac0415ea"
+    }
+  ],
+  "extraction_errors": [
+    {
+      "origin": "extraction_error",
+      "scope": "Endpoint hierarchy",
+      "id": "DE-GBA-2026-06-15-D-1330-edit-1",
+      "status": "corrected",
+      "handling": "The reasons identify additional outcomes without specifying a secondary rank. Keep them in reported_endpoints_rank_unspecified.",
+      "field_paths": [
+        "/trials/0/secondary_endpoints"
+      ],
+      "before": {
+        "/trials/0/secondary_endpoints": [
+          "Mortality",
+          "Morbidity",
+          "Adverse events"
+        ]
+      },
+      "after": {
+        "/trials/0/secondary_endpoints": []
+      },
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
       ]
     }
   ],
@@ -554,7 +635,13 @@
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-06-15-D-1330-cabozantinib-cost-inputs"
+    ],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

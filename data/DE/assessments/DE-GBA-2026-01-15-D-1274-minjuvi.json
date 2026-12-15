@@ -1,0 +1,1112 @@
+{
+  "record_id": "DE-GBA-2026-01-15-D-1274",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Minjuvi",
+    "indication": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least one systemic line.",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 2,
+    "patient_groups": 2
+  },
+  "product": {
+    "brand": "Minjuvi",
+    "active_substance_de": "Tafasitamab",
+    "company": "Incyte Biosciences Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Tafasitamab"
+  },
+  "indication": {
+    "disease": "Follicular lymphoma",
+    "regimen": "Tafasitamab plus lenalidomide and rituximab",
+    "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least one systemic line.",
+    "biomarker": null,
+    "stage": "Relapsed or refractory grade 1–3a",
+    "prior_therapy_condition": "At least one systemic line",
+    "approved_wording_de": "Minjuvi ist in Kombination mit Lenalidomid und Rituximab zur Behandlung erwachsener Patienten mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) (Grad 1 – 3a) nach mindestens einer systemischen Therapielinie indiziert.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-12-15",
+    "indication_extension_date": "2025-12-15",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-01-15-D-1274",
+    "procedure_start": "2026-01-15",
+    "decision_date": "2026-07-02",
+    "decision_url": "https://www.g-ba.de/beschluesse/7902/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "orphan_magnitude",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/minjuvi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 680,
+        "high": 1510,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "inMIND"
+      ],
+      "lead_trial_ids": [
+        "inMIND"
+      ],
+      "lead_trial_basis": "G-BA used separate inMIND estimates by prior lines.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low risk of bias for overall survival and adverse events."
+        ],
+        "limitations": [
+          "Progression assessed without symptoms",
+          "Immature survival",
+          "Uneven and incomplete questionnaire returns"
+        ],
+        "decision_drivers": [
+          "Orphan status",
+          "No significant survival or patient-reported difference",
+          "No overall safety advantage"
+        ],
+        "decision_rationale": "In inMIND at 23 February 2024, adding tafasitamab to lenalidomide and rituximab reduced the hazard of progression or death, hazard ratio 0.40 (95% CI 0.26 to 0.62, p < 0.0001). Time to progression or death was measured from randomisation. G-BA members disagreed on the patient relevance of progression assessed without symptoms, and the result did not affect their conclusion. Overall survival remained immature with 5/147 (3.4%) versus 7/153 (4.6%) deaths, hazard ratio 0.71 (95% CI 0.22 to 2.22, p = 0.55).\n\nSafety follow-up ran from treatment initiation to 90 days after the last dose. The G-BA used the 23 February 2024 cut-off, with risk ratios and p-values calculated post hoc by the stratified Cochran–Mantel–Haenszel method. Serious adverse events occurred in 46/147 (31.3%) versus 38/153 (24.8%), risk ratio 1.2 (95% CI 0.85 to 1.75, p = 0.29). Severe infections were more frequent (26/147 versus 14/153, risk ratio 1.9, 95% CI 1.01 to 3.47, p = 0.04). The G-BA found no net advantage or disadvantage for harms in this group.\n\nThe G-BA used the later subgroup analyses of mean change from baseline to the end-of-treatment visit, 90 days after treatment before amendment 6 and on the last day of the last cycle thereafter. There were no significant differences in EQ-5D VAS health status, EORTC QLQ-C30 symptoms or functioning, or FACT-Lym quality of life. Uneven response rates and exclusion of participants still on treatment limited certainty. Orphan status established added benefit by law. The G-BA concluded that the evidence supported a hint and could not determine the magnitude.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Survival and progression",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/3",
+              "/trials/0/safety/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Extent and certainty",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No significant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No significant difference",
+          "adverse_effects": "Mixed specific events, no overall difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              9
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-01-15-D-1274-01"
+    },
+    {
+      "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 370,
+        "high": 840,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "inMIND"
+      ],
+      "lead_trial_ids": [
+        "inMIND"
+      ],
+      "lead_trial_basis": "G-BA used separate inMIND estimates by prior lines.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low risk of bias for overall survival and adverse events."
+        ],
+        "limitations": [
+          "Progression assessed without symptoms",
+          "Immature survival",
+          "Uneven and incomplete questionnaire returns"
+        ],
+        "decision_drivers": [
+          "Orphan status",
+          "No significant survival or patient-reported difference",
+          "No overall safety advantage"
+        ],
+        "decision_rationale": "In inMIND at 23 February 2024, adding tafasitamab to lenalidomide and rituximab reduced the hazard of progression or death, hazard ratio 0.44 (95% CI 0.29 to 0.66, p < 0.0001). Time to progression or death was measured from randomisation. G-BA members disagreed on the patient relevance of progression assessed without symptoms, and the result did not affect their conclusion. The G-BA presented this outcome as supplementary. Overall survival remained immature with 10/126 (7.9%) versus 16/122 (13.1%) deaths, hazard ratio 0.51 (95% CI 0.22 to 1.15, p = 0.10).\n\nSafety follow-up ran from treatment initiation to 90 days after the last dose. The G-BA used the 23 February 2024 cut-off, with risk ratios and p-values calculated post hoc by the stratified Cochran–Mantel–Haenszel method. Serious adverse events occurred in 53/127 (41.7%) versus 48/119 (40.3%), risk ratio 1.1 (95% CI 0.81 to 1.47, p = 0.57). The G-BA identified more severe febrile neutropenia (9/127 versus 2/119) and fewer serious gastrointestinal events (1/127 versus 7/119). The G-BA found no net advantage or disadvantage for harms in this group.\n\nThe G-BA used the later subgroup analyses of mean change from baseline to the end-of-treatment visit, 90 days after treatment before amendment 6 and on the last day of the last cycle thereafter. There were no significant differences in EQ-5D VAS health status, EORTC QLQ-C30 symptoms or functioning, or FACT-Lym quality of life. Uneven response rates and exclusion of participants still on treatment limited certainty. Orphan status established added benefit by law. The G-BA concluded that the evidence supported a hint and could not determine the magnitude.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Survival and progression",
+            "evidence_paths": [
+              "/trials/0/results/2",
+              "/trials/0/results/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/5",
+              "/trials/0/safety/8",
+              "/trials/0/safety/9"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Extent and certainty",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  10,
+                  11
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No significant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No significant difference",
+          "adverse_effects": "Mixed specific events, no overall difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              10
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-01-15-D-1274-02"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "inMIND",
+      "name": "inMIND",
+      "evidence_status": "accepted_direct",
+      "role": "548 randomised participants with follicular lymphoma, split by prior systemic lines.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Relapsed or refractory grade 1–3a follicular lymphoma or marginal zone lymphoma after at least one prior anti-CD20 immunotherapy or chemoimmunotherapy. Only the follicular lymphoma cohort is assessed here.",
+        "data_cutoff": "2024-02-23",
+        "intervention": "Tafasitamab plus lenalidomide and rituximab",
+        "trial_control_arms": [
+          "Lenalidomide and rituximab"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Time to investigator-assessed progression or death"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "5/147 (3.4%)",
+          "control": "7/153 (4.6%)",
+          "contrast": "Hazard ratio 0.71 (95% CI 0.22 to 2.22, p = 0.55)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Investigator-assessed progression-free survival",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "35/147 (23.8%), median 24.0 months",
+          "control": "64/153 (41.8%), median 15.4 months",
+          "contrast": "Hazard ratio 0.40 (95% CI 0.26 to 0.62, p < 0.0001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Overall survival",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "10/126 (7.9%)",
+          "control": "16/122 (13.1%)",
+          "contrast": "Hazard ratio 0.51 (95% CI 0.22 to 1.15, p = 0.10)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        },
+        {
+          "endpoint": "Investigator-assessed progression-free survival (supplementary)",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "40/126 (31.7%), median 22.4 months",
+          "control": "67/122 (54.9%), median 11.5 months",
+          "contrast": "Hazard ratio 0.44 (95% CI 0.29 to 0.66, p < 0.0001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious events",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "46/147 (31.3%)",
+          "control": "38/153 (24.8%)",
+          "contrast": "Risk ratio 1.2 (95% CI 0.85 to 1.75, p = 0.29)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade 3 or 4",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "102/147 (69.4%)",
+          "control": "94/153 (61.4%)",
+          "contrast": "Risk ratio 1.1 (95% CI 0.96 to 1.33, p = 0.15)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "22/147 (15.0%)",
+          "control": "14/153 (9.2%)",
+          "contrast": "Risk ratio 1.6 (95% CI 0.86 to 3.11, p = 0.13)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Severe infections and infestations",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "26/147 (17.7%)",
+          "control": "14/153 (9.2%)",
+          "contrast": "Risk ratio 1.9 (95% CI 1.01 to 3.47, p = 0.04)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Serious COVID-19 pneumonia",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "8/147 (5.4%)",
+          "control": "1/153 (0.7%)",
+          "contrast": "Risk ratio 8.1 (95% CI 0.99 to 66.74, p = 0.02)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "Serious events",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "53/127 (41.7%)",
+          "control": "48/119 (40.3%)",
+          "contrast": "Risk ratio 1.1 (95% CI 0.81 to 1.47, p = 0.57)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade 3 or 4",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "94/127 (74.0%)",
+          "control": "96/119 (80.7%)",
+          "contrast": "Risk ratio 0.9 (95% CI 0.81 to 1.07, p = 0.31)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "21/127 (16.5%)",
+          "control": "19/119 (16.0%)",
+          "contrast": "Risk ratio 1.1 (95% CI 0.61 to 1.89, p = 0.80)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        },
+        {
+          "endpoint": "Severe febrile neutropenia",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "9/127 (7.1%)",
+          "control": "2/119 (1.7%)",
+          "contrast": "Risk ratio 4.5 (95% CI 0.94 to 21.06, p = 0.04)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        },
+        {
+          "endpoint": "Serious gastrointestinal disorders",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines (safety set)",
+          "timing": "23 February 2024 cut-off",
+          "intervention": "1/127 (0.8%)",
+          "control": "7/119 (5.9%)",
+          "contrast": "Risk ratio 0.1 (95% CI 0.02 to 1.11, p = 0.03)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EQ-5D VAS, EORTC QLQ-C30 symptom and function scales, FACT-Lym",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after one systemic line",
+          "timing": "Mean change from baseline to the end-of-treatment visit among participants who reached that visit. Before amendment 6 it occurred 90 days after treatment, thereafter on the last day of the final cycle.",
+          "intervention": null,
+          "control": null,
+          "contrast": "No statistically significant differences. Response rates fluctuated and the analysis excluded ongoing participants.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-01"
+          ]
+        },
+        {
+          "endpoint": "EQ-5D VAS, EORTC QLQ-C30 symptom and function scales, FACT-Lym",
+          "population": "Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least two systemic lines",
+          "timing": "Mean change from baseline to the end-of-treatment visit among participants who reached that visit. Before amendment 6 it occurred 90 days after treatment, thereafter on the last day of the final cycle.",
+          "intervention": null,
+          "control": null,
+          "contrast": "No statistically significant differences. Response rates fluctuated and the analysis excluded ongoing participants.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-01-15-D-1274-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "randomised_n_follicular_lymphoma": 548,
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/41360064/",
+        "publication_title": "Tafasitamab, lenalidomide, and rituximab in relapsed or refractory follicular lymphoma (inMIND): a global, phase 3, randomised controlled trial",
+        "registry_id": "NCT04680052",
+        "registry": "https://clinicaltrials.gov/study/NCT04680052",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "reported_endpoints_rank_unspecified": [
+        "Overall survival"
+      ]
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-05-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tafasitamab + lenalidomide + rituximab",
+        "amount": 114708.08,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Additional services cost €10.49. Rituximab preparation costs €800 separately. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. Combination total for both line-of-therapy groups. Tafasitamab and lenalidomide are costed over 12 cycles and rituximab over five.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-01-15-D-1274-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": null,
+      "price_date": "2026-05-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tafasitamab + lenalidomide + rituximab",
+        "amount": 114708.08,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Additional services cost €10.49. Rituximab preparation costs €800 separately. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. Combination total for both line-of-therapy groups. Tafasitamab and lenalidomide are costed over 12 cycles and rituximab over five.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-01-15-D-1274-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n    a) Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom vom Grad 1 bis 3a\n       nach einer Linie einer systemischen Therapie\n    b) Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom vom Grad 1 bis 3a\n       nach mindestens zwei Linien einer systemischen Therapie\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2021 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77,7 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,91 m² (Berechnung nach Du Bois 1916). 2\n\n\n\n2\n Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\nGeschlechter, ab 15 Jahren: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "    Bezeichnung der        Dosierung/     Dosis/        Verbrauch nach       Behand-        Jahresdurch-\n    Therapie               Anwendung      Patientin     Wirkstärke/          lungstage/     schnitts-\n                                          bzw.          Behandlungstag       Patientin      verbrauch\n                                          Patient/                           bzw.           nach\n                                          Behand-                            Patient/       Wirkstärke\n                                          lungstage                          Jahr\n\n    Zu bewertendes Arzneimittel\n\n    Tafasitamab in Kombination mit Lenalidomid und Rituximab\n                          12 mg / kg =\nTafasitamab                              932,4 mg      5 x 200 mg            30             150 x 200 mg\n                          932,4 mg\nLenalidomid               20 mg          20 mg         1 x 20 mg             252            252 x 20 mg\n                          375 mg/m² =                  1 x 500 mg +                         8 x 500 mg +\nRituximab                                716,3 mg                            8\n                          716,3 mg                     3 x 100 mg                           24 x 100 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "price_basis_references": [
+    {
+      "source": "decision",
+      "page": 14,
+      "date": "2026-05-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. Mai 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 13,
+      "date": "2026-05-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe (Stand: 1. Mai 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 15,
+      "date": "2026-05-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. Mai 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 16,
+      "date": "2025-09-15",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe vom 15. September 2025"
+    },
+    {
+      "source": "reasons",
+      "page": 16,
+      "date": "2025/Q3",
+      "kind": "EBM",
+      "anchor": "EBM 2025/Q3"
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Severe-event labels",
+      "note": "The overall tables use grades 3 or 4. The reasons use grade ≥3 for specific severe events.",
+      "handling": "Keep the table definition for totals. Preserve the specific-event labels separately.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            12
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/trials/0/safety"
+      ],
+      "id": "DE-GBA-2026-01-15-D-1274-S01",
+      "category": "clinical",
+      "status": "documented",
+      "previous_status": "open",
+      "previous_handling": "Keep the table definition for totals. Preserve the specific-event labels separately.",
+      "previous_field_paths": [
+        "/trials/0/safety"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severe-event labels",
+      "input_sha256": "66d92e558f8eb9c03366f61c191eb02d9cfce95e7e89dc50335dfaef38fb5cd3"
+    },
+    {
+      "issue": "Statistical tests and confidence intervals for selected harms",
+      "note": "Printed p-values below 0.05 coexist with intervals crossing 1 for COVID-19 pneumonia after one line and febrile neutropenia and gastrointestinal disorders after at least two. The agency reports post hoc stratified testing.",
+      "handling": "Preserve both and use the agency interpretation of no overall harm difference.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            12
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "field_paths": [
+        "/trials/0/safety/4",
+        "/trials/0/safety/8",
+        "/trials/0/safety/9"
+      ],
+      "id": "DE-GBA-2026-01-15-D-1274-S02",
+      "category": "clinical",
+      "status": "documented",
+      "previous_status": "open",
+      "previous_handling": "Preserve both and use the agency interpretation of no overall harm difference.",
+      "previous_field_paths": [
+        "/trials/0/safety/4",
+        "/trials/0/safety/8",
+        "/trials/0/safety/9"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Statistical tests and confidence intervals for selected harms",
+      "input_sha256": "66d92e558f8eb9c03366f61c191eb02d9cfce95e7e89dc50335dfaef38fb5cd3"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-01-15-D-1274-S01",
+      "DE-GBA-2026-01-15-D-1274-S02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1302/",
+      "sha256": "7447bfc9fd2d938fc3d4ade16acee47143f0ef29be107107dac2ad5fb19032df"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7902/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_BAnz.pdf",
+      "sha256": "b8b6d5d2e7c517f034ff73fd34dde329800c698cc7149053e338d0239c8c614e",
+      "pages": 15
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12759/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_TrG.pdf",
+      "sha256": "7eb482a96a9cb1a0cc3e6f1d540d70a1d1be09b39ce3e32d0a19c059af406926",
+      "pages": 21
+    }
+  }
+}

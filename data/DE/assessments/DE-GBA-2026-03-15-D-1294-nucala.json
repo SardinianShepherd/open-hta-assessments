@@ -1,0 +1,685 @@
+{
+  "record_id": "DE-GBA-2026-03-15-D-1294",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Nucala",
+    "indication": "Adults with elevated blood eosinophils and COPD inadequately controlled despite an inhaled corticosteroid (ICS), long-acting beta-2 agonist (LABA) and long-acting muscarinic antagonist (LAMA).",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Nucala",
+    "active_substance_de": "Mepolizumab",
+    "company": "GlaxoSmithKline GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance": "Mepolizumab"
+  },
+  "indication": {
+    "disease": "Chronic obstructive pulmonary disease",
+    "regimen": "Mepolizumab as add-on maintenance treatment with ICS, LABA and LAMA",
+    "population": "Adults with elevated blood eosinophils and COPD inadequately controlled despite an inhaled corticosteroid (ICS), long-acting beta-2 agonist (LABA) and long-acting muscarinic antagonist (LAMA).",
+    "biomarker": "Elevated blood eosinophils",
+    "stage": null,
+    "prior_therapy_condition": "Inadequate control on ICS, LABA and LAMA",
+    "approved_wording_de": "Nucala ist angezeigt als zusätzliche Erhaltungstherapie bei erwachsenen Patienten mit chronisch obstruktiver Lungenerkrankung (COPD), die durch eine erhöhte Anzahl an Eosinophilen im Blut gekennzeichnet ist und die trotz einer Kombinationstherapie aus einem inhalativen Kortikosteroid (ICS), einem langwirksamen Beta2-Agonisten (LABA) und einem langwirksamen Muscarinrezeptor-Antagonisten (LAMA) unzureichend kontrolliert ist.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-02-04",
+    "indication_extension_date": "2026-02-04",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-03-15-D-1294",
+    "procedure_start": "2026-03-15",
+    "decision_date": "2026-09-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/7998/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/nucala",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with elevated blood eosinophils and COPD inadequately controlled despite an inhaled corticosteroid (ICS), long-acting beta-2 agonist (LABA) and long-acting muscarinic antagonist (LAMA).",
+      "agency_comparators": [
+        {
+          "name": "Individualised choice of dupilumab or roflumilast added to ICS, LABA and LAMA",
+          "rationale": "Select the add-on in light of eosinophils and FEV₁. Continued inadequate therapy is unacceptable where escalation is possible.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 8870,
+        "high": 8870,
+        "note": "Approximate statutory health insurance population, likely underestimated according to the G-BA (reasons p. 8).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "METREX",
+        "METREO",
+        "MATINEE",
+        "BOREAS",
+        "NOTUS"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Placebo added to unchanged triple therapy did not provide the required active comparison.",
+          "Suitability of the indirect analysis was never assessed."
+        ],
+        "decision_drivers": [
+          "Control groups lacked individualised escalation",
+          "Proposed indirect comparison absent from dossier module 4"
+        ],
+        "decision_rationale": "The G-BA required an individual choice of dupilumab or roflumilast alongside inhaled triple therapy, taking blood eosinophils and lung function (FEV₁) into account. METREX, METREO and MATINEE used placebo as the add-on control. Even in patients with at least 300 eosinophils/µL at screening, this left inadequate treatment unchanged.\n\nAn indirect comparison with dupilumab would have linked these studies to BOREAS and NOTUS through placebo plus triple therapy. The analysis was absent from dossier module 4, so the G-BA did not assess its suitability.\n\nWith no usable comparison against individualised treatment, the G-BA found added benefit of mepolizumab unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Escalation of maintenance treatment",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role",
+              "/trials/1/design",
+              "/trials/1/role",
+              "/trials/2/design",
+              "/trials/2/role"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Indirect comparison",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role",
+              "/trials/1/design",
+              "/trials/1/role",
+              "/trials/2/design",
+              "/trials/2/role",
+              "/trials/3/design",
+              "/trials/3/role",
+              "/trials/4/design",
+              "/trials/4/role"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised choice of dupilumab or roflumilast added to ICS, LABA and LAMA",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-03-15-D-1294-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "METREX",
+      "name": "METREX",
+      "evidence_status": "excluded",
+      "role": "Supplementary placebo-controlled study without the required escalation.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with uncontrolled COPD despite triple therapy. Supplementary subset with ≥300 eosinophils/µL at screening.",
+        "data_cutoff": null,
+        "intervention": "Mepolizumab plus ICS, LABA and LAMA",
+        "trial_control_arms": [
+          "Placebo plus ICS, LABA and LAMA"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28893134/",
+        "publication_title": "Mepolizumab for Eosinophilic Chronic Obstructive Pulmonary Disease",
+        "registry_id": "NCT02105948",
+        "registry": "https://clinicaltrials.gov/study/NCT02105948",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "METREO",
+      "name": "METREO",
+      "evidence_status": "excluded",
+      "role": "Supplementary placebo-controlled study without the required escalation.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with uncontrolled COPD despite triple therapy. Supplementary subset with ≥300 eosinophils/µL at screening.",
+        "data_cutoff": null,
+        "intervention": "Mepolizumab plus ICS, LABA and LAMA",
+        "trial_control_arms": [
+          "Placebo plus ICS, LABA and LAMA"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28893134/",
+        "publication_title": "Mepolizumab for Eosinophilic Chronic Obstructive Pulmonary Disease",
+        "registry_id": "NCT02105961",
+        "registry": "https://clinicaltrials.gov/study/NCT02105961",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "MATINEE",
+      "name": "MATINEE",
+      "evidence_status": "excluded",
+      "role": "Supplementary placebo-controlled study without the required escalation.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with uncontrolled COPD despite triple therapy. Supplementary subset with ≥300 eosinophils/µL at screening.",
+        "data_cutoff": null,
+        "intervention": "Mepolizumab plus ICS, LABA and LAMA",
+        "trial_control_arms": [
+          "Placebo plus ICS, LABA and LAMA"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40305712/",
+        "publication_title": "Mepolizumab to Prevent Exacerbations of COPD with an Eosinophilic Phenotype",
+        "registry_id": "NCT04133909",
+        "registry": "https://clinicaltrials.gov/study/NCT04133909",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "BOREAS",
+      "name": "BOREAS",
+      "evidence_status": "excluded",
+      "role": "Mentioned for the proposed dupilumab comparison only. No module 4 analysis and no agency appraisal of suitability.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Dupilumab",
+        "trial_control_arms": [
+          "Placebo plus ICS, LABA and LAMA"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37272521/",
+        "publication_title": "Dupilumab for COPD with Type 2 Inflammation Indicated by Eosinophil Counts",
+        "registry_id": "NCT03930732",
+        "registry": "https://clinicaltrials.gov/study/NCT03930732",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    },
+    {
+      "trial_id": "NOTUS",
+      "name": "NOTUS",
+      "evidence_status": "excluded",
+      "role": "Mentioned for the proposed dupilumab comparison only. No module 4 analysis and no agency appraisal of suitability.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Dupilumab",
+        "trial_control_arms": [
+          "Placebo plus ICS, LABA and LAMA"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38767614/",
+        "publication_title": "Dupilumab for COPD with Blood Eosinophil Evidence of Type 2 Inflammation",
+        "registry_id": "NCT04456673",
+        "registry": "https://clinicaltrials.gov/study/NCT04456673",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Dupilumab + LABA + LAMA + ICS",
+      "price_date": "2026-07-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Mepolizumab",
+        "amount": 16167.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Dupilumab",
+        "amount": 15983.51,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Add-on costs only. Both arms list inhalers separately. Tiotropium costs €756.48, formoterol €313.09 and fluticasone €254.22. Fixed combinations are umeclidinium/vilanterol €593.86 and beclometasone/formoterol/glycopyrronium €590.94.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-15-D-1294-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Roflumilast + LABA + LAMA + ICS",
+      "price_date": "2026-07-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Mepolizumab",
+        "amount": 16167.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Roflumilast",
+        "amount": 478.35,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Add-on costs only. Both arms list inhalers separately. Tiotropium costs €756.48, formoterol €313.09 and fluticasone €254.22. Fixed combinations are umeclidinium/vilanterol €593.86 and beclometasone/formoterol/glycopyrronium €590.94.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-15-D-1294-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/     Dosis/         Verbrauch      Behand-        Jahresdurch-\n Therapie            Anwendung      Patientin bzw. nach           lungstage/     schnitts-\n                                    Patient/       Wirkstärke/    Patientin bzw. verbrauch nach\n                                    Behand-        Behandlungs-   Patient/       Wirkstärke\n                                    lungstage      tag            Jahr\n\n Zu bewertendes Arzneimittel\nMepolizumab          100 mg         100 mg         1 x 100 mg     13,0           13 x 100 mg\nLangwirkende Anticholinergika (LAMA)\nTiotropium           2,5 µg         5 µg           2 x 2,5 µg     365,0          730,0 x 2,5 µg\nLangwirksame Beta-2-Sympathomimetika (LABA)\nFormoterol           12 µg          24 µg          2 x 12 µg      365,0          730,0 x 12 µg\nInhalativeKortikosteroide (ICS)\nFluticason           500 µg         1000 µg        2 x 500 µg     365,0          730,0 x 500 µg\nLAMA + LABA Fixkombination\nUmeclidinium I       65 µg/22 µg    65 µg/22 µg    1 x 65 µg/22   365,0          365,0 x 65\nVilanterol                                         µg                            µg/22 µg\nLAMA + LABA + ICS Fixkombination\nBeclometason I       88 µg/5 µg/9   176 µg/10      2 x 88 µg/5    365,0          730,0 x 88 µg/5\nFormoterol I         µg             µg/18 µg       µg/9 µg                       µg/9 µg\nGlycopyrronium\n\n Zweckmäßige Vergleichstherapie\nLABA und LAMA und ICS und Dupilumab\nDupilumab            300 mg         300 mg         1 x 300 mg     26,1           26,1 x 300 mg\nLangwirkende Anticholinergika (LAMA)\nTiotropium           2,5 µg         5 µg           2 x 2,5 µg     365,0          730,0 x 2,5 µg\nLangwirksame Beta-2-Sympathomimetika (LABA)\nFormoterol           12 µg          24 µg          2 x 12 µg      365,0          730,0 x 12 µg\nInhalative Kortikosteroide (ICS)\nFluticason           500 µg         1000 µg        2 x 500 µg     365,0          730,0 x 500 µg\nLAMA + LABA Fixkombination\nUmeclidinium /       55 µg/22 µg    55 µg/22 µg    1 x 55 µg/     365,0          365,0 x 55 µg\nVilanterol                                         22 µg                         /22 µg\nLAMA + LABA + ICS Fixkombination"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": " Bezeichnung der     Dosierung/       Dosis/         Verbrauch        Behand-        Jahresdurch-\n Therapie            Anwendung        Patientin bzw. nach             lungstage/     schnitts-\n                                      Patient/       Wirkstärke/      Patientin bzw. verbrauch nach\n                                      Behand-        Behandlungs-     Patient/       Wirkstärke\n                                      lungstage      tag              Jahr\nBeclometason /        88 µg/5 µg/9     176 µg/10      2 x 88 µg/5       365,0           730,0 x\nFormoterol /          µg               µg/18 µg       µg/9 µg                           88 µg/\nGlycopyrronium                                                                          5 µg/9 µg\nLABA und LAMA und ICS und Roflumilast\nRoflumilast           500 µg           500 µg         1 x 500 µg        365,0           365 x\n                                                                                        500 µg\nLangwirkende Anticholinergika (LAMA)\nTiotropium            2,5 µg           5 µg           2 x 2,5 µg        365,0           730,0 x 2,5\n                                                                                        µg\nLangwirksame Beta-2-Sympathomimetika (LABA)\nFormoterol            12 µg            24 µg          2 x 12 µg         365,0           730,0 x 12\n                                                                                        µg\nInhalative Kortikosteroide (ICS)\nFluticason            500 µg           1000 µg        2 x 500 µg        365,0           730,0 x 500\n                                                                                        µg\nLAMA + LABA Fixkombination\nUmeclidinium /        55 µg/22 µg      55 µg/22 µg    1 x 55 µg/22 µg 365,0             365,0 x 65\nVilanterol                                                                              µg/22 µg\nLAMA + LABA + ICS Fixkombination\nBeclometason /         88 µg/5 µg/9      176 µg/10      2 x 88 µg/5        365,0           730,0 x\nFormoterol /           µg                µg/18 µg       µg/9 µg                            88 µg/5\nGlycopyrronium                                                                             µg/9 µg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1323/",
+      "sha256": "3abd5133105fec55435105813ae35f5dd9c07a5963b02c9243a7505e5ef1c1fc"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7998/2026-09-03_AM-RL-XII_Mepolizumab_D-1294_BAnz.pdf",
+      "sha256": "f0c78bc62bc091bacb58c1f94048c9211022c4e43c3f610f62a31d06b1f29394",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12915/2026-09-03_AM-RL-XII_Mepolizumab_D-1294_TrG.pdf",
+      "sha256": "a68162582c31ccb39e8fe24ef301d2b054b10a82b2ab636a91aa2bd83c8712bc",
+      "pages": 15
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 [Workflow](workflow.md) · [Field guide](data-dictionary.md) · [Validator](../scripts/inconsistencies.py)
 
-**Policy 1.0** applies to new German review drafts under method 2026.2. The approved pilot retains its original schema and status.
+**Policy 1.0** applies to German assessments under method 2026.2, including the revised pilot records.
 
 ## Where did the difference arise?
 

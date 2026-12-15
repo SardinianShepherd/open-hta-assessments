@@ -1,0 +1,596 @@
+{
+  "record_id": "DE-GBA-2026-02-15-D-1292",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Aspaveli",
+    "indication": "Adults and adolescents aged ≥12 with C3 glomerulopathy",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Aspaveli",
+    "active_substance_de": "Pegcetacoplan",
+    "company": "Swedish Orphan Biovitrum AB",
+    "metadata_source": "procedure",
+    "active_substance": "Pegcetacoplan"
+  },
+  "indication": {
+    "disease": "C3 glomerulopathy",
+    "regimen": "Pegcetacoplan with a RAS inhibitor unless contraindicated or not tolerated",
+    "population": "Adults and adolescents aged ≥12 with C3 glomerulopathy",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Aspaveli wird angewendet zur Behandlung von erwachsenen und jugendlichen Patienten im Alter von 12 bis 17 Jahren mit C3-Glomerulopathie (C3G) oder primärer immunkomplexvermittelter membranoproliferativer Glomerulonephritis (IC-MPGN) in Kombination mit einem Renin-Angiotensin-System (RAS)-Hemmer, es sei denn, die Behandlung mit einem RAS-Hemmer wird nicht vertragen oder ist kontraindiziert.",
+    "decision_scope_de": "Aspaveli wird angewendet zur Behandlung von erwachsenen und jugendlichen Patienten im Alter von 12 bis 17 Jahren mit C3-Glomerulopathie (C3G) in Kombination mit einem Renin- Angiotensin-System (RAS)-Hemmer, es sei denn, die Behandlung mit einem RAS-Hemmer wird nicht vertragen oder ist kontraindiziert.",
+    "authorisation_date": "2026-01-15",
+    "indication_extension_date": "2026-01-15",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-02-15-D-1292",
+    "procedure_start": "2026-02-15",
+    "decision_date": "2026-08-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7955/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "orphan_magnitude",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/aspaveli",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults and adolescents aged ≥12 with C3 glomerulopathy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 180,
+        "high": 370,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "VALIANT"
+      ],
+      "lead_trial_ids": [
+        "VALIANT"
+      ],
+      "lead_trial_basis": "VALIANT provided the randomised evidence for the orphan assessment.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Disease split was post hoc and randomisation was not stratified by diagnosis.",
+          "Baseline imbalances and incomplete returns for patient-reported outcomes."
+        ],
+        "decision_drivers": [
+          "Orphan drug status",
+          "Laboratory effects lacked surrogate validation",
+          "No quantifiable patient-relevant benefit"
+        ],
+        "decision_rationale": "VALIANT compared pegcetacoplan with placebo in the C3G subgroup (51 versus 45 patients). Using the prespecified weeks 24–26 window, the difference in change in log urine protein-to-creatinine ratio was −1.07 (95% CI −1.37 to −0.78, p < 0.0001). The eGFR difference was +5.2 (95% CI −1.0 to 11.4, p = 0.10). The G-BA showed these laboratory results as supplementary because neither was validated as a surrogate for patient benefit.\n\nOver 26 weeks deaths were 1/51 (2.0%) versus 0/45. Serious adverse events occurred in 5/51 (9.8%) versus 4/45 (8.9%), risk ratio 1.10 (95% CI 0.32 to 3.86, p = 0.88). The G-BA found no relevant difference in mortality or harms. Low response rates precluded assessment of FACIT-Fatigue in adults, Peds FACIT-F in adolescents, WPAI:SHP item 6, EQ-5D VAS and PGI-C, with additional imbalance for fatigue. The G-BA found no significant differences in any KDQOL-36 domain. For kidney disease burden, 11/51 (21.6%) versus 7/45 (15.5%) deteriorated by at least 15 points, RR 1.39, 95% CI 0.59–3.27, p = 0.46. The post hoc regression included 13 patients with imputed values in each arm.\n\nOrphan status established added benefit by law. The patient-relevant outcomes could not establish its size. The post hoc disease split without stratification and baseline imbalances limited certainty to a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Laboratory results",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Patient outcomes",
+            "evidence_paths": [
+              "/trials/0/results/2",
+              "/trials/0/safety/0",
+              "/trials/0/patient_reported_outcomes",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Extent and confidence",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No significant difference",
+          "morbidity": "Not evaluable",
+          "health_related_quality_of_life": "No significant difference in any KDQOL-36 domain.",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1292-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "VALIANT",
+      "name": "VALIANT",
+      "evidence_status": "accepted_direct",
+      "role": "Double-blind period only. Results below refer to the C3G subgroup.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "C3G or primary IC-MPGN, age ≥12",
+        "data_cutoff": null,
+        "intervention": "Pegcetacoplan",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 124,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in log-transformed first morning urine protein-to-creatinine ratio"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Change in log-transformed first morning urine protein-to-creatinine ratio",
+          "population": "C3G",
+          "timing": "Weeks 24–26",
+          "intervention": "−1.06",
+          "control": "+0.02",
+          "contrast": "−1.07 (95% CI −1.37 to −0.78, p < 0.0001)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "role": "supplementary",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        },
+        {
+          "endpoint": "Change in eGFR",
+          "population": "C3G",
+          "timing": "Weeks 24–26",
+          "intervention": "−2.5",
+          "control": "−7.7",
+          "contrast": "+5.2 (95% CI −1.0 to 11.4, p = 0.10)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "role": "supplementary",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        },
+        {
+          "endpoint": "Death from any cause",
+          "population": "C3G",
+          "timing": "26 weeks",
+          "intervention": "1/51 (2.0%)",
+          "control": "0/45",
+          "contrast": "Risk ratio 2.65 (95% CI 0.11 to 63.6, p = 0.54)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "C3G",
+          "timing": "26 weeks",
+          "intervention": "5/51 (9.8%)",
+          "control": "4/45 (8.9%)",
+          "contrast": "Risk ratio 1.10 (95% CI 0.32 to 3.86, p = 0.88)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        },
+        {
+          "endpoint": "Severe events by trial criteria",
+          "population": "C3G",
+          "timing": "26 weeks",
+          "intervention": "2/51 (3.9%)",
+          "control": "3/45 (6.7%)",
+          "contrast": "Risk ratio 0.59 (95% CI 0.10 to 3.36, p = 0.55)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "C3G",
+          "timing": "26 weeks",
+          "intervention": "2/51 (3.9%)",
+          "control": "2/45 (4.4%)",
+          "contrast": "Risk ratio 0.88 (95% CI 0.13 to 6.01, p = 0.90)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "KDQOL-36, kidney disease burden deterioration ≥15 points",
+          "population": "C3G",
+          "timing": "26-week blinded period, assessment visit unspecified",
+          "intervention": "11/51 (21.6%)",
+          "control": "7/45 (15.5%)",
+          "contrast": "Risk ratio 1.39 (95% CI 0.59 to 3.27, p = 0.46)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "interpretation": "No significant difference in any KDQOL-36 domain.",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ],
+          "effect": {
+            "measure": "risk_ratio",
+            "estimate": 1.39,
+            "ci95": [
+              0.59,
+              3.27
+            ],
+            "p_operator": "=",
+            "p_value": "0.46"
+          }
+        },
+        {
+          "endpoint": "FACIT-Fatigue / Peds FACIT-F, WPAI:SHP item 6, EQ-5D VAS, PGI-C",
+          "population": "C3G",
+          "timing": null,
+          "intervention": null,
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "interpretation": "Not evaluable",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1292-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/41337715/",
+        "publication_title": "Trial of Pegcetacoplan in C3 Glomerulopathy and Immune-Complex MPGN",
+        "registry_id": "NCT05067127",
+        "registry": "https://clinicaltrials.gov/study/NCT05067127",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pegcetacoplan",
+        "amount": 362401.56,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1292-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliches\nKörpergewicht: 48,7 kg für 12-Jährige) 2.\n\n\n\n\n2\n Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\nGeschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": " Bezeichnung der            Dosierung/    Dosis/        Verbrauch nach         Behand-      Jahresdurch-\n Therapie                   Anwendung     Patientin     Wirkstärke/            lungstage/   schnitts-\n                                          bzw.          Behandlungstag         Patientin    verbrauch\n                                          Patient/                             bzw.         nach\n                                          Behand-                              Patient/     Wirkstärke\n                                          lungstage                            Jahr\n\n Zu bewertendes Arzneimittel\nPegcetacoplan                                                                               104,3 x\n                           810 mg -      810 mg -      1 x 810 mg -            104,3\n(12 Jährige) -                                                                              810 mg -\nPegcetacoplan                                                                               104,3 x\n                           1 080 mg      1 080 mg      1 x 1 080 mg            104,3\n(Erwachsene)                                                                                1 080 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1308/",
+      "sha256": "146f5391a99199855929e2510a9ce28a21f043cfc3ca16fcf91ea7a9a76af3e5"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7955/2026-08-06_AM-RL-XII_Pegcetacoplan_D-1292_BAnz.pdf",
+      "sha256": "ff0b5da640e3fbed97be5f6b614ae6f817e815248e545ca0f53754c1e0aea454",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12842/2026-08-06_AM-RL-XII_Pegcetacoplan_D-1292_TrG.pdf",
+      "sha256": "e516c4905fbb2afb5bfcea151dee7972733ffae40a84917a81c766a1ed6703ec",
+      "pages": 13
+    }
+  }
+}

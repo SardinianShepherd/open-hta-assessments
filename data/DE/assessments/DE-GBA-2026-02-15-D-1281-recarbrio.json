@@ -1,0 +1,744 @@
+{
+  "record_id": "DE-GBA-2026-02-15-D-1281",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Recarbrio",
+    "indication": "Patients under 18 with hospital-acquired pneumonia including ventilator-associated pneumonia, associated or suspected associated bacteraemia, or infections caused by aerobic Gram-negative pathogens with limited treatment options.",
+    "added_benefit": null,
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 3
+  },
+  "product": {
+    "brand": "Recarbrio",
+    "active_substance_de": "Imipenem/Cilastatin/Relebactam",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Imipenem/Cilastatin/Relebactam"
+  },
+  "indication": {
+    "disease": "Paediatric infections",
+    "regimen": "Imipenem/cilastatin/relebactam",
+    "population": "Patients under 18 with hospital-acquired pneumonia including ventilator-associated pneumonia, associated or suspected associated bacteraemia, or infections caused by aerobic Gram-negative pathogens with limited treatment options.",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Recarbrio ist bei pädiatrischen Patienten ab der Geburt angezeigt zur: - Behandlung der im Krankenhaus erworbenen Pneumonie (hospital-acquired pneumonia, HAP), einschließlich beatmungsassoziierter Pneumonie (ventilator- associated pneumonia, VAP). - Behandlung der Bakteriämie, für die ein Zusammenhang mit HAP oder VAP besteht oder vermutet wird. - Behandlung von Infektionen mit aeroben Gram-negativen Erregern mit begrenzten Therapieoptionen. Die offiziellen Leitlinien zur angemessenen Anwendung von Antibiotika sind zu berücksichtigen.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-01-19",
+    "indication_extension_date": "2026-01-19",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-02-15-D-1281",
+    "procedure_start": "2026-02-15",
+    "decision_date": "2026-08-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7952/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "reserve_antibiotic",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/recarbrio",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients under 18 with hospital-acquired pneumonia, including ventilator-associated pneumonia",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined statutory health insurance estimate across all three groups. Do not sum across groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 520,
+          "high": 1300,
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1281-01",
+            "DE-GBA-2026-02-15-D-1281-02",
+            "DE-GBA-2026-02-15-D-1281-03"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No comparative assessment required.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Magnitude and therapeutic importance outside the statutory assessment"
+        ],
+        "decision_drivers": [
+          "Statutory reserve antibiotic exemption"
+        ],
+        "decision_rationale": "Imipenem/cilastatin/relebactam received a reserve antibiotic exemption on 20 January 2022. For patients under 18 with hospital-acquired pneumonia, including ventilator-associated pneumonia, section 35a(1c) SGB V therefore required no comparison of clinical endpoints to establish added benefit.\n\nThe G-BA deemed added benefit established by law and did not grade its extent or therapeutic importance. The decision separately sets requirements for appropriate use.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Legal assessment route",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Statutory finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Outside the statutory assessment",
+          "morbidity": "Outside the statutory assessment",
+          "health_related_quality_of_life": "Outside the statutory assessment",
+          "adverse_effects": "Outside the statutory assessment"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1281-01"
+    },
+    {
+      "population": "Patients under 18 with bacteraemia associated or suspected to be associated with hospital-acquired or ventilator-associated pneumonia",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined statutory health insurance estimate across all three groups. Do not sum across groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 520,
+          "high": 1300,
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1281-01",
+            "DE-GBA-2026-02-15-D-1281-02",
+            "DE-GBA-2026-02-15-D-1281-03"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No comparative assessment required.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Magnitude and therapeutic importance outside the statutory assessment"
+        ],
+        "decision_drivers": [
+          "Statutory reserve antibiotic exemption"
+        ],
+        "decision_rationale": "Imipenem/cilastatin/relebactam received a reserve antibiotic exemption on 20 January 2022. For patients under 18 with bacteraemia associated or suspected to be associated with hospital-acquired or ventilator-associated pneumonia, section 35a(1c) SGB V therefore required no comparison of clinical endpoints to establish added benefit.\n\nThe G-BA deemed added benefit established by law and did not grade its extent or therapeutic importance. The decision separately sets requirements for appropriate use.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Legal assessment route",
+            "evidence_paths": [
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Statutory finding",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Outside the statutory assessment",
+          "morbidity": "Outside the statutory assessment",
+          "health_related_quality_of_life": "Outside the statutory assessment",
+          "adverse_effects": "Outside the statutory assessment"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1281-02"
+    },
+    {
+      "population": "Patients under 18 with infections due to aerobic Gram-negative pathogens and limited treatment options",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined statutory health insurance estimate across all three groups. Do not sum across groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 520,
+          "high": 1300,
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1281-01",
+            "DE-GBA-2026-02-15-D-1281-02",
+            "DE-GBA-2026-02-15-D-1281-03"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No comparative assessment required.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Magnitude and therapeutic importance outside the statutory assessment"
+        ],
+        "decision_drivers": [
+          "Statutory reserve antibiotic exemption"
+        ],
+        "decision_rationale": "Imipenem/cilastatin/relebactam received a reserve antibiotic exemption on 20 January 2022. For patients under 18 with infections due to aerobic Gram-negative pathogens and limited treatment options, section 35a(1c) SGB V therefore required no comparison of clinical endpoints to establish added benefit.\n\nThe G-BA deemed added benefit established by law and did not grade its extent or therapeutic importance. The decision separately sets requirements for appropriate use.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Legal assessment route",
+            "evidence_paths": [
+              "/patient_groups/2/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Statutory finding",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Outside the statutory assessment",
+          "morbidity": "Outside the statutory assessment",
+          "health_related_quality_of_life": "Outside the statutory assessment",
+          "adverse_effects": "Outside the statutory assessment"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1281-03"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Imipenem/cilastatin/relebactam",
+        "amount": null,
+        "low": 7065.63,
+        "high": 21196.89
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "Hospital purchase price including 19% VAT. Statutory rebates do not apply. One course per year lasting 7–14 days.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1281-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": null,
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Imipenem/cilastatin/relebactam",
+        "amount": null,
+        "low": 7065.63,
+        "high": 21196.89
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "Hospital purchase price including 19% VAT. Statutory rebates do not apply. One course per year lasting 7–14 days.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1281-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": null,
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Imipenem/cilastatin/relebactam",
+        "amount": null,
+        "low": 7065.63,
+        "high": 21196.89
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "Hospital purchase price including 19% VAT. Statutory rebates do not apply. One course per year lasting 5–14 days.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            10,
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1281-03",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n Bezeich-       Dosierung/ Dosis/ Patientin           Verbrauch Behand-         Jahresdurch-\n nung der       Anwendung bzw. Patient/               nach        lungstage/    schnitts-\n Therapie                  Behandlungstage            Wirkstärke/ Patientin     verbrauch\n                                                      Behandlungs bzw. Patient/ nach\n                                                      tag         Jahr          Wirkstärke\n\n Zu bewertendes Arzneimittel\nImipenem/ ab Geburt bis 3 x\nCilastatin/ < 3 Monate 52 mg Imipenem/                                                 21 x 500 mg /\nRelebactam 15 mg/kg     52 mg Cilastatin/                                                500 mg /\n                                                                                          250 mg\n            Imipenem/   26 mg Relebactam              3 x 500 mg /\n                                                                                             –\n            15 mg/kg    –                               500 mg /          7 – 14       42 x 500 mg /\n            Cilastatin/ 3x                               250 mg                          500 mg /\n            7,5 mg/kg   78 mg Imipenem/                                                   250 mg\n            Relebactam  78  mg Cilastatin/\n                        39 mg Relebactam\n                ≥ 3 Monate\n                bis < 18 Jahre\n                15 mg/kg         4x\n                Imipenem/        88 mg Imipenem/\n                                 88 mg Cilastatin/                                     28 x 500 mg /\n                15 mg/kg                                                                 500 mg /\n                Cilastatin/      44 mg Relebactam\n                                                                                          250 mg\n                7,5 mg/kg                              4 x 500 mg /\n                                                                                             –\n                Relebactam                               500 mg /         7 – 14       56 x 500 mg /\n                –                                         250 mg\n                                 –                                                       500 mg /\n                500 mg                                                                    250 mg\n                Imipenem/        4x\n                500 mg           500 mg Imipenem/\n                Cilastatin/      500 mg Cilastatin/\n                250 mg           250 mg Relebactam\n                Relebactam"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": "c)   Pädiatrische Patientinnen und Patienten < 18 Jahre mit Infektionen aufgrund aerober\n     gram-negativer Erreger mit begrenzten Behandlungsoptionen\n\nBehandlungsdauer:\nGemäß Fachinformation kann die Behandlung von Infektionen durch gram-negative Erreger\nmit Imipenem/Cilastatin/Relebactam je nach Infektionsort zwischen 5 und 14 Tage\nerforderlich sein.\n\n Bezeichnung      Behandlungs-modus      Anzahl              Behandlungs-           Behandlungs-\n der Therapie                            Behandlungen/       dauer/                 tage/Patientin\n                                         Patientin bzw.      Behandlung             bzw. Patient/\n                                         Patient/Jahr        (Tage)                 Jahr\n\n Zu bewertendes Arzneimittel\n Imipenem/        ab Geburt bis < 3\n Cilastatin/      Monate\n Relebactam       3 x täglich\n                                                  1                    5 – 14            5 – 14\n                  ≥ 3 Monate bis\n                  < 18 Jahre\n                  4 x täglich\n\n\nVerbrauch:\n\n Bezeich-       Dosierung/         Dosis/ Patientin    Verbrauch Behand-             Jahresdurch-\n nung der       Anwendung          bzw. Patient/       nach        lungstage/        schnitts-\n Therapie                          Behandlungstage     Wirkstärke/ Patientin         verbrauch\n                                                       Behandlung bzw.               nach\n                                                       stag        Patient/          Wirkstärke\n                                                                   Jahr\n\n Zu bewertendes Arzneimittel\n Imipenem/ ab Geburt bis < 3 3 x\n Cilastatin/ Monate          52 mg Imipenem/                                          15 x 500 mg /\n Relebactam 15 mg/kg         52 mg Cilastatin/                                             500 mg /\n                                                                                            250 mg\n             Imipenem/       26 mg Relebactam           3 x 500 mg /                        –\n             15 mg/kg        –                              500 mg /       5 – 14     42 x 500 mg /\n             Cilastatin/     3x                             250 mg                         500 mg /\n             7,5 mg/kg       78 mg Imipenem/                                                250 mg\n             Relebactam      78  mg Cilastatin/\n                             39 mg Relebactam\n                ≥ 3 Monate bis                                                        20 x 500 mg /\n                < 18 Jahre                                                                 500 mg /\n                15 mg/kg                                                                    250 mg\n                                                        4 x 500 mg /                        –\n                Imipenem/                                   500 mg /       5 – 14\n                15 mg/kg           4x                                                 56 x 500 mg /\n                                                            250 mg                         500 mg /\n                Cilastatin/        88 mg Imipenem/\n                                   88 mg Cilastatin/                                        250 mg\n                7,5 mg/kg\n                Relebactam         44 mg Relebactam"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": " Bezeich-       Dosierung/           Dosis/ Patientin        Verbrauch Behand-           Jahresdurch-\n nung der       Anwendung            bzw. Patient/           nach        lungstage/      schnitts-\n Therapie                            Behandlungstage         Wirkstärke/ Patientin       verbrauch\n                                                             Behandlung bzw.             nach\n                                                             stag        Patient/        Wirkstärke\n                                                                         Jahr\n                –                    –\n                500 mg               4x\n                Imipenem/            500 mg Imipenem/\n                500 mg               500 mg Cilastatin/\n                Cilastatin/          250 mg\n                250 mg               Relebactam\n                Relebactam\n\n\nPatientenpopulation a-c)"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1307/",
+      "sha256": "114ba721f2c007b9e91770179837631f12f7837c0e828ae86fccd734c425e8ad"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7952/2026-08-06_AM-RL-XII_Imipenem-Cilastatin-Relebactam_D-1281_BAnz.pdf",
+      "sha256": "9c296c13ffff4d0a088241a3c12953597f03703652e76cdb6a79199e4a53990e",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12839/2026-08-06_AM-RL-XII_Imipenem-Cilastatin-Relebactam_D-1281_TrG.pdf",
+      "sha256": "55bf3bf40ed975eed21d974695ab6be5f8165d20b6e203023698632528c2a397",
+      "pages": 13
+    }
+  }
+}

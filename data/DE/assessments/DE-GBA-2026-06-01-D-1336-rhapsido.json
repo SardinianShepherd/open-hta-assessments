@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-01-D-1336",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Rhapsido",
-    "indication": "Chronic spontaneous urticaria",
+    "indication": "Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines",
     "added_benefit": "added_benefit_not_proven",
     "certainty": null,
     "review_flags": 0,
-    "source_inconsistencies": 3
+    "source_inconsistencies": 3,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-01-D-1336",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Rhapsido",
     "active_substance_de": "Remibrutinib",
     "company": "Novartis Pharma GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Remibrutinib"
   },
   "indication": {
     "disease": "Chronic spontaneous urticaria",
@@ -45,7 +48,15 @@
     "decision_date": "2026-11-19",
     "decision_url": "https://www.g-ba.de/beschluesse/8117/",
     "scope": "Initial assessment",
-    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rhapsido",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -335,6 +346,29 @@
       }
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit vom Körpergewicht (KG) wurden die durchschnittlichen\nKörpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2025 – Körpermaße der\nBevölkerung“6 zugrunde gelegt. Der Wirkstoff Dupilumab wird bei Kindern und Jugendlichen in\nAbhängigkeit vom Körpergewicht dosiert. Für die Kostenberechnung werden\nStandardpatientinnen und -patienten mit einem durchschnittlichen Körpergewicht von 78,3kg\n(für Erwachsene) herangezogen.\n\n\n     Bezeichnung der Dosierung/ Dosis/        Verbrauch    Behand-       Jahresdurch-\n     Therapie        Anwendung Patientin      nach         lungstage/    schnitts-\n                                bzw. Patient/ Wirkstärke/ Patientin      verbrauch\n                                Behand-       Behandlungs- bzw. Patient/ nach\n                                lungstage     tag          Jahr          Wirkstärke\n\n     Zu bewertendes Arzneimittel\n     Remibrutinib        25 mg           50 mg            1 x 25 mg        35          730 x 25 mg\n     ggf. in Kombination mit H1-Antihistaminika der 2. Generation:\n     Levocetirizin       5 mg -          5 mg -           1 x 5 mg -       365,0       365 x 5 mg -\n                         20 mg           20 mg            4 x 5 mg                     1 460 x 5 mg\n     Fexofenadin         180 mg -        180 mg -         1 x 180 mg -     365,0       365 x 180 mg -\n                         720 mg          720 mg           4 x 180 mg                   1 460 x 180 mg\n\n     Zweckmäßige Vergleichstherapie\n\n     Omalizumab          300 mg          300 mg           2 x 150 mg       13,0        26 x 150 mg\n\n\n 6\n  Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\n Geschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": "    Bezeichnung der Dosierung/ Dosis/        Verbrauch    Behand-       Jahresdurch-\n    Therapie        Anwendung Patientin      nach         lungstage/    schnitts-\n                               bzw. Patient/ Wirkstärke/ Patientin      verbrauch\n                               Behand-       Behandlungs- bzw. Patient/ nach\n                               lungstage     tag          Jahr          Wirkstärke\n    in Kombination mit H1-Antihistaminika der 2. Generation:\n    Levocetirizin      5 mg -          5 mg -          1 x 5 mg -        365,0            365 x 5 mg -\n                       20 mg           20 mg           4 x 5 mg                           1 460 x 5 mg\n    Fexofenadin        180 mg -        180 mg -        1 x 180 mg -      365,0            365 x 180 mg -\n                       720 mg          720 mg          4 x 180 mg                         1 460 x 180 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -346,6 +380,7 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [
     {
       "id": "DE-GBA-2026-06-01-D-1336-urticaria-cost-population",
@@ -373,7 +408,18 @@
             8
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Apply the published standard annual costs to the full assessed population. Keep the narrower wording as context.",
+      "previous_field_paths": [
+        "/patient_groups/0/population",
+        "/economic_evidence/0/cost_population"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Urticaria severity",
+      "input_sha256": "98ddcc14e25e6f369fa78122394aa114f590c54de9c3e9980e7bbcf7c4fc131f"
     },
     {
       "id": "DE-GBA-2026-06-01-D-1336-remibrutinib-consumption",
@@ -399,7 +445,17 @@
             9
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Retain €21,130.05 per year and the separate consumption and duration entries as printed.",
+      "previous_field_paths": [
+        "/economic_evidence/0/intervention"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Remibrutinib annual consumption",
+      "input_sha256": "98ddcc14e25e6f369fa78122394aa114f590c54de9c3e9980e7bbcf7c4fc131f"
     },
     {
       "id": "DE-GBA-2026-06-01-D-1336-antihistamine-net-price",
@@ -426,14 +482,34 @@
             11
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Use the published annual antihistamine range of €62.01–€690.73. The add-on is optional with remibrutinib and required with omalizumab.",
+      "previous_field_paths": [
+        "/economic_evidence/0/intervention/optional_add_on",
+        "/economic_evidence/0/comparator_cost/required_add_on"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Levocetirizine pack price",
+      "input_sha256": "98ddcc14e25e6f369fa78122394aa114f590c54de9c3e9980e7bbcf7c4fc131f"
     }
   ],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-06-01-D-1336-urticaria-cost-population",
+      "DE-GBA-2026-06-01-D-1336-remibrutinib-consumption",
+      "DE-GBA-2026-06-01-D-1336-antihistamine-net-price"
+    ],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

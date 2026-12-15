@@ -1,0 +1,413 @@
+{
+  "record_id": "DE-GBA-2026-04-01-D-1300",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Lynkuet",
+    "indication": "Women with moderate to severe vasomotor symptoms caused by adjuvant endocrine therapy for breast cancer.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Lynkuet",
+    "active_substance_de": "Elinzanetant",
+    "company": "Bayer Vital GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Elinzanetant"
+  },
+  "indication": {
+    "disease": "Vasomotor symptoms due to adjuvant endocrine therapy for breast cancer",
+    "regimen": "Elinzanetant",
+    "population": "Women with moderate to severe vasomotor symptoms caused by adjuvant endocrine therapy for breast cancer.",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Adjuvant endocrine therapy for breast cancer",
+    "approved_wording_de": "Lynkuet wird angewendet für die Behandlung von moderaten bis schweren vasomotorischen Symptomen (VMS): – die durch eine adjuvante endokrine Therapie (AET) im Zusammenhang mit Brustkrebs verursacht wurden.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-11-17",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-04-01-D-1300",
+    "procedure_start": "2026-04-01",
+    "decision_date": "2026-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/8039/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynkuet",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Women with moderate to severe vasomotor symptoms caused by adjuvant endocrine therapy for breast cancer.",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting",
+          "rationale": "No other licensed drug or standard off-label therapy was identified.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 32900,
+        "high": 188800,
+        "note": "Approximate statutory health insurance population. The G-BA noted uncertainty about the proportion on adjuvant endocrine therapy and the frequency of vasomotor symptoms.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "OASIS-4"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No control arm after week 12. Symptoms can persist throughout years of endocrine treatment."
+        ],
+        "decision_drivers": [
+          "Randomised comparison too short to assess long-term therapy"
+        ],
+        "decision_rationale": "For comparison with watchful waiting, OASIS-4 assessed change in the frequency of moderate to severe symptoms at weeks 4 and 12 under elinzanetant or placebo. The next 40 weeks assigned everyone to elinzanetant. The G-BA expected long-term use because symptoms may persist throughout the recommended two to eight years of adjuvant endocrine therapy.\n\nThe G-BA judged 12 controlled weeks too short to establish sustained comparative benefit or harm. It excluded OASIS-4 and considered added benefit over watchful waiting unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Duration of control",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design",
+              "/trials/0/role"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Watchful waiting",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-04-01-D-1300-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "OASIS-4",
+      "name": "OASIS-4",
+      "evidence_status": "excluded",
+      "role": "Controlled period too short to assess expected long-term use.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind in controlled period",
+        "single_arm": false,
+        "eligibility": "Women aged 18–70 with hormone receptor-positive stage 0–III breast cancer or high breast cancer risk, stable tamoxifen or aromatase inhibitor treatment and ≥35 moderate to severe vasomotor episodes in the previous week.",
+        "data_cutoff": null,
+        "intervention": "Elinzanetant",
+        "trial_control_arms": [
+          "Placebo for 12 weeks then elinzanetant for 40 weeks"
+        ],
+        "randomised_n": 474,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Mean change in frequency of moderate to severe vasomotor symptoms at weeks 4 and 12"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40454634/",
+        "publication_title": "Elinzanetant for Vasomotor Symptoms from Endocrine Therapy for Breast Cancer",
+        "registry_id": "NCT05587296",
+        "registry": "https://clinicaltrials.gov/study/NCT05587296",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Watchful waiting",
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Elinzanetant",
+        "amount": 1131.66,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. The G-BA could not quantify the cost of watchful waiting.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1300-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/      Dosis/         Verbrauch        Behand-     Jahresdurch-\n Therapie           Anwendung       Patientin /    nach             lungs-      schnittsverbrauch\n                                    Behand-        Wirkstärke/      tage/       nach Wirkstärke\n                                    lungstage      Behandlungs      Patientin\n                                                   tag              /Jahr\n\n Zu bewertendes Arzneimittel\n Elinzanetant          120 mg           120 mg       2 x 60 mg      365,0       730,0 x 60 mg\n\n Zweckmäßige Vergleichstherapie\n Beobachtendes      nicht bezifferbar\n Abwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1331/",
+      "sha256": "d3d93e9d3e50df920e92a11ff4b2753fcc4ba3b5e89aad91aa645dad9e26727e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8039/2026-10-01_AM-RL-XII_Elinzanetant_D-1300_BAnz.pdf",
+      "sha256": "224ec332c3824e6927ae0659e542dbdaa08789f9bbc2e8c1b1f76677e8739e9e",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12991/2026-10-01_AM-RL-XII_Elinzanetant_D-1300_TrG.pdf",
+      "sha256": "696188a925e8ac21955bd8dfc36ea07f91b4dd4243d82dd0f771f11bf3c3ec85",
+      "pages": 11
+    }
+  }
+}

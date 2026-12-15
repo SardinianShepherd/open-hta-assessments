@@ -1,0 +1,411 @@
+{
+  "record_id": "DE-GBA-2026-06-01-D-1320",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Scemblix",
+    "indication": "Adults with Philadelphia chromosome-positive chronic-phase CML and a T315I mutation who are resistant to, intolerant of or unsuitable for ponatinib.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Scemblix",
+    "active_substance_de": "Asciminib",
+    "company": "Novartis Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Asciminib"
+  },
+  "indication": {
+    "disease": "Chronic myeloid leukaemia",
+    "regimen": "Asciminib",
+    "population": "Adults with Philadelphia chromosome-positive chronic-phase CML and a T315I mutation who are resistant to, intolerant of or unsuitable for ponatinib.",
+    "biomarker": "Philadelphia chromosome-positive, T315I mutation",
+    "stage": "Chronic phase",
+    "prior_therapy_condition": "Resistant to, intolerant of or unsuitable for ponatinib",
+    "approved_wording_de": "Scemblix wird angewendet zur Behandlung von erwachsenen Patienten mit Ph+ CML-CP mit T315I Mutation, die gegenüber Ponatinib resistent oder intolerant sind oder nicht für Ponatinib geeignet sind.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2026-04-23",
+    "indication_extension_date": "2026-04-23",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-01-D-1320",
+    "procedure_start": "2026-06-01",
+    "decision_date": "2026-11-19",
+    "decision_url": "https://www.g-ba.de/beschluesse/8116/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/scemblix",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with Philadelphia chromosome-positive chronic-phase CML and a T315I mutation who are resistant to, intolerant of or unsuitable for ponatinib.",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": "No alternative tumour-specific induction drug was available. Transplantation was a possible subsequent treatment in either arm.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 40,
+        "high": 60,
+        "note": "Approximate statutory health insurance population. The G-BA adopted the claims estimate despite uncertainty about overall CML numbers, line of therapy and the proportions meeting clinical and molecular criteria.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CABL001X2101"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Uncontrolled dose escalation",
+          "Other asciminib studies used lower doses in different settings"
+        ],
+        "decision_drivers": [
+          "No comparison with best supportive care for remission induction"
+        ],
+        "decision_rationale": "For adults with T315I-mutated chronic-phase disease who cannot use ponatinib, the G-BA chose best supportive care during remission induction. Allogeneic transplantation could follow in suitable patients in either arm. CABL001X2101 was an uncontrolled phase 1 dose-escalation study. Descriptive comparisons with other asciminib studies used lower doses in different treatment settings and could not answer the induction question.\n\nThe G-BA had no assessable comparison for survival, morbidity or harms and no quality-of-life data. It found added benefit over best supportive care unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Remission induction",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/additional_evidence"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-01-D-1320-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CABL001X2101",
+      "name": "CABL001X2101",
+      "evidence_status": "excluded",
+      "role": "Non-comparative dose-escalation study supporting authorisation. It could not estimate added benefit versus best supportive care.",
+      "design": {
+        "phases": [
+          1
+        ],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Asciminib",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38755421/",
+        "publication_title": "Asciminib monotherapy in patients with chronic-phase chronic myeloid leukemia with the T315I mutation after ≥1 prior tyrosine kinase inhibitor: 2-year follow-up results",
+        "registry_id": "NCT02081378",
+        "registry": "https://clinicaltrials.gov/study/NCT02081378",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": "The G-BA rejected a descriptive comparison across other settings and lower doses of asciminib.",
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Best supportive care",
+      "price_date": "2026-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Asciminib",
+        "amount": 301770.44,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Drug cost only. Background care on both sides varies by patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-01-D-1320-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nErwachsene mit Philadelphia-Chromosom-positiver chronischer myeloischer Leukämie in der\nchronischen Phase (Ph+ CML-CP) mit einer T315I-Mutation, die gegenüber Ponatinib resistent\noder intolerant sind oder nicht für Ponatinib geeignet sind\n Bezeichnung       Dosierung/     Dosis/       Verbrauch       Behand-          Jahresdurchs\n der Therapie      Anwendung      Patientin    nach            lungstage/       chnitts-\n                                  bzw.         Wirkstärke/     Patientin        verbrauch\n                                  Patient/     Behandlungs     bzw. Patient/    nach\n                                  Behand-      tag             Jahr             Wirkstärke\n                                  lungstage\n\n Zu bewertendes Arzneimittel\n Asciminib            200 mg       400 mg       10 x 40 mg            365       3650 x 40 mg\n Best-\n                                     patientenindividuell unterschiedlich\n Supportive-Care\n\n Zweckmäßige Vergleichstherapie\n Best-\n                                     patientenindividuell unterschiedlich\n Supportive-Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1344/",
+      "sha256": "a7990ef2bc10b3dd08677cce96f544ac05934a0d46b2036236e645e2f7422817"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8116/2026-11-19_AM-RL-XII_Asciminib_D-1320.pdf",
+      "sha256": "90a3d11390ac14fa780a7eed808ce77fd06047ab263b9b2cb1f56fd4e48198f6",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13114/2026-11-19_AM-RL-XII_Asciminib_D-1320_TrG.pdf",
+      "sha256": "0bf0413a6e3fc3d4a03be5ea610b50795b8879579bfab34e1684f2e4a022fc79",
+      "pages": 13
+    }
+  }
+}

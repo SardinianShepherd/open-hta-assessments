@@ -1,0 +1,731 @@
+{
+  "record_id": "DE-GBA-2026-04-01-D-1286",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Zynyz",
+    "indication": "Adults receiving first-line treatment for metastatic or recurrent locally advanced Merkel cell carcinoma unsuitable for curative surgery or radiotherapy.",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 1,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Zynyz",
+    "active_substance_de": "Retifanlimab",
+    "company": "Incyte Biosciences Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Retifanlimab"
+  },
+  "indication": {
+    "disease": "Merkel cell carcinoma",
+    "regimen": "Retifanlimab monotherapy",
+    "population": "Adults receiving first-line treatment for metastatic or recurrent locally advanced Merkel cell carcinoma unsuitable for curative surgery or radiotherapy.",
+    "biomarker": null,
+    "stage": "Metastatic or recurrent locally advanced",
+    "prior_therapy_condition": "First-line",
+    "approved_wording_de": "Zynyz wird angewendet als Monotherapie zur Erstbehandlung von erwachsenen Patienten mit metastasiertem oder rezidivierendem, lokal fortgeschrittenem Merkelzell-Karzinom (MCC), das nicht für eine kurative Operation oder Strahlentherapie geeignet ist.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-04-19",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-04-01-D-1286",
+    "procedure_start": "2026-04-01",
+    "decision_date": "2026-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/8044/",
+    "scope": "Initial assessment",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "orphan_magnitude",
+    "historical_only": false,
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/zynyz",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line treatment for metastatic or recurrent locally advanced Merkel cell carcinoma unsuitable for curative surgery or radiotherapy.",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 90,
+        "high": 220,
+        "note": "Approximate statutory health insurance population. The G-BA considered this an underestimate, particularly because incidence was set too low (reasons p. 8).",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "POD1UM-201"
+      ],
+      "lead_trial_ids": [
+        "POD1UM-201"
+      ],
+      "lead_trial_basis": "Pivotal study used for descriptive assessment of magnitude under the orphan drug provision.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No control group",
+          "Questionnaire completion below 70% from first follow-up"
+        ],
+        "decision_drivers": [
+          "Orphan marketing authorisation establishes benefit by law",
+          "Single-arm study cannot quantify it"
+        ],
+        "decision_rationale": "In the single-arm POD1UM-201 study, 39/101 chemotherapy-naive patients (38.6%) had died by 1 July 2024. Median survival from the first retifanlimab dose was unreached after median observation of 35.7 months from enrolment. Estimated survival at three years was 63% (95% CI 52–72%). Without a control arm the G-BA could not estimate a survival advantage.\n\nIndependent review confirmed a complete or partial response before progression or a new cancer treatment in 55/101 (54.5%, 95% CI 44.2–64.4%). The G-BA presented this primary endpoint only as supplementary because imaging did not measure symptoms. Median time to radiological progression or death was 16.03 months (95% CI 9.03–32.23). Members differed on its relevance to patients, without affecting the decision.\n\nCompletion of EQ-5D health ratings and FACT-M quality-of-life questionnaires was below 70% from the first follow-up, leaving neither usable. Serious adverse events affected 26/101 (25.7%), CTCAE grade 3 or 4 events 32/101 (31.7%) and 21/101 (20.8%) stopped retifanlimab because of adverse events. These frequencies cannot establish comparative safety.\n\nMarketing authorisation established added benefit under the orphan drug provision. The single-arm design left its magnitude unquantifiable and limited confidence to a hint.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Survival without a control",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "context",
+            "topic": "Tumour outcomes",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Patient reports and toxicity",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "G-BA judgment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-04-01-D-1286-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "POD1UM-201",
+      "name": "POD1UM-201",
+      "evidence_status": "descriptive",
+      "role": "Pivotal study. The G-BA used the chemotherapy-naive modified safety population.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Adults receiving first-line treatment for metastatic or recurrent locally advanced Merkel cell carcinoma unsuitable for curative surgery or radiotherapy. ECOG 0–1 and no prior systemic therapy intended.",
+        "data_cutoff": "2024-07-01",
+        "intervention": "Retifanlimab",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null,
+        "entered_treatment_n": 107,
+        "entered_treatment_note": "Reasons p. 4 states that 107 entered treatment. The modified safety population consists of 101 chemotherapy-naive patients."
+      },
+      "primary_endpoints": [
+        "Independent RECIST v1.1 objective response"
+      ],
+      "secondary_endpoints": [
+        "Progression-free survival",
+        "Overall survival",
+        "Health status",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival from first dose",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "39/101 deaths (38.6%). Median unreached. Kaplan–Meier survival at 12, 24 and 36 months 79% (95% CI 69–86%), 67% (57–75%) and 63% (52–72%).",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "Confirmed complete or partial response by independent RECIST v1.1 review",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "55/101 (54.5%, 95% CI 44.2–64.4%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "supplementary": true,
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "Time from first dose to independent RECIST v1.1 progression or death",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "55/101 (54.5%), median 16.03 months (95% CI 9.03–32.23)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "26/101 (25.7%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "Severe adverse events (decision CTCAE grade 3 or 4, reasons grade ≥3)",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "32/101 (31.7%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "Retifanlimab stopped due to adverse events",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "21/101 (20.8%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "Any adverse event",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": "92/101 (91.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "supplementary": true,
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EQ-5D VAS health status",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": null,
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "limitation": "Completion below 70% from first post-baseline assessment.",
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        },
+        {
+          "endpoint": "FACT-M quality of life",
+          "population": "101 chemotherapy-naive participants (91 metastatic, 10 recurrent advanced)",
+          "timing": "Final cut-off on 1 July 2024",
+          "intervention": null,
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "limitation": "Completion below 70% from first post-baseline assessment.",
+          "group_ids": [
+            "DE-GBA-2026-04-01-D-1286-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40796223/",
+        "publication_title": "Phase II study of retifanlimab in patients with recurrent locally advanced or metastatic Merkel cell carcinoma (POD1UM-201)",
+        "registry_id": "NCT03599713",
+        "registry": "https://clinicaltrials.gov/study/NCT03599713",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": null,
+      "price_date": "2026-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Retifanlimab",
+        "amount": 166001.68,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included. Retifanlimab preparation is listed separately at €1,300.",
+      "basis": "After statutory rebates. First treatment year.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-04-01-D-1286-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet. Patienten\nindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder Komorbiditäten,\nwerden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht berücksichtigt."
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": " Bezeichnung der            Dosierung/     Dosis/       Verbrauch nach     Behand-        Jahresdurchsc\n Therapie                   Anwendung      Patientin    Wirkstärke/        lungstage/     hnitts-\n                                           bzw.         Behandlungstag     Patientin      verbrauch\n                                           Patient/                        bzw.           nach\n                                           Behand-                         Patient/       Wirkstärke\n                                           lungstage                       Jahr\n\n Zu bewertendes Arzneimittel\nRetifanlimab                      500 mg     500 mg        1 x 500 mg           13         13 x 500 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Severity grade of adverse events",
+      "note": "The decision on p. 4 labels 32/101 severe adverse events CTCAE grade 3 or 4. The reasons on p. 6 use grade ≥3 for the same count.",
+      "handling": "Both labels are retained.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-04-01-D-1286-S01",
+      "category": "clinical",
+      "status": "documented",
+      "field_paths": [
+        "/trials/0/safety"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Both labels are retained.",
+      "previous_field_paths": [
+        "/trials/0/safety"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severity grade of adverse events",
+      "input_sha256": "e6ce4cdec033489a951f44167a4d8c93de2bf43de0f3013e736629ab7e9ea287"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-04-01-D-1286-S01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1319/",
+      "sha256": "7f69045b66063a5d892d865b8505c77c0cdf43f9f9ec180e2ad32ecd59c81252"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8044/2026-10-01_AM-RL-XII_Retifanlimab_D-1286_BAnz.pdf",
+      "sha256": "a45258b3736d6543f5ddc5efc1a8ef50526dd78aa791d3a5deb3c1c02a7fba74",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12996/2026-10-01_AM-RL-XII_Retifanlimab_D-1286_TrG.pdf",
+      "sha256": "8c47c6a79fb7b0bfeee0ec54ca1f2dc9a6148aaf9a10fdb50457a4a045641d2e",
+      "pages": 12
+    }
+  }
+}

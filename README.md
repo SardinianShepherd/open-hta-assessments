@@ -1,6 +1,6 @@
 # Open HTA Assessments
 
-A free, independent collection of health technology assessments (HTA) for medicines. It includes **683 assessments** by Germany’s Federal Joint Committee (G-BA). Each JSON file pairs the original German findings with an English summary for one indication.
+A free, independent collection of health technology assessments (HTA) for medicines. It includes **775 assessments** by Germany’s Federal Joint Committee (G-BA). Each JSON file pairs the original German findings with an English summary for one indication.
 
 **[Browse assessments](docs/assessments.md)** · [Download ZIP](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json) · [Data dictionary](docs/data-dictionary.md)
 
@@ -18,7 +18,7 @@ Select a year to browse the assessments. Each medicine links to its JSON file an
 
 | Decision year | Published assessments | Total in project inventory |
 | --- | ---: | ---: |
-| [2026](docs/assessments.md#year-2026) | 10 | 120 |
+| [2026](docs/assessments.md#year-2026) | 102 | 120 |
 | [2025](docs/assessments.md#year-2025) | 126 | 132 |
 | [2024](docs/assessments.md#year-2024) | 97 | 115 |
 | [2023](docs/assessments.md#year-2023) | 109 | 119 |
@@ -26,7 +26,7 @@ Select a year to browse the assessments. Each medicine links to its JSON file an
 | [2021](docs/assessments.md#year-2021) | 137 | 142 |
 | [2020](docs/assessments.md#year-2020) | 84 | 88 |
 
-As of 15 December 2026, the project has published the ten pilot assessments for 2026. The other 110 are in preparation. For 2020–2025, 49 assessments await review.
+As of 15 December 2026, 67 assessments await review, including 18 from 2026.
 
 ## Use the data
 

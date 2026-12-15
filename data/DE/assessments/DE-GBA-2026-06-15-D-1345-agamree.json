@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-15-D-1345",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Agamree",
-    "indication": "Duchenne muscular dystrophy · ages 2 to under 4",
+    "indication": "Patients aged 2 to <4 years with Duchenne muscular dystrophy",
     "added_benefit": "non_quantifiable",
     "certainty": "hint",
     "review_flags": 0,
-    "source_inconsistencies": 3
+    "source_inconsistencies": 3,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-15-D-1345",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Agamree",
     "active_substance_de": "Vamorolon",
     "company": "Santhera Pharmaceuticals GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Vamorolon"
   },
   "indication": {
     "disease": "Duchenne muscular dystrophy",
@@ -46,7 +49,15 @@
     "decision_url": "https://www.g-ba.de/beschluesse/8157/",
     "scope": "Orphan assessment of magnitude",
     "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
-    "hearing_date": "2026-10-26"
+    "hearing_date": "2026-10-26",
+    "historical_only": false,
+    "scope_label": "Orphan assessment of magnitude"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/agamree",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -608,6 +619,24 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der           Dosierung/      Dosis/       Verbrauch nach        Behand-             Jahresdurch-\n Therapie                  Anwendung       Patientin    Wirkstärke/           lungstage/          schnitts-\n                                           bzw.         Behandlungstag        Patientin           verbrauch\n                                           Patient/                           bzw.                nach\n                                           Behand-                            Patient/            Wirkstärke\n                                           lungstage                          Jahr\n\n Zu bewertendes Arzneimittel\n                          Patienten im Alter von 2 Jahren\n                          84 mg = 2,1 ml 1 x 2,1 ml         1 x 2,1 ml                365,0        365 x 2,1 ml\nVamorolon                 Patienten im Alter von 3 Jahren\n                           108 mg = 2,7\n                               ml          1 x 2,7 ml       1 x 2,7 ml                365,0        365 x 2,7 ml"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -619,6 +648,7 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [
     {
       "id": "DE-GBA-2026-06-15-D-1345-severe-event-grade",
@@ -643,7 +673,17 @@
             6
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Use CTCAE grade ≥3. Preserve the 0/10 severe events and the separate 0/10 serious events.",
+      "previous_field_paths": [
+        "/trials/0/safety/0"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severe adverse event definition",
+      "input_sha256": "64661739f4d2323d4396136e5747c9b5518f8851aa38bccf785e49073e9cae86"
     },
     {
       "id": "DE-GBA-2026-06-15-D-1345-vamorolone-cost-inputs",
@@ -669,7 +709,17 @@
             10
           ]
         }
-      ]
+      ],
+      "previous_status": "documented",
+      "previous_handling": "Retain €27,023.34–€34,744.30 annually and the original age-specific consumption figures.",
+      "previous_field_paths": [
+        "/economic_evidence/0/intervention"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Weight assumptions in annual costs",
+      "input_sha256": "64661739f4d2323d4396136e5747c9b5518f8851aa38bccf785e49073e9cae86"
     },
     {
       "id": "DE-GBA-2026-06-15-D-1345-hearing-date",
@@ -695,14 +745,32 @@
         "pages": 6,
         "sha256": "e29b1b8f687fde7f93fa74f8775673ad75ca58c6a3ec03bebd834326df4977e8"
       },
-      "confirmation_pdf_page": 1
+      "confirmation_pdf_page": 1,
+      "previous_status": "verified_against_source",
+      "previous_handling": "G-BA stenographic transcript, date of the oral hearing on the cover. Confirmed date 2026-10-26.",
+      "previous_field_paths": [
+        "/assessment/hearing_date"
+      ],
+      "origin": "source_inconsistency",
+      "level": 1,
+      "action": "audit",
+      "scope": "Hearing date",
+      "input_sha256": "64661739f4d2323d4396136e5747c9b5518f8851aa38bccf785e49073e9cae86"
     }
   ],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-06-15-D-1345-severe-event-grade",
+      "DE-GBA-2026-06-15-D-1345-vamorolone-cost-inputs"
+    ],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

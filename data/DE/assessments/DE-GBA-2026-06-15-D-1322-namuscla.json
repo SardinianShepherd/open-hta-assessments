@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-15-D-1322",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Namuscla",
-    "indication": "Non-dystrophic myotonia · ages 6–17",
+    "indication": "Children aged 6–11 years weighing ≥20 kg and adolescents aged 12–17 years with non-dystrophic myotonia",
     "added_benefit": "non_quantifiable",
     "certainty": "hint",
     "review_flags": 0,
-    "source_inconsistencies": 1
+    "source_inconsistencies": 1,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-15-D-1322",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Namuscla",
     "active_substance_de": "Mexiletin",
     "company": "Lupin Europe GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Mexiletin"
   },
   "indication": {
     "disease": "Non-dystrophic myotonic disorders",
@@ -46,7 +49,15 @@
     "decision_url": "https://www.g-ba.de/beschluesse/8156/",
     "scope": "Orphan assessment of magnitude",
     "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
-    "assessment_publication_date": "2026-09-15"
+    "assessment_publication_date": "2026-09-15",
+    "historical_only": false,
+    "scope_label": "Orphan assessment of magnitude"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/namuscla",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -623,6 +634,24 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/         Dosis/         Verbrauch nach     Behand-      Jahresdurchsc\n Therapie            Anwendung          Patientin      Wirkstärke/        lungstage/   hnitts-\n                                        bzw.           Behandlungstag     Patientin    verbrauch\n                                        Patient/                          bzw.         nach\n                                        Behand-                           Patient/     Wirkstärke\n                                        lungstage                         Jahr\n\n Zu bewertendes Arzneimittel\n Mexiletin           6 Jahre; 20 - 30 kg KG\n                        62 mg            62 mg            1 x 62 mg          365,0       365 x 62 mg\n                           -                -                  -                               -\n                        186 mg           186 mg           3 x 62 mg                     1 095 x 62 mg\n                     17 Jahre; ≥ 60 kg KG:\n                        167 mg           167 mg           1 x 167 mg         365,0      365 x 167 mg\n                           -                -                  -                              -\n                        501 mg           501 mg           3 x 167 mg                     1 095 x 167\n                                                                                             mg\n\n\n\n\n2 Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025,\n\nbeide Geschlechter), www.gbe-bund.de"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -634,6 +663,7 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [
     {
       "id": "DE-GBA-2026-06-15-D-1322-assessment-publication-date",
@@ -665,14 +695,29 @@
         "pages": 32,
         "sha256": "272797a1ef2aa3def6d30bd78864c224ce9b3f29a9b988dfa486571894f3229b"
       },
-      "confirmation_pdf_page": 1
+      "confirmation_pdf_page": 1,
+      "previous_status": "verified_against_source",
+      "previous_handling": "Original G-BA assessment, publication date on the cover. Confirmed date 2026-09-15.",
+      "previous_field_paths": [
+        "/assessment/assessment_publication_date"
+      ],
+      "origin": "source_inconsistency",
+      "level": 1,
+      "action": "audit",
+      "scope": "Assessment publication date",
+      "input_sha256": "52fdd57731b9b6e384893a8646fc5990bddf8309611e2cf1b5f9119ba4707ebe"
     }
   ],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

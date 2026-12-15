@@ -1,0 +1,2857 @@
+{
+  "record_id": "DE-GBA-2025-10-01-D-1249",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults receiving first-line treatment for extensive-stage small cell lung cancer",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tevimbra",
+    "active_substance": "Tislelizumab",
+    "company": "BeOne Medicines Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tislelizumab"
+  },
+  "indication": {
+    "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer",
+    "approved_wording_de": "Tevimbra in Kombination mit Etoposid und Platin-Chemotherapie wird angewendet zur Erstlinienbehandlung des SCLC im fortgeschrittenen Stadium (Extensive-Stage Small Cell Lung Cancer, ES-SCLC) bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tislelizumab (Neues Anwendungsgebiet: Kleinzelliges Lungenkarzinom, Erstlinie, Kombination mit Etoposid und Platin-Chemotherapie)",
+    "disease": "Extensive-stage small cell lung cancer",
+    "regimen": "First-line tislelizumab plus etoposide and platinum chemotherapy",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-10-01-D-1249",
+    "decision_date": "2026-03-19",
+    "procedure_start": "2025-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7731/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tevimbra",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line treatment for extensive-stage small cell lung cancer",
+      "agency_comparators": [
+        {
+          "name": "Atezolizumab plus carboplatin and etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Durvalumab plus carboplatin and etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Durvalumab plus cisplatin and etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3820,
+        "high": 8124,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "RATIONALE 312"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "RATIONALE 312 used chemotherapy plus placebo"
+        ],
+        "decision_drivers": [
+          "Missing active immunotherapy control"
+        ],
+        "decision_rationale": "In RATIONALE 312, 457 adults received etoposide and either carboplatin or cisplatin with tislelizumab or placebo. The required control included durvalumab with either platinum regimen or atezolizumab with carboplatin and etoposide. The submitted trial could not compare these immunotherapy strategies.\n\nWithout evidence against the specified first-line combinations, the G-BA found no proven added benefit in extensive-stage disease.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Atezolizumab plus carboplatin and etoposide | Durvalumab plus carboplatin and etoposide | Durvalumab plus cisplatin and etoposide",
+        "comparative_endpoint_status": {
+          "mortality": "No usable comparative data",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "No usable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-10-01-D-1249-01",
+      "label": "a",
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "agency_comparator_de": "− Atezolizumab in Kombination mit Carboplatin und Etoposid oder − Durvalumab in Kombination mit Carboplatin und Etoposid oder − Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Tislelizumab in Kombination mit Etoposid und Platin-Chemotherapie gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "RATIONALE 312",
+      "name": "RATIONALE 312",
+      "evidence_status": "excluded",
+      "role": "The placebo-controlled chemotherapy backbone lacked the checkpoint inhibitor required in the comparator regimen.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Previously untreated extensive-stage small cell lung cancer with ECOG performance status 0 or 1",
+        "data_cutoff": null,
+        "intervention": "Tislelizumab plus etoposide and cisplatin or carboplatin",
+        "trial_control_arms": [
+          "Placebo plus etoposide and cisplatin or carboplatin"
+        ],
+        "randomised_n": 457,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38460751/",
+        "publication_title": "Tislelizumab Plus Platinum and Etoposide Versus Placebo Plus Platinum and Etoposide as First-Line Treatment for Extensive-Stage SCLC (RATIONALE-312): A Multicenter, Double-Blind, Placebo-Controlled, Randomized, Phase 3 Clinical Trial.",
+        "registry_id": "NCT04005716",
+        "registry": "https://clinicaltrials.gov/study/NCT04005716",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-10-01-D-1249-01",
+      "comparator": "Atezolizumab plus carboplatin and etoposide | Durvalumab plus carboplatin and etoposide | Durvalumab plus cisplatin and etoposide",
+      "currency": "EUR",
+      "price_date": "2026-01-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "First-line tislelizumab plus etoposide and platinum chemotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Tislelizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 59975.02,
+            "low": null,
+            "high": null,
+            "value_de": "59 975,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1708.07,
+            "high": 2286.18,
+            "value_de": "1 708,07 € - 2 286,18 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2994.42,
+            "high": 6258.26,
+            "value_de": "2 994,42 € - 6 258,26 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 64677.51,
+            "high": 68519.46,
+            "value_de": "64 677,51 € - 68 519,46 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Tislelizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 59975.02,
+            "low": null,
+            "high": null,
+            "value_de": "59 975,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 5134.22,
+            "low": null,
+            "high": null,
+            "value_de": "5 134,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2994.42,
+            "high": 6258.26,
+            "value_de": "2 994,42 € - 6 258,26 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 68103.66,
+            "high": 71367.5,
+            "value_de": "68 103,66 € - 71 367,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Atezolizumab plus carboplatin and etoposide | Durvalumab plus carboplatin and etoposide | Durvalumab plus cisplatin and etoposide",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 67771.78,
+            "low": null,
+            "high": null,
+            "value_de": "67 771,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1579.76,
+            "low": null,
+            "high": null,
+            "value_de": "1 579,76 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1438.68,
+            "low": null,
+            "high": null,
+            "value_de": "1 438,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 70790.22,
+            "low": null,
+            "high": null,
+            "value_de": "70 790,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Durvalumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 82586.28,
+            "low": null,
+            "high": null,
+            "value_de": "82 586,28 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1579.76,
+            "low": null,
+            "high": null,
+            "value_de": "1 579,76 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1438.68,
+            "low": null,
+            "high": null,
+            "value_de": "1 438,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 85604.72,
+            "low": null,
+            "high": null,
+            "value_de": "85 604,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Durvalumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 82586.28,
+            "low": null,
+            "high": null,
+            "value_de": "82 586,28 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 17,
+            "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 525.56,
+            "low": null,
+            "high": null,
+            "value_de": "525,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 18,
+            "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1438.68,
+            "low": null,
+            "high": null,
+            "value_de": "1 438,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 19,
+            "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 84550.52,
+            "low": null,
+            "high": null,
+            "value_de": "84 550,52 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Tislelizumab",
+      "subheading_de": null,
+      "row_de": "Tislelizumab                                  59 975,02 €",
+      "row_type": "price_line",
+      "amount": 59975.02,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "59 975,02 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                     1 708,07 € - 2 286,18 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1708.07,
+      "high": 2286.18,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 708,07 € - 2 286,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                      2 994,42 € - 6 258,26 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2994.42,
+      "high": 6258.26,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 994,42 € - 6 258,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                      64 677,51 € - 68 519,46 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 64677.51,
+      "high": 68519.46,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "64 677,51 € - 68 519,46 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Tislelizumab",
+      "subheading_de": null,
+      "row_de": "Tislelizumab                                  59 975,02 €",
+      "row_type": "price_line",
+      "amount": 59975.02,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "59 975,02 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                   5 134,22 €",
+      "row_type": "price_line",
+      "amount": 5134.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "5 134,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                      2 994,42 € - 6 258,26 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2994.42,
+      "high": 6258.26,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 994,42 € - 6 258,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                      68 103,66 € - 71 367,50 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 68103.66,
+      "high": 71367.5,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "68 103,66 € - 71 367,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                  67 771,78 €",
+      "row_type": "price_line",
+      "amount": 67771.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "67 771,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                   1 579,76 €",
+      "row_type": "price_line",
+      "amount": 1579.76,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 579,76 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                      1 438,68 €",
+      "row_type": "price_line",
+      "amount": 1438.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 438,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Atezolizumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                      70 790,22 €",
+      "row_type": "published_total",
+      "amount": 70790.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "70 790,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Durvalumab",
+      "subheading_de": null,
+      "row_de": "Durvalumab                                    82 586,28 €",
+      "row_type": "price_line",
+      "amount": 82586.28,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "82 586,28 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                   1 579,76 €",
+      "row_type": "price_line",
+      "amount": 1579.76,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 579,76 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 13
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                          1 438,68 €",
+      "row_type": "price_line",
+      "amount": 1438.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 438,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 14
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Carboplatin und Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           85 604,72 €",
+      "row_type": "published_total",
+      "amount": 85604.72,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "85 604,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 15
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Durvalumab",
+      "subheading_de": null,
+      "row_de": "Durvalumab                                        82 586,28 €",
+      "row_type": "price_line",
+      "amount": 82586.28,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "82 586,28 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 16
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                         525,56 €",
+      "row_type": "price_line",
+      "amount": 525.56,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "525,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 17
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                          1 438,68 €",
+      "row_type": "price_line",
+      "amount": 1438.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 438,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 18
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           84 550,52 €",
+      "row_type": "published_total",
+      "amount": 84550.52,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "84 550,52 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1249-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 19
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Tislelizumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen          223,98 € - 326,88 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 223.98,
+      "high": 326.88,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "223,98 € - 326,88 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Durvalumab in Kombination mit Cisplatin und Etoposid",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen              127,71 € - 139,37 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 127.71,
+      "high": 139.37,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "127,71 € - 139,37 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Tislelizumab      Zuschlag für die      100 €            1                17,4             1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "parenteralen                                            8,7              870 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin       Zuschlag für die    100 €              1                13,0             1 300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 32,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin         Zuschlag für die    100 €              1                13,0 – 17,4      1 300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 37,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen                                                      1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid          Zuschlag für die    100 €              3                13,0 – 17,4      3 900 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen                                                      5 220 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 44,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin       Zuschlag für die    100 €     1              4,0           400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 6,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin         Zuschlag für die    100 €     1              4,0           400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 11,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Durvalumab        Zuschlag für die    100 €     1              14,0          1 400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid          Zuschlag für die    100 €     3              4,0           1200 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF) der\nerwachsenen Patientinnen und Patienten wurden die durchschnittlichen Körpermaße aus der"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": "amtlichen Repräsentativstatistik „Mikrozensus 2021 – Körpermaße der Bevölkerung“\nzugrunde gelegt (durchschnittliche Körpergröße: 1,72 m, durchschnittliches Körpergewicht:\n77,7 kg). Hieraus berechnet sich eine Körperoberfläche von 1,91 m² (Berechnung nach Du Bois\n1916)3.\n\nDas Dosierungsschema der Kombinationspartner Etoposid, Cisplatin und Carboplatin beruht\nauf den jeweilig zugrunde liegenden Fachinformationen.\nBei der Immunchemotherapie aus Tislelizumab, Carboplatin und Etoposid wird entsprechend\nder Fachinformation für Carboplatin eine Dosis von 400 mg/m2 im 28 Tage-Zyklus zugrunde\ngelegt, Etoposid wird in einer Dosis von 100 mg/m2 – 120 mg/m2 an den Tagen 1, 3 und 5 eines\n21- oder 28-Tage-Zyklus gegeben.\nFür die Immunchemotherapie aus Tislelizumab, Cisplatin und Etoposid wird entsprechend der\nFachinformation Cisplatin in einer Dosis von 80 mg/m2 einmal im 21-oder 28-Tage-Zyklus\nangewendet.\nFür die Immunchemotherapie aus Durvalumab, Cisplatin und Etoposid wird entsprechend der\nFachinformationen Cisplatin in einer Dosis von 80 mg/m2 einmal im 21-Tage-Zyklus für 4\nZyklen angewendet.\nFür die Immunchemotherapie aus Durvalumab, Cisplatin und Etoposid wird entsprechend der\nFachinformationen Etoposid wird in einer Dosis von 100 mg/m2 – 120 mg/m2 an den Tagen 1,\n3 und 5 eines 21-Tage-Zyklus gegeben.\nAtezolizumab wird entsprechend der Fachinformation in den Induktions- und\nErhaltungsphasen in einer Dosis von 1 875 mg alle drei Wochen subkutan gegeben.\nDurvalumab wird für 4 Zyklen zu 1 500 mg in Kombination mit Chemotherapie alle drei\nWochen eingesetzt, gefolgt von der Monotherapie gleicher Dosis alle vier Wochen, welches\n14 Behandlungen pro Patientin bzw. Patient pro Jahr ergibt.\n\nErwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC);\nErstlinie\n\n    Bezeichnung der       Dosierung/      Dosis/       Verbrauch        Behand-        Jahresdurchschnit\n    Therapie              Anwendung       Patientin    nach             lungstage/     tsverbrauch nach\n                                          bzw.         Wirkstärke/      Patientin      Wirkstärke\n                                          Patient/     Behandlungs      bzw.\n                                          Behand-      tag              Patient/\n                                          lungstage                     Jahr\n\n    Zu bewertendes Arzneimittel\n    Tislelizumab in Kombination mit Cisplatin und Etoposid\n                             200 mg         200 mg       2 x 100 mg        17,4\n    Tislelizumab              oder           oder           oder           oder          34,8 x 100 mg\n                             400 mg         400 mg       4 x 100 mg         8,7\n                                                        1x 100 mg +\n                           80 mg/m2                                                     13,0 x 100 mg +\n    Cisplatin                              152,8 mg     1 x 50 mg +     13,0 - 17,4\n                           = 152,8 mg                                                   13,0 x 50 mg +\n                                                         1 x 10 mg\n\n\n3\n         Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n         Geschlechter, ab 15 Jahren), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Bezeichnung der      Dosierung/     Dosis/       Verbrauch      Behand-      Jahresdurchschnit\nTherapie             Anwendung      Patientin    nach           lungstage/   tsverbrauch nach\n                                    bzw.         Wirkstärke/    Patientin    Wirkstärke\n                                    Patient/     Behandlungs    bzw.\n                                    Behand-      tag            Patient/\n                                    lungstage                   Jahr\n                                                                               13,0 x 10 mg\n                                                                                      –\n                                                                              17,4 x 100 mg +\n                                                                              17,4 x 50 mg +\n                                                                               17,4 x 10 mg\n\n                                                                              39,0 x 200 mg\n                                                                                  oder\n                                                                              52,2 x 200 mg\n                      100 mg/m2                   1 x 200 mg\n                       = 191 mg       191 mg           –           39,0             –\nEtoposid                   –            –        1 x 200 mg +      oder\n                                                                               39,0 x 200 mg\n                      120 mg/m2      229,2 mg     1 x 100 mg       52,2\n                                                                              + 39,0 x 100 mg\n                      = 229,2 mg\n                                                                                   oder\n                                                                               52,2 x 200 mg\n                                                                              + 52,2 x 100 mg\nTislelizumab in Kombination mit Carboplatin und Etoposid\n                        200 mg        200 mg      2 x 100 mg        8,7\nTislelizumab             oder          oder          oder          oder       34,8 x 100 mg\n                        400 mg        400 mg      4 x 100 mg       17,4\n                                                 1 x 600 mg +                 13,0 x 600 mg +\n                      400 mg/m2\nCarboplatin                           764 mg     1 x 150 mg +      13,0       13,0 x 150 mg +\n                       = 764 mg\n                                                  1 x 50 mg                    13,0 x 50 mg\n                                                                              39,0 x 200 mg\n                                                                                  oder\n                                                                              52,2 x 200 mg\n                      100 mg/m2                   1 x 200 mg\n                       = 191 mg       191 mg           –           39,0             –\nEtoposid                   –            –        1 x 200 mg +      oder\n                                                                               39,0 x 200 mg\n                      120 mg/m2      229,2 mg     1 x 100 mg       52,2\n                                                                              + 39,0 x 100 mg\n                      = 229,2 mg\n                                                                                   oder\n                                                                               52,2 x 200 mg\n                                                                              + 52,2 x 100 mg\nZweckmäßige Vergleichstherapie\nAtezolizumab in Kombination mit Carboplatin und Etoposid\nAtezolizumab           1 875 mg      1 875 mg    1 x 1 875 mg      17,4       17,4 x 1 875 mg\n                                                 1 x 600 mg +                 4,0 x 600 mg +\n                      400 mg/m2\nCarboplatin                           764 mg     1 x 150 mg +       4,0       4,0 x 150 mg +\n                       = 764 mg\n                                                  1 x 50 mg                    4,0 x 50 mg\n                      100 mg/m2       191 mg\n                                                  1 x 200 mg                  12,0 x 200 mg\nEtoposid               = 191 mg         –                          12,0\n                                                       –                             –\n                           –         229,2 mg"
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": " Bezeichnung der      Dosierung/     Dosis/      Verbrauch      Behand-      Jahresdurchschnit\n Therapie             Anwendung      Patientin   nach           lungstage/   tsverbrauch nach\n                                     bzw.        Wirkstärke/    Patientin    Wirkstärke\n                                     Patient/    Behandlungs    bzw.\n                                     Behand-     tag            Patient/\n                                     lungstage                  Jahr\n                       120 mg/m2                 1 x 200 mg +\n                                                                              12,0 x 200 mg +\n                       = 229,2 mg                 1 x 100 mg\n                                                                               12,0 x 100 mg\n Durvalumab in Kombination mit Carboplatin und Etoposid\n Durvalumab             1 500 mg     1 500 mg     3 x 500 mg       14,0       42,0 x 500 mg\n                                                 1 x 600 mg +                 4,0 x 600 mg +\n                       400 mg/m2\n Carboplatin                          764 mg     1 x 150 mg +       4,0       4,0 x 150 mg +\n                        = 764 mg\n                                                  1 x 50 mg                    4,0 x 50 mg\n                       100 mg/m2                  1 x 200 mg                  12,0 x 200 mg\n                        = 191 mg      191 mg           –                             –\n Etoposid                   –           –        1 x 200 mg +      12,0\n                       120 mg/m2     229,2 mg     1 x 100 mg                  12,0 x 200 mg +\n                       = 229,2 mg                                              12,0 x 100 mg\n\n Durvalumab in Kombination mit Cisplatin und Etoposid\n Durvalumab             1 500 mg     1 500 mg     3 x 500 mg       14,0       42,0 x 500 mg\n                                                 1x 100 mg +                  4,0 x 100 mg +\n                       80 mg/m2\n Cisplatin                           152,8 mg    1 x 50 mg +        4,0        4,0 x 50 mg +\n                       = 152,8 mg\n                                                  1 x 10 mg                     4,0 x 10 mg\n                       100 mg/m2                  1 x 200 mg                  12,0 x 200 mg\n                        = 191 mg      191 mg           –                             –\n Etoposid                   –           –        1 x 200 mg +      12,0\n                       120 mg/m2     229,2 mg     1 x 100 mg                  12,0 x 200 mg +\n                       = 229,2 mg                                              12,0 x 100 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11,
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2026-01-15"
+    ],
+    "reasons_medicine_dates": [
+      "2026-01-15"
+    ],
+    "service_pack_dates": [
+      "2025-09-15"
+    ],
+    "fee_schedule_quarters": [
+      "2025-Q3"
+    ],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2026-01-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Januar 2026)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2026-01-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2026). Für die Berechnung der Therapiekosten wird in der Regel",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2026-01-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Januar 2026",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_pack",
+        "date": "2025-09-15",
+        "anchor_de": "befindliche Packungen mit dem Stand der Lauer-Taxe vom 15. September 2025 sowie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_fee_schedule",
+        "quarter": "2025-Q3",
+        "anchor_de": "Gebührenordnungspositionen (GOP) mit dem Stand des 3. Quartals 2025 des einheitlichen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Für die Kostendarstellung im Beschluss werden die Kosten für das erste Behandlungsjahr dargestellt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patientin bzw. Patient/Jahr“, Zeitintervalle",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 21 Tage Tislelizumab oder 8,7 - 17,4 1 8,7 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tislelizumab oder 8,7 - 17,4 1 8,7 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 42 Tage 1 x alle 21 Tage",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 21 Tage Cisplatin oder 13,0 - 17,4 1 13,0 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin oder 13,0 - 17,4 1 13,0 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage 1 x an Tag 1, 3 und 5 13,0 - 17,4 3 39,0 - 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x an Tag 1, 3 und 5 13,0 - 17,4 3 39,0 - 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 21 Tage Tislelizumab oder 8,7 - 17,4 1 8,7 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tislelizumab oder 8,7 - 17,4 1 8,7 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 42 Tage 9",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x alle 28 Tage 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x an Tag 1, 3 und 5 13,0 - 17,4 3 39,0 - 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x alle 21 Tage 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x an Tag 1,3 und 5 4,0 3 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 21 Tage 4,0 Durvalumab 1 14,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage 10,0 Carboplatin 1 x alle 21 Tage 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x alle 21 Tage 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x an Tag 1, 3 und 5 4,0 3 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 21 Tage 4,0 Durvalumab 1 14,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage 10,0 Cisplatin 1 x alle 21 Tage 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x alle 21 Tage 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x an Tag 1, 3 und 5 4,0 3 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "der Fachinformation für Carboplatin eine Dosis von 400 mg/m2 im 28 Tage-Zyklus zugrunde gelegt, Etoposid wird in einer Dosis von 100 mg/m2 – 120 mg/m2 an den Tagen 1, 3 und 5 eines",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklen angewendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Durvalumab wird für 4 Zyklen zu 1 500 mg in Kombination mit Chemotherapie alle drei",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "13,0 Zyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1233-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1249-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1233-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1249-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1233/",
+      "sha256": "cb406e746c7cf1f161ef1424784bfa05926613d3c91eca0d667135e49bf092df"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7731/2026-03-19_AM-RL-XII_Tislelizumab_D-1249_BAnz.pdf",
+      "sha256": "ac84739be76765feab2e6278420c6115281bfa9f7642d0b90665032ac145fd87",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12450/2026-03-19_AM-RL-XII_Tislelizumab_D-1249_TrG.pdf",
+      "sha256": "840bfda8e8ade27cd2e59f546dd4f885d5aee38cd40611e9df8059903399ce5b",
+      "pages": 20
+    }
+  }
+}

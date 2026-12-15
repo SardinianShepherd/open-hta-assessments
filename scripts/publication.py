@@ -18,6 +18,7 @@ PUBLIC_FIELDS = """
 record_id schema_version method_revision review_status checked_on summary population_estimates_by_variant
 product indication assessment eligibility patient_groups trials additional_evidence
 economic_evidence cost_lines service_rows reported_consumption pricing cost_period
+price_basis_references other_population_cost_rows
 reimbursement decision_results trial_source_variants clinical_amendments
 amendments applied_replacements superseded_rows replacement_within_decision
 inconsistency_policy source_inconsistencies extraction_errors publication_check sources
@@ -28,7 +29,9 @@ def public_summary(draft, approval):
     """Prepare an approved copy without modifying the reviewed draft."""
     require(draft["record_id"] == approval["record_id"], "approval for different record")
     require(draft["review_status"] == "draft_pending_human_verification", "expected a draft")
-    require(draft["schema_version"] == "0.4-gba-evidence-draft", "unknown draft schema")
+    schemas = {"0.3-gba-pilot": "0.3-gba-pilot",
+               "0.4-gba-evidence-draft": "0.4-gba-evidence"}
+    require(draft["schema_version"] in schemas, "unknown draft schema")
     require(date.fromisoformat(approval["publication_approved_on"]) >= date.fromisoformat(draft["checked_on"]),
             "approval predates draft")
     require(not validate(draft)["held_fields"], "record has unresolved holds")
@@ -36,15 +39,19 @@ def public_summary(draft, approval):
     check(draft)
     data = {k: deepcopy(draft[k]) for k in PUBLIC_FIELDS if k in draft}
     data["review_status"] = "approved_for_publication"
-    data["schema_version"] = "0.4-gba-evidence"
+    data["schema_version"] = schemas[draft["schema_version"]]
     data["publication_check"]["publication_approved_on"] = approval["publication_approved_on"]
-    table = data["decision_results"]
-    table.pop("status", None)
-    for section in table["sections"]:
-        section.pop("excerpts", None)
-        for amendment in section.get("amendments", []):
-            amendment.pop("excerpts", None)
-    for amendment in data["amendments"]:
+    if data["schema_version"] == "0.4-gba-evidence":
+        table = data["decision_results"]
+        table.pop("status", None)
+        for section in table["sections"]:
+            section.pop("excerpts", None)
+            for amendment in section.get("amendments", []):
+                amendment.pop("excerpts", None)
+    else:
+        require("decision_results" not in data and "cost_lines" not in data,
+                "unexpected evidence tables in pilot schema")
+    for amendment in data.get("amendments", []):
         amendment.pop("calculation_sections", None)
         amendment.pop("cost_tables", None)
     check(data)

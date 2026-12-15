@@ -42,7 +42,7 @@ python3 scripts/inconsistencies.py /work/draft.json
 node scripts/source_review.cjs /work/draft.json /work/handoff.json /work/pdfs
 ```
 
-For an initial scan without a review file, run `node scripts/source_review.cjs --screen data/DE/assessments/*.json`. The scan returns exit code 1 if a known pattern needs attention. The original public pilot includes such examples. A scan that finds nothing leaves every claim subject to source review.
+For an initial scan without a review file, run `node scripts/source_review.cjs --screen data/DE/assessments/*.json`. The scan returns exit code 1 if a known pattern needs attention. The regression tests include examples from the original pilot. A scan that finds nothing leaves every claim subject to source review.
 
 The full handoff check reports `incomplete`, `revise`, `hold` or `awaiting_human_review`. Only the last exits successfully. Software checks the reported pass IDs, matching bytes, group coverage, page bounds and presence of anchors. It cannot prove reviewer independence, read the German passages or approve a release.
 

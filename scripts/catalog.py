@@ -223,10 +223,11 @@ def catalogs():
         categories[key] = key.replace("_", " ").capitalize()
     if any("level" in note for _, _, note in entries):
         levels = Counter(note.get("level") for _, _, note in entries)
+        legacy = f"The {levels[None]} pilot notes predate these levels. " if levels[None] else ""
         lines.extend(["[Handling policy](inconsistency-handling.md) · [All assessments](assessments.md)", "",
                       f"Policy 1.0 covers {levels[1]} audit notes, {levels[2]} official amendments and "
-                      f"{levels[3]} warnings in the public data. The {levels[None]} pilot notes predate "
-                      "these levels. Procedures held for manual review are excluded.", ""])
+                      f"{levels[3]} warnings in the public data. {legacy}"
+                      "Procedures held for manual review are excluded.", ""])
     for category, title in categories.items():
         lines.extend([f"## {title}", ""])
         for doc, relative, note in entries:

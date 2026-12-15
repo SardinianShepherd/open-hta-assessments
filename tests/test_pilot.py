@@ -52,7 +52,8 @@ class PilotTests(unittest.TestCase):
         self.assertEqual(child["summary"]["added_benefit"], "major")
         self.assertEqual(adult["summary"]["added_benefit"], "considerable")
         self.assertEqual(child["economic_evidence"][0]["unit"], "per_patient_per_consolidation_cycle")
-        self.assertEqual(adult["economic_evidence"][0]["unit"], "per_patient_per_year")
+        self.assertEqual({row["unit"] for row in adult["economic_evidence"]},
+                         {"per_patient_per_consolidation_phase"})
 
     def test_survival_result_is_linked(self):
         doc = sample(1328)

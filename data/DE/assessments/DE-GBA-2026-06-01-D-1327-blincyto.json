@@ -1,21 +1,24 @@
 {
+  "record_id": "DE-GBA-2026-06-01-D-1327",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-14",
   "summary": {
     "product": "Blincyto",
-    "indication": "Childhood ALL · high-risk first relapse",
+    "indication": "Children aged at least 1 month with high-risk first relapse of Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation",
     "added_benefit": "major",
     "certainty": "indication",
     "review_flags": 0,
-    "source_inconsistencies": 0
+    "source_inconsistencies": 0,
+    "patient_groups": 1
   },
-  "record_id": "DE-GBA-2026-06-01-D-1327",
-  "schema_version": "0.3-gba-pilot",
-  "review_status": "approved_for_publication",
-  "checked_on": "2026-12-14",
   "product": {
     "brand": "Blincyto",
     "active_substance_de": "Blinatumomab",
     "company": "Amgen GmbH",
-    "metadata_source": "procedure"
+    "metadata_source": "procedure",
+    "active_substance": "Blinatumomab"
   },
   "indication": {
     "disease": "B-cell precursor acute lymphoblastic leukaemia (ALL)",
@@ -45,7 +48,15 @@
     "decision_date": "2026-11-19",
     "decision_url": "https://www.g-ba.de/beschluesse/8125/",
     "scope": "Reassessment after orphan turnover threshold",
-    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate."
+    "source_rule": "Only the G-BA decision and written reasons support assessment claims. External links identify studies. Null or empty fields supply no estimate.",
+    "historical_only": false,
+    "scope_label": "Reassessment after orphan turnover threshold"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/blincyto",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
   },
   "patient_groups": [
     {
@@ -137,7 +148,7 @@
           "Fewer failures of curative treatment and longer event-free survival",
           "Favourable serious and severe adverse-event results despite mixed specific toxicities"
         ],
-        "decision_rationale": "For children aged at least 1 month in high-risk first relapse, the G-BA accepted either HC3 or HC2 as consolidation. Study 20120215 compared one cycle of blinatumomab with HC3 after induction and two consolidation blocks. Experts considered the substitution of vincristine for vindesine clinically immaterial.\n\nBy the final cut-off on 22 March 2023, 11/54 (20.4%) children assigned to blinatumomab and 28/57 (49.1%) assigned to HC3 had died. Median survival from randomisation was not estimable versus 25.6 months (HR 0.33, 95% CI 0.16–0.66, p = 0.001). The G-BA judged this a very marked improvement and gave it the greatest weight.\n\nThe G-BA used event-free survival to assess failure of treatment intended to cure, because subsequent cure becomes much less likely. The first event was relapse, M2 marrow (5% to <25% blasts) after complete remission, failure to achieve complete remission by treatment end, a second malignancy or death. By cut-off, 21/54 (38.9%) versus 37/57 (64.9%) had an event (RR 0.60, 95% CI 0.41–0.88, p = 0.007). Median event-free survival from randomisation was not estimable versus 7.8 months (HR 0.35, 95% CI 0.20–0.61, p < 0.001). Both measures supported a clinically relevant improvement.\n\nAmong treated children, the G-BA assessed events excluding disease progression from treatment start through 30 days after the last dose. Observation differed between arms, so the comparisons used time to first event. Serious events affected 15/54 (27.8%) versus 23/52 (44.2%). The G-BA found an advantage for serious events. The log-rank test favoured blinatumomab while the Cox interval included 1 (HR 0.52, 95% CI 0.27–1.02, p = 0.046). Grade ≥3 events affected 33/54 (61.1%) versus 43/52 (82.7%) (HR 0.41, 95% CI 0.25–0.67, p < 0.001). Together these supported a meaningful safety advantage. Adverse events led to discontinuation of study medication in 2/54 (3.7%) versus 0/52 (0%), with no significant difference (p = 0.167).\n\nOver the same window, fever was more frequent on blinatumomab, 44/54 (81.5%) versus 10/52 (19.2%) (HR 11.57, 95% CI 5.13–26.07, p < 0.001), as was severe mucosal inflammation, 7/54 (13.0%) versus 0/52 (0%), p = 0.020. Severe blood and lymphatic disorders favoured blinatumomab, 15/54 (27.8%) versus 38/52 (73.1%) (HR 0.24, 95% CI 0.13–0.45, p < 0.001), as did severe stomatitis, 3/54 (5.6%) versus 16/52 (30.8%) (HR 0.14, 95% CI 0.04–0.48, p < 0.001).\n\nThe G-BA judged overall study bias and bias for survival low. It rated the composite at high risk of bias because investigators knew treatment and no blinded central committee adjudicated events. Quality of life was unmeasured. Separate descriptive post-transplant results could not replace continuous safety follow-up through 90 days after transplant. The survival gain, fewer treatment failures and safety advantage led to an indication of major added benefit versus HC3.",
+        "decision_rationale": "For children aged at least 1 month in high-risk first relapse, the G-BA accepted either HC3 or HC2 as consolidation. Study 20120215 compared one cycle of blinatumomab with HC3 after induction and two consolidation blocks. Experts considered the substitution of vincristine for vindesine clinically immaterial.\n\nBy the final cut-off on 22 March 2023, 11/54 (20.4%) children assigned to blinatumomab and 28/57 (49.1%) assigned to HC3 had died. Median survival from randomisation was not estimable versus 25.6 months (HR 0.33, 95% CI 0.16–0.66, p = 0.001). The G-BA judged this a very marked improvement and gave it the greatest weight.\n\nThe G-BA used event-free survival to assess failure of treatment intended to cure, because subsequent cure becomes much less likely. The first event was relapse, M2 marrow (5% to <25% blasts) after complete remission, failure to achieve complete remission by treatment end, a second malignancy or death. By cut-off, 21/54 (38.9%) versus 37/57 (64.9%) had an event (RR 0.60, 95% CI 0.41–0.88, p = 0.007). Median event-free survival from randomisation was not estimable versus 7.8 months (HR 0.35, 95% CI 0.20–0.61, p < 0.001). Both measures supported a clinically relevant improvement.\n\nAmong treated children, the G-BA assessed events excluding disease progression from treatment start through 30 days after the last dose. Serious events affected 15/54 (27.8%) versus 23/52 (44.2%). The G-BA found an advantage for serious events. The log-rank test favoured blinatumomab while the Cox interval included 1 (HR 0.52, 95% CI 0.27–1.02, p = 0.046). Grade ≥3 events affected 33/54 (61.1%) versus 43/52 (82.7%) (HR 0.41, 95% CI 0.25–0.67, p < 0.001). Together these supported a meaningful safety advantage. Adverse events led to discontinuation of study medication in 2/54 (3.7%) versus 0/52 (0%), with no significant difference (p = 0.167).\n\nOver the same window, fever was more frequent on blinatumomab, 44/54 (81.5%) versus 10/52 (19.2%) (HR 11.57, 95% CI 5.13–26.07, p < 0.001), as was severe mucosal inflammation, 7/54 (13.0%) versus 0/52 (0%), p = 0.020. Severe blood and lymphatic disorders favoured blinatumomab, 15/54 (27.8%) versus 38/52 (73.1%) (HR 0.24, 95% CI 0.13–0.45, p < 0.001), as did severe stomatitis, 3/54 (5.6%) versus 16/52 (30.8%) (HR 0.14, 95% CI 0.04–0.48, p < 0.001).\n\nThe G-BA judged overall study bias and bias for survival low. It rated the composite at high risk of bias because investigators knew treatment and no blinded central committee adjudicated events. Quality of life was unmeasured. Separate descriptive post-transplant results could not replace continuous safety follow-up through 90 days after transplant. The survival gain, fewer treatment failures and safety advantage led to an indication of major added benefit versus HC3.",
         "accepted_for_comparative_benefit": true,
         "rationale_evidence": [
           {
@@ -374,7 +385,7 @@
           "HC3 with vincristine substituted for vindesine"
         ],
         "randomised_n": 111,
-        "treated_n": 106
+        "treated_n": null
       },
       "primary_endpoints": [
         "Event-free survival"
@@ -530,8 +541,8 @@
       "safety": [
         {
           "endpoint": "Serious adverse events",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "15/54 (27.8%)",
           "control": "23/52 (44.2%)",
           "contrast": "Log-rank test favoured blinatumomab despite the Cox interval including 1.",
@@ -564,8 +575,8 @@
         },
         {
           "endpoint": "Severe adverse events, CTCAE grade ≥3",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "33/54 (61.1%), median 1.70 months (95% CI 1.31–1.90)",
           "control": "43/52 (82.7%), median 0.26 months (95% CI 0.20–0.33)",
           "contrast": "Longer time to first severe event.",
@@ -598,8 +609,8 @@
         },
         {
           "endpoint": "Discontinuation of study medication due to adverse events",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "2/54 (3.7%)",
           "control": "0/52 (0%)",
           "contrast": "Hazard ratio not estimable, p = 0.167. No significant difference.",
@@ -622,8 +633,8 @@
         },
         {
           "endpoint": "Fever, any grade",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "44/54 (81.5%)",
           "control": "10/52 (19.2%)",
           "contrast": "Disadvantage for blinatumomab.",
@@ -656,8 +667,8 @@
         },
         {
           "endpoint": "Severe mucosal inflammation",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "7/54 (13.0%)",
           "control": "0/52 (0%)",
           "contrast": "Hazard ratio not estimable, p = 0.020. Disadvantage for blinatumomab.",
@@ -679,8 +690,8 @@
         },
         {
           "endpoint": "Severe blood and lymphatic system disorders",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "15/54 (27.8%)",
           "control": "38/52 (73.1%)",
           "contrast": "Favoured blinatumomab.",
@@ -712,8 +723,8 @@
         },
         {
           "endpoint": "Severe stomatitis",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "3/54 (5.6%)",
           "control": "16/52 (30.8%)",
           "contrast": "Favoured blinatumomab.",
@@ -745,8 +756,8 @@
         },
         {
           "endpoint": "Serious neurological toxicity",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "5/54 (9.3%)",
           "control": "1/52 (1.9%)",
           "contrast": "No significant difference.",
@@ -779,8 +790,8 @@
         },
         {
           "endpoint": "Severe infections",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "11/54 (20.4%)",
           "control": "6/52 (11.5%)",
           "contrast": "No significant difference.",
@@ -813,8 +824,8 @@
         },
         {
           "endpoint": "Any adverse event, supplementary",
-          "population": "106 treated children, excluding events attributed to progression",
-          "timing": "First dose through treatment end plus 30 days, with unequal observation by arm",
+          "population": "54 versus 52 analysed for safety, excluding events attributed to progression",
+          "timing": "From treatment start through 30 days after treatment ended.",
           "intervention": "54/54 (100%)",
           "control": "50/52 (96.2%)",
           "contrast": "Descriptive in the decision.",
@@ -1026,6 +1037,39 @@
       ]
     }
   ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 18,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt."
+      },
+      {
+        "pdf_page": 19,
+        "table_layout_de": "Pädiatrische Patientinnen und Patienten im Alter von 1 Monat oder älter mit Hochrisiko-\nErstrezidiv einer Philadelphia-Chromosom-negativen, CD19-positiven B-Zell-Vorläufer-ALL im\nRahmen der Konsolidierungstherapie\n\n Bezeichnung der    Dosierung/     Dosis/         Verbrauch      Behand-        Jahresdurch-\n Therapie           Anwendung      Patientin bzw. nach           lungstage/     schnitts-\n                                   Patient/       Wirkstärke/    Patientin bzw. verbrauch nach\n                                   Behand-        Behandlungs-   Patient/       Wirkstärke\n                                   lungstage      tag            Jahr\n\n Zu bewertendes Arzneimittel\nBlinatumomab       15 μg/m²        5,7 μg – 28 μg 1 x 38,5 μg    28             7 x 38,5 μg\n                   = 5,7 μg                       alle 96                       –\n                   –                              Stunden                       28 x 38,5 μg\n                   28 μg                          –\n                                                  1 x 38,5 μg\n                                                  alle 24\n                                                  Stunden\n\n Zweckmäßige Vergleichstherapie\nDexamethason, Vindesin, Methotrexat (hochdosiert), Ifosfamid, Daunorubicin, Pegaspargase\n[HC3]Fehler! Textmarke nicht definiert.\nDexamethason       20 mg/m2 x    5,6 mg           3 x 4 mg       5              15 x 4 mg\n                   8,4 kg/30 =   –                –                             –\n                   5,6 mg/3      36,4 mg          3 x 16 mg                     15 x 16 mg\n                   (Dosen) =\n                   1,87 mg\n                   –\n                   20 mg/m2\n                   = 36,4 mg/3 =\n                   12,13 mg\nVindesin           3 mg/m2 x     0,8 mg –         1 x 5 mg       2              2 x 5 mg\n                   8,4 kg/30 =   5 mg\n                   0,8 mg\n                   –\n                   3 mg/m2 (max.\n                   5 mg)\nMethotrexat        5 000 mg/m2     1 400 mg –     1 x 500 mg +   1              1 x 500 mg +\n(hochdosiert)      x 8,4 kg/30 =   9 100 mg       1 x 1 000 mg                  1 x 1 000 mg\n                   1 400 mg                       –                             –\n                   –                              2 x 5 000 mg                  2 x 5 000 mg\n                   5 000 mg/m2\n                   = 9 100 mg\nIfosfamid          800 mg/m2 x     Tag 2:         Tag 2:         3              5 x 1 000 mg –\n                   8,4 kg/30 =     224 mg         1 x 1 000 mg                  5 x 2 000 mg\n                   224 mg          Tag 3 und 4:   Tag 3 und 4:\n                   –               2 x 224 mg =   2 x 1 000 mg\n                   800 mg/m2 =     448 mg\n                   1 456 mg        –              –\n                                   Tag 2:         Tag 2:\n                                   1 456 mg       1 x 2 000 mg"
+      },
+      {
+        "pdf_page": 20,
+        "table_layout_de": "Bezeichnung der              Dosierung/     Dosis/         Verbrauch         Behand-        Jahresdurch-\nTherapie                     Anwendung      Patientin bzw. nach              lungstage/     schnitts-\n                                            Patient/       Wirkstärke/       Patientin bzw. verbrauch nach\n                                            Behand-        Behandlungs-      Patient/       Wirkstärke\n                                            lungstage      tag               Jahr\n                                             Tag 3 und 4: Tag 3 und 4:\n                                             2 x 1 456 mg = 2 x 2 000 mg\n                                             2 912 mg\nDaunorubicin                 30 mg/m² x      8,4 mg –       1 x 20 mg –      1              1 x 20 mg –\n                             8,4 kg/30 =     54,6 mg        3 x 20 mg                       3 x 20 mg\n                             8,4 mg\n                             –\n                             30 mg/m² =\n                             54,6 mg\nPEG-L-                       2 500 I.E./m2 x 700 I.E.       1 x 3 750 I.E.   1              1 x 3 750 I.E.\nAsparaginaseFehler!          8,4 kg/30 =     –\nTextmarke nicht definiert.\n                             700 I.E.        3 750 I.E.\n                             –\n                             2 500 I.E./m2\n                             (max. 3 750\n                             I.E.)\nDexamethason, Cytarabin (hochdosiert), Etoposid, Pegaspargase [HC2]3\nDexamethason                 20 mg/m2 x    5,6 mg           3 x 4 mg         5              15 x 4 mg\n                             8,4 kg/30 =   –                –                               –\n                             5,6 mg/3      36,4 mg          3 x 16 mg                       15 x 16 mg\n                             (Dosen) =\n                             1,87 mg\n                             –\n                             20 mg/m2\n                             = 36,4 mg/3 =\n                             12,13 mg\nCytarabin                    2 000 mg/m² x 2 x 560 mg = 10 x 100 mg +        2              20 x 100 mg +\n(ARA-C,                      8,4 kg/30 =   1 120 mg       4 x 40 mg                         8 x 40 mg\nhochdosiert)                 560 mg        –              –                                 –\n                             –             2 x 3 640 mg = 4 x 2 000 mg                      8 x 2 000 mg\n                             2 000 mg/m² 7 280 mg\n                             = 3 640 mg\nEtoposid                     100 mg/m² x     Tag 3:         Tag 3:           3              5 x 100 mg –\n                             8,4 kg/30 =     28 mg          1 x 100 mg                      10 x 100 mg\n                             28 mg           Tag 4 und 5:   Tag 4 und 5:\n                             –               2 x 28 mg =    2 x 100 mg\n                             100 mg/m² =     56 mg          –\n                             182 mg          –              Tag 3:\n                                             Tag 3:         2 x 100 mg\n                                             182 mg         Tag 4 und 5:\n                                             Tag 4 und 5:   4 x 100 mg\n                                             2 x 182 mg =\n                                             364 mg"
+      },
+      {
+        "pdf_page": 21,
+        "table_layout_de": " Bezeichnung der    Dosierung/     Dosis/         Verbrauch        Behand-        Jahresdurch-\n Therapie           Anwendung      Patientin bzw. nach             lungstage/     schnitts-\n                                   Patient/       Wirkstärke/      Patientin bzw. verbrauch nach\n                                   Behand-        Behandlungs-     Patient/       Wirkstärke\n                                   lungstage      tag              Jahr\nPEG-L-             2 500 I.E./m2 x 700 I.E.       1 x 3 750 I.E.   1              1 x 3 750 I.E.\nAsparaginaseFehle 8,4 kg/30 =      –\nr! Textmarke nicht 700 I.E.        3 750 I.E.\ndefiniert.         –\n                   2 500 I.E./m2\n                   (max. 3 750\n                   I.E.)"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          18,
+          19,
+          20,
+          21
+        ]
+      }
+    ]
+  },
   "reimbursement": {
     "availability": "separate_funding_decision_not_checked",
     "authority": null,
@@ -1037,12 +1081,18 @@
     "review_date": null,
     "references": null
   },
+  "inconsistency_policy": "1.0",
   "source_inconsistencies": [],
+  "extraction_errors": [],
   "publication_check": {
     "review_flags": [],
     "human_source_verification": "pending",
     "released": false,
-    "publication_approved_on": "2026-12-15"
+    "publication_approved_on": "2026-12-15",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
   },
   "sources": {
     "procedure": {

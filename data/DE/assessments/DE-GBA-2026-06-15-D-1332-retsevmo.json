@@ -1,0 +1,453 @@
+{
+  "record_id": "DE-GBA-2026-06-15-D-1332",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Retsevmo",
+    "indication": "Children aged 2 to under 12 with advanced RET fusion-positive thyroid cancer refractory to radioiodine where radioiodine is appropriate.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 1,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Retsevmo",
+    "active_substance_de": "Selpercatinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Selpercatinib"
+  },
+  "indication": {
+    "disease": "Thyroid cancer",
+    "regimen": "Selpercatinib monotherapy",
+    "population": "Children aged 2 to under 12 with advanced RET fusion-positive thyroid cancer refractory to radioiodine where radioiodine is appropriate.",
+    "biomarker": "RET fusion-positive",
+    "stage": "Advanced",
+    "prior_therapy_condition": "Radioiodine-refractory where applicable",
+    "approved_wording_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von Erwachsenen und pädiatrischen Patienten ab 2 Jahren mit − fortgeschrittenem RET-Fusions-positiven Schilddrüsenkarzinom, das refraktär für radioaktives Iod ist (wenn radioaktives Iod angemessen ist).",
+    "decision_scope_de": "Retsevmo als Monotherapie wird angewendet zur Behandlung von pädiatrischen Patienten ab 2 Jahren bis < 12 Jahren mit − fortgeschrittenem RET-Fusions-positiven Schilddrüsenkarzinom, das refraktär für radioaktives Iod ist (wenn radioaktives Iod angemessen ist).",
+    "authorisation_date": "2026-06-04",
+    "indication_extension_date": "2026-06-04",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-06-15-D-1332",
+    "procedure_start": "2026-06-15",
+    "decision_date": "2026-12-03",
+    "decision_url": "https://www.g-ba.de/beschluesse/8165/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/retsevmo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 2 to under 12 with advanced RET fusion-positive thyroid cancer refractory to radioiodine where radioiodine is appropriate.",
+      "agency_comparators": [
+        {
+          "name": "Sorafenib",
+          "rationale": "Symptoms warranted systemic therapy after local or curative options had been ruled out. Evidence did not establish routine preference for off-label lenvatinib over authorised sorafenib.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 1,
+        "note": "Approximate statutory health insurance population. The true count may be higher. Paediatric stage and fusion distributions may differ from adult distributions. An incidence share for all thyroid cancers in ages 0–14 was applied to prevalence.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "LIBRETTO-121"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Single-arm design",
+          "No assessment of transferring adult evidence"
+        ],
+        "decision_drivers": [
+          "No comparison with sorafenib"
+        ],
+        "decision_rationale": "For children aged 2 to under 12 needing systemic treatment, the G-BA chose sorafenib, a kinase inhibitor authorised in this age group. Only three of the 15 patients with RET fusion-positive papillary thyroid cancer in LIBRETTO-121 were under 12. The trial measured objective response in phase 2 but had no sorafenib arm. The dossier did not address extrapolation from adults.\n\nThe G-BA could not assess comparative mortality, morbidity, quality of life or harms and found added benefit over sorafenib unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Paediatric comparison",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "G-BA finding",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Sorafenib",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-06-15-D-1332-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "LIBRETTO-121",
+      "name": "LIBRETTO-121",
+      "evidence_status": "excluded",
+      "role": "No sorafenib arm. The G-BA rejected the single-arm study for comparison.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Age 6 months to 21 years with locally advanced or metastatic solid tumours or primary CNS tumours with activating RET alterations and relapse, progression or non-response, with no standard or curative systemic option.",
+        "data_cutoff": "2024-11-08",
+        "intervention": "Selpercatinib",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Objective response rate (phase 2)"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/42874021/",
+        "publication_title": "Selpercatinib in Pediatric and Adolescent Patients With RET-Altered Solid Tumors: Safety and Efficacy Results From the Phase I/II LIBRETTO-121 Study",
+        "registry_id": "NCT03899792",
+        "registry": "https://clinicaltrials.gov/study/NCT03899792",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null,
+      "reported_endpoints_rank_unspecified": [
+        "Mortality",
+        "Morbidity",
+        "Adverse events"
+      ]
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Sorafenib",
+      "price_date": "2026-10-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Selpercatinib",
+        "amount": null,
+        "low": 17615.55,
+        "high": 46728.73
+      },
+      "comparator_cost": {
+        "name": "Sorafenib",
+        "amount": 4300.87,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Selpercatinib dosing uses body surface area at ages 2 and 11. The G-BA approximates sorafenib costs using the adult dose because the product information gives no paediatric dose.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-06-15-D-1332-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\nPatientinnen und Patienten ab 2 Jahren bis < 12 Jahren mit einem fortgeschrittenen RET\nRezeptor-Tyrosinkinase (rearranged during transfection - RET)-Fusions-positiven, Radiojod-\nrefraktären Schilddrüsenkarzinom\n\n Bezeichnung der    Dosierung/         Dosis/         Verbrauch     Behand-        Jahresdurchsch\n Therapie           Anwendung          Patientin      nach          lungstage/     nittsverbrauch\n                                       bzw.           Wirkstärke/   Patientin      nach Wirkstärke\n                                       Patient/       Behandlungs   bzw.\n                                       Behand-        tag           Patient/\n                                       lungstage                    Jahr\n\n Zu bewertendes Arzneimittel\n Selpercatinib      KOF 0,45 bis       120 mg         3 x 40 mg     365,0          1 095 x 40 mg\n                    0,65 m²:\n                    40 mg\n\n                    KOF 0,66 bis       160 mg         2 x 80 mg     365,0          730 x 80 mg\n                    1,08 m²:\n                    80 mg"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": " Bezeichnung der         Dosierung/       Dosis/       Verbrauch        Behand-          Jahresdurchsch\n Therapie                Anwendung        Patientin    nach             lungstage/       nittsverbrauch\n                                          bzw.         Wirkstärke/      Patientin        nach Wirkstärke\n                                          Patient/     Behandlungs      bzw.\n                                          Behand-      tag              Patient/\n                                          lungstage                     Jahr\n                         KOF 1,09 bis     240 mg       2 x 40 mg +      365,0            730 x 40 mg +\n                         1,52 m²:                      2 x 80 mg                         730 x 80 mg\n                         120 mg\n                         KOF ≥ 1,53 m²:   320 mg       2 x 160 mg       365,0            730 x 160 mg\n                         160 mg\n\n Zweckmäßige Vergleichstherapie\n Sorafinib\n Sorafenib               400 mg           800 mg       4 x 200 mg       365,0            1 460 x 200 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Assessed age range differs in summary",
+      "note": "Reasons p. 8 §2.1.4 describes the assessed indication as adults and children aged ≥2. Decision p. 2, reasons p. 4 and the conclusion on reasons p. 8 limit the assessment to children aged 2 to <12.",
+      "handling": "The record uses the decision population.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            8
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-06-15-D-1332-S01",
+      "category": "clinical",
+      "status": "documented",
+      "field_paths": [
+        "/indication/decision_scope_de"
+      ],
+      "previous_status": "open",
+      "previous_handling": "The record uses the decision population.",
+      "previous_field_paths": [
+        "/indication/decision_scope_de"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Assessed age range differs in summary",
+      "input_sha256": "988436387c0648df27ad41565c4ab129052fced866a2963efe39e7402d7411a7"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-06-15-D-1332-S01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1364/",
+      "sha256": "f402d543fce02ca2ba83c62ec59db37a76d0d6b7fe9027de9eba4758693f77a6"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8165/2026-12-03_AM-RL-XII_Selpercatinib_D-1332.pdf",
+      "sha256": "289fceb2907950f3d126bf874ab9b9a7dd93d62bdc4f9114d81626fe6aeeecce",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13187/2026-12-03_AM-RL-XII_Selpercatinib_D-1332_TrG.pdf",
+      "sha256": "782301fd0721ffe9dac7037b6f586f734220f27936d138698713cd5ed04a454e",
+      "pages": 14
+    }
+  }
+}

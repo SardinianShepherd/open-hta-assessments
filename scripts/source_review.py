@@ -132,7 +132,8 @@ def amount_on_page(primary, value):
     whole, cents = f"{value:.2f}".split(".")
     groups = re.sub(r"(?<=\d)(?=(?:\d{3})+$)", "|", whole).split("|")
     token = r"[. \u00a0\u202f]?".join(groups)
-    decimal = token + r",[ \t]*" + cents + r"(?!\d)"
+    # Some G-BA tables place a space on either side of the decimal comma.
+    decimal = token + r"[ \t]*,[ \t]*" + cents + r"(?!\d)"
     if re.search(r"(?<![\d.])" + decimal, primary):
         return True
     if cents != "00":

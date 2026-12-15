@@ -1,0 +1,665 @@
+{
+  "record_id": "DE-GBA-2026-02-15-D-1285",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Koselugo",
+    "indication": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Koselugo",
+    "active_substance_de": "Selumetinib",
+    "company": "Alexion Pharma Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Selumetinib"
+  },
+  "indication": {
+    "disease": "Neurofibromatosis type 1 with symptomatic, inoperable plexiform neurofibromas",
+    "regimen": "Selumetinib monotherapy",
+    "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null,
+    "approved_wording_de": "Die Koselugo-Monotherapie ist bei Patienten im Alter von 1 Jahr bis unter 7 Jahren und bei älteren Patienten mit Schluckschwierigkeiten zur Behandlung von symptomatischen, inoperablen plexiformen Neurofibromen (PN) bei Neurofibromatose Typ 1 (NF1) indiziert.",
+    "decision_scope_de": "Die Koselugo-Monotherapie ist bei Patienten im Alter von 1 Jahr bis unter 3 Jahren zur Behandlung von symptomatischen, inoperablen plexiformen Neurofibromen (PN) bei Neurofibromatose Typ 1 (NF1) indiziert.",
+    "authorisation_date": "2026-01-09",
+    "indication_extension_date": "2026-01-09",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-02-15-D-1285",
+    "procedure_start": "2026-02-15",
+    "decision_date": "2026-08-06",
+    "decision_url": "https://www.g-ba.de/beschluesse/7956/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/koselugo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 55,
+        "high": 95,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SPRINKLE",
+        "SPRINT",
+        "KOMET"
+      ],
+      "lead_trial_ids": [
+        "SPRINKLE"
+      ],
+      "lead_trial_basis": "The agency accepted a within-patient change in SPRINKLE. No concurrent comparison was available.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Volume change was clinically relevant in this specific setting."
+        ],
+        "limitations": [
+          "Small sample, marked individual variability and no concurrent control",
+          "Comparative safety unknown"
+        ],
+        "decision_drivers": [
+          "Tumour shrinkage against baseline",
+          "Spontaneous remission not expected",
+          "Support from older children"
+        ],
+        "decision_rationale": "In the 13 children under 3 in SPRINKLE, the mean best change in target lesion volume from baseline was −9.61% (SD 20.86) by 16 December 2025. Volume can directly affect function and appearance. Clinical experts expected fast growth without spontaneous remission at this age. The G-BA therefore treated shrinkage as a meaningful improvement, supported by the direction of findings in older children in SPRINT.\n\nSPRINKLE had no best supportive care arm. Three of 13 children had serious adverse events, 6/13 had grade 3 or higher events and none stopped treatment for adverse events. The G-BA could not weigh comparative harms or draw conclusions about quality of life.\n\nThe small sample, variation between children and comparison to baseline alone limited confidence and prevented a reliable estimate of the size of the benefit. The G-BA concluded there was a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Tumour volume",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Missing concurrent control",
+            "evidence_paths": [
+              "/trials/0/safety",
+              "/patient_groups/0/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Certainty and extent",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "No evaluable comparison",
+          "morbidity": "Improvement in target lesion volume from baseline",
+          "health_related_quality_of_life": "No evaluable comparison",
+          "adverse_effects": "No evaluable comparison"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-02-15-D-1285-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SPRINKLE",
+      "name": "SPRINKLE",
+      "evidence_status": "accepted_within_patient",
+      "role": "The agency accepted volume change against baseline in the subgroup under 3.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Ages 1 to under 7 with NF1 and plexiform neurofibromas",
+        "data_cutoff": "2025-12-16",
+        "intervention": "Selumetinib granules",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Best percentage change in MRI target lesion volume, independent REiNS review",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "16 December 2025 cut-off",
+          "intervention": "Mean −9.61% (SD 20.86), n=13, mean baseline 37.84 mL",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ],
+          "role": "G-BA accepted change from baseline because spontaneous remission was not expected."
+        },
+        {
+          "endpoint": "Confirmed objective response",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "16 December 2025 cut-off",
+          "intervention": "2/13 (15.4%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "role": "supplementary",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "16 December 2025 cut-off",
+          "intervention": "3/13 (23.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade ≥3 events",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "16 December 2025 cut-off",
+          "intervention": "6/13 (46.2%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        },
+        {
+          "endpoint": "Withdrawal due to adverse events",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "16 December 2025 cut-off",
+          "intervention": "0/13",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "GIS-pNF pain, parent proxy",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "Cycle 25, 7-day recall",
+          "intervention": "13/13 pain free vs 9/13 at baseline",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "role": "supplementary",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        },
+        {
+          "endpoint": "PedsQL total score, parent proxy",
+          "population": "Children aged 1 to under 3 with symptomatic, inoperable plexiform neurofibromas in neurofibromatosis type 1",
+          "timing": "Cycle 25, 7-day recall",
+          "intervention": "Adjusted change +5.19 (SE 3.48), n=13",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "role": "supplementary",
+          "group_ids": [
+            "DE-GBA-2026-02-15-D-1285-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/41592259/",
+        "publication_title": "Pharmacokinetics and Safety of Selumetinib Granule Formulation in Children With Symptomatic, Inoperable Neurofibromatosis Type 1-Related Plexiform Neurofibromas (SPRINKLE; phase I/II)",
+        "registry_id": "NCT05309668",
+        "registry": "https://clinicaltrials.gov/study/NCT05309668",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    },
+    {
+      "trial_id": "SPRINT",
+      "name": "SPRINT",
+      "evidence_status": "supplementary",
+      "role": "Directional support from older children only.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": null,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Older children and adolescents",
+        "data_cutoff": null,
+        "intervention": "Selumetinib",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32187457/",
+        "publication_title": "Selumetinib in Children with Inoperable Plexiform Neurofibromas",
+        "registry_id": "NCT01362803",
+        "registry": "https://clinicaltrials.gov/study/NCT01362803",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    },
+    {
+      "trial_id": "KOMET",
+      "name": "KOMET",
+      "evidence_status": "excluded",
+      "role": "Limited transferability of adult data to ages 1 to under 3.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults",
+        "data_cutoff": null,
+        "intervention": "Selumetinib",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40473450/",
+        "publication_title": "Efficacy and safety of selumetinib in adults with neurofibromatosis type 1 and symptomatic, inoperable plexiform neurofibromas (KOMET): a multicentre, international, randomised, placebo-controlled, parallel, double-blind, phase 3 study",
+        "registry_id": "NCT04924608",
+        "registry": "https://clinicaltrials.gov/study/NCT04924608",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Best supportive care",
+      "price_date": "2026-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Selumetinib",
+        "amount": null,
+        "low": 81237.57,
+        "high": 97443.08
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Drug only. The lower bound comes from children aged 1 to under 2 years and the upper bound from those aged 2 to under 3 years. Best supportive care on both sides varies by patient. The respective body surface areas are 0.53 and 0.60 m².",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            13
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-02-15-D-1285-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung der Dosierungen in Abhängigkeit von Körpergewicht (KG) oder\nKörperoberfläche (KOF) wurden die durchschnittlichen Körpermaße aus der amtlichen\nRepräsentativstatistik „Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt.\nDas durchschnittliche Körpergewicht von Kindern im Alter von 1 bis unter 2 Jahren beträgt\n12,7 kg bei einer Körpergröße von 0,84 m. Hieraus ergibt sich eine Körperoberfläche von\n0,53 m² (Berechnung nach Du Bois 1916)8. Das durchschnittliche Körpergewicht von Kindern\nim Alter von 2 bis unter 3 Jahren beträgt 14,8 kg bei einer Körpergröße von 0,93 m. Hieraus\nergibt sich eine Körperoberfläche von 0,60 m² (Berechnung nach Du Bois 1916) 8.\nAls Berechnungsgrundlage wurde das in der Fachinformation von Selumetinib empfohlene\nDosierungsschema basierend auf der Körperoberfläche herangezogen.\n    Bezeichnung der    Dosierung/      Dosis/          Verbrauch        Behand-       Jahresdurch-\n    Therapie           Anwendung       Patientin       nach             lungstage/    schnitts-\n                                       bzw. Patient/   Wirkstärke/      Patientin     verbrauch\n                                       Behand-         Behandlungs-     bzw.          nach\n                                       lungstage       tag              Patient/      Wirkstärke\n                                                                        Jahr\n    Zu bewertendes Arzneimittel\n    Selumetinib\n                       12,5 mg                         2 x 7,5 mg +                   730 x 7,5 mg +\n    Kind 0,53 m² KOF                   25 mg                            365,0\n                       2 x täglich                     2 x 5 mg                       730 x 5 mg\n                       15 mg\n    Kind 0,60 m² KOF                   30 mg           4 x 7,5 mg       365,0         1460 x 7,5 mg\n                       2 x täglich\n    Best-Supportive-\n                       Patientenindividuell unterschiedlich\n    Care\n    Zweckmäßige Vergleichstherapie\n    Best-Supportive-Care\n    Best-Supportive-\n                       Patientenindividuell unterschiedlich\n    Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1311/",
+      "sha256": "131aa6c1f233cbdd31428df69916ef5cd93ab3ce73bd3011391d8fbb65d0b446"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7956/2026-08-06_AM-RL-XII_Selumetinib_D-1285_BAnz.pdf",
+      "sha256": "1e19bf55af8b5252296e4ec67b3f5e9da8bccc89789fa2133953664743a8ba44",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12843/2026-08-06_AM-RL-XII_Selumetinib_D-1285_TrG.pdf",
+      "sha256": "a9a59b0860a5df8d01bf0db70e0889894db044db568a9a50e401ec75fd3b1752",
+      "pages": 16
+    }
+  }
+}

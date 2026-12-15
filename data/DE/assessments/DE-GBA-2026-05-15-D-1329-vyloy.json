@@ -1,0 +1,3733 @@
+{
+  "record_id": "DE-GBA-2026-05-15-D-1329",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Vyloy",
+    "indication": "Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction",
+    "added_benefit": "varies_by_group",
+    "certainty": "varies_by_group",
+    "review_flags": 0,
+    "source_inconsistencies": 4,
+    "patient_groups": 2
+  },
+  "product": {
+    "brand": "Vyloy",
+    "active_substance_de": "Zolbetuximab",
+    "company": "Astellas Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Zolbetuximab"
+  },
+  "indication": {
+    "disease": "Gastric or gastro-oesophageal junction adenocarcinoma",
+    "regimen": "Zolbetuximab plus fluoropyrimidine and platinum chemotherapy. The findings specify capecitabine and oxaliplatin (CAPOX).",
+    "population": "Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction",
+    "biomarker": "HER2-negative, CLDN18.2-positive (moderate to strong membrane staining in ≥75% of tumour cells). PD-L1 CPS ≥1 and <1 assessed separately.",
+    "stage": "Locally advanced inoperable or metastatic",
+    "prior_therapy_condition": "First-line treatment",
+    "approved_wording_de": "Vyloy ist in Kombination mit fluoropyrimidin- und platinhaltiger Chemotherapie zur Erstlinienbehandlung von erwachsenen Patienten mit lokal fortgeschrittenem inoperablem oder metastasiertem HER2-negativem Adenokarzinom des Magens oder des gastroösophagealen Übergangs (gastro-oesophageal junction, GEJ) angezeigt, deren Tumore Claudin (CLDN) 18.2 positiv sind.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2024-09-19",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-05-15-D-1329",
+    "procedure_start": "2026-05-15",
+    "decision_date": "2026-11-05",
+    "decision_url": "https://www.g-ba.de/beschluesse/8092/",
+    "scope": "Reassessment after orphan turnover threshold",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Reassessment after orphan turnover threshold"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyloy",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction with PD-L1 combined positive score (CPS) ≥1",
+      "agency_comparators": [
+        {
+          "name": "Nivolumab plus fluoropyrimidine and platinum chemotherapy (CPS ≥5 only)",
+          "rationale": "Guidelines support adding a checkpoint inhibitor for PD-L1-positive tumours. Nivolumab is an alternative only at CPS ≥5.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7,
+                9,
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pembrolizumab plus fluoropyrimidine and platinum chemotherapy",
+          "rationale": "Guidelines support adding a checkpoint inhibitor for PD-L1-positive tumours. Nivolumab is an alternative only at CPS ≥5.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7,
+                9,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 470,
+        "high": 1340,
+        "note": "Approximate statutory health insurance population. The G-BA adopted the IQWiG adjustment for a larger initial palliative population and a range of CLDN18.2 prevalence estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study identified for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No suitable study was identified in patients with PD-L1 CPS ≥1."
+        ],
+        "decision_drivers": [
+          "No eligible comparison against chemotherapy plus a checkpoint inhibitor."
+        ],
+        "decision_rationale": "For PD-L1 CPS ≥1, the G-BA required fluoropyrimidine and platinum chemotherapy with pembrolizumab or, only for CPS ≥5, nivolumab. The manufacturer identified no suitable study of first-line zolbetuximab against those regimens. The G-BA agreed that this population lacked an eligible comparison.\n\nWith no comparative results for mortality, morbidity, quality of life or adverse events, the G-BA found added benefit unproven for zolbetuximab plus capecitabine and oxaliplatin in patients with CPS ≥1.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Checkpoint inhibitor comparison",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "No proven benefit for CPS ≥1",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              9,
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Nivolumab plus fluoropyrimidine and platinum chemotherapy (CPS ≥5 only) | Pembrolizumab plus fluoropyrimidine and platinum chemotherapy",
+        "comparative_endpoint_status": {
+          "mortality": "No data.",
+          "morbidity": "No data.",
+          "health_related_quality_of_life": "No data.",
+          "adverse_effects": "No data."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              9,
+              14
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-05-15-D-1329-01"
+    },
+    {
+      "population": "Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction with PD-L1 combined positive score (CPS) <1",
+      "agency_comparators": [
+        {
+          "name": "Cisplatin + capecitabine",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Oxaliplatin + capecitabine (CAPOX)",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cisplatin + S-1 (tegafur/gimeracil/oteracil)",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cisplatin + fluorouracil (oesophageal adenocarcinoma only)",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cisplatin + fluorouracil + folinic acid (oesophageal adenocarcinoma only)",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Epirubicin + cisplatin + capecitabine",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Epirubicin + cisplatin + fluorouracil",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Epirubicin + oxaliplatin + capecitabine",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Docetaxel + cisplatin + fluorouracil",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Fluorouracil + oxaliplatin + epirubicin (oesophageal adenocarcinoma only)",
+          "rationale": "The G-BA accepted licensed platinum and fluoropyrimidine doublets or triplets within their specified populations. CAPOX supplied the actual comparison.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 620,
+        "high": 1700,
+        "note": "Approximate statutory health insurance population. The G-BA adopted the IQWiG adjustment for a larger initial palliative population and a range of CLDN18.2 prevalence estimates.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "GLOW"
+      ],
+      "lead_trial_ids": [
+        "GLOW"
+      ],
+      "lead_trial_basis": "The CPS <1 subgroup of GLOW directly compared zolbetuximab plus CAPOX with placebo plus CAPOX.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low risk of bias at study level.",
+          "Patient characteristics were largely balanced in the relevant subgroup."
+        ],
+        "limitations": [
+          "Retrospective testing left roughly one third of the full trial without a known CPS.",
+          "Non-administrative censoring was 20% versus 14%.",
+          "By cycle 7, questionnaire returns were below 70% versus below 60%.",
+          "Inadequate antiemetic prophylaxis prevented interpretation of QLQ-C30 nausea and vomiting. No suitable adverse-event data were available for those symptoms. Palliative radiotherapy was restricted to peripheral bone metastases."
+        ],
+        "decision_drivers": [
+          "The G-BA judged the 3.4-month median survival gain minor.",
+          "No relevant net difference in morbidity, quality of life or harms."
+        ],
+        "decision_rationale": "For CPS <1, capecitabine plus oxaliplatin (CAPOX) was an accepted first-line doublet. GLOW enrolled regardless of PD-L1 expression. Retrospective testing left CPS unknown in 90/254 (35.4%) versus 85/253 (33.6%) patients. Only 84 on zolbetuximab plus CAPOX and 88 on placebo plus CAPOX with confirmed CPS <1 informed this decision.\n\nBy 12 January 2024, deaths in the GLOW subgroup with CPS <1 totalled 54/84 (64.3%) on zolbetuximab plus CAPOX versus 67/88 (76.1%) on placebo plus CAPOX. Median overall survival from randomisation was 15.5 versus 12.1 months (hazard ratio 0.68, 95% CI 0.47–0.99, p = 0.045). The G-BA judged this 3.4-month gain a minor improvement.\n\nA blinded independent committee assessed progression by RECIST 1.1. Progression or death occurred in 50/84 (59.5%) versus 62/88 (70.5%). Median progression-free survival was 8.8 versus 7.3 months (hazard ratio 0.686, 95% CI 0.460–1.021, p = 0.0628). The G-BA showed this endpoint as supplementary. Members differed on the relevance of imaging-only progression alongside separately counted deaths. Evaluable EORTC QLQ-C30 and QLQ-OG25 symptoms, pain intensity and EQ-5D VAS also showed no significant differences.\n\nFirst deterioration of ≥10 points on the EORTC QLQ-C30 global health scale occurred in 47/84 (56.0%) versus 46/88 (52.3%), with medians of 6.3 versus 5.0 months (hazard ratio 0.96, 95% CI 0.62–1.48, p = 0.876). A disadvantage in social functioning appeared only in patients over 65. The G-BA used the result across ages, with a median time to deterioration of 4.4 months in each arm (hazard ratio 0.91, 95% CI 0.60–1.39, p = 0.677).\n\nGrade ≥3 decreased appetite affected 5/83 (6.0%) versus 0/87 (0%). The G-BA counted a disadvantage on the exact test (p = 0.021) and explained that the asymptotic interval used a different method (risk ratio 11.52, 95% CI 0.64–205.20). Serious events occurred in 45/83 (54.2%) versus 45/87 (51.7%), grade ≥3 events in 64/83 (77.1%) versus 57/87 (65.5%), and adverse events led 26/83 (31.3%) versus 22/87 (25.3%) to stop at least one component. None of these broader differences was significant.\n\nNon-administrative censoring of 20% versus 14% raised the risk of bias for survival. Questionnaire returns fell below 70% versus below 60% by cycle 7, about 4.2 months, limiting patient-reported results. Inadequate antiemetic prophylaxis made the QLQ-C30 nausea and vomiting items uninterpretable. The G-BA separately reported no suitable data on nausea or vomiting as adverse events.\n\nThe small survival gain drove the rating because the G-BA found no overall advantage or disadvantage in morbidity, quality of life or harms. Despite low study-level risk of bias, incomplete survival follow-up and questionnaire returns limited confidence to a hint of minor added benefit versus CAPOX for CPS <1.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Population and comparator",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/trials/0",
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "context",
+            "topic": "Progression and symptoms",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/patient_reported_outcomes/2",
+              "/trials/0/patient_reported_outcomes/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "context",
+            "topic": "Health-related quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/4",
+              "/trials/0/patient_reported_outcomes/5"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "tradeoff",
+            "topic": "Appetite loss and other harms",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 6,
+            "role": "limitation",
+            "topic": "Bias and supportive treatment",
+            "evidence_paths": [
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 7,
+            "role": "conclusion",
+            "topic": "Benefit over CAPOX",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion",
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen.",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Oxaliplatin + capecitabine (CAPOX)",
+        "comparative_endpoint_status": {
+          "mortality": "Longer overall survival.",
+          "morbidity": "No relevant difference.",
+          "health_related_quality_of_life": "No relevant difference.",
+          "adverse_effects": "No relevant overall difference despite more severe decreased appetite."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-05-15-D-1329-02"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "GLOW",
+      "name": "GLOW",
+      "evidence_status": "accepted_direct",
+      "role": "The G-BA used only the retrospectively identified CPS <1 subgroup. Of 254 versus 253 patients randomised, 90 (35.4%) versus 85 (33.6%) had unknown CPS and 84 versus 88 entered the relevant subgroup. No effect estimate applies to group a.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction. No previous systemic therapy, moderate to strong CLDN18.2 membrane staining in ≥75% of tumour cells. Entry independent of PD-L1.",
+        "data_cutoff": "2024-01-12",
+        "intervention": "Zolbetuximab plus capecitabine and oxaliplatin (CAPOX)",
+        "trial_control_arms": [
+          "Placebo plus CAPOX"
+        ],
+        "randomised_n": 507,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Time from randomisation to blinded independent review of RECIST 1.1 progression or death from any cause"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Symptoms, pain and general health",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "54/84 deaths (64.3%), median 15.5 months (95% CI 11.8–19.3)",
+          "control": "67/88 deaths (76.1%), median 12.1 months (95% CI 7.8–15.4)",
+          "contrast": "Hazard ratio 0.68, 95% CI 0.47–0.99, p = 0.045, median gain 3.4 months.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "Progression-free survival, supplementary",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "50/84 events (59.5%), median 8.8 months",
+          "control": "62/88 events (70.5%), median 7.3 months",
+          "contrast": "Hazard ratio 0.686, 95% CI 0.460–1.021, p = 0.0628",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only (83 versus 87 in safety analysis)",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "45/83 (54.2%)",
+          "control": "45/87 (51.7%)",
+          "contrast": "Risk ratio 1.05, 95% CI 0.79–1.39, p = 0.794",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade ≥3 events",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only (83 versus 87 in safety analysis)",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "64/83 (77.1%)",
+          "control": "57/87 (65.5%)",
+          "contrast": "Risk ratio 1.18, 95% CI 0.97–1.43, p = 0.106",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "Stopping at least one component due to adverse events",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only (83 versus 87 in safety analysis)",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "26/83 (31.3%)",
+          "control": "22/87 (25.3%)",
+          "contrast": "Risk ratio 1.24, 95% CI 0.77–2.01, p = 0.530",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade ≥3 decreased appetite",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only (83 versus 87 in safety analysis)",
+          "timing": "Final overall survival cut-off 12 January 2024",
+          "intervention": "5/83 (6.0%)",
+          "control": "0/87 (0%)",
+          "contrast": "Risk ratio 11.52, asymptotic 95% CI 0.64–205.20, exact p = 0.021. A 0.5 correction applied to both arms for effect and interval.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30 fatigue, ≥10 points",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "58/84 (69.0%), median 1.5 months",
+          "control": "56/88 (63.6%), median 1.5 months",
+          "contrast": "Hazard ratio 1.02, 95% CI 0.69–1.50, p = 0.885",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "EORTC QLQ-OG25 dysphagia, ≥10 points",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "46/84 (54.8%), median 3.9 months",
+          "control": "40/88 (45.5%), median 6.4 months",
+          "contrast": "Hazard ratio 1.17, 95% CI 0.74–1.82, p = 0.494",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "Pain intensity on 0–10 numeric rating scale",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "47/84 (56.0%), median 6.4 months",
+          "control": "34/88 (38.6%), median 9.2 months",
+          "contrast": "Hazard ratio 1.36, 95% CI 0.86–2.16, p = 0.179",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "EQ-5D VAS health status",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "32/84 (38.1%), median 13.9 months",
+          "control": "35/88 (39.8%), median 6.5 months",
+          "contrast": "Hazard ratio 0.81, 95% CI 0.49–1.35, p = 0.418",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "EORTC QLQ-C30 global health, ≥10 points",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "47/84 (56.0%), median 6.3 months",
+          "control": "46/88 (52.3%), median 5.0 months",
+          "contrast": "Hazard ratio 0.96, 95% CI 0.62–1.48, p = 0.876",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        },
+        {
+          "endpoint": "EORTC QLQ-C30 social function, ≥10 points",
+          "population": "GLOW subgroup with PD-L1 combined positive score (CPS) <1, group b only",
+          "timing": "First deterioration through 12 January 2024",
+          "intervention": "47 events (56.0%), median 4.4 months",
+          "control": "47 events (53.4%), median 4.4 months",
+          "contrast": "Hazard ratio 0.91, 95% CI 0.60–1.39, p = 0.677. Older patients (>65) showed a disadvantage, but the G-BA used the overall subgroup result.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2026-05-15-D-1329-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37524953/",
+        "publication_title": "Zolbetuximab plus CAPOX in CLDN18.2-positive gastric or gastroesophageal junction adenocarcinoma: the randomized, phase 3 GLOW trial",
+        "registry_id": "NCT03653507",
+        "registry": "https://clinicaltrials.gov/study/NCT03653507",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Pembrolizumab + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab + cisplatin + 5-FU",
+        "amount": 93381.97,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Pembrolizumab €870–1,740 and cisplatin and 5-FU €8,700 each. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Pembrolizumab + oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab + oxaliplatin + capecitabine",
+        "amount": 90091.85,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Pembrolizumab €870–1,740 and oxaliplatin €1,740.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + FOLFOX-4",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + FOLFOX-4",
+        "amount": null,
+        "low": 97532.35,
+        "high": 97915.5
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Nivolumab €1,740–2,610, bolus and infused 5-FU and folinic acid €5,220 each, and oxaliplatin €2,610.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + modified FOLFOX-6",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + modified FOLFOX-6",
+        "amount": null,
+        "low": 96369.6,
+        "high": 96786.41
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Nivolumab €1,740–2,610, bolus and infused 5-FU, folinic acid and oxaliplatin €2,610 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + XELOX",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + XELOX",
+        "amount": 84985.3,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Nivolumab and oxaliplatin €1,740 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Pembrolizumab + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab + cisplatin + 5-FU",
+        "amount": 93381.97,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Pembrolizumab €870–1,740 and cisplatin and 5-FU €8,700 each. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Pembrolizumab + oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab + oxaliplatin + capecitabine",
+        "amount": 90091.85,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Pembrolizumab €870–1,740 and oxaliplatin €1,740.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + FOLFOX-4",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + FOLFOX-4",
+        "amount": null,
+        "low": 97532.35,
+        "high": 97915.5
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Nivolumab €1,740–2,610, bolus and infused 5-FU and folinic acid €5,220 each, and oxaliplatin €2,610.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + modified FOLFOX-6",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + modified FOLFOX-6",
+        "amount": null,
+        "low": 96369.6,
+        "high": 96786.41
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Nivolumab €1,740–2,610, bolus and infused 5-FU, folinic acid and oxaliplatin €2,610 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Nivolumab + XELOX",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Nivolumab + XELOX",
+        "amount": 84985.3,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Nivolumab and oxaliplatin €1,740 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. Nivolumab is restricted to PD-L1 CPS ≥5.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13,
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + capecitabine",
+        "amount": 4456.35,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Cisplatin €1,740. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Oxaliplatin + capecitabine",
+        "amount": 10428.04,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. The €1,740 charge is labelled cisplatin under oxaliplatin + capecitabine.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + S-1 (tegafur/gimeracil/oteracil)",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + S-1 (tegafur/gimeracil/oteracil)",
+        "amount": 7718.13,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €114.86–134.91. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Cisplatin €1,740. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + 5-FU",
+        "amount": 5005.63,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Cisplatin €1,740 and 5-FU €1,870 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + 5-FU + folinic acid",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + 5-FU + folinic acid",
+        "amount": 12731.61,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Cisplatin and folinic acid €1,740 each and 5-FU €1,870 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + cisplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + cisplatin + capecitabine",
+        "amount": 9157.92,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Epirubicin and cisplatin €1,740 each. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + cisplatin + 5-FU",
+        "amount": 11575.56,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Epirubicin and cisplatin €1,740 each and 5-FU €36,500 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + oxaliplatin + capecitabine",
+        "amount": 15605.85,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Epirubicin and oxaliplatin €1,740 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + oxaliplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + oxaliplatin + 5-FU",
+        "amount": 18023.49,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Epirubicin and oxaliplatin €1,740 each and 5-FU €36,500.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Docetaxel + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + mFOLFOX6",
+        "amount": null,
+        "low": 128839.14,
+        "high": 131210.96
+      },
+      "comparator_cost": {
+        "name": "Docetaxel + cisplatin + 5-FU",
+        "amount": 9334.4,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. It lists €2,610 each for folinic acid and the bolus and infusion of 5-FU. Comparator preparation charges follow the published table. Docetaxel and cisplatin €1,740 each and 5-FU €8,700 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + capecitabine",
+        "amount": 4456.35,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Cisplatin €1,740. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Oxaliplatin + capecitabine",
+        "amount": 10428.04,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. The €1,740 charge is labelled cisplatin under oxaliplatin + capecitabine.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + S-1 (tegafur/gimeracil/oteracil)",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + S-1 (tegafur/gimeracil/oteracil)",
+        "amount": 7718.13,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €114.86–134.91. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Cisplatin €1,740. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + 5-FU",
+        "amount": 5005.63,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Cisplatin €1,740 and 5-FU €1,870 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Cisplatin + 5-FU + folinic acid",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Cisplatin + 5-FU + folinic acid",
+        "amount": 12731.61,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Cisplatin and folinic acid €1,740 each and 5-FU €1,870 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + cisplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + cisplatin + capecitabine",
+        "amount": 9157.92,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Epirubicin and cisplatin €1,740 each. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            18
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + cisplatin + 5-FU",
+        "amount": 11575.56,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Epirubicin and cisplatin €1,740 each and 5-FU €36,500 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + oxaliplatin + capecitabine",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + oxaliplatin + capecitabine",
+        "amount": 15605.85,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Epirubicin and oxaliplatin €1,740 each.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Epirubicin + oxaliplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Epirubicin + oxaliplatin + 5-FU",
+        "amount": 18023.49,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Epirubicin and oxaliplatin €1,740 each and 5-FU €36,500.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Docetaxel + cisplatin + 5-FU",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Zolbetuximab + CAPOX",
+        "amount": null,
+        "low": 116639.74,
+        "high": 119011.56
+      },
+      "comparator_cost": {
+        "name": "Docetaxel + cisplatin + 5-FU",
+        "amount": 9334.4,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Comparator services cost €271.70–326.88. The separate preparation table lists €1,740 or €2,610 each for zolbetuximab and oxaliplatin. Comparator preparation charges follow the published table. Docetaxel and cisplatin €1,740 each and 5-FU €8,700 as printed. For additional services the reasons use pack prices at 15 September 2025 and the Q3 2025 EBM fee schedule.",
+      "basis": "After statutory rebates. First treatment year. These are separately costed alternatives. The cost table restricts this comparator to oesophageal adenocarcinoma.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            15,
+            16,
+            17,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            31
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1329-02",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 22,
+        "table_layout_de": "Verbrauch:"
+      },
+      {
+        "pdf_page": 23,
+        "table_layout_de": "Bei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,73 m, durchschnittliches Körpergewicht: 78,3 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,92 m² (Berechnung nach Du Bois 1916) 2.\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\na) Erwachsene mit einem lokal fortgeschrittenen inoperablen oder metastasierten HER2-\n   negativen Adenokarzinom des Magens oder des gastroösophagealen Übergangs (GEJ) mit\n   Claudin (CLDN) 18.2-positiven Tumoren mit einer PD-L1-Expression von ≥ 1 (Combined\n   Positive Score; CPS); Erstlinientherapie\n    Bezeichnung          Dosierung/        Dosis/            Verbrauch       Behand-      Jahresdurchschn\n    der Therapie         Anwendung         Patientin bzw.    nach            lungstag     ittsverbrauch\n                                           Patient/          Wirkstärke/     e/           nach Wirkstärke\n                                           Behand-           Behandlungs     Patientin\n                                           lungstage         tag             bzw.\n                                                                             Patient/\n                                                                             Jahr\n\n    Zu bewertendes Arzneimittel\n    Zolbetuximab in Kombination mit Oxaliplatin, Folinsäure, 5-Fluoropuracil (mFOLFOX6)\n    Zolbetuximab (Initiale Einzeldosis)\n                           800 mg/m2                          5 x 300 mg                     5 x 300 mg\n    Zolbetuximab                             1 536,0 mg                           1\n                          = 1 536,0 mg                       + 1 x 100 mg                   + 1 x 100 mg\n    Zolbetuximab (Erhaltungsdosen)\n                           600 mg/m2\n                                             1 152,0 mg       4 x 300 mg        16,4       65,6 x 300 mg\n                          = 1 152,0 mg\n    Zolbetuximab         oder\n                           400 mg/m2                          2 x 300 mg                   50,2 x 300 mg\n                                              768,0 mg                          25,1\n                           = 768,0 mg                        + 2 x 100 mg                 + 50,2 x 100 mg\n    in Kombination mit mFOLFOX6\n                           85 mg/m2\n    Oxaliplatin                               163,2 mg        1 x 200 mg        26,1       26,1 x 200 mg\n                           = 163,2 mg\n                           400 mg/m2\n    Folinsäure                                768,0 mg        1 x 800 mg        26,1       26,1 x 800 mg\n                           = 768,0 mg\n                              Bolus\n    5-FU                   400 mg/m2          768,0 mg        1 x 1000 mg       26,1       26,1 x 1000 mg\n                           = 768,0 mg\n\n\n\n2\n           Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\n           Geschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 24,
+        "table_layout_de": "Bezeichnung        Dosierung/         Dosis/           Verbrauch      Behand-     Jahresdurchschn\nder Therapie       Anwendung          Patientin bzw.   nach           lungstag    ittsverbrauch\n                                      Patient/         Wirkstärke/    e/          nach Wirkstärke\n                                      Behand-          Behandlungs    Patientin\n                                      lungstage        tag            bzw.\n                                                                      Patient/\n                                                                      Jahr\n                    Dauerinfusion\n                    2 400 mg/m2         4 608,0 mg     1 x 5000 mg                26,1 x 5000 mg\n                    = 4 608,0 mg\nZolbetuximab in Kombination mit Oxaliplatin und Capecitabin (CAPOX)\nZolbetuximab (Initiale Einzeldosis)\n                     800 mg/m2                          5 x 300 mg                  5 x 300 mg\nZolbetuximab                            1 536,0 mg                        1\n                    = 1 536,0 mg                       + 1 x 100 mg                + 1 x 100 mg\nZolbetuximab (Erhaltungsdosen)\n                     600 mg/m2\n                                        1 152,0 mg      4 x 300 mg      16,4       65,6 x 300 mg\n                    = 1 152,0 mg\nZolbetuximab       oder\n                     400 mg/m2                          2 x 300 mg                 50,2 x 300 mg\n                                        768,0 mg                        25,1\n                     = 768,0 mg                        + 2 x 100 mg               + 50,2 x 100 mg\nin Kombination mit CAPOX\n                     130 mg/m2                         1 x 200 mg                  17,4 x 200 mg\nOxaliplatin                             249,6 mg                        17,4\n                     = 249,6 mg                        + 1 x 50 mg                 + 17,4 x 50 mg\n                                                                                  1461,6 x 500 mg\n                    1 000 mg/m2                         6 x 500 mg\nCapecitabin                           2 x 1 800,0 mg                   243,6              +\n                    = 1 800,0 mg                       + 4 x 150 mg\n                                                                                   974,4 x 150 mg\n\nZweckmäßige Vergleichstherapie\nNivolumab in Kombination mit 5-Fluorouracil (5-FU) + Folinsäure + Oxaliplatin (FOLFOX-4)\n(nur bei Tumoren mit PD-L1-Expression (CPS ≥ 5))\nNivolumab              240 mg            240 mg         2 x 120 mg      26,1       52,2 x 120 mg\n                        oder              oder             oder         oder\n                       360 mg            360 mg         3 x 120 mg      17,4\n5-FU                 400 mg/m2          768,0 mg       1 x 1 000 mg     52,2      52,2 x 1 000 mg\n                     = 768,0 mg\n                     600 mg/m2          1 152,0 mg     1 x 2 500 mg               52,2 x 2 500 mg\n                    = 1 152,0 mg\nFolinsäure           200 mg/m2          384,0 mg        1 x 400 mg      52,2       52,2 x 400 mg\n                     = 384,0 mg\nOxaliplatin          85 mg/m2           163,2 mg        1 x 200 mg      26,1       26,1 x 200 mg\n                     = 163,2 mg\nNivolumab in Kombination mit 5-Fluorouracil (5-FU) + Folinsäure + Oxaliplatin\n(mod. FOLFOX-6)\n(nur bei Tumoren mit PD-L1-Expression (CPS ≥ 5))"
+      },
+      {
+        "pdf_page": 25,
+        "table_layout_de": "Bezeichnung       Dosierung/       Dosis/           Verbrauch          Behand-     Jahresdurchschn\nder Therapie      Anwendung        Patientin bzw.   nach               lungstag    ittsverbrauch\n                                   Patient/         Wirkstärke/        e/          nach Wirkstärke\n                                   Behand-          Behandlungs        Patientin\n                                   lungstage        tag                bzw.\n                                                                       Patient/\n                                                                       Jahr\nNivolumab             240 mg           240 mg         2 x 120 mg         26,1      52,2 x 120 mg\n                       oder             oder             oder            oder\n                      360 mg           360 mg         3 x 120 mg         17,4\n                    400 mg/m2         768,0 mg       1 x 1000 mg\n                                                                                   26,1 x 1 000 mg\n                    = 768,0 mg\n5-FU                                                                     26,1\n                   2 400 mg/m2       4 608,0 mg      1 x 5000 mg\n                                                                                   26,1 x 5 000 mg\n                   = 4 608,0 mg\n                    400 mg/m2\nFolinsäure                            768,0 mg        1 x 800 mg         26,1      26,1 x 800 mg\n                    = 768,0 mg\n                    85 mg/m2\nOxaliplatin                           163,2 mg        1 x 200 mg         26,1      26,1 x 200 mg\n                    = 163,2 mg\nNivolumab in Kombination mit Capecitabin und Oxaliplatin (XELOX)\n(nur bei Tumoren mit PD-L1-Expression (CPS ≥ 5))\n                      240 mg           240 mg         2 x 120 mg         26,1\nNivolumab              oder             oder             oder            oder      52,2 x 120 mg\n                      360 mg           360 mg         3 x 120 mg         17,4\n                                                                                    1 461,6 x 500\n                   1 000 mg/m2                        6 x 500 mg                          mg\nCapecitabin                           3 600 mg                          243,6\n                    = 1800 mg                        + 4 x 150 mg                          +\n                                                                                   974,4 x 150 mg\n                    130 mg/m2                        1 x 200 mg                      17,4 x 200 mg\nOxaliplatin                           249,6 mg                           17,4\n                    = 249,6 mg                       + 1 x 50 mg                   + 17,4 x 50 mg\nPembrolizumab in Kombination mit Cisplatin und 5-Fluorouracil (5-FU)\n                      200 mg           200 mg         2 x 100 mg         17,4\nPembrolizumab          oder             oder             oder            oder      34,8 x 100 mg\n                      400 mg           400 mg         4 x 100 mg          8,7\n                                                     1 x 100 mg                      87,0 x 100 mg\n                    80 mg/m2\nCisplatin                             153,6 mg       + 1 x 50 mg         87,0       + 87,0 x 50 mg\n                    = 153,6 mg\n                                                     + 1 x 10 mg                   + 87,0 x 10 mg\n                    800 mg/m2\n5-FU                                  1 536 mg       1 x 2 500 mg        87,0      87,0 x 2 500 mg\n                    = 1 536 mg\nPembrolizumab in Kombination mit Oxaliplatin und Capecitabin\n                      200 mg           200 mg         2 x 100 mg         17,4\nPembrolizumab          oder             oder             oder            oder      34,8 x 100 mg\n                      400 mg           400 mg         4 x 100 mg          8,7\n                    130 mg/m2                        1 x 200 mg                      17,4 x 200 mg\nOxaliplatin                           249,6 mg                           17,4\n                    = 249,6 mg                       + 1 x 50 mg                   + 17,4 x 50 mg"
+      },
+      {
+        "pdf_page": 26,
+        "table_layout_de": " Bezeichnung        Dosierung/         Dosis/             Verbrauch       Behand-       Jahresdurchschn\n der Therapie       Anwendung          Patientin bzw.     nach            lungstag      ittsverbrauch\n                                       Patient/           Wirkstärke/     e/            nach Wirkstärke\n                                       Behand-            Behandlungs     Patientin\n                                       lungstage          tag             bzw.\n                                                                          Patient/\n                                                                          Jahr\n                                                                                         1 461,6 x 500\n                     1 000 mg/m2                           6 x 500 mg                          mg\n Capecitabin                             3 600 mg                           243,6\n                      = 1 800 mg                          + 4 x 150 mg                          +\n                                                                                        974,4 x 150 mg\n\nb) Erwachsene mit einem lokal fortgeschrittenen inoperablen oder metastasierten HER2-\n   negativen Adenokarzinom des Magens oder des gastroösophagealen Übergangs (GEJ) mit\n   Claudin (CLDN) 18.2-positiven Tumoren mit einer PD-L1-Expression von < 1 (Combined\n   Positive Score; CPS); Erstlinientherapie\n Bezeichnung       Dosierung/          Dosis/           Verbrauch        Behand-      Jahresdurchschnitt\n der Therapie      Anwendung           Patientin        nach             lungstag     sverbrauch nach\n                                       bzw.             Wirkstärke/      e/           Wirkstärke\n                                       Patient/         Behandlungs-     Patientin\n                                       Behand-          tag              bzw.\n                                       lungstage                         Patient/\n                                                                         Jahr\n\n Zu bewertendes Arzneimittel\n Zolbetuximab in Kombination mit Oxaliplatin, Folinsäure, 5-Fluoropuracil (mFOLFOX6)\n Zolbetuximab (Initiale Einzeldosis)\n                     800 mg/m2                           5 x 300 mg                       5 x 300 mg\n Zolbetuximab                          1 536,0 mg                           1\n                    = 1 536,0 mg                        + 1 x 100 mg                     + 1 x 100 mg\n Zolbetuximab (Erhaltungsdosen)\n                     600 mg/m2\n                                       1 152,0 mg        4 x 300 mg        16,4         65,6 x 300 mg\n                    = 1 152,0 mg\n Zolbetuximab      oder\n                     400 mg/m2                           2 x 300 mg                     50,2 x 300 mg\n                                        768,0 mg                           25,1\n                     = 768,0 mg                         + 2 x 100 mg                   + 50,2 x 100 mg\n in Kombination mit mFOLFOX6\n                     85 mg/m2\n Oxaliplatin                            163,2 mg         1 x 200 mg        26,1         26,1 x 200 mg\n                     = 163,2 mg\n                     400 mg/m2\n Folinsäure                             768,0 mg         1 x 800 mg        26,1         26,1 x 800 mg\n                     = 768,0 mg\n                        Bolus\n                     400 mg/m2          768,0 mg        1 x 1000 mg                    26,1 x 1000 mg\n                     = 768,0 mg\n 5-FU                                                                      26,1\n                    Dauerinfusion\n                    2 400 mg/m2        4 608,0 mg       1 x 5000 mg                    26,1 x 5000 mg\n                    = 4 608,0 mg"
+      },
+      {
+        "pdf_page": 27,
+        "table_layout_de": "Bezeichnung       Dosierung/          Dosis/       Verbrauch      Behand-     Jahresdurchschnitt\nder Therapie      Anwendung           Patientin    nach           lungstag    sverbrauch nach\n                                      bzw.         Wirkstärke/    e/          Wirkstärke\n                                      Patient/     Behandlungs-   Patientin\n                                      Behand-      tag            bzw.\n                                      lungstage                   Patient/\n                                                                  Jahr\nZolbetuximab in Kombination mit Oxaliplatin und Capecitabin (CAPOX)\nZolbetuximab (Initiale Einzeldosis)\n                    800 mg/m2\nZolbetuximab                           1536,0 mg   16 x 100 mg         1         16 x 100 mg\n                   = 1 536,0 mg\nZolbetuximab (Erhaltungsdosen)\n                    600 mg/m2\n                                      1 152,0 mg   12 x 100 mg        16,4     196,8 x 100 mg\n                   = 1 152,0 mg\nZolbetuximab      oder\n                    400 mg/m2\n                                       768,0 mg     8 x 100 mg        25,1     200,8 x 100 mg\n                    = 768,0 mg\nin Kombination mit CAPOX\n                    130 mg/m2                       1 x 200 mg                  17,4 x 200 mg\nOxaliplatin                            249,6 mg                       17,4\n                    = 249,6 mg                      + 1 x 50 mg                 + 17,4 x 50 mg\n                                                                               1461,6 x 500 mg\n                   1 000 mg/m2                      6 x 500 mg\nCapecitabin                            3600,0 mg                   243,6               +\n                   = 1 800,0 mg                    + 4 x 150 mg\n                                                                                974,4 x 150 mg\n\nZweckmäßige Vergleichstherapie\nCisplatin in Kombination mit Capecitabin\n                                                    1 x 100 mg                  17,4 x 100 mg\n                    80 mg/m2\nCisplatin                              153,6 mg     + 1 x 50 mg       17,4      + 17,4 x 50 mg\n                    = 153,6 mg\n                                                    + 1 x 10 mg                 + 17,4 x 10 mg\n                                                                               1461,6 x 500 mg\n                   1 000 mg/m2                      6 x 500 mg\nCapecitabin                            3600 mg                     243,6               +\n                    = 1 800 mg                     + 4 x 150 mg\n                                                                                974,4 x 150 mg\nOxaliplatin in Kombination mit Capecitabin\n                    130 mg/m2                       1 x 200 mg                   17,4 x 200 mg\nOxaliplatin                            249,6 mg                       17,4\n                    = 249,6 mg                      + 1 x 50 mg               + 17,4 x 50 mg\n                                                                               1461,6 x 500 mg\n                   1 000 mg/m2                      6 x 500 mg\nCapecitabin                            3 600 mg                    243,6               +\n                    = 1 800 mg                     + 4 x 150 mg\n                                                                                974,4 x 150 mg\nCisplatin + S-1 (Tegafur/Gimeracil/Oteracil)\n                    75 mg/m2                        1 x 100 mg                   6,0 x 100 mg\nCisplatin                              144,0 mg                       6,0\n                    = 144,0 mg                      + 1 x 50 mg               + 6,0 x 50 mg\nS-1                  25 mg/m2         2 x 48 mg     4 x 15 mg                   1092 x 15 mg\n                                                                   273,0\n(Tegafur/             = 48 mg           = 100 mg         +                           +"
+      },
+      {
+        "pdf_page": 28,
+        "table_layout_de": "Bezeichnung      Dosierung/          Dosis/         Verbrauch        Behand-     Jahresdurchschnitt\nder Therapie     Anwendung           Patientin      nach             lungstag    sverbrauch nach\n                                     bzw.           Wirkstärke/      e/          Wirkstärke\n                                     Patient/       Behandlungs-     Patientin\n                                     Behand-        tag              bzw.\n                                     lungstage                       Patient/\n                                                                     Jahr\nGimeracil/                                            2 x 20 mg                     546 x 20 mg\nOteracil)\nCisplatin in Kombination mit 5-Fluorouracil (5-FU)\n(nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\n                                                     1 x 100 mg                    17,4 x 100 mg\n                    80 mg/m2\nCisplatin                             153,6 mg       + 1 x 50 mg          17,4     + 17,4 x 50 mg\n                    = 153,6 mg\n                                                     + 1 x 10 mg                   + 17,4 x 10 mg\n                    800 mg/m2\n5-FU                                  1536,0 mg      2 x 1 000 mg         87,0   174,0 x 1 000 mg\n                   = 1 536,0 mg\nCisplatin in Kombination mit 5-Fluorouracil (5-FU) und Folinsäure\n(nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\n                                                     1 x 100 mg                    17,4 x 100 mg\n                    80 mg/m2\nCisplatin                             153,6 mg       + 1 x 50 mg          17,4     + 17,4 x 50 mg\n                    = 153,6 mg\n                                                     + 1 x 10 mg                   + 17,4 x 10 mg\n                   800 mg/m2\n5-FU                                  1536,0 mg      2 x 1 000 mg         87,0   174,0 x 1 000 mg\n                   = 1536,0 mg\n                    400 mg/m2\nFolinsäure                            768,0 mg        1 x 800 mg          17,4   17,4 x 800 mg\n                    = 768,0 mg\nEpirubicin in Kombination mit Cisplatin und Capecitabin (ECX)\n                     50 mg/m2\nEpirubicin                             96,0 mg        1 x 100 mg          17,4   17,4 x 100 mg\n                     = 96,0 mg\n                    60 mg/m2                         1 x 100 mg                     17,4 x 100 mg\nCisplatin                             115,2 mg                            17,4\n                    = 115,2 mg                       + 2 x 10 mg                 + 34,8 x 10 mg\n                    625 mg/m2                         4 x 500 mg                   1 460 x 500 mg\nCapecitabin                          1 200,0 mg                           365\n                   = 1 200,0 mg                      + 4 x 150 mg                + 1 460 x 150 mg\nEpirubicin in Kombination mit Cisplatin und 5-Fluorouracil (5-FU) (ECF)\n                     50 mg/m2\nEpirubicin                             96,0 mg        1 x 100 mg          17,4   17,4 x 100 mg\n                     = 96,0 mg\n                    60 mg/m2                         1 x 100 mg                    17,4 x 100 mg\nCisplatin                             115,2 mg                            17,4\n                    = 115,2 mg                       + 2 x 10 mg                   + 34,8 x 10 mg\n                    200 mg/m2\n5-FU                                  384,0 mg        1 x 500 mg          365    365 x 500 mg\n                    = 384,0 mg\nEpirubicin in Kombination mit Oxaliplatin und Capecitabin (EOF)\n                     50 mg/m2\nEpirubicin                             96,0 mg        1 x 100 mg          17,4   17,4 x 100 mg\n                     = 96,0 mg\n                    130 mg/m2                        1 x 200 mg                     17,4 x 200 mg\nOxaliplatin                           249,6 mg                            17,4\n                    = 249,6 mg                       + 1 x 50 mg                 + 17,4 x 50 mg"
+      },
+      {
+        "pdf_page": 29,
+        "table_layout_de": " Bezeichnung     Dosierung/        Dosis/        Verbrauch       Behand-     Jahresdurchschnitt\n der Therapie    Anwendung         Patientin     nach            lungstag    sverbrauch nach\n                                   bzw.          Wirkstärke/     e/          Wirkstärke\n                                   Patient/      Behandlungs-    Patientin\n                                   Behand-       tag             bzw.\n                                   lungstage                     Patient/\n                                                                 Jahr\n                    625 mg/m2                      4 x 500 mg                  1460 x 500 mg\n Capecitabin                        2 400,0 mg                      365\n                   = 1 200,0 mg                   + 4 x 150 mg               + 1460 x 150 mg\n Epirubicin in Kombination mit Oxaliplatin und 5-Fluorouracil (5-FU)\n (nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\n                    50 mg/m2\n Epirubicin                          96,0 mg       1 x 100 mg      17,4      17,4 x 100 mg\n                    = 96,0 mg\n                    130 mg/m2                      1 x 200 mg                  17,4 x 200 mg\n Oxaliplatin                         249,6 mg                      17,4\n                    = 249,6 mg                     + 1 x 50 mg                 + 17,4 x 50 mg\n                    200 mg/m2\n 5-FU                                384,0 mg      1 x 500 mg       365      365 x 500 mg\n                    = 384,0 mg\n Docetaxel in Kombination mit Cisplatin und 5-Fluorouracil (5-FU)\n (nur für Patientinnen und Patienten mit Adenokarzinom des Ösophagus)\n                    75 mg/m2\n Docetaxel                           144,0 mg      1 x 160 mg      17,4      17,4 x 160 mg\n                    = 144,0 mg\n                                                   1 x 100 mg                  17,4 x 100 mg\n                    75 mg/m2\n Cisplatin                           144,0 mg      + 1 x 50 mg     17,4        + 17,4 x 50 mg\n                    = 144,0 mg\n                                                   + 1 x 10 mg                 + 17,4 x 10 mg\n                    750 mg/m2\n 5-FU                               1 440,0 mg    2 x 1 000 mg     87,0      174,0 x 1 000 mg\n                   = 1 440,0 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          22,
+          23,
+          24,
+          25,
+          26,
+          27,
+          28,
+          29
+        ]
+      }
+    ]
+  },
+  "price_basis_references": [
+    {
+      "source": "decision",
+      "page": 12,
+      "date": "2026-09-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. September 2026"
+    },
+    {
+      "source": "decision",
+      "page": 17,
+      "date": "2026-09-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. September 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 16,
+      "date": "2026-09-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe (Stand: 1. September 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 30,
+      "date": "2026-09-01",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe: 1. September 2026"
+    },
+    {
+      "source": "reasons",
+      "page": 31,
+      "date": "2025-09-15",
+      "kind": "Lauer-Taxe",
+      "anchor": "Lauer-Taxe vom 15. September 2025"
+    },
+    {
+      "source": "reasons",
+      "page": 31,
+      "date": "2025/Q3",
+      "kind": "EBM",
+      "anchor": "EBM 2025/Q3"
+    }
+  ],
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "issue": "Oesophageal site restrictions in the gastric and gastro-oesophageal junction comparator list",
+      "note": "Decision pp. 2–3 and reasons pp. 4–5 restrict three chemotherapy options to oesophageal adenocarcinoma although group b is defined by gastric or gastro-oesophageal junction primary sites.",
+      "handling": "Retain the exact site restrictions on each option. The evaluated comparison was CAPOX.",
+      "field_paths": [
+        "/patient_groups/1/agency_comparators"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-05-15-D-1329-S01",
+      "category": "clinical",
+      "status": "documented",
+      "previous_status": "open",
+      "previous_handling": "Retain the exact site restrictions on each option. The evaluated comparison was CAPOX.",
+      "previous_field_paths": [
+        "/patient_groups/1/agency_comparators"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Oesophageal site restrictions in the gastric and gastro-oesophageal junction comparator list",
+      "input_sha256": "d6080675978dfcd4d903a27b9bf4858bf146b150da527a58131c344e0557509c"
+    },
+    {
+      "issue": "Platinum agent in preparation charges",
+      "note": "The oxaliplatin plus capecitabine comparator on p. 15 has a preparation row headed oxaliplatin plus capecitabine on p. 18 that names cisplatin.",
+      "handling": "Preserve the printed label and €1,740 fee separately from the drug total.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15,
+            18
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-05-15-D-1329-S02",
+      "category": "cost",
+      "status": "documented",
+      "field_paths": [
+        "/economic_evidence"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the printed label and €1,740 fee separately from the drug total.",
+      "previous_field_paths": [
+        "/economic_evidence"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Platinum agent in preparation charges",
+      "input_sha256": "d6080675978dfcd4d903a27b9bf4858bf146b150da527a58131c344e0557509c"
+    },
+    {
+      "issue": "5-FU preparation counts and charges",
+      "note": "At €100 per unit, p. 18 lists 87.0 with €1,870 twice. Page 19 lists 36.5 with €36,500 for epirubicin/cisplatin/5-FU and 8.7 with €8,700 for docetaxel/cisplatin/5-FU. The stated counts and totals do not reconcile.",
+      "handling": "Preserve the listed service charges separately without substituting calculated amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-05-15-D-1329-S03",
+      "category": "cost",
+      "status": "documented",
+      "field_paths": [
+        "/economic_evidence"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the listed service charges separately without substituting calculated amounts.",
+      "previous_field_paths": [
+        "/economic_evidence"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "5-FU preparation counts and charges",
+      "input_sha256": "d6080675978dfcd4d903a27b9bf4858bf146b150da527a58131c344e0557509c"
+    },
+    {
+      "issue": "Docetaxel comparator scope",
+      "note": "The comparator list on p. 3 includes docetaxel plus cisplatin and 5-FU without the oesophageal adenocarcinoma restriction printed for that regimen in the cost and preparation tables.",
+      "handling": "Retain the qualification on the economic rows and keep the clinical comparator list separate.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            17,
+            19
+          ]
+        }
+      ],
+      "id": "DE-GBA-2026-05-15-D-1329-S04",
+      "category": "cost",
+      "status": "documented",
+      "field_paths": [
+        "/economic_evidence"
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain the qualification on the economic rows and keep the clinical comparator list separate.",
+      "previous_field_paths": [
+        "/economic_evidence"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Docetaxel comparator scope",
+      "input_sha256": "d6080675978dfcd4d903a27b9bf4858bf146b150da527a58131c344e0557509c"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2026-05-15-D-1329-S01",
+      "DE-GBA-2026-05-15-D-1329-S02",
+      "DE-GBA-2026-05-15-D-1329-S03",
+      "DE-GBA-2026-05-15-D-1329-S04"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1343/",
+      "sha256": "569a306df9948ab443147db8b70c0103df8c807dd292ad41b47b9f7cd5ecf0ff"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf",
+      "sha256": "64818a2e8ad6415ecf41d8472d48d0c87890117714b3885455328d9284383392",
+      "pages": 20
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13082/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329_TrG.pdf",
+      "sha256": "4ad26d63633c3d2df1fa52494cbb3f4d4fc1195c63d000005fb0d9d8ea7898bb",
+      "pages": 34
+    }
+  }
+}

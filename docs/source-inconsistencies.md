@@ -1,12 +1,12 @@
 # Source inconsistencies
 
-367 documented choices · 13 notes verified against primary documents · 0 open questions
+434 documented choices · 19 notes verified against primary documents · 0 open questions
 
 The entries below come from the indication files. A documented choice records how the project handled a difference. Only the agency can confirm the cause or issue a correction. Economic quantities are costing assumptions.
 
 [Handling policy](inconsistency-handling.md) · [All assessments](assessments.md)
 
-Policy 1.0 covers 40 audit notes, 5 official amendments and 322 warnings in the public data. The 13 pilot notes predate these levels. Procedures held for manual review are excluded.
+Policy 1.0 covers 51 audit notes, 10 official amendments and 392 warnings in the public data. Procedures held for manual review are excluded.
 
 ## Clinical definitions
 
@@ -2710,6 +2710,26 @@ Retain the G-BA table and its study-specific definition. Preserve the competing 
 
 [JSON](../data/DE/assessments/DE-GBA-2025-07-01-D-1212-opdivo.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7592/2025-12-18_AM-RL-XII_Nivolumab_D-1212_BAnz.pdf#page=5) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12191/2025-12-18_AM-RL-XII_Nivolumab_D-1212_TrG.pdf#page=8)
 
+### Ondexxya · Adults taking apixaban or rivaroxaban who need reversal of anticoagulation for life-threatening or uncontrolled bleeding · L3 · warning · Serious thrombotic events
+
+**Check statistical interpretation of Thrombotische Ereignisse (SUEs)**
+
+Decision p. 5 reports a serious thrombotic event risk ratio of 1.94 (95% CI 0.99–3.79), p = 0.047. Retain both despite the interval including one and preserve the significant disadvantage in Reasons p. 12.
+
+Keep the reported interval and p-value together and follow the G-BA interpretation. The interval includes one and the nominal p-value is below 0.05.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-07-01-D-1217-ondexxya.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7646/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_BAnz.pdf#page=5) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12270/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_TrG.pdf#page=12)
+
+### Ondexxya · Adults taking apixaban or rivaroxaban who need reversal of anticoagulation for life-threatening or uncontrolled bleeding · L1 · audit · Subgroup and outcome denominators
+
+**Subgroup and outcome denominators**
+
+Reasons p. 8 reports 241 versus 233 people in the apixaban or rivaroxaban subgroup. Decision pp. 4–6 use 239 versus 232 for mortality, procedures and safety, and 218 versus 216 for functional impairment. Retain the respective subgroup and analysis counts.
+
+Preserve the subgroup size and the distinct analysis populations with their endpoints.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-07-01-D-1217-ondexxya.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7646/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_BAnz.pdf#page=4) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7646/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_BAnz.pdf#page=5) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7646/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_BAnz.pdf#page=6) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12270/2026-01-22_AM-RL-XII_Andexanet-alfa_D-1217_TrG.pdf#page=8)
+
 ### Skyclarys · Adults and adolescents aged 16 years or older with Friedreich ataxia · L3 · warning · MOXIe total mFARS change columns
 
 **Clinical source discrepancy**
@@ -2720,7 +2740,467 @@ Use the published contrast and baseline values. Do not read the repeated sample 
 
 [JSON](../data/DE/assessments/DE-GBA-2025-07-01-D-1218-skyclarys.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7594/2025-12-18_AM-RL-XII_Omaveloxolon_D-1218_BAnz.pdf#page=4)
 
-### Blincyto · Newly diagnosed adult ALL
+### Imfinzi · Adults with limited-stage small cell lung cancer without progression after platinum-based chemoradiotherapy · L3 · warning · Pneumonitis significance
+
+**Pneumonitis significance**
+
+Decision p. 7 reports pneumonitis risk ratio 1.26 (95% CI 1.00–1.61), p = 0.055. Reasons p. 8 calls this a statistically significant disadvantage. Retain both and the overall neutral safety assessment on Reasons p. 9.
+
+Preserve the nominal p-value and the committee’s assessment of overall safety. Do not infer significance from the narrative alone.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-08-01-D-1226-imfinzi.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7653/2026-01-22_AM-RL-XII_Durvalumab_D-1226_BAnz.pdf#page=7) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12277/2026-01-22_AM-RL-XII_Durvalumab_D-1226_TrG.pdf#page=8) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12277/2026-01-22_AM-RL-XII_Durvalumab_D-1226_TrG.pdf#page=9)
+
+### Imfinzi · Adults with limited-stage small cell lung cancer without progression after platinum-based chemoradiotherapy · L3 · warning · Severity grading
+
+**Severity grading**
+
+Decision pp. 6–7 specify CTCAE grades 3 and 4 and report grade 5 separately in the footnotes. Reasons p. 8 refers to grade ≥3. Use grades 3 and 4 for the displayed severe event estimates.
+
+Keep grade 5 events separate where presented in the decision.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-08-01-D-1226-imfinzi.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7653/2026-01-22_AM-RL-XII_Durvalumab_D-1226_BAnz.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7653/2026-01-22_AM-RL-XII_Durvalumab_D-1226_BAnz.pdf#page=7) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12277/2026-01-22_AM-RL-XII_Durvalumab_D-1226_TrG.pdf#page=8)
+
+### Imfinzi · Adults with resectable muscle-invasive bladder cancer eligible for platinum-based chemotherapy in the perioperative setting · L3 · warning · Death component of the failure composite
+
+**Death component of the failure composite**
+
+Decision p. 4 marks the death component of the failure composite with footnote f. Decision p. 8 notes differing figures in Module 4 and the study report. Use the published composite and overall survival estimates and omit the disputed component from inference.
+
+Retain the composite and overall survival. Omit the disputed component count from inference.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-08-01-D-1227-imfinzi.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=4) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7656/2026-01-22_AM-RL-XII_Durvalumab_D-1227_BAnz.pdf#page=8)
+
+### Nubeqa · Adult men with metastatic hormone-sensitive prostate cancer · L3 · warning · Severe adverse event heading
+
+**Severe adverse event heading**
+
+Decision p. 6 labels severe events grade ≥3. Reasons p. 11 uses grades 3–4 in the heading but grade ≥3 in the interpretation. Use the decision threshold.
+
+Use the decision threshold for results and preserve the discrepancy in the heading.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-08-15-D-1233-nubeqa.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7696/2026-02-19_AM-RL-XII-XIIa_Darolutamid_D-1233_BAnz.pdf#page=6) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12357/2026-02-19_AM-RL-XII-XIIa_Darolutamid_D-1233_TrG.pdf#page=11)
+
+### Leqembi · Adults with clinically diagnosed mild cognitive impairment or mild dementia due to Alzheimer’s disease, confirmed amyloid pathology and zero or one copy of ApoE ε4 · L3 · warning · Symptomatic ARIA
+
+**Check statistical interpretation of symptomatische ARIA Ereignissej**
+
+Decision p. 8 reports a confidence interval including one despite p = 0.034 for symptomatic amyloid-related imaging abnormalities in mild dementia. Reasons p. 17 acknowledges the discrepancy and records a disadvantage. Preserve both statistics and that interpretation.
+
+Keep the reported interval and p-value together and follow the G-BA interpretation. The interval includes one and the nominal p-value is below 0.05.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-09-01-D-1054-leqembi.json) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7692/2026-02-19_AM-RL-XII_Lecanemab_D-1054_BAnz.pdf#page=8) · [Reasons p. 17](https://www.g-ba.de/downloads/40-268-12353/2026-02-19_AM-RL-XII_Lecanemab_D-1054_TrG.pdf#page=17)
+
+### Leqembi · Adults with clinically diagnosed mild cognitive impairment or mild dementia due to Alzheimer’s disease, confirmed amyloid pathology and zero or one copy of ApoE ε4 · L3 · warning · Symptomatic ARIA in mild cognitive impairment
+
+**Symptomatic ARIA in mild cognitive impairment**
+
+Decision p. 5 reports a confidence interval including one despite p = 0.016 for symptomatic amyloid-related imaging abnormalities in mild cognitive impairment. Reasons p. 15 acknowledges the discrepancy and records a disadvantage. Preserve both statistics and that interpretation.
+
+Preserve the interval and nominal test with the agency interpretation for mild cognitive impairment.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-09-01-D-1054-leqembi.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7692/2026-02-19_AM-RL-XII_Lecanemab_D-1054_BAnz.pdf#page=5) · [Reasons p. 15](https://www.g-ba.de/downloads/40-268-12353/2026-02-19_AM-RL-XII_Lecanemab_D-1054_TrG.pdf#page=15)
+
+### Tivdak · Adult women with recurrent or metastatic cervical cancer and progression during or after prior systemic therapy · L1 · audit · Tisotumab vedotin name
+
+**Tisotumab vedotin name**
+
+Reasons pp. 11 and 13 call the drug Trastuzumab vedotin in two evidence-gap passages. Decision pp. 2–3 and Reasons pp. 10–11 and 14 identify tisotumab vedotin and confirm the findings. Use the decision name.
+
+Use the name in the final decision. The passages concern the same assessment.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-09-01-D-1236-tivdak.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7694/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_BAnz.pdf#page=2) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-7694/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_BAnz.pdf#page=3) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12355/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_TrG.pdf#page=10) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12355/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_TrG.pdf#page=11) · [Reasons p. 13](https://www.g-ba.de/downloads/40-268-12355/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_TrG.pdf#page=13)
+
+### Tivdak · Adult women with recurrent or metastatic cervical cancer and progression during or after prior systemic therapy · L3 · warning · Trial analysis status
+
+**Trial analysis status**
+
+Reasons p. 12 describes 24 July 2023 as both final and a prespecified interim analysis. Record it as the submitted cut only. The later 16 January 2024 analysis was unavailable for this assessment.
+
+Use the calendar date of the submitted analysis. Do not substitute the later data cut.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-09-01-D-1236-tivdak.json) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12355/2026-02-19_AM-RL-XII_Tisotumab-vedotin_D-1236_TrG.pdf#page=12)
+
+### Tevimbra · Adults receiving first-line treatment for metastatic nasopharyngeal carcinoma or recurrent disease unsuitable for curative surgery or radiotherapy · L3 · warning · Severe immune-mediated events
+
+**Check statistical interpretation of Immun- vermittelte schwere UEs**
+
+Decision p. 7 reports a hazard ratio of 6.98 (95% CI 0.86–56.74), p = 0.034 for severe immune-mediated adverse events. Retain both figures and the significant disadvantage described in Reasons p. 8.
+
+Keep the reported interval and p-value together and follow the G-BA interpretation. The interval includes one and the nominal p-value is below 0.05.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-10-01-D-1250-tevimbra.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7733/2026-03-19_AM-RL-XII_Tislelizumab_D-1250_BAnz.pdf#page=7) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12452/2026-03-19_AM-RL-XII_Tislelizumab_D-1250_TrG.pdf#page=8)
+
+### Enhertu · Adults with advanced HER2-positive gastric or gastro-oesophageal junction adenocarcinoma after trastuzumab-based first-line treatment · L3 · warning · Severe adverse event definitions
+
+**Severe adverse event definitions**
+
+Decision p. 5 labels overall severe adverse events CTCAE grade 3 or 4. Reasons p. 9 uses grade ≥3. Preserve the published table heading and the G-BA finding of no significant overall difference.
+
+Use the table threshold for counts. Preserve the finding of no significant overall difference.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-10-01-D-1257-enhertu.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7732/2026-03-19_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_BAnz.pdf#page=5) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12451/2026-03-19_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_TrG.pdf#page=9)
+
+### Kisunla · Adults with clinically diagnosed mild cognitive impairment or mild dementia due to Alzheimer’s disease, confirmed amyloid pathology and either one or no APOE ε4 alleles · L3 · warning · Infusion reaction estimates
+
+**Infusion reaction estimates**
+
+Decision p. 7 prints infusion reaction risk ratios of 13.76 (95% CI 0.80 to >100, p = 0.015) and 15.56 (95% CI 0.91 to >100, p = 0.007). Both intervals include one despite the reported p-values. Reasons p. 19 interprets a significant disadvantage. Retain both tests and the agency interpretation.
+
+Record both intervals and tests. Retain the committee’s interpretation of harm.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-01-D-1254-kisunla.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7776/2026-04-16_AM-RL-XII_Donanemab_D-1254_BAnz.pdf#page=7) · [Reasons p. 19](https://www.g-ba.de/downloads/40-268-12549/2026-04-16_AM-RL-XII_Donanemab_D-1254_TrG.pdf#page=19)
+
+### Omjjara · Adults with moderate or severe anaemia and primary myelofibrosis, post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis requiring treatment of disease-related splenomegaly or symptoms, either JAK inhibitor-naive or previously treated with ruxolitinib · L3 · warning · Severe adverse event definition
+
+**Severe adverse event definition**
+
+Decision p. 8 labels severe events as CTCAE grades 3 or 4. Reasons p. 12 uses grade ≥3. Retain the decision definition for these counts.
+
+Keep grades 3 or 4 for the table and retain the wider grade definition in the reasons.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-01-D-1259-omjjara.json) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7777/2026-04-16_AM-RL-XII_Momelotinib_D-1259_BAnz.pdf#page=8) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12550/2026-04-16_AM-RL-XII_Momelotinib_D-1259_TrG.pdf#page=12)
+
+### Ayvakyt · Adults with indolent systemic mastocytosis and moderate to severe symptoms inadequately controlled by symptomatic treatment · L3 · warning · Skin symptom response
+
+**Skin symptom response**
+
+Decision p. 4 gives 70/141 alongside 51.1% for skin symptom response with avapritinib. Reasons p. 8 confirms the direction. Retain the printed values and risk ratio without inferring a corrected percentage.
+
+Keep the printed 70/141 and 51.1% together. Use the reported comparison without deriving a revised response rate.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-01-D-1261-ayvakyt.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7810/2026-05-07_AM-RL-XII_Avapritinib_D-1261_BAnz.pdf#page=4) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12605/2026-05-07_AM-RL-XII_Avapritinib_D-1261_TrG.pdf#page=8)
+
+### Voranigo · Adults and adolescents aged at least 12 years weighing ≥40 kg with predominantly non-enhancing grade 2 astrocytoma or oligodendroglioma harbouring an IDH1-R132 or IDH2-R172 mutation, treated only by surgery and without immediate need for radiotherapy or chemotherapy · L3 · warning · Severe adverse event definition
+
+**Severe adverse event definition**
+
+Decision p. 6 defines severe events as CTCAE grade 3 or 4. Reasons p. 9 uses grade ≥3. Keep the table definition for the numerical estimate.
+
+Use the CTCAE grades 3 or 4 definition for the table and preserve the broader wording in the reasons.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1256-voranigo.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7807/2026-05-07_AM-RL-XII_Vorasidenib_D-1256_BAnz.pdf#page=6) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12602/2026-05-07_AM-RL-XII_Vorasidenib_D-1256_TrG.pdf#page=9)
+
+### Voranigo · Adults and adolescents aged at least 12 years weighing ≥40 kg with predominantly non-enhancing grade 2 astrocytoma or oligodendroglioma harbouring an IDH1-R132 or IDH2-R172 mutation, treated only by surgery and without immediate need for radiotherapy or chemotherapy · L3 · warning · FACT-Br analysis denominators
+
+**FACT-Br analysis denominators**
+
+For 156 and 143 participants the table gives 19 and 20 events, respectively, with percentages of 11.3% and 12.3%. These do not reconcile with the displayed denominators.
+
+Keep the event counts, analysis sizes and hazard ratio without substituting a percentage.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1256-voranigo.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7807/2026-05-07_AM-RL-XII_Vorasidenib_D-1256_BAnz.pdf#page=5) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12602/2026-05-07_AM-RL-XII_Vorasidenib_D-1256_TrG.pdf#page=9) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12602/2026-05-07_AM-RL-XII_Vorasidenib_D-1256_TrG.pdf#page=11)
+
+### Koselugo · Children and adolescents aged 3 to under 18 years with symptomatic, inoperable plexiform neurofibromas associated with neurofibromatosis type 1 · L3 · warning · Supplementary global impression of change
+
+**Supplementary global impression of change**
+
+The table pairs 15/29 with 44.1% before cycle 13 and 8/13 with 57.1% before cycle 25 for tumour pain. The percentages do not match the denominators.
+
+Retain the source rows here and omit these supplementary percentages from the clinical findings.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1265-koselugo.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7808/2026-05-07_AM-RL-XII_Selumetinib_D-1265_BAnz.pdf#page=4)
+
+### Koselugo · Adults with symptomatic, inoperable plexiform neurofibromas associated with neurofibromatosis type 1 · L3 · warning · PGIS chronic pain response
+
+**PGIS chronic pain response**
+
+Decision p. 5 lists 20/56 alongside 51.8% for chronic pain improvement on PGIS with selumetinib. Reasons p. 9 supports a pain advantage. Retain the separate numerical rating scale estimates and omit the inconsistent PGIS counts.
+
+Omit the disputed count from comparative analysis. Distinguish the numerical rating scale result.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1266-koselugo.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7809/2026-05-07_AM-RL-XII_Selumetinib_D-1266_BAnz.pdf#page=5) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12604/2026-05-07_AM-RL-XII_Selumetinib_D-1266_TrG.pdf#page=9)
+
+### Koselugo · Adults with symptomatic, inoperable plexiform neurofibromas associated with neurofibromatosis type 1 · L1 · audit · Footnote on severe adverse events
+
+**Footnote on severe adverse events**
+
+The grade row points to an EQ-5D footnote. The adjacent adverse event definition and reasons support grade 3 or higher.
+
+Keep grade 3 or higher for the severe event analysis.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1266-koselugo.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7809/2026-05-07_AM-RL-XII_Selumetinib_D-1266_BAnz.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7809/2026-05-07_AM-RL-XII_Selumetinib_D-1266_BAnz.pdf#page=7) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12604/2026-05-07_AM-RL-XII_Selumetinib_D-1266_TrG.pdf#page=11)
+
+### Koselugo · Adults with symptomatic, inoperable plexiform neurofibromas associated with neurofibromatosis type 1 · L3 · warning · Severe infections
+
+**Severe infections**
+
+The risk ratio of 6.25 has a 95% confidence interval of 0.77 to 50.65 and p = 0.048. The reasons identify a disadvantage.
+
+Keep the test and interval together. This estimate remains outside the main summary.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-11-15-D-1266-koselugo.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7809/2026-05-07_AM-RL-XII_Selumetinib_D-1266_BAnz.pdf#page=7) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12604/2026-05-07_AM-RL-XII_Selumetinib_D-1266_TrG.pdf#page=11)
+
+### Scemblix · Adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase, first line or after one prior tyrosine kinase inhibitor · L3 · warning · Bosutinib in ASC4FIRST
+
+**Bosutinib in ASC4FIRST**
+
+Decision p. 12 footnote a omits bosutinib from ASC4FIRST. Decision pp. 2–3 and Reasons p. 9 explicitly include bosutinib. The comparison follows the updated analysis.
+
+Retain the comparator in the updated analysis and the final decision.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-01-D-1267-scemblix.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=2) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=3) · [Decision p. 12](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=12) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12638/2026-05-21_AM-RL-XII_Asciminib_D-1267_TrG.pdf#page=9)
+
+### Scemblix · Adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase, first line or after one prior tyrosine kinase inhibitor · L3 · warning · Severe adverse event threshold
+
+**Severe adverse event threshold**
+
+Decision pp. 3 and 11 describe grade 3 or 4 adverse events. Reasons p. 12 uses grade ≥3. The estimate follows the decision table.
+
+Preserve the decision threshold with each estimate.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-01-D-1267-scemblix.json) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=3) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=11) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12638/2026-05-21_AM-RL-XII_Asciminib_D-1267_TrG.pdf#page=12)
+
+### Scemblix · Adults with Philadelphia chromosome-positive chronic myeloid leukaemia in chronic phase, first line or after one prior tyrosine kinase inhibitor · L3 · warning · Reported symptom and event percentages
+
+**Reported symptom and event percentages**
+
+Decision p. 5 reports 50/201 as 25.9% for fatigue and 24/201 as 11.7% for nausea and vomiting. Decision p. 11 reports 191/200 as 95.9% for any adverse event, repeated in Reasons p. 11. These counts and percentages do not reconcile. The affected estimates are omitted.
+
+Keep the original values in this note and omit the disputed estimates from inference.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-01-D-1267-scemblix.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=5) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7819/2026-05-21_AM-RL-XII_Asciminib_D-1267_BAnz.pdf#page=11) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12638/2026-05-21_AM-RL-XII_Asciminib_D-1267_TrG.pdf#page=11)
+
+### Fabhalta · Adults with complement 3 glomerulopathy · L1 · audit · SF-36 component labels
+
+**SF-36 component labels**
+
+Decision p. 5 labels both physical and mental SF-36 summaries MCS. Reasons p. 9 distinguishes physical PCS from mental MCS. Retain the separate domains, both unusable.
+
+Keep PCS and MCS distinct. Neither domain provided usable evidence.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1270-fabhalta.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7847/2026-06-04_AM-RL-XII_Iptacopan_D-1270_BAnz.pdf#page=5) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12677/2026-06-04_AM-RL-XII_Iptacopan_D-1270_TrG.pdf#page=9)
+
+### Opdivo · Adults with completely resected muscle-invasive urothelial carcinoma, tumour-cell PD-L1 ≥1% and a high recurrence risk who are ineligible for cisplatin or have already received neoadjuvant cisplatin chemotherapy · L3 · warning · Immune-mediated serious adverse events
+
+**Check statistical interpretation of immunvermittelte SUEn**
+
+Decision p. 14 reports a serious immune-mediated event hazard ratio of 2.49 (95% CI 0.97–6.37), p = 0.049. Keep the Cox interval and log-rank test with the disadvantage identified on Reasons p. 10.
+
+Keep the reported interval and p-value together and follow the G-BA interpretation. The interval includes one and the nominal p-value is below 0.05.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1280-opdivo.json) · [Decision p. 14](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=14) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=10)
+
+### Opdivo · Adults with completely resected muscle-invasive urothelial carcinoma, tumour-cell PD-L1 ≥1% and a high recurrence risk who are ineligible for cisplatin or have already received neoadjuvant cisplatin chemotherapy · L3 · warning · Severe gastrointestinal disorders
+
+**Check statistical interpretation of Erkrankungen des Gastrointestinal- trakts (SOC, schwere UEk)**
+
+Decision p. 14 reports a severe gastrointestinal event hazard ratio of 0.44 (95% CI 0.19–1.01), p = 0.047. Retain the Cox interval and log-rank test with the advantage identified on Reasons p. 11.
+
+Keep the reported interval and p-value together and follow the G-BA interpretation. The interval includes one and the nominal p-value is below 0.05.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1280-opdivo.json) · [Decision p. 14](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=14) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=11)
+
+### Opdivo · Adults with completely resected muscle-invasive urothelial carcinoma, tumour-cell PD-L1 ≥1% and a high recurrence risk who are ineligible for cisplatin or have already received neoadjuvant cisplatin chemotherapy · L3 · warning · EQ-5D deterioration on nivolumab
+
+**EQ-5D deterioration on nivolumab**
+
+Decision p. 12 prints 68/126 (53.5%) for EQ-5D deterioration on nivolumab. The percentage and count disagree. Keep the printed values and use the time-to-event analysis interpreted in Reasons p. 10.
+
+Preserve the published count, percentage and comparative finding separately. Do not replace the percentage by division.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1280-opdivo.json) · [Decision p. 12](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=12) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=10)
+
+### Opdivo · Adults with completely resected muscle-invasive urothelial carcinoma, tumour-cell PD-L1 ≥1% and a high recurrence risk who are ineligible for cisplatin or have already received neoadjuvant cisplatin chemotherapy · L3 · warning · Diarrhoea event rate
+
+**Diarrhoea event rate**
+
+The nivolumab row pairs 41/127 with 33.6%. The counts and percentage do not reconcile.
+
+Retain the finding of no significant difference and omit the disputed percentage from the evidence summary.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1280-opdivo.json) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=11) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=9)
+
+### Minjuvi · Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least one systemic line. · L3 · warning · Severe-event labels
+
+**Severe-event labels**
+
+The overall tables use grades 3 or 4. The reasons use grade ≥3 for specific severe events.
+
+Keep the table definition for totals. Preserve the specific-event labels separately.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-01-15-D-1274-minjuvi.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7902/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_BAnz.pdf#page=7) · [Decision p. 12](https://www.g-ba.de/downloads/39-261-7902/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_BAnz.pdf#page=12) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12759/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_TrG.pdf#page=8)
+
+### Minjuvi · Adults with relapsed or refractory grade 1–3a follicular lymphoma after at least one systemic line. · L3 · warning · Statistical tests and confidence intervals for selected harms
+
+**Statistical tests and confidence intervals for selected harms**
+
+Printed p-values below 0.05 coexist with intervals crossing 1 for COVID-19 pneumonia after one line and febrile neutropenia and gastrointestinal disorders after at least two. The agency reports post hoc stratified testing.
+
+Preserve both and use the agency interpretation of no overall harm difference.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-01-15-D-1274-minjuvi.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7902/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_BAnz.pdf#page=7) · [Decision p. 12](https://www.g-ba.de/downloads/39-261-7902/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_BAnz.pdf#page=12) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12759/2026-07-02_AM-RL-XII_Tafasitamab_D-1274_TrG.pdf#page=8)
+
+### Dawnzera · Adults and adolescents aged 12 or older with recurrent hereditary angioedema attacks requiring routine prophylaxis. · L3 · warning · Indirect discontinuation estimate
+
+**Indirect discontinuation estimate**
+
+The decision reports n. b. for the indirect comparison, while the reasons describe no significant difference.
+
+Leave /trials/0/safety/3/contrast null and preserve both statements.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1284-dawnzera.json) · [Decision p. 9](https://www.g-ba.de/downloads/39-261-7964/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_BAnz.pdf#page=9) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12869/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_TrG.pdf#page=9) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12869/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_TrG.pdf#page=10)
+
+### Dawnzera · Adults and adolescents aged 12 or older with recurrent hereditary angioedema attacks requiring routine prophylaxis. · L3 · warning · APeX-2 placebo denominator for any adverse event
+
+**APeX-2 placebo denominator for any adverse event**
+
+The supplementary row gives 30 (76.9%) with N=40, while the serious event and discontinuation rows give N=39.
+
+Do not substitute denominators. Retain 39 for the specific safety estimates and omit the supplementary aggregate.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1284-dawnzera.json) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7964/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_BAnz.pdf#page=8) · [Decision p. 9](https://www.g-ba.de/downloads/39-261-7964/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_BAnz.pdf#page=9) · [Reasons p. 7](https://www.g-ba.de/downloads/40-268-12869/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_TrG.pdf#page=7)
+
+### Tepezza · Adults with moderate to severe thyroid eye disease. · L3 · warning · GO-QoL visual function footnotes
+
+**GO-QoL visual function footnotes**
+
+The decision attaches h to the p-value and k to the placebo changes. Footnote k describes an unrounded p-value below 0.05 and h describes follow-up availability. The reasons explicitly call the effect significant.
+
+Keep printed p = 0.050 and the G-BA interpretation in the chronic group. Do not reassign footnotes.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1296-tepezza.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7969/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_BAnz.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7969/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_BAnz.pdf#page=7) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12874/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_TrG.pdf#page=12)
+
+### Verzenios · Premenopausal and postmenopausal women with hormone receptor-positive, HER2-negative, node-positive early breast cancer at high risk of recurrence, for adjuvant treatment. · L3 · warning · Premenopausal EQ-5D VAS footnote
+
+**Premenopausal EQ-5D VAS footnote**
+
+The table cites footnote e (0–52 symptom scale) for EQ-5D VAS despite a baseline of 77.9. Footnote f describes health status on a 0–100 scale.
+
+Keep the reported EQ-5D change in /trials/0/patient_reported_outcomes/1 without assigning a scale range.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1303-verzenios.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7965/2026-08-20_AM-RL-XII_Abemaciclib_D-1303_BAnz.pdf#page=5) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7965/2026-08-20_AM-RL-XII_Abemaciclib_D-1303_BAnz.pdf#page=6) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12870/2026-08-20_AM-RL-XII_Abemaciclib_D-1303_TrG.pdf#page=11)
+
+### Inluriyo · Adults with ER-positive, HER2-negative, locally advanced or metastatic breast cancer with an activating ESR1 mutation after disease progression on endocrine therapy. · L3 · warning · First-line tamoxifen restrictions
+
+**First-line tamoxifen restrictions**
+
+The decision limits premenopausal use to women without previous (neo)adjuvant tamoxifen. The reasons also discuss retreatment with ovarian suppression after a gap exceeding 12 months.
+
+Retain the decision restriction for /patient_groups/0/agency_comparators/0.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-15-D-1313-inluriyo.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7993/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_BAnz.pdf#page=2) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-12907/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_TrG.pdf#page=8)
+
+### Inluriyo · Adults with ER-positive, HER2-negative, locally advanced or metastatic breast cancer with an activating ESR1 mutation after disease progression on endocrine therapy. · L3 · warning · Later-line survival table footnotes
+
+**Later-line survival table footnotes**
+
+Page 9 labels the comparator fulvestrant with footnote a and the p-value with d. The legend on page 11 has only a–c, with a describing statistics. The reasons confirm one exemestane recipient.
+
+Use the full comparative arm for /trials/0/results/3 and avoid inferring analysis stratification.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-15-D-1313-inluriyo.json) · [Decision p. 9](https://www.g-ba.de/downloads/39-261-7993/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_BAnz.pdf#page=9) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7993/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_BAnz.pdf#page=11) · [Reasons p. 19](https://www.g-ba.de/downloads/40-268-12907/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_TrG.pdf#page=19) · [Reasons p. 23](https://www.g-ba.de/downloads/40-268-12907/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_TrG.pdf#page=23)
+
+### Akeega · Adults with metastatic hormone-sensitive prostate cancer and germline or somatic BRCA1/2 mutations. · L3 · warning · Definition of severe adverse events
+
+**Definition of severe adverse events**
+
+The overall severe event row specifies CTCAE grade 3 or 4 on decision p. 7. The reasons use grade ≥3 on pp. 11–13. The specific events in the decision use ≥3 on p. 8.
+
+Use decision grades for the numbers and preserve the broader description in the reasons.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-15-D-1314-akeega.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7997/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_BAnz.pdf#page=7) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7997/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_BAnz.pdf#page=8) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12914/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_TrG.pdf#page=11) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-12914/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_TrG.pdf#page=12) · [Reasons p. 13](https://www.g-ba.de/downloads/40-268-12914/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_TrG.pdf#page=13)
+
+### Akeega · Adults with metastatic hormone-sensitive prostate cancer and germline or somatic BRCA1/2 mutations. · L3 · warning · Counts for components of symptomatic progression
+
+**Counts for components of symptomatic progression**
+
+Control counts for cancer morbidity, radiotherapy and new systemic treatment are 4, 7 and 4 in the table, versus 5, 8 and 6 in footnotes d, e and g. Counts may reflect first versus any component events, but the distinction is not explicit in the decision.
+
+Retain both sets in this note. Use the reported composite without adding component counts.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-15-D-1314-akeega.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7997/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_BAnz.pdf#page=4) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7997/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_BAnz.pdf#page=5) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7997/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_BAnz.pdf#page=8) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12914/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_TrG.pdf#page=9) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12914/2026-09-03_AM-RL-XII_Niraparib-Abirateronacetat_D-1314_TrG.pdf#page=10)
+
+### Zynyz · Adults receiving first-line treatment for metastatic or recurrent locally advanced Merkel cell carcinoma unsuitable for curative surgery or radiotherapy. · L3 · warning · Severity grade of adverse events
+
+**Severity grade of adverse events**
+
+The decision on p. 4 labels 32/101 severe adverse events CTCAE grade 3 or 4. The reasons on p. 6 use grade ≥3 for the same count.
+
+Both labels are retained.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-04-01-D-1286-zynyz.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8044/2026-10-01_AM-RL-XII_Retifanlimab_D-1286_BAnz.pdf#page=4) · [Reasons p. 6](https://www.g-ba.de/downloads/40-268-12996/2026-10-01_AM-RL-XII_Retifanlimab_D-1286_TrG.pdf#page=6)
+
+### Zynyz · Adults receiving first-line therapy for metastatic or inoperable locally recurrent squamous cell carcinoma of the anal canal · L3 · warning · POD1UM-303 severe event ratio and discontinuation denominator
+
+**POD1UM-303 severe event ratio and discontinuation denominator**
+
+Decision p. 5 gives a risk ratio of 1.08 for grade ≥3 events, which differs from the crude ratio from the published counts. It also lists 5 control discontinuations (3.3%) with N = 154, whereas the other safety rows use 152 controls.
+
+Keep the printed effect measure, discontinuation count and percentages. A crude calculation cannot establish the analysis method.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-04-01-D-1287-zynyz.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-8046/2026-10-01_AM-RL-XII_Retifanlimab_D-1287_BAnz.pdf#page=5) · [Reasons p. 7](https://www.g-ba.de/downloads/40-268-12999/2026-10-01_AM-RL-XII_Retifanlimab_D-1287_TrG.pdf#page=7)
+
+### Kerendia · Adults with symptomatic chronic heart failure and preserved (LVEF ≥50%) or mildly reduced (LVEF 40–49%) ejection fraction · L3 · warning · Inconsistent methods for selected safety outcomes
+
+**Inconsistent methods for selected safety outcomes**
+
+Decision p. 7 footnote m reports differing descriptions of the statistical method in Module 4 A and appendix H for serious events, discontinuations and serious renal or urinary events.
+
+Retain all estimates as published without choosing between methods.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-01-D-1315-kerendia.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-8055/2026-10-15_AM-RL-XII_Finerenon_D-1315_BAnz.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8055/2026-10-15_AM-RL-XII_Finerenon_D-1315_BAnz.pdf#page=7) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-13025/2026-10-15_AM-RL-XII_Finerenon_D-1315_TrG.pdf#page=12)
+
+### Kerendia · Adults with symptomatic chronic heart failure and preserved (LVEF ≥50%) or mildly reduced (LVEF 40–49%) ejection fraction · L3 · warning · First atrial fibrillation in controls
+
+**First atrial fibrillation in controls**
+
+Decision p. 4 pairs 99 events in 1,373 controls with 7.6%. The printed proportion does not match the fraction.
+
+Keep the published fraction and percentage side by side. Do not recompute either value.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-01-D-1315-kerendia.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8055/2026-10-15_AM-RL-XII_Finerenon_D-1315_BAnz.pdf#page=4) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-13025/2026-10-15_AM-RL-XII_Finerenon_D-1315_TrG.pdf#page=10)
+
+### Vyloy · Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction · L3 · warning · Oesophageal site restrictions in the gastric and gastro-oesophageal junction comparator list
+
+**Oesophageal site restrictions in the gastric and gastro-oesophageal junction comparator list**
+
+Decision pp. 2–3 and reasons pp. 4–5 restrict three chemotherapy options to oesophageal adenocarcinoma although group b is defined by gastric or gastro-oesophageal junction primary sites.
+
+Retain the exact site restrictions on each option. The evaluated comparison was CAPOX.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-15-D-1329-vyloy.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=2) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=3) · [Reasons p. 4](https://www.g-ba.de/downloads/40-268-13082/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329_TrG.pdf#page=4) · [Reasons p. 5](https://www.g-ba.de/downloads/40-268-13082/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329_TrG.pdf#page=5)
+
+### Enflonsia · Newborns and infants in their first RSV season with an indication for secondary prophylaxis of RSV lower respiratory tract disease. · L3 · warning · Severe event grade definition
+
+**Severe event grade definition**
+
+The decision reports CTCAE grade 3 or 4 through day 42. The reasons heading uses grade ≥3.
+
+Use the grade definition printed in the decision table and retain the separate heading in this note.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1268-enflonsia.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8115/2026-11-19_AM-RL-XII_Clesrovimab_D-1268.pdf#page=4) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-13113/2026-11-19_AM-RL-XII_Clesrovimab_D-1268_TrG.pdf#page=9)
+
+### Besponsa · Children aged ≥1 year with CD22-positive B-cell precursor ALL in first relapse after allogeneic transplantation, very high-risk first relapse, second or later relapse, or refractory disease. All relevant BCR-ABL-directed options should have been exhausted in Ph-positive disease. · L3 · warning · Discontinuation rate in ITCC-059 stratum 1A
+
+**Discontinuation rate in ITCC-059 stratum 1A**
+
+The decision reports 6/13 (46.2%) and the reasons report 6 (61.5%).
+
+Preserve both and use the final decision table for the structured rate.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1323-besponsa.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-8119/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323.pdf#page=5) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-13117/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323_TrG.pdf#page=8)
+
+### Besponsa · Children aged ≥1 year with CD22-positive B-cell precursor ALL in first relapse after allogeneic transplantation, very high-risk first relapse, second or later relapse, or refractory disease. All relevant BCR-ABL-directed options should have been exhausted in Ph-positive disease. · L3 · warning · Severity definition in ITCC-059
+
+**Severity definition in ITCC-059**
+
+The decision gives CTCAE grades 3 or 4. The reasons give CTCAE grade ≥3 with identical counts.
+
+Use the decision definition and retain the reasons label separately.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1323-besponsa.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-8119/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323.pdf#page=5) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-13117/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323_TrG.pdf#page=8)
+
+### Blincyto · Adults with CD19-positive relapsed or refractory B-cell precursor ALL. In Ph-positive disease, at least two tyrosine kinase inhibitors should have failed and no alternative treatment options remain. · L3 · warning · Complete MRD remission row
+
+**Complete MRD remission row**
+
+The supplementary row reports 64/271 (23.6%) versus 12/134 (9.0%) alongside a risk ratio of 1.00 (95% CI 0.69–1.45, p = 0.98). The reported contrast appears inconsistent with the displayed proportions.
+
+Preserve the printed estimates without recalculation. This row is distinct from MRD remission over the first two cycles and does not inform the finding.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1324-blincyto.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8121/2026-11-19_AM-RL-XII_Blinatumomab_D-1324.pdf#page=7) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-8121/2026-11-19_AM-RL-XII_Blinatumomab_D-1324.pdf#page=8) · [Reasons p. 19](https://www.g-ba.de/downloads/40-268-13119/2026-11-19_AM-RL-XII_Blinatumomab_D-1324_TrG.pdf#page=19)
+
+### Blincyto · Adults with newly diagnosed Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation · L3 · warning · Relapse definition
 
 **Relapse definition**
 
@@ -2730,7 +3210,7 @@ Use >5% for the marrow component of relapse. The other relapse criteria remain u
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=7) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=11)
 
-### Blincyto · Newly diagnosed adult ALL
+### Blincyto · Adults with newly diagnosed Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation · L3 · warning · Severe adverse event definition
 
 **Severe adverse event definition**
 
@@ -2740,7 +3220,17 @@ Use CTCAE grade ≥3. For blood and lymphatic system disorders and for metabolis
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=7) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=12)
 
-### Agamree · Duchenne muscular dystrophy · ages 2 to under 4
+### Retsevmo · Children aged 2 to under 12 with advanced RET fusion-positive thyroid cancer refractory to radioiodine where radioiodine is appropriate. · L3 · warning · Assessed age range differs in summary
+
+**Assessed age range differs in summary**
+
+Reasons p. 8 §2.1.4 describes the assessed indication as adults and children aged ≥2. Decision p. 2, reasons p. 4 and the conclusion on reasons p. 8 limit the assessment to children aged 2 to <12.
+
+The record uses the decision population.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-15-D-1332-retsevmo.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-8165/2026-12-03_AM-RL-XII_Selpercatinib_D-1332.pdf#page=2) · [Reasons p. 4](https://www.g-ba.de/downloads/40-268-13187/2026-12-03_AM-RL-XII_Selpercatinib_D-1332_TrG.pdf#page=4) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-13187/2026-12-03_AM-RL-XII_Selpercatinib_D-1332_TrG.pdf#page=8)
+
+### Agamree · Patients aged 2 to <4 years with Duchenne muscular dystrophy · L3 · warning · Severe adverse event definition
 
 **Severe adverse event definition**
 
@@ -2992,7 +3482,7 @@ Use the formal decision for the rated population and comparator. Keep the trial 
 
 [JSON](../data/DE/assessments/DE-GBA-2025-05-15-D-1184-prevymis.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7516/2025-11-06_AM-RL-XII_Letermovir_D-1184_BAnz.pdf#page=2) · [Reasons p. 6](https://www.g-ba.de/downloads/40-268-12044/2025-11-06_AM-RL-XII_Letermovir_D-1184_TrG.pdf#page=6) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12044/2025-11-06_AM-RL-XII_Letermovir_D-1184_TrG.pdf#page=9)
 
-### Hympavzi · Haemophilia B with inhibitors
+### Hympavzi · Adults and adolescents aged ≥12 years weighing ≥35 kg with haemophilia B and factor IX inhibitors who require routine prophylaxis of bleeding episodes. · L3 · warning · Haemophilia B severity
 
 **Haemophilia B severity**
 
@@ -3002,7 +3492,7 @@ Keep both descriptions. The formal population remains the basis for analysis. Th
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1334-hympavzi.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-8114/2026-11-19_AM-RL-XII_Marstacimab_D-1334.pdf#page=2) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-8114/2026-11-19_AM-RL-XII_Marstacimab_D-1334.pdf#page=3) · [Reasons p. 7](https://www.g-ba.de/downloads/40-268-13112/2026-11-19_AM-RL-XII_Marstacimab_D-1334_TrG.pdf#page=7) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-13112/2026-11-19_AM-RL-XII_Marstacimab_D-1334_TrG.pdf#page=8)
 
-### Rhapsido · Chronic spontaneous urticaria
+### Rhapsido · Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines · L3 · warning · Urticaria severity
 
 **Urticaria severity**
 
@@ -3014,17 +3504,147 @@ Apply the published standard annual costs to the full assessed population. Keep 
 
 ## Published costs
 
-### Blincyto · Newly diagnosed adult ALL
+### Tevimbra · Adults with resectable non-small cell lung cancer at high risk of recurrence undergoing neoadjuvant and adjuvant treatment · L1 · audit · Name of assessed drug in the costing text
+
+**Name of assessed drug in the costing text**
+
+The calculation text calls nivolumab the assessed medicine. The decision identifies tislelizumab and lists nivolumab among the alternatives.
+
+Use tislelizumab for the intervention and keep the comparator rows as printed.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-10-01-D-1251-tevimbra.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7734/2026-03-19_AM-RL-XII_Tislelizumab_D-1251_BAnz.pdf#page=2) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7734/2026-03-19_AM-RL-XII_Tislelizumab_D-1251_BAnz.pdf#page=5) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-12453/2026-03-19_AM-RL-XII_Tislelizumab_D-1251_TrG.pdf#page=10) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-12453/2026-03-19_AM-RL-XII_Tislelizumab_D-1251_TrG.pdf#page=11)
+
+### Tepezza · Adults with moderate to severe thyroid eye disease. · L3 · warning · Methylprednisolone monotherapy upper bounds
+
+**Methylprednisolone monotherapy upper bounds**
+
+First-line and second-line upper bounds differ (€463.33 and €463.40). The reasons report the same upper annual consumption, 12 × 250 mg plus 6 × 1,000 mg, in both groups.
+
+Keep each group’s printed upper bound.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1296-tepezza.json) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7969/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_BAnz.pdf#page=8) · [Decision p. 9](https://www.g-ba.de/downloads/39-261-7969/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_BAnz.pdf#page=9) · [Reasons p. 19](https://www.g-ba.de/downloads/40-268-12874/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_TrG.pdf#page=19) · [Reasons p. 20](https://www.g-ba.de/downloads/40-268-12874/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_TrG.pdf#page=20)
+
+### Mounjaro · Children and adolescents aged 10 to under 18 years with inadequate glycaemic control despite previous medication, diet and exercise. · L3 · warning · Upper bound with tirzepatide and metformin
+
+**Upper bound with tirzepatide and metformin**
+
+The human NPH, human premix and intensified human insulin regimens have the same €5,707.97 upper subtotal before metformin. With metformin the basal NPH row ends at €5,775.77 on p. 4 and the premix and intensified rows end at €5,775.78 on p. 5.
+
+Keep all three upper bounds as printed.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1301-mounjaro.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7971/2026-08-20_AM-RL-XII_Tirzepatid_D-1301_BAnz.pdf#page=4) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-7971/2026-08-20_AM-RL-XII_Tirzepatid_D-1301_BAnz.pdf#page=5)
+
+### Elucirem · Children from birth to under 2 years needing contrast-enhanced MRI to visualise blood–brain barrier disruption and/or vascular abnormalities in the indicated body regions. · L3 · warning · Contrast agent in footnote 3
+
+**Contrast agent in footnote 3**
+
+Reasons p. 9 links the gadopiclenol consumption row to footnote 3, which names gadoteridol. The decision p. 4 lists separate annual costs for the two agents and these are retained.
+
+Retain the published decision figures without recalculation.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1312-elucirem.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7966/2026-08-20_AM-RL-XII_Gadopiclenol_D-1312_BAnz.pdf#page=4) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-12871/2026-08-20_AM-RL-XII_Gadopiclenol_D-1312_TrG.pdf#page=9)
+
+### Inluriyo · Adults with ER-positive, HER2-negative, locally advanced or metastatic breast cancer with an activating ESR1 mutation after disease progression on endocrine therapy. · L3 · warning · Tamoxifen omitted from the b2 costing table
+
+**Tamoxifen omitted from the b2 costing table**
+
+The b2 comparator list includes tamoxifen on decision p. 4 and the reasons report 365 × 20 mg per year on p. 41. The b2 cost table on decision p. 19 contains no tamoxifen amount.
+
+Leave the b2 tamoxifen cost null. Other groups have separate figures.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-15-D-1313-inluriyo.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-7993/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_BAnz.pdf#page=4) · [Decision p. 19](https://www.g-ba.de/downloads/39-261-7993/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_BAnz.pdf#page=19) · [Reasons p. 41](https://www.g-ba.de/downloads/40-268-12907/2026-09-03_AM-RL-XII_Imlunestrant_D-1313_TrG.pdf#page=41)
+
+### Exdensur · People aged 12 or older with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug. · L3 · warning · Inhaler costs differ between arms
+
+**Inhaler costs differ between arms**
+
+Decision pp. 5–6 lists different annual costs for mometasone furoate (€295.77 vs €311.22) and formoterol (€325.96–626.18 vs €313.09–626.18), despite identical consumption and pack prices across arms in the reasons pp. 14–16, 18. Both values are retained.
+
+Retain the published decision figures without recalculation.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-04-01-D-1310-exdensur.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-8038/2026-10-01_AM-RL-XII_Depemokimab_D-1310_BAnz.pdf#page=5) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-8038/2026-10-01_AM-RL-XII_Depemokimab_D-1310_BAnz.pdf#page=6) · [Reasons p. 14](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=14) · [Reasons p. 15](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=15) · [Reasons p. 16](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=16) · [Reasons p. 18](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=18)
+
+### Exdensur · People aged 12 or older with severe asthma and type 2 inflammation marked by elevated blood eosinophils, inadequately controlled despite high-dose inhaled corticosteroids and another maintenance drug. · L3 · warning · Fluticasone and salmeterol strengths
+
+**Fluticasone and salmeterol strengths**
+
+Reasons p. 16 gives fluticasone/salmeterol 500/50 µg for consumption, while p. 18 gives 50/500 µg for pack pricing. Decision p. 6 supplies the annual amount as printed.
+
+Retain the published decision figures without recalculation.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-04-01-D-1310-exdensur.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-8038/2026-10-01_AM-RL-XII_Depemokimab_D-1310_BAnz.pdf#page=6) · [Reasons p. 16](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=16) · [Reasons p. 18](https://www.g-ba.de/downloads/40-268-12990/2026-10-01_AM-RL-XII_Depemokimab_D-1310_TrG.pdf#page=18)
+
+### Vyloy · Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction · L3 · warning · Platinum agent in preparation charges
+
+**Platinum agent in preparation charges**
+
+The oxaliplatin plus capecitabine comparator on p. 15 has a preparation row headed oxaliplatin plus capecitabine on p. 18 that names cisplatin.
+
+Preserve the printed label and €1,740 fee separately from the drug total.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-15-D-1329-vyloy.json) · [Decision p. 15](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=15) · [Decision p. 18](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=18)
+
+### Vyloy · Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction · L3 · warning · 5-FU preparation counts and charges
+
+**5-FU preparation counts and charges**
+
+At €100 per unit, p. 18 lists 87.0 with €1,870 twice. Page 19 lists 36.5 with €36,500 for epirubicin/cisplatin/5-FU and 8.7 with €8,700 for docetaxel/cisplatin/5-FU. The stated counts and totals do not reconcile.
+
+Preserve the listed service charges separately without substituting calculated amounts.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-15-D-1329-vyloy.json) · [Decision p. 18](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=18) · [Decision p. 19](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=19)
+
+### Vyloy · Adults receiving first-line treatment for locally advanced inoperable or metastatic HER2-negative, CLDN18.2-positive adenocarcinoma of the stomach or gastro-oesophageal junction · L3 · warning · Docetaxel comparator scope
+
+**Docetaxel comparator scope**
+
+The comparator list on p. 3 includes docetaxel plus cisplatin and 5-FU without the oesophageal adenocarcinoma restriction printed for that regimen in the cost and preparation tables.
+
+Retain the qualification on the economic rows and keep the clinical comparator list separate.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-05-15-D-1329-vyloy.json) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=3) · [Decision p. 17](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=17) · [Decision p. 19](https://www.g-ba.de/downloads/39-261-8092/2026-11-05_AM-RL-XII_Zolbetuximab_D-1329.pdf#page=19)
+
+### Blincyto · Children aged ≥1 month with Ph-negative, CD19-positive B-cell precursor ALL that is refractory or has relapsed after at least two previous therapies or after allogeneic haematopoietic stem cell transplantation. · L3 · warning · Lauer-Taxe price date
+
+**Lauer-Taxe price date**
+
+The decision specifies 15 October 2026. The reasons specify 15 September 2026 for the principal drug prices.
+
+Use the date printed with the decision totals and record both dates.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1325-blincyto.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8124/2026-11-19_AM-RL-XII_Blinatumomab_D-1325.pdf#page=7) · [Reasons p. 13](https://www.g-ba.de/downloads/40-268-13123/2026-11-19_AM-RL-XII_Blinatumomab_D-1325_TrG.pdf#page=13) · [Reasons p. 29](https://www.g-ba.de/downloads/40-268-13123/2026-11-19_AM-RL-XII_Blinatumomab_D-1325_TrG.pdf#page=29)
+
+### Blincyto · Children aged ≥1 month with Ph-negative, CD19-positive B-cell precursor ALL that is refractory or has relapsed after at least two previous therapies or after allogeneic haematopoietic stem cell transplantation. · L3 · warning · Additional services for tisagenlecleucel
+
+**Additional services for tisagenlecleucel**
+
+The decision lists €511.16–978.40 under tisagenlecleucel on p. 6 but states that additional services do not apply on p. 7. The reasons describe lymphodepletion and screening.
+
+Preserve the specific service range separately and record the general statement.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1325-blincyto.json) · [Decision p. 5](https://www.g-ba.de/downloads/39-261-8124/2026-11-19_AM-RL-XII_Blinatumomab_D-1325.pdf#page=5) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-8124/2026-11-19_AM-RL-XII_Blinatumomab_D-1325.pdf#page=6) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8124/2026-11-19_AM-RL-XII_Blinatumomab_D-1325.pdf#page=7) · [Reasons p. 30](https://www.g-ba.de/downloads/40-268-13123/2026-11-19_AM-RL-XII_Blinatumomab_D-1325_TrG.pdf#page=30)
+
+### Blincyto · Children aged ≥1 month with Ph-negative, CD19-positive B-cell precursor ALL that is refractory or has relapsed after at least two previous therapies or after allogeneic haematopoietic stem cell transplantation. · L3 · warning · Consolidation block label
+
+**Consolidation block label**
+
+The subtotal of €1,162.71–2,260.47 below the R2 items is labelled R1, as is the preceding €895.93–1,962.48 subtotal.
+
+Keep the printed combination and overall protocol totals. Do not relabel either cell.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1325-blincyto.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-8124/2026-11-19_AM-RL-XII_Blinatumomab_D-1325.pdf#page=7)
+
+### Blincyto · Adults with newly diagnosed Ph-negative, CD19-positive B-cell precursor ALL undergoing consolidation · L3 · warning · Intensive GMALL chemotherapy
 
 **Intensive GMALL chemotherapy**
 
-The seven stage totals exceed each annual bound by €393.78. The etoposide line shows €787.56 while the reasons list two 500 mg vials at €196.89 each.
+The seven stage totals exceed each published bound by €393.78. The etoposide line shows €787.56 while the reasons list two 500 mg vials at €196.89 each.
 
-Retain the published annual comparator total of €20,670.81–€33,000.81. Keep the stated consumption separately.
+Retain the published comparator total for the consolidation phase of €20,670.81–€33,000.81. Keep the stated consumption separately.
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.json) · [Decision p. 9](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=9) · [Decision p. 10](https://www.g-ba.de/downloads/39-261-8120/2026-11-19_AM-RL-XII_Blinatumomab_D-1328.pdf#page=10) · [Reasons p. 17](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=17) · [Reasons p. 21](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=21) · [Reasons p. 26](https://www.g-ba.de/downloads/40-268-13118/2026-11-19_AM-RL-XII_Blinatumomab_D-1328_TrG.pdf#page=26)
 
-### Winlevi · Facial acne in adolescents and acne in adults
+### Winlevi · Adolescents aged 12 to under 18 with facial acne vulgaris and adults with acne vulgaris · L3 · warning · Annual cream cost
 
 **Annual cream cost**
 
@@ -3034,7 +3654,7 @@ Retain €1,069.68 annually for adolescents and €1,069.68–€2,711.34 for ad
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1335-winlevi.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8113/2026-11-19_AM-RL-XII_Clascoteron_D-1335.pdf#page=4) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-13111/2026-11-19_AM-RL-XII_Clascoteron_D-1335_TrG.pdf#page=9) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-13111/2026-11-19_AM-RL-XII_Clascoteron_D-1335_TrG.pdf#page=10)
 
-### Rhapsido · Chronic spontaneous urticaria
+### Rhapsido · Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines · L3 · warning · Remibrutinib annual consumption
 
 **Remibrutinib annual consumption**
 
@@ -3044,7 +3664,7 @@ Retain €21,130.05 per year and the separate consumption and duration entries a
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1336-rhapsido.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8117/2026-11-19_AM-RL-XII_Remibrutinib_D-1336.pdf#page=4) · [Reasons p. 8](https://www.g-ba.de/downloads/40-268-13115/2026-11-19_AM-RL-XII_Remibrutinib_D-1336_TrG.pdf#page=8) · [Reasons p. 9](https://www.g-ba.de/downloads/40-268-13115/2026-11-19_AM-RL-XII_Remibrutinib_D-1336_TrG.pdf#page=9)
 
-### Rhapsido · Chronic spontaneous urticaria
+### Rhapsido · Adults with chronic spontaneous urticaria and an inadequate response to H1 antihistamines · L3 · warning · Levocetirizine pack price
 
 **Levocetirizine pack price**
 
@@ -3054,7 +3674,7 @@ Use the published annual antihistamine range of €62.01–€690.73. The add-on
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1336-rhapsido.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8117/2026-11-19_AM-RL-XII_Remibrutinib_D-1336.pdf#page=4) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-13115/2026-11-19_AM-RL-XII_Remibrutinib_D-1336_TrG.pdf#page=10) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-13115/2026-11-19_AM-RL-XII_Remibrutinib_D-1336_TrG.pdf#page=11)
 
-### Retsevmo · Advanced RET-mutant medullary thyroid cancer · ages 2 to under 12
+### Retsevmo · Children aged 2 to <12 years with advanced RET-mutant medullary thyroid carcinoma · L3 · warning · Cabozantinib cost inputs for ages 2 to under 5
 
 **Cabozantinib cost inputs for ages 2 to under 5**
 
@@ -3064,7 +3684,7 @@ Retain the G-BA annual cost of €56,600.43 and published consumption for this c
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-15-D-1330-retsevmo.json) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-8155/2026-12-03_AM-RL-XII_Selpercatinib_D-1330.pdf#page=4) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-13173/2026-12-03_AM-RL-XII_Selpercatinib_D-1330_TrG.pdf#page=11) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-13173/2026-12-03_AM-RL-XII_Selpercatinib_D-1330_TrG.pdf#page=12) · [Reasons p. 16](https://www.g-ba.de/downloads/40-268-13173/2026-12-03_AM-RL-XII_Selpercatinib_D-1330_TrG.pdf#page=16)
 
-### Agamree · Duchenne muscular dystrophy · ages 2 to under 4
+### Agamree · Patients aged 2 to <4 years with Duchenne muscular dystrophy · L3 · warning · Weight assumptions in annual costs
 
 **Weight assumptions in annual costs**
 
@@ -3076,7 +3696,57 @@ Retain €27,023.34–€34,744.30 annually and the original age-specific consum
 
 ## Dates
 
-### Namuscla · Non-dystrophic myotonia · ages 6–17
+### Dawnzera · Adults and adolescents aged 12 or older with recurrent hereditary angioedema attacks requiring routine prophylaxis. · L1 · audit · Date of decision being corrected
+
+**Date of decision being corrected**
+
+The procedural timeline in the amendment reasons p. 4 refers to a decision of 18 June 2026. The amendment p. 1 and its reasons p. 2 identify the assessment decision of 20 August 2026.
+
+The original and amended decisions identify 20 August 2026 as the decision date. Do not use the other date in the amendment timetable.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1284-dawnzera.json) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7964/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_BAnz.pdf#page=11) · [Amendment p. 1](https://www.g-ba.de/downloads/39-261-8084/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_BAnz.pdf#page=1) · [Amendment p. 2](https://www.g-ba.de/downloads/39-261-8084/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_BAnz.pdf#page=2) · [Amendment reasons p. 2](https://www.g-ba.de/downloads/40-268-13062/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_TrG.pdf#page=2) · [Amendment reasons p. 4](https://www.g-ba.de/downloads/40-268-13062/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_TrG.pdf#page=4)
+
+### Tepezza · Adults with moderate to severe thyroid eye disease. · L3 · warning · Authorisation date follows procedure start
+
+**Authorisation date follows procedure start**
+
+The decision labels the authorisation 2026-06-19. The reasons describe an earlier dossier submission and give the market entry date as 2026-03-01.
+
+Preserve the decision date, authorisation wording and market-entry date separately. Do not infer the date of first EU authorisation.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1296-tepezza.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7969/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_BAnz.pdf#page=2) · [Reasons p. 2](https://www.g-ba.de/downloads/40-268-12874/2026-08-20_AM-RL-XII_Teprotumumab_D-1296_TrG.pdf#page=2)
+
+### Blenrep · Adults with relapsed or refractory multiple myeloma after at least one previous treatment including lenalidomide. · L3 · warning · Authorisation date follows procedure start
+
+**Authorisation date follows procedure start**
+
+The decision labels the authorisation 2026-07-23. The reasons describe an earlier dossier submission and give the market entry date as 2026-04-01.
+
+Retain the date printed on the decision. The authorisation and market-entry dates describe different events and cannot be used interchangeably.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-04-01-D-1244-blenrep.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-8042/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1244_BAnz.pdf#page=2) · [Reasons p. 2](https://www.g-ba.de/downloads/40-268-12994/2026-10-01_AM-RL-XII_Belantamab-Mafodotin_D-1244_TrG.pdf#page=2)
+
+### Myqorzo · Adults with symptomatic obstructive hypertrophic cardiomyopathy in NYHA class II or III. · L1 · audit · Different price bases for the medicine and additional service
+
+**Different price bases for the medicine and additional service**
+
+Drug prices use 15 September 2026. The additional-service section specifies 15 September 2025 and Q3 2025 EBM.
+
+Preserve both bases separately. Different components may use different dates.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1321-myqorzo.json) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-8111/2026-11-19_AM-RL-XII_Aficamten_D-1321.pdf#page=8) · [Reasons p. 10](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=10) · [Reasons p. 12](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=12) · [Reasons p. 13](https://www.g-ba.de/downloads/40-268-13109/2026-11-19_AM-RL-XII_Aficamten_D-1321_TrG.pdf#page=13)
+
+### Besponsa · Children aged ≥1 year with CD22-positive B-cell precursor ALL in first relapse after allogeneic transplantation, very high-risk first relapse, second or later relapse, or refractory disease. All relevant BCR-ABL-directed options should have been exhausted in Ph-positive disease. · L1 · audit · Date of benefit decision
+
+**Date of benefit decision**
+
+The indication heading in the reasons on p. 4 cites 6 October 2026. The cover and decision give 19 November 2026.
+
+Use the final decision date.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-06-01-D-1323-besponsa.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-8119/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323.pdf#page=2) · [Reasons p. 1](https://www.g-ba.de/downloads/40-268-13117/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323_TrG.pdf#page=1) · [Reasons p. 4](https://www.g-ba.de/downloads/40-268-13117/2026-11-19_AM-RL-XII_Inotuzumab-ozogamicin_D-1323_TrG.pdf#page=4)
+
+### Namuscla · Children aged 6–11 years weighing ≥20 kg and adolescents aged 12–17 years with non-dystrophic myotonia · L1 · audit · Assessment publication date
 
 **Assessment publication date**
 
@@ -3086,7 +3756,7 @@ Original G-BA assessment, publication date on the cover. Confirmed date 2026-09-
 
 [JSON](../data/DE/assessments/DE-GBA-2026-06-15-D-1322-namuscla.json) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-8156/2026-12-03_AM-RL-XII_Mexiletin_D-1322.pdf#page=3) · [Reasons p. 3](https://www.g-ba.de/downloads/40-268-13175/2026-12-03_AM-RL-XII_Mexiletin_D-1322_TrG.pdf#page=3) · [Reasons p. 11](https://www.g-ba.de/downloads/40-268-13175/2026-12-03_AM-RL-XII_Mexiletin_D-1322_TrG.pdf#page=11) · [Confirmation](https://www.g-ba.de/downloads/92-975-9977/2026-09-15_Nutzenbewertung-GBA_Mexiletin_D-1322.pdf#page=1)
 
-### Agamree · Duchenne muscular dystrophy · ages 2 to under 4
+### Agamree · Patients aged 2 to <4 years with Duchenne muscular dystrophy · L1 · audit · Hearing date
 
 **Hearing date**
 
@@ -3191,6 +3861,58 @@ Decision pp. 2–3 assess ages 2–5. Decision p. 4 gives a cost heading of 2 to
 Keep G-BA headline amounts, units and printed consumption. Consult the corresponding source row before reuse. Do not infer a replacement quantity, total or eligibility restriction.
 
 [JSON](../data/DE/assessments/DE-GBA-2023-12-01-D-1021-kaftrio.json) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-6613/2024-05-16_AM-RL-XII_Ivacaftor-Tezacaftor-Elexacaftor_D-1021_BAnz.pdf#page=2) · [Decision p. 3](https://www.g-ba.de/downloads/39-261-6613/2024-05-16_AM-RL-XII_Ivacaftor-Tezacaftor-Elexacaftor_D-1021_BAnz.pdf#page=3) · [Decision p. 4](https://www.g-ba.de/downloads/39-261-6613/2024-05-16_AM-RL-XII_Ivacaftor-Tezacaftor-Elexacaftor_D-1021_BAnz.pdf#page=4)
+
+## Official action
+
+### Tavneos · Adults with severe active granulomatosis with polyangiitis (GPA) or microscopic polyangiitis (MPA) · L2 · applied amendment · Withdrawal of the Tavneos finding
+
+**Withdrawal of the Tavneos finding**
+
+The G-BA revoked the 5 March 2026 assessment of avacopan with effect from 17 September 2026.
+
+Preserve the decision for the historical record and exclude it from any current assessment.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-09-15-D-1232-tavneos.json) · [Decision p. 1](https://www.g-ba.de/downloads/39-261-7719/2026-03-05_AM-RL-XII_Avacopan_D-1232_BAnz.pdf#page=1) · [Decision p. 2](https://www.g-ba.de/downloads/39-261-7719/2026-03-05_AM-RL-XII_Avacopan_D-1232_BAnz.pdf#page=2) · [Amendment 1 p. 1](https://www.g-ba.de/downloads/39-261-8021/2026-09-17_AM-RL-XII_Avacopan_D-1232_Aufhebung_BAnz.pdf#page=1)
+
+### Enhertu · Adults with advanced HER2-positive gastric or gastro-oesophageal junction adenocarcinoma after trastuzumab-based first-line treatment · L2 · applied amendment · Enhertu ancillary services
+
+**Enhertu ancillary services**
+
+The amended table replaces the €259.00 entry for additional statutory services with €580.52 for the combination and adds €775.51 under monotherapies.
+
+Retain the amended service rows separately from drug costs.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-10-01-D-1257-enhertu.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7732/2026-03-19_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_BAnz.pdf#page=7) · [Amendment 1 p. 2](https://www.g-ba.de/downloads/39-261-7817/2026-05-12_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_BAnz.pdf#page=2)
+
+### Imaavy · Patients aged at least 12 years with AChR or MuSK antibody-positive generalised myasthenia gravis eligible for treatment in addition to standard therapy · L2 · applied amendment · Imaavy comparator costs
+
+**Imaavy comparator costs**
+
+The 25 August amendment replaces the tables for groups a and c. The eculizumab range changes from €480,305.71–€640,407.62 to €505,338.29–€673,784.38.
+
+Apply the revised eculizumab range only in groups a and c and retain the original amounts in superseded rows.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-01-01-D-1282-imaavy.json) · [Decision p. 7](https://www.g-ba.de/downloads/39-261-7869/2026-06-18_AM-RL-XII_Nipocalimab_D-1282_BAnz.pdf#page=7) · [Decision p. 8](https://www.g-ba.de/downloads/39-261-7869/2026-06-18_AM-RL-XII_Nipocalimab_D-1282_BAnz.pdf#page=8) · [Amendment 1 p. 1](https://www.g-ba.de/downloads/39-261-7986/2026-08-25_AM-RL-XII_Nipocalimab_D-1282_Therapiekosten_BAnz.pdf#page=1) · [Amendment 1 p. 2](https://www.g-ba.de/downloads/39-261-7986/2026-08-25_AM-RL-XII_Nipocalimab_D-1282_Therapiekosten_BAnz.pdf#page=2)
+
+### Loqtorzi · Adults with recurrent disease unsuitable for surgery or radiotherapy, or metastatic disease, receiving first-line treatment · L2 · applied amendment · Loqtorzi validity period
+
+**Loqtorzi validity period**
+
+The 19 November amendment removes the 15 January 2027 expiry in the 2 July decision for nasopharyngeal carcinoma.
+
+Use the revised validity period for this indication only. Preserve the original clinical finding.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-01-15-D-1272-loqtorzi.json) · [Decision p. 6](https://www.g-ba.de/downloads/39-261-7903/2026-07-02_AM-RL-XII_Toripalimab_D-1272_BAnz.pdf#page=6) · [Amendment p. 1](https://www.g-ba.de/downloads/39-261-8118/2026-11-19_AM-RL-XII_Toripalimab_D-1272.pdf#page=1) · [Amendment p. 2](https://www.g-ba.de/downloads/39-261-8118/2026-11-19_AM-RL-XII_Toripalimab_D-1272.pdf#page=2)
+
+### Dawnzera · Adults and adolescents aged 12 or older with recurrent hereditary angioedema attacks requiring routine prophylaxis. · L2 · applied amendment · Dawnzera annual treatment costs
+
+**Dawnzera annual treatment costs**
+
+The replacement table gives one annual range of €143,407.02–€286,814.04. The earlier table had a €179,258.78 lower bound for the first year.
+
+Use the replacement table effective 29 October 2026 for every comparator presentation. Keep comparator costs separate.
+
+[JSON](../data/DE/assessments/DE-GBA-2026-03-01-D-1284-dawnzera.json) · [Decision p. 11](https://www.g-ba.de/downloads/39-261-7964/2026-08-20_AM-RL-XII_Donidalorsen_D-1284_BAnz.pdf#page=11) · [Amendment p. 1](https://www.g-ba.de/downloads/39-261-8084/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_BAnz.pdf#page=1) · [Amendment p. 2](https://www.g-ba.de/downloads/39-261-8084/2026-10-27_AM-RL-XII_Donidalorsen_D-1284_Therapiekosten_BAnz.pdf#page=2)
 
 ## Price dates
 
@@ -3453,6 +4175,16 @@ The observed sets differ. Check the date for each medicine, population and servi
 Retain the G-BA figures and separately cited medicine, service and fee schedule dates. Do not reprice or select a common date by assumption.
 
 [JSON](../data/DE/assessments/DE-GBA-2025-04-01-D-1174-welireg.json) · [Decision p. 10](https://www.g-ba.de/downloads/39-261-7440/2025-09-18_AM-RL-XII_Belzutifan_D-1174_BAnz.pdf#page=10) · [Reasons p. 14](https://www.g-ba.de/downloads/40-268-11901/2025-09-18_AM-RL-XII_Belzutifan_D-1174_TrG.pdf#page=14) · [Reasons p. 17](https://www.g-ba.de/downloads/40-268-11901/2025-09-18_AM-RL-XII_Belzutifan_D-1174_TrG.pdf#page=17)
+
+### Opdivo · Adults with completely resected muscle-invasive urothelial carcinoma, tumour-cell PD-L1 ≥1% and a high recurrence risk who are ineligible for cisplatin or have already received neoadjuvant cisplatin chemotherapy · L1 · audit · Opdivo price dates by population
+
+**The decision and reasoning each report Lauer-Taxe dates. The sets differ.**
+
+The price date for the earlier population is 1 October 2022. The reassessed population has a separate price date of 1 April 2026.
+
+The dates on pp. 16 and 18 relate to the earlier population. Group b on p. 19 uses 1 April 2026, consistent with the written reasons.
+
+[JSON](../data/DE/assessments/DE-GBA-2025-12-15-D-1280-opdivo.json) · [Decision p. 18](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=18) · [Decision p. 19](https://www.g-ba.de/downloads/39-261-7849/2026-06-04_AM-RL-XII_Nivolumab_D-1280_BAnz.pdf#page=19) · [Reasons p. 14](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=14) · [Reasons p. 17](https://www.g-ba.de/downloads/40-268-12679/2026-06-04_AM-RL-XII_Nivolumab_D-1280_TrG.pdf#page=17)
 
 ## Printed cost cell
 

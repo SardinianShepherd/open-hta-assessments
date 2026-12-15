@@ -1,0 +1,2756 @@
+{
+  "record_id": "DE-GBA-2025-10-01-D-1257",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Enhertu",
+    "indication": "Adults with advanced HER2-positive gastric or gastro-oesophageal junction adenocarcinoma after trastuzumab-based first-line treatment",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Enhertu",
+    "active_substance": "Trastuzumab deruxtecan",
+    "company": "Daiichi Sankyo Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Trastuzumab deruxtecan"
+  },
+  "indication": {
+    "population": "Adults with advanced HER2-positive gastric or gastro-oesophageal junction adenocarcinoma after trastuzumab-based first-line treatment",
+    "approved_wording_de": null,
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Trastuzumab deruxtecan (Neue wissenschaftliche Erkenntnisse § 14: Adenokarzinom des Magens oder des gastroösophagealen Übergangs, HER2+, nach Trastuzumab-basierter Therapie)",
+    "disease": "Advanced gastric or gastro-oesophageal junction adenocarcinoma",
+    "regimen": "Trastuzumab deruxtecan",
+    "biomarker": "HER2 positive",
+    "stage": null,
+    "prior_therapy_condition": "Trastuzumab-based first-line therapy"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-10-01-D-1257",
+    "decision_date": "2026-03-19",
+    "procedure_start": "2025-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7732/",
+    "scope": "new_evidence",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New evidence",
+    "amendment_summary": [
+      {
+        "source": "amendment1",
+        "date": "2026-05-12",
+        "effective_date": "2026-05-15",
+        "description": "The amended treatment cost table updates additional statutory insurance services for the comparators.",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/enhertu",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with advanced HER2-positive gastric or gastro-oesophageal junction adenocarcinoma after trastuzumab-based first-line treatment",
+      "agency_comparators": [
+        {
+          "name": "Ramucirumab plus paclitaxel",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 530,
+        "high": 1560,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "DESTINY-Gastric04"
+      ],
+      "lead_trial_ids": [
+        "DESTINY-Gastric04"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Competing reasons for stopping treatment",
+          "Early and unequal loss of questionnaire responses"
+        ],
+        "decision_drivers": [
+          "Median survival extended by 3.3 months",
+          "Less treatment discontinuation for adverse events"
+        ],
+        "decision_rationale": "At the first planned DESTINY-Gastric04 cut-off on 24 October 2024, 124/246 (50.4%) assigned trastuzumab deruxtecan and 142/248 (57.3%) assigned ramucirumab plus paclitaxel had died. Median survival from randomisation was 14.7 versus 11.4 months, hazard ratio 0.70 (95% CI 0.55–0.90), p = 0.004. The G-BA judged this gain clinically relevant but minor.\n\nAt the same analysis adverse events led to stopping at least one drug in 35/244 (14.3%) versus 40/233 (17.2%), hazard ratio 0.61 (95% CI 0.39–0.98), p = 0.038. Competing reasons for withdrawal limited confidence. An age interaction did not warrant separate ratings. Overall serious and severe events showed no significant difference, although the decision and reasons describe the severe event threshold differently.\n\nUneven questionnaire returns fell below 70% overall by day 43, leaving symptoms, health status and FACT-Ga quality of life unevaluable. The low risk of bias for survival, supported by the moderate advantage in discontinuations, led to an indication of minor added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Tolerability",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "comparator": "Ramucirumab plus paclitaxel",
+        "comparative_endpoint_status": {
+          "mortality": "Longer survival",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "Fewer discontinuations due to adverse events"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-10-01-D-1257-01",
+      "label": "a",
+      "population_de": "Erwachsene mit fortgeschrittenem HER2-positivem Adenokarzinom des Magens oder des gastroösophagealen Übergangs (GEJ); nach einer vorhergehenden Trastuzumab-basierten Erstlinientherapie",
+      "agency_comparator_de": "Ramucirumab in Kombination mit Paclitaxel",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ Vorteil bei Abbruch wegen UEs",
+          "statement_de": "Vorteil bei Abbruch wegen UEs",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "DESTINY-Gastric04",
+      "name": "DESTINY-Gastric04",
+      "evidence_status": "accepted_direct",
+      "role": "The G-BA used the first prespecified cut-off. Progression during perioperative trastuzumab or within six months of its completion also qualified as failure of one line.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Unresectable locally advanced or metastatic disease with progression during or after trastuzumab first line. Post-progression biopsy required IHC 3+ or IHC 2+ with positive in situ hybridisation.",
+        "data_cutoff": "2024-10-24",
+        "intervention": "Trastuzumab deruxtecan",
+        "trial_control_arms": [
+          "Ramucirumab plus paclitaxel"
+        ],
+        "randomised_n": 494,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "Randomised population",
+          "timing": "24 October 2024",
+          "intervention": "124/246 deaths (50.4%), median 14.7 months",
+          "control": "142/248 deaths (57.3%), median 11.4 months",
+          "contrast": "hazard ratio 0.70 (95% CI 0.55–0.90), p = 0.004",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-10-01-D-1257-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Discontinuation of at least one component for adverse events",
+          "population": "Safety analysis",
+          "timing": "24 October 2024",
+          "intervention": "35/244 (14.3%)",
+          "control": "40/233 (17.2%)",
+          "contrast": "hazard ratio 0.61 (95% CI 0.39–0.98), p = 0.038",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-10-01-D-1257-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40454632/",
+        "publication_title": "Trastuzumab Deruxtecan or Ramucirumab plus Paclitaxel in Gastric Cancer.",
+        "registry_id": "NCT04704934",
+        "registry": "https://clinicaltrials.gov/study/NCT04704934",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-10-01-D-1257-01",
+      "comparator": "Ramucirumab plus paclitaxel",
+      "currency": "EUR",
+      "price_date": "2026-01-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Trastuzumab deruxtecan",
+        "amount": 124560.51,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Trastuzumab deruxtecan",
+            "label_de": "Trastuzumab deruxtecan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 124560.51,
+            "low": null,
+            "high": null,
+            "value_de": "124 560,51 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Ramucirumab plus paclitaxel",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Ramucirumab + Paclitaxel",
+            "label_de": "Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 17600.7,
+            "low": null,
+            "high": null,
+            "value_de": "17 600,70 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Ramucirumab + Paclitaxel",
+            "label_de": "Ramucirumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 74146.8,
+            "low": null,
+            "high": null,
+            "value_de": "74 146,80 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Ramucirumab + Paclitaxel",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 91747.5,
+            "low": null,
+            "high": null,
+            "value_de": "91 747,50 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+            "label_de": "Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 8527.22,
+            "low": null,
+            "high": null,
+            "value_de": "8 527,22 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+            "label_de": "Irinotecan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 13051.31,
+            "low": null,
+            "high": null,
+            "value_de": "13 051,31 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+            "label_de": "Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 23512.73,
+            "low": null,
+            "high": null,
+            "value_de": "23 512,73 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Replacement prices come from the linked amendment.",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab deruxtecan",
+      "label_de": "Trastuzumab deruxtecan",
+      "subheading_de": null,
+      "row_de": "Trastuzumab deruxtecan                   124 560,51 €",
+      "row_type": "price_line",
+      "amount": 124560.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "124 560,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                               17 600,70 €",
+      "row_type": "price_line",
+      "amount": 17600.7,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "17 600,70 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Ramucirumab",
+      "subheading_de": null,
+      "row_de": "Ramucirumab                              74 146,80 €",
+      "row_type": "price_line",
+      "amount": 74146.8,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "74 146,80 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                  91 747,50 €",
+      "row_type": "published_total",
+      "amount": 91747.5,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "91 747,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                8 527,22 €",
+      "row_type": "price_line",
+      "amount": 8527.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "8 527,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Irinotecan",
+      "subheading_de": null,
+      "row_de": "Irinotecan                               13 051,31 €",
+      "row_type": "price_line",
+      "amount": 13051.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "13 051,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                               23 512,73 €",
+      "row_type": "price_line",
+      "amount": 23512.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "23 512,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2025-10-01-D-1257-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen         580,52 €",
+      "row_type": "additional_service",
+      "amount": 580.52,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "580,52 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen     775,51 €",
+      "row_type": "additional_service",
+      "amount": 775.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "775,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder Ko-\nmorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nEs wurden die in den empfohlenen (Tages)-Dosen als Berechnungsgrundlage herangezogen.\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2017 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77,7 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,91 m² (Berechnung nach Du Bois 1916) 3.\n\n3\n         Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n         Geschlechter, ab 15 Jahren), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Da es mit den handelsüblichen Dosisstärken nicht immer möglich ist, die exakte Zieldosis pro\nTag zu erzielen, wird in diesen Fällen auf die nächste höhere oder niedrigere verfügbare Dosis,\ndie mit den handelsüblichen Dosisstärken sowie der Skalierbarkeit der jeweiligen\nDarreichungsform erzielt werden kann, auf- oder abgerundet.\n\nErwachsene mit fortgeschrittenem HER2-positivem Adenokarzinom des Magens oder des\ngastroösophagealen Übergangs (GEJ); nach einer vorhergehenden Trastuzumab-basierten\nErstlinientherapie\n Bezeichnung der      Dosierung/      Dosis/       Verbrauch       Behand-      Jahresdurch-\n Therapie             Anwendung       Patientin    nach            lungstage/   schnitts-\n                                      bzw.         Wirkstärke/     Patientin    verbrauch nach\n                                      Patient/     Behandlungs-    bzw.         Wirkstärke\n                                      Behand-      tag             Patient/\n                                      lungstag                     Jahr\n Zu bewertendes Arzneimittel\n Trastuzumab          6,4 mg/kg =     497,3 mg     5 x 100 mg      17,4         87 x 100 mg\n deruxtecan           497,3 mg\n Zweckmäßige Vergleichstherapie\n Ramucirumab + Paclitaxel\n Ramucirumab          8 mg/kg         621,6 mg     1 x 500 mg +    26,0         26 x 500 mg +\n                      = 621,6 mg                   2 x 100 mg                   52 x 100 mg\n Paclitaxel           80 mg/m2        152,8 mg     1 x 100 mg +    39,0         39 x 100 mg +\n                      = 152,8 mg                   2 x 30                       78 x 30 mg\n Monotherapien vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie\n Docetaxel            75 mg/m2        143,3 mg     1 x 160 mg      17,4         17,4 x 160 mg\n                      = 143,3 mg\n Irinotecan           150 mg/m2 =     286,5 mg     1 x 300 mg      26,1         26,1 x 300 mg\n                      286,5 mg\n Paclitaxel           80 mg/m2        152,8 mg     1 x 100 mg +    52,1         52,1 x 100 mg +\n                      = 152,8 mg                   2 x 30 mg                    104,2 x 30 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2026-01-15"
+    ],
+    "reasons_medicine_dates": [
+      "2026-01-15"
+    ],
+    "service_pack_dates": [
+      "2025-09-15"
+    ],
+    "fee_schedule_quarters": [
+      "2025-Q3"
+    ],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2026-01-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Januar 2026)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2026-01-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2026). Für die Berechnung der Therapiekosten wird in der Regel",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2026-01-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Januar 2026",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_pack",
+        "date": "2025-09-15",
+        "anchor_de": "befindliche Packungen mit dem Stand der Lauer-Taxe vom 15. September 2025 sowie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_fee_schedule",
+        "quarter": "2025-Q3",
+        "anchor_de": "Gebührenordnungspositionen (GOP) mit dem Stand des 3. Quartals 2025 des einheitlichen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_pack",
+        "date": "2025-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Docetaxel: 75 mg/m2, alle 3 Wochen; Irinotecan: 150 mg/m2, alle 2 Wochen; und Paclitaxel:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Trastuzumab 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ramucirumab Tag 1 und 15 pro 13,0 2 26,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel Tag 1, 8 und 15 13,0 3 39,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x wöchentlich 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Irinotecan 1 x pro 14-Tage- 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 14",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1266-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "c) Nach der Angabe „Studienergebnisse nach Endpunkten“ werden die Angaben wie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Endpunktkategorie Effektrichtung/ Zusammenfassung",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ Vorteil bei Abbruch wegen UEs",
+            "statement_de": "Vorteil bei Abbruch wegen UEs",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie DESTINY-Gastric04:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1266-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "(PGIS)",
+          "(EQ-5D VAS,",
+          "PGIC)"
+        ],
+        "availability_statements_de": [
+          "Symptomatik keine geeigneten Daten",
+          "Gesundheits- keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1266-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "FACT-Ga keine geeigneten Daten"
+        ],
+        "availability_statements_de": [
+          "FACT-Ga keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1266-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 246,
+            "events": 124,
+            "percent": 50.4,
+            "median_cell_de": "14,7"
+          },
+          {
+            "N": 248,
+            "events": 142,
+            "percent": 57.3,
+            "median_cell_de": "11,4"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.7,
+          "ci95": [
+            0.55,
+            0.9
+          ],
+          "p_value": 0.004,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 40,
+            "last_line": 42,
+            "text_de": "    Gesamtüberleben        246            14,7             248             11,4                    0,70\n                                       [12,1; 16,6]                     [9,9; 15,5]            [0,55; 0,90]\n                                        124 (50,4)                      142 (57,3)                0,004"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 28,
+            "last_line": 29,
+            "text_de": "    Endpunkt               Trastuzumab deruxtecan          Ramucirumab + Paclitaxel           Intervention vs.\n                                                                                                 Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 31,
+            "last_line": 38,
+            "text_de": "                            N        Mediane Zeit bis       N        Mediane Zeit bis          Hazard Ratio\n                                     zum Ereignis in                 zum Ereignis in             [95 %-KI]\n                                       Monaten                         Monaten                    p-Werta\n                                       [95 %-KI]                       [95 %-KI]                  Absolute\n                                                                                              Differenz (AD) ʰ\n                                     Patientinnen und               Patientinnen und\n                                      Patienten mit                  Patienten mit\n                                      Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "1266-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 99,
+            "percent": 40.6,
+            "median_cell_de": "13,7"
+          },
+          {
+            "N": 233,
+            "events": 96,
+            "percent": 41.2,
+            "median_cell_de": "8,5"
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.91,
+          "ci95": [
+            0.69,
+            1.21
+          ],
+          "p_value": 0.51,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 48,
+            "last_line": 50,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        244           13,7             233            8,5                   0,91\n                                   [6,6; n. e.]                   [6,3; 12,3]           [0,69; 1,21]"
+          },
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 6,
+            "text_de": "                                99 (40,6)                    96 (41,2)       0,510"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 166,
+            "percent": 68.0,
+            "median_cell_de": "2,3"
+          },
+          {
+            "N": 233,
+            "events": 169,
+            "percent": 72.5,
+            "median_cell_de": "1,6"
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.81,
+          "ci95": [
+            0.65,
+            1.0
+          ],
+          "p_value": 0.052,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 10,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        244        2,3          233          1,6              0,81\n                                [1,6; 3,5]                [1,0; 2,3]      [0,65; 1,00]\n                                166 (68,0)                169 (72,5)         0,052"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "ILD / Pneumonitis (SUEs)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 5,
+            "percent": 2.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 3,
+            "percent": 1.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.49,
+          "ci95": [
+            0.36,
+            6.22
+          ],
+          "p_value": 0.585,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "   ILD /                244        n. e.        233            n. e.          1,49\n   Pneumonitis                    5 (2,0)                     3 (1,3)     [0,36; 6,22]\n   (SUEs)                                                                    0,585f"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erbrechen (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 64,
+            "percent": 26.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 33,
+            "percent": 14.2,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.92,
+          "ci95": [
+            1.26,
+            2.93
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 26,
+            "last_line": 28,
+            "text_de": "   Erbrechen (PT,       244       n. e.         233            n. e.          1,92\n   UEs)                         64 (26,2)                    33 (14,2)    [1,26; 2,93]\n                                                                             0,002d"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stomatitis (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 14,
+            "percent": 5.7,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 31,
+            "percent": 13.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.38,
+          "ci95": [
+            0.2,
+            0.71
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 29,
+            "last_line": 31,
+            "text_de": "   Stomatitis (PT,      244       n. e.         233            n. e.          0,38\n   UEs)                          14 (5,7)                    31 (13,3)    [0,20; 0,71]\n                                                                             0,002d"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Epistaxis (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 4,
+            "percent": 1.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 34,
+            "percent": 14.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.1,
+          "ci95": [
+            0.03,
+            0.27
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 32,
+            "last_line": 34,
+            "text_de": "   Epistaxis (PT,       244        n. e.        233            n. e.          0,10\n   UEs)                           4 (1,6)                    34 (14,6)    [0,03; 0,27]\n                                                                            < 0,001d"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen der Nieren und Harnwege (SOC, UEs)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 12,
+            "percent": 4.9,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 31,
+            "percent": 13.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.3,
+          "ci95": [
+            0.15,
+            0.58
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 41,
+            "last_line": 44,
+            "text_de": "   Erkrankungen         244       n. e.         233            n. e.          0,30\n   der Nieren und                12 (4,9)                    31 (13,3)    [0,15; 0,58]\n   Harnwege (SOC,                                                           < 0,001d\n   UEs)"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Hypertonie (PT, schwere UEsb)",
+        "arm_columns": [
+          {
+            "N": 244,
+            "events": 1,
+            "percent": 0.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 233,
+            "events": 25,
+            "percent": 10.7,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.03,
+          "ci95": [
+            0.004,
+            0.24
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "   Hypertonie (PT,      244        n. e.        233            n. e.          0,03\n   schwere UEsb)                  1 (0,4)                    25 (10,7)    [0,004; 0,24]\n                                                                            < 0,001d"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Endpunkt              Trastuzumab deruxtecan         Ramucirumab + Paclitaxel       Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 38,
+            "last_line": 43,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Effektschätzer\n                              Ereignis in Monaten            Ereignis in Monaten          [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]                p-Wert\n                                Patientinnen und               Patientinnen und\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1266-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-10-01-D-1257-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1266-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 16,
+        "mention_de": "(PGIS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 19,
+        "mention_de": "(EQ-5D VAS,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 20,
+        "mention_de": "PGIC)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1266-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 32,
+        "mention_de": "FACT-Ga keine geeigneten Daten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": true,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_headline_table",
+      "old_count": 7,
+      "new_count": 7,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "superseded_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab deruxtecan",
+      "label_de": "Trastuzumab deruxtecan",
+      "subheading_de": null,
+      "row_de": "Trastuzumab deruxtecan                         124 560,51 €",
+      "row_type": "price_line",
+      "amount": 124560.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "124 560,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                                     17 600,70 €",
+      "row_type": "price_line",
+      "amount": 17600.7,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "17 600,70 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Ramucirumab",
+      "subheading_de": null,
+      "row_de": "Ramucirumab                                    74 146,80 €",
+      "row_type": "price_line",
+      "amount": 74146.8,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "74 146,80 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                         91 747,50 €",
+      "row_type": "published_total",
+      "amount": 91747.5,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "91 747,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                      8 527,22 €",
+      "row_type": "price_line",
+      "amount": 8527.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "8 527,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Irinotecan",
+      "subheading_de": null,
+      "row_de": "Irinotecan                                     13 051,31 €",
+      "row_type": "price_line",
+      "amount": 13051.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "13 051,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Monotherapien vgl. Anlage VI zum Abschnitt K der AM-RL",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                                     23 512,73 €",
+      "row_type": "price_line",
+      "amount": 23512.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "23 512,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2026-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ramucirumab + Paclitaxel",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                259,00 €",
+      "row_type": "additional_service",
+      "amount": 259.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "259,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    }
+  ],
+  "replacement_within_decision": "replaced",
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-10-01-D-1257-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Severe adverse event definitions",
+      "note": "Decision p. 5 labels overall severe adverse events CTCAE grade 3 or 4. Reasons p. 9 uses grade ≥3. Preserve the published table heading and the G-BA finding of no significant overall difference.",
+      "handling": "Use the table threshold for counts. Preserve the finding of no significant overall difference.",
+      "field_paths": [
+        "/trials/0/safety"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Use the table threshold for counts. Preserve the finding of no significant overall difference.",
+      "previous_field_paths": [
+        "/trials/0/safety"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severe adverse event definitions",
+      "input_sha256": "85bfae185ad1922ae0b0e9916bf482feddf655faf5e17567268a244ced1b482f"
+    },
+    {
+      "id": "DE-GBA-2025-10-01-D-1257-AM01",
+      "category": "official_action",
+      "issue": "Enhertu ancillary services",
+      "note": "The amended table replaces the €259.00 entry for additional statutory services with €580.52 for the combination and adds €775.51 under monotherapies.",
+      "status": "verified_against_source",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "field_paths": [
+        "/service_rows/0/amount",
+        "/service_rows/1/amount"
+      ],
+      "handling": "Retain the amended service rows separately from drug costs.",
+      "previous_status": "open",
+      "previous_handling": "Retain the amended service rows separately from drug costs.",
+      "previous_field_paths": [
+        "/service_rows/0/amount",
+        "/service_rows/1/amount"
+      ],
+      "origin": "source_inconsistency",
+      "level": 2,
+      "action": "applied_amendment",
+      "scope": "Enhertu ancillary services",
+      "input_sha256": "85bfae185ad1922ae0b0e9916bf482feddf655faf5e17567268a244ced1b482f",
+      "applied_values": {
+        "/service_rows/0/amount": 580.52,
+        "/service_rows/1/amount": 775.51
+      }
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-10-01-D-1257-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1266/",
+      "sha256": "7f90cfd7a3356a5f37e15fbff91dc603bafdbeb60a9724216a22b35ab782d180"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7732/2026-03-19_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_BAnz.pdf",
+      "sha256": "a3dfafcbb84483452c63d95e521383551db4b8a4c8da6d3fb8970fbe5d739650",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12451/2026-03-19_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_TrG.pdf",
+      "sha256": "c42ba03987f2759899385968984205a283428ba42748ac7b5035b9d5ecf33b9d",
+      "pages": 22
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-7817/2026-05-12_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_BAnz.pdf",
+      "sha256": "87df9cc52ff965b57565a6ee460b59cba4c0fec0b105f081c095d3cd6c39f8df",
+      "pages": 3
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12618/2026-05-12_AM-RL-XII_Trastuzumab-deruxtecan_D-1257_TrG.pdf",
+      "sha256": "3a31493982ff046195b93ae7652a7756583cb81b35c2dd9d5685ab3cc3863c38",
+      "pages": 4
+    }
+  }
+}

@@ -1,0 +1,1778 @@
+{
+  "record_id": "DE-GBA-2025-07-15-D-1223",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Duvyzat",
+    "indication": "Ambulatory patients aged six years or older with Duchenne muscular dystrophy",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Duvyzat",
+    "active_substance": "Givinostat",
+    "company": "ITF Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Givinostat"
+  },
+  "indication": {
+    "population": "Ambulatory patients aged six years or older with Duchenne muscular dystrophy",
+    "approved_wording_de": "Duvyzat wird zur Behandlung der Duchenne-Muskeldystrophie (DMD) bei gehfähigen Patienten ab 6 Jahren zusammen mit einer Corticosteroid-Behandlung angewendet.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Givinostat (Duchenne-Muskeldystrophie, ≥ 6 Jahre, Kombination mit einem Corticosteroid)",
+    "disease": "Duchenne muscular dystrophy",
+    "regimen": "Givinostat with a corticosteroid",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-07-15-D-1223",
+    "decision_date": "2026-01-22",
+    "procedure_start": "2025-07-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7651/",
+    "scope": "market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/duvyzat",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Ambulatory patients aged six years or older with Duchenne muscular dystrophy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 270,
+        "high": 400,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "EPIDYS",
+        "Extension study 51"
+      ],
+      "lead_trial_ids": [
+        "EPIDYS"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Missing motor assessments and sensitivity to analysis method",
+          "No health-related quality-of-life data"
+        ],
+        "decision_drivers": [
+          "Small differences in timed motor tests of uncertain clinical importance",
+          "No clear difference in walking distance or adverse events"
+        ],
+        "decision_rationale": "EPIDYS compared givinostat with placebo alongside corticosteroids for 18 months. The G-BA used observed measurements across the full study population, including boys outside the manufacturer’s primary muscle-fat range. At week 72, climbing four stairs took 1.40 seconds longer than at baseline on givinostat (n = 104) versus 2.13 seconds longer on placebo (n = 53), adjusted mean difference −0.73 seconds (95% CI −1.30 to −0.15), p = 0.013. Sensitivity analyses weakened confidence in this small difference.\n\nAt the same visit the adjusted difference in time to rise from the floor was −1.17 seconds (95% CI −2.18 to −0.16), p = 0.023, and in time to walk or run ten metres it was −0.55 seconds (95% CI −1.01 to −0.10), p = 0.018. The G-BA considered neither gain clinically relevant. Six-minute walk distance declined by 47.8 versus 62.4 metres, adjusted difference 14.5 metres (95% CI −0.82 to 29.9), p = 0.064.\n\nNo participant died. Serious adverse events affected 8/118 (6.8%) versus 2/61 (3.3%), risk ratio 2.07 (95% CI 0.45–9.44), p = 0.35, and grade 3 or 4 events affected 5/118 (4.2%) versus 1/61 (1.6%), risk ratio 2.58 (95% CI 0.31–21.6), p = 0.39. Neither these results nor withdrawals demonstrated a significant difference. Quality of life was not measured.\n\nMissing assessments and inconsistent sensitivity analyses left the motor findings at high risk of bias. The G-BA assigned a hint of non-quantifiable added benefit under the orphan-drug provision.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Stair climbing",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Other motor tests",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2",
+              "/trials/0/results/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Safety and quality of life",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2025-07-15-D-1223-01",
+      "label": "a",
+      "population_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Givinostat zusammen mit einer Corticosteroid-Behandlung:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität Keine für die Nutzenbewertung relevanten ↔ Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen Keine für die Nutzenbewertung relevanten ↔ Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "EPIDYS",
+      "name": "EPIDYS",
+      "evidence_status": "accepted_direct",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Ambulatory boys aged six or older receiving systemic corticosteroids for at least six months. All enrolled participants were at most 16 years old.",
+        "data_cutoff": null,
+        "intervention": "Givinostat plus corticosteroid treatment",
+        "trial_control_arms": [
+          "Placebo plus corticosteroid treatment"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Four-stair climb time"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Four-stair climb time",
+          "population": "EPIDYS overall population, available measurements",
+          "timing": "Week 72 or end of study versus baseline",
+          "intervention": "+1.40 seconds (n = 104)",
+          "control": "+2.13 seconds (n = 53)",
+          "contrast": "adjusted mean difference −0.73 seconds (95% CI −1.30 to −0.15), p = 0.013",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        },
+        {
+          "endpoint": "Time to stand from supine",
+          "population": "EPIDYS overall population, available measurements",
+          "timing": "Week 72 or end of study versus baseline",
+          "intervention": "+2.28 seconds (n = 85)",
+          "control": "+3.45 seconds (n = 44)",
+          "contrast": "adjusted mean difference −1.17 seconds (95% CI −2.18 to −0.16), p = 0.023",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        },
+        {
+          "endpoint": "Ten-metre walk or run time",
+          "population": "EPIDYS overall population, available measurements",
+          "timing": "Week 72 or end of study versus baseline",
+          "intervention": "+1.08 seconds (n = 104)",
+          "control": "+1.63 seconds (n = 55)",
+          "contrast": "adjusted mean difference −0.55 seconds (95% CI −1.01 to −0.10), p = 0.018",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        },
+        {
+          "endpoint": "Six-minute walk distance",
+          "population": "EPIDYS overall population, available measurements",
+          "timing": "Week 72 or end of study versus baseline",
+          "intervention": "−47.8 m (n = 101)",
+          "control": "−62.4 m (n = 54)",
+          "contrast": "adjusted mean difference 14.5 m (95% CI −0.82 to 29.9), p = 0.064",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "EPIDYS overall population",
+          "timing": "18-month treatment period",
+          "intervention": "8/118 (6.8%)",
+          "control": "2/61 (3.3%)",
+          "contrast": "risk ratio 2.07 (95% CI 0.45–9.44), p = 0.35",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        },
+        {
+          "endpoint": "Grade 3 or 4 adverse events",
+          "population": "EPIDYS overall population",
+          "timing": "18-month treatment period",
+          "intervention": "5/118 (4.2%)",
+          "control": "1/61 (1.6%)",
+          "contrast": "risk ratio 2.58 (95% CI 0.31–21.6), p = 0.39",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-07-15-D-1223-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38508835/",
+        "publication_title": "Safety and efficacy of givinostat in boys with Duchenne muscular dystrophy (EPIDYS): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT02851797",
+        "registry": "https://clinicaltrials.gov/study/NCT02851797",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "Extension study 51",
+      "name": "Extension study 51",
+      "evidence_status": "excluded",
+      "role": "The available information was insufficient to establish the validity of the comparison with historical natural history data.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Givinostat",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-07-15-D-1223-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-11-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Givinostat with a corticosteroid",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Givinostat",
+            "label_de": "Givinostat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 242589.82,
+            "high": 582215.57,
+            "value_de": "242 589,82 € - 582 215,57 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "1. Jahr:",
+            "label_de": "1. Jahr:",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": "1. Jahr:",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3.75,
+            "low": null,
+            "high": null,
+            "value_de": "3,75 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "1. Jahr:",
+            "label_de": "Folgejahre:",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": "Folgejahre:",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1.5,
+            "low": null,
+            "high": null,
+            "value_de": "1,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Corticosteroid-Behandlung",
+            "label_de": "Vamorolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55593.24,
+            "high": 92655.4,
+            "value_de": "55 593,24 € - 92 655,40 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": null,
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15,
+            17
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD)",
+      "alternative_de": "Givinostat",
+      "label_de": "Givinostat",
+      "subheading_de": null,
+      "row_de": "Givinostat                                      242 589,82 € - 582 215,57 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 242589.82,
+      "high": 582215.57,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "242 589,82 € - 582 215,57 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-11-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-07-15-D-1223-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD)",
+      "alternative_de": "1. Jahr:",
+      "label_de": "1. Jahr:",
+      "subheading_de": null,
+      "row_de": "1. Jahr: 3,75 €",
+      "row_type": "price_line",
+      "amount": 3.75,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3,75 €",
+      "unit": "per_patient_per_year",
+      "period_de": "1. Jahr",
+      "price_date": "2025-11-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 7,
+      "row_source": "decision",
+      "stratum_or_period_de": "1. Jahr:",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-07-15-D-1223-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD)",
+      "alternative_de": "1. Jahr:",
+      "label_de": "Folgejahre:",
+      "subheading_de": null,
+      "row_de": "Folgejahre: 1,50 €",
+      "row_type": "price_line",
+      "amount": 1.5,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Folgejahre",
+      "price_date": "2025-11-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 7,
+      "row_source": "decision",
+      "stratum_or_period_de": "Folgejahre:",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-07-15-D-1223-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD)",
+      "alternative_de": "Corticosteroid-Behandlung",
+      "label_de": "Vamorolon",
+      "subheading_de": null,
+      "row_de": "Vamorolon                                       55 593,24 € - 92 655,40 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 55593.24,
+      "high": 92655.4,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "55 593,24 € - 92 655,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-11-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-07-15-D-1223-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/      Dosis/       Verbrauch nach      Behand-        Jahresdurch-\n Therapie            Anwendung       Patientin    Wirkstärke/         lungstage/     schnitts-\n                                     bzw.         Behandlungstag      Patientin      verbrauch\n                                     Patient/                         bzw.           nach\n                                     Behand-                          Patient/       Wirkstärke\n                                     lungstage                        Jahr\n\n Zu bewertendes Arzneimittel\n                        2,5 ml       2 x 2,5 ml      2 x 2,5 ml             365        365 x 5 ml\nGivinostat\n                            6 ml      2 x 6 ml        2 x 6 ml              365        365 x 12 ml\nCorticosteroid-Behandlung\n                     144 mg = 3,6\n                                     1 x 3,6 ml      1 x 3,6 ml             365,0     365 x 3,6 ml\nVamorolon                ml\n                     240 mg = 6 ml    1 x 6 ml        1 x 6 ml              365,0      365 x 6 ml"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-11-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-11-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-11-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. November 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-11-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. November 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-11-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. November 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading_with_multiple_periods",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD) Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre: 1,50 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Muskeldystrophie (DMD) bei gehfähigen Patienten ab 6 Jahren zusammen mit einer Corticosteroid-Behandlung zugelassen. Die empfohlene Dosis für Givinostat beruht auf dem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "von Duchenne-Muskeldystrophie (DMD) bei Patienten ab 4 Jahren zugelassen ist. Die empfohlene Dosis beträgt 6 mg Vamorolon pro Kilogramm Körpergewicht einmal täglich bei",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "3 Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2017 bzw. 2021; ab 1 Jahr bzw. ab 15 Jahren), www.gbe-bund.de",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Givinostat 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x täglich 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Gehfähige Patienten ab 6 Jahren mit Duchenne-Muskeldystrophie (DMD) Bezeichnung der Therapie Packungs- Kosten Rabatt Rabatt Kosten nach",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Thrombozytenzahlen (in den ersten zwei Behandlungsmonaten alle 2 Wochen, nach drei Monaten und danach alle 3 Monate) und Triglyceride (mindestens in Monat 3, Monat 6 und",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Monaten und danach alle 3 Monate) und Triglyceride (mindestens in Monat 3, Monat 6 und danach alle 6 Monate) zu kontrollieren.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "danach alle 6 Monate) zu kontrollieren.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "(EBM 32037) Folgejahre: 4 Folgejahre: 1,00 €",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre: 2 Folgejahre: 0,50 €",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          17
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": true,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1243-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1243-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität Keine für die Nutzenbewertung relevanten ↔ Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen Keine für die Nutzenbewertung relevanten ↔ Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1243-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie EPIDYS: RCT der Phase III, Givinostat vs. Placebo, Behandlungsdauer 18 Monate",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1243-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1243-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Funktionelle Leistungsfähigkeit (NSAA-Gesamtscore6) - ergänzend dargestellt",
+            "line": 30,
+            "page": 4
+          },
+          {
+            "text_de": "Zeit bis zum bestätigten Verlust der Aufstehfähigkeit9 – ergänzend dargestellt",
+            "line": 45,
+            "page": 4
+          },
+          {
+            "text_de": "Verlust der Gehfähigkeit ohne Hilfsmittel11 – ergänzend dargestellt",
+            "line": 11,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1243-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es wurden keine Daten zur Lebensqualität erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1243-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 32,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1,
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1243-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Verlust der Gehfähigkeit ohne Hilfsmittel11 – ergänzend dargestellt",
+        "arm_columns": [
+          {
+            "N": 117,
+            "events": 1,
+            "percent": 0.8
+          },
+          {
+            "N": 59,
+            "events": 2,
+            "percent": 3.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.26,
+          "ci95": [
+            0.02,
+            2.79
+          ],
+          "p_value": 0.27,
+          "p_operator": "="
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 13,
+            "text_de": "  Verlust der Gehfähigkeit ohne Hilfsmittel11 – ergänzend dargestellt\n                        117        1 (0,8)             59              2 (3,3)             0,26 [0,02; 2,79]\n                                                                                                 0,27"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 10,
+            "text_de": "  Endpunkt                    Givinostat                          Placebo                   Givinostat vs.\n                                                                                               Placebo\n                        N     Ereignisse, n (%)        N          Ereignisse, n (%)               RR\n                                                                                              [95 %-KI]10\n                                                                                               p-Wert10"
+          }
+        ],
+        "section_id": "1243-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 118,
+            "events": 8,
+            "percent": 6.8
+          },
+          {
+            "N": 61,
+            "events": 2,
+            "percent": 3.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.07,
+          "ci95": [
+            0.45,
+            9.44
+          ],
+          "p_value": 0.35,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 34,
+            "text_de": "  Schwerwiegende unerwünschte           118         8 (6,8)         61           2 (3,3)     2,07 [0,45; 9,44]\n  Ereignisse (SUE)                                                                                0,35"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 30,
+            "text_de": "  Endpunkt                                      Givinostat                Placebo            Givinostat vs.\n  MedDRA-Systemorganklassen/                                                                    Placebo\n  Preferred Terms/UE von\n  besonderem Interesse                     N1     Patientinnen      N1     Patientinnen             RR\n                                                 und Patienten            und Patienten         [95 %-KI]2\n                                                 mit Ereignis n           mit Ereignis n         p-Wert2\n                                                       (%)                      (%)"
+          }
+        ],
+        "section_id": "1243-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 118,
+            "events": 5,
+            "percent": 4.2
+          },
+          {
+            "N": 61,
+            "events": 1,
+            "percent": 1.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.58,
+          "ci95": [
+            0.31,
+            21.6
+          ],
+          "p_value": 0.39,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "  Schwere unerwünschte Ereignisse       118         5 (4,2)         61           1 (1,6)     2,58 [0,31; 21,6]\n  (CTCAE-Grad 3 oder 4)                                                                           0,39"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 30,
+            "text_de": "  Endpunkt                                      Givinostat                Placebo            Givinostat vs.\n  MedDRA-Systemorganklassen/                                                                    Placebo\n  Preferred Terms/UE von\n  besonderem Interesse                     N1     Patientinnen      N1     Patientinnen             RR\n                                                 und Patienten            und Patienten         [95 %-KI]2\n                                                 mit Ereignis n           mit Ereignis n         p-Wert2\n                                                       (%)                      (%)"
+          }
+        ],
+        "section_id": "1243-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 118,
+            "events": 4,
+            "percent": 3.4
+          },
+          {
+            "N": 61,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 4.69,
+          "ci95": [
+            0.26,
+            85.7
+          ],
+          "p_value": 0.3,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 37,
+            "last_line": 38,
+            "text_de": "  Therapieabbrüche aufgrund von         118         4 (3,4)         61            0 (0)      4,69 [0,26; 85,7]\n  unerwünschten Ereignissen                                                                       0,30"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 30,
+            "text_de": "  Endpunkt                                      Givinostat                Placebo            Givinostat vs.\n  MedDRA-Systemorganklassen/                                                                    Placebo\n  Preferred Terms/UE von\n  besonderem Interesse                     N1     Patientinnen      N1     Patientinnen             RR\n                                                 und Patienten            und Patienten         [95 %-KI]2\n                                                 mit Ereignis n           mit Ereignis n         p-Wert2\n                                                       (%)                      (%)"
+          }
+        ],
+        "section_id": "1243-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-07-15-D-1223-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1243/",
+      "sha256": "dacf580f0abd06c958bb26d0e1c8c4f0c4dd4252a335c8474dd3da58535321a9"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7651/2026-01-22_AM-RL-XII-XIIa_Givinostat_D-1223_BAnz.pdf",
+      "sha256": "97eed4c8dff6040a88edf73267bc7f36027dfb7aa830796d9b2874ff1035a413",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12275/2026-01-22_AM-RL-XII-XIIa_Givinostat_D-1223_TrG.pdf",
+      "sha256": "f4efa6d2e150372e30d2ec328db33dd75eeae28aa6ac0eb42a49efa37005beab",
+      "pages": 22
+    }
+  }
+}

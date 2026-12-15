@@ -1,0 +1,787 @@
+{
+  "record_id": "DE-GBA-2026-03-01-D-1305",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tibsovo",
+    "indication": "Adults with locally advanced or metastatic cholangiocarcinoma with an IDH1 R132 mutation after at least one systemic line.",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Tibsovo",
+    "active_substance_de": "Ivosidenib",
+    "company": "Servier Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Ivosidenib"
+  },
+  "indication": {
+    "disease": "Cholangiocarcinoma",
+    "regimen": "Ivosidenib monotherapy",
+    "population": "Adults with locally advanced or metastatic cholangiocarcinoma with an IDH1 R132 mutation after at least one systemic line.",
+    "biomarker": "IDH1 R132 mutation",
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "At least one prior systemic line.",
+    "approved_wording_de": "Tibsovo als Monotherapie wird angewendet zur Behandlung von erwachsenen Patienten mit lokal fortgeschrittenem oder metastasiertem Cholangiokarzinom mit einer IDH1-R132- Mutation, die zuvor bereits mit mindestens einer systemischen Therapie behandelt worden sind.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2023-05-04",
+    "indication_extension_date": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-03-01-D-1305",
+    "procedure_start": "2026-03-01",
+    "decision_date": "2026-08-20",
+    "decision_url": "https://www.g-ba.de/beschluesse/7970/",
+    "scope": "Reassessment after orphan turnover threshold",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "Reassessment after orphan turnover threshold"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tibsovo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with locally advanced or metastatic cholangiocarcinoma with an IDH1 R132 mutation after at least one systemic line.",
+      "agency_comparators": [
+        {
+          "name": "FOLFOX (off-label, only without FGFR2 fusion or rearrangement, MSI-H or dMMR)",
+          "rationale": "Individual selection by molecular findings and suitability for further antineoplastic therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemigatinib (FGFR2 fusion or rearrangement only)",
+          "rationale": "Individual selection by molecular findings and suitability for further antineoplastic therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Futibatinib (FGFR2 fusion or rearrangement only)",
+          "rationale": "Individual selection by molecular findings and suitability for further antineoplastic therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pembrolizumab (MSI-H or dMMR only)",
+          "rationale": "Individual selection by molecular findings and suitability for further antineoplastic therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Best supportive care when further standard systemic anticancer therapy is unsuitable",
+          "rationale": "Individual selection by molecular findings and suitability for further antineoplastic therapy.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 160,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ClarIDHy"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No trial supplied an accepted comparison for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unclear eligibility for targeted treatments.",
+          "Most fit patients after one line were likely candidates for FOLFOX."
+        ],
+        "decision_drivers": [
+          "Only supportive care available as control",
+          "No identifiable subgroup for whom supportive care was optimal"
+        ],
+        "decision_rationale": "ClarIDHy compared ivosidenib with placebo and allowed best supportive care in both arms. The control arm offered no individual choice of FOLFOX, pemigatinib, futibatinib or pembrolizumab according to molecular markers and fitness for further treatment. The G-BA reserved supportive care alone for those unable to receive further standard systemic therapy.\n\nThe data did not establish how many controls could receive targeted therapy. Given the good performance status required for enrolment (ECOG ≤1), the G-BA considered FOLFOX appropriate for most patients after one prior line. The study could not identify a group in whom supportive care alone was the best choice. The G-BA therefore rejected the comparison and found added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Fixed control versus individual choice",
+            "evidence_paths": [
+              "/trials/0",
+              "/patient_groups/0/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Eligibility for further treatment",
+            "evidence_paths": [
+              "/trials/0",
+              "/patient_groups/0/agency_critique/limitations",
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "FOLFOX (off-label, only without FGFR2 fusion or rearrangement, MSI-H or dMMR) | Pemigatinib (FGFR2 fusion or rearrangement only) | Futibatinib (FGFR2 fusion or rearrangement only) | Pembrolizumab (MSI-H or dMMR only) | Best supportive care when further standard systemic anticancer therapy is unsuitable",
+        "comparative_endpoint_status": {
+          "mortality": "No evaluable data",
+          "morbidity": "No evaluable data",
+          "health_related_quality_of_life": "No evaluable data",
+          "adverse_effects": "No evaluable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-03-01-D-1305-01"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ClarIDHy",
+      "name": "ClarIDHy",
+      "evidence_status": "excluded",
+      "role": "Only placebo plus supportive care was available as control. The trial could not establish the effect against individualised treatment or isolate those best served by supportive care alone. Crossover was possible after confirmed progression.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "double-blind until possible unblinding after progression",
+        "single_arm": false,
+        "eligibility": "Adults with unresectable or metastatic IDH1 R132-mutated disease, ECOG ≤1, progression after one or two systemic regimens including gemcitabine or 5-fluorouracil.",
+        "data_cutoff": "2019-01-31, 2020-05-31, 2021-06-21",
+        "intervention": "Ivosidenib + best supportive care",
+        "trial_control_arms": [
+          "Placebo + best supportive care"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "allocation": "124 versus 61 initially, followed by two additional randomisations to ivosidenib after the first cut.",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34554208/",
+        "publication_title": "Final Overall Survival Efficacy Results of Ivosidenib for Patients With Advanced Cholangiocarcinoma With IDH1 Mutation: The Phase 3 Randomized Clinical ClarIDHy Trial",
+        "registry_id": "NCT02989857",
+        "registry": "https://clinicaltrials.gov/study/NCT02989857",
+        "verification_access": "registry and citation metadata",
+        "use": "Bibliographic identification only. Trial populations and cut-offs can differ from the G-BA analysis."
+      },
+      "comparative_effect": null,
+      "reported_endpoints_rank_unspecified": [
+        "Mortality",
+        "Symptoms",
+        "Health-related quality of life",
+        "Adverse events"
+      ]
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "FOLFOX",
+      "price_date": "2026-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivosidenib",
+        "amount": 158588.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "FOLFOX",
+        "amount": 16960.25,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Separate preparation charges are €2,610 each for folinic acid, bolus fluorouracil and oxaliplatin, and €5,220 for the 46-hour fluorouracil infusion.",
+      "basis": "After statutory rebates. First treatment year. Only without an FGFR2 fusion or rearrangement, MSI-H or dMMR.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-01-D-1305-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Pemigatinib",
+      "price_date": "2026-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivosidenib",
+        "amount": 158588.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Pemigatinib",
+        "amount": 122537.41,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": null,
+      "basis": "After statutory rebates. First treatment year. Only with an FGFR2 fusion or rearrangement.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-01-D-1305-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Futibatinib",
+      "price_date": "2026-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivosidenib",
+        "amount": 158588.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Futibatinib",
+        "amount": 109661.12,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": null,
+      "basis": "After statutory rebates. First treatment year. Only with an FGFR2 fusion or rearrangement.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-01-D-1305-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Pembrolizumab",
+      "price_date": "2026-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivosidenib",
+        "amount": 158588.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab",
+        "amount": 79650.41,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "Pembrolizumab preparation costs €870 or €1,740 separately.",
+      "basis": "After statutory rebates. First treatment year. Only with MSI-H or dMMR.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-01-D-1305-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "comparator": "Best supportive care",
+      "price_date": "2026-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivosidenib",
+        "amount": 158588.36,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": null,
+      "basis": "After statutory rebates. First treatment year. Best supportive care varies by patient and applies to both arms in this comparison.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-03-01-D-1305-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder Ko-\nmorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nEs wurden die in den empfohlenen (Tages)-Dosen als Berechnungsgrundlage herangezogen.\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2025 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,73 m, durchschnittliches Körpergewicht: 78,3 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,92 m² (Berechnung nach Du Bois 1916) 8.\n\nErwachsene mit einem lokal fortgeschrittenen oder metastasierten Cholangiokarzinom mit\neiner IDH1-R132-Mutation nach mindestens einer vorherigen systemischen Therapielinie\n    Bezeichnung der    Dosierung/        Dosis/          Verbrauch       Behand-       Jahresdurch-\n    Therapie           Anwendung         Patientin/      nach            lungstage     schnittsverbrauch\n                                         Behand-         Wirkstärke/     /             nach Wirkstärke\n                                         lungstage       Behandlungs     Patientin/\n                                                         tag             Jahr\n\n    Zu bewertendes Arzneimittel\n\n    Ivosidenib\n    Ivosidenib         500 mg            500 mg          2 x 250 mg      365,0         730 x 250 mg\n    Zweckmäßige Vergleichstherapie\n    Folinsäure in Kombination mit 5-Fluorouracil und Oxaliplatin (FOLFOX; kommt nur für Patientinnen\n    und Patienten ohne FGFR2-Fusion, FGFR2-Rearrangement, MSI-H und dMMR infrage) 4,5,6\n    Folinsäure         350 mg            350 mg          1 x 400 mg      26,1          26,1 x 400 mg\n                       400 mg/m2 =\n                                         768 mg          1 x 1 000 mg    26,1          26,1 x 1 000 mg\n                       768 mg\n    5-Fluorouracil\n                       2 400 mg/m2 =\n                                         4 608 mg        2 x 2 500 mg    26,1          52,2 x 2 500 mg\n                       4 608 mg\n    Oxaliplatin        85mg/m2 =         163,2 mg        1 x 200 mg      26,1          26,1 x 200 mg\n\n\n7\n  Bei einem Vergleich von Ivosidenib gegenüber Best-Supportive-Care sind die Kosten von Best-Supportive-Care\n  auch für das zu bewertende Arzneimittel zusätzlich zu berücksichtigen\n8\n   Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\n  Geschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": " Bezeichnung der    Dosierung/        Dosis/        Verbrauch     Behand-       Jahresdurch-\n Therapie           Anwendung         Patientin/    nach          lungstage     schnittsverbrauch\n                                      Behand-       Wirkstärke/   /             nach Wirkstärke\n                                      lungstage     Behandlungs   Patientin/\n                                                    tag           Jahr\n                    163,2 mg\n Pemigatinib\n (kommt nur für Patientinnen und Patienten mit einer FGFR2-Fusion oder einem FGFR2-\n Rearrangement infrage)\n Pemigatinib\n                    13,5 mg           13,5 mg       1 x 13,5 mg   243,6         243,6 x 13,5 mg\n\n Futibatinib\n (kommt nur für Patientinnen und Patienten mit einer FGFR2-Fusion oder einem FGFR2-\n Rearrangement infrage)\n Futibatinib\n                    20 mg             20 mg         5 x 4 mg      365,0         1 825,0 x 4 mg\n\n Pembrolizumab\n (kommt nur für Patientinnen und Patienten mit MSI-H oder einer dMMR infrage)\n                    200 mg            200 mg        2 x 100 mg    17,4          34,8 x 100 mg\n Pembrolizumab      oder\n                    400 mg            400 mg        4 x 100 mg    8,7           34,8 x 100 mg\n Best-Supportive-Care\n Best-Supportive-\n                    patientenindividuell unterschiedlich\n Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1322/",
+      "sha256": "251bbaf4b06f2d675912cde8fd830ec3c5fb010ea4c8db91192c7af69cb6ebae"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7970/2026-08-20_AM-RL-XII_Ivosidenib_D-1305_BAnz.pdf",
+      "sha256": "49a8ddec49b8c77c0a40d444494915e573d1d7fc1d3cbed10641396b9772652c",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12875/2026-08-20_AM-RL-XII_Ivosidenib_D-1305_TrG.pdf",
+      "sha256": "f5e75c72cbb24222119d38fc57b60aa31348c261a470f6baee7c5ea1f4378041",
+      "pages": 17
+    }
+  }
+}

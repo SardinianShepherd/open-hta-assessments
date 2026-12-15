@@ -1,0 +1,380 @@
+{
+  "record_id": "DE-GBA-2026-05-15-D-1258",
+  "schema_version": "0.3-gba-pilot",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Adults and adolescents aged 12 years or older with moderate to severe chronic spontaneous urticaria, an inadequate response to H1 antihistamines and no prior anti-IgE antibodies for this condition",
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "review_flags": 0,
+    "source_inconsistencies": 0,
+    "patient_groups": 1
+  },
+  "product": {
+    "brand": "Dupixent",
+    "active_substance_de": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance": "Dupilumab"
+  },
+  "indication": {
+    "disease": "Chronic spontaneous urticaria",
+    "regimen": "Dupilumab",
+    "population": "Adults and adolescents aged 12 years or older with moderate to severe chronic spontaneous urticaria, an inadequate response to H1 antihistamines and no prior anti-IgE antibodies for this condition",
+    "biomarker": null,
+    "stage": "Moderate to severe",
+    "prior_therapy_condition": "Inadequate response to H1 antihistamines and no previous anti-IgE antibody therapy for chronic spontaneous urticaria",
+    "approved_wording_de": "Dupixent ist angezeigt zur Behandlung von mittelschwerer bis schwerer chronischer spontaner Urtikaria (CSU) bei Erwachsenen und Jugendlichen (ab 12 Jahren), die auf eine Behandlung mit H1-Antihistaminika unzureichend ansprechen und im Rahmen ihrer CSU- Therapie bisher keine Anti-IgE-Antikörper erhalten haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "authorisation_date": "2025-11-06",
+    "indication_extension_date": "2025-11-06",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2
+        ]
+      }
+    ]
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2026-05-15-D-1258",
+    "procedure_start": "2026-05-15",
+    "decision_date": "2026-11-05",
+    "decision_url": "https://www.g-ba.de/beschluesse/8091/",
+    "scope": "New indication",
+    "source_rule": "The G-BA decision, amendments and written reasons support the assessment. External links identify studies only. Unreported estimates remain blank.",
+    "assessment_pathway": "regular",
+    "historical_only": false,
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults and adolescents aged 12 years or older with moderate to severe chronic spontaneous urticaria, an inadequate response to H1 antihistamines and no prior anti-IgE antibodies for this condition",
+      "agency_comparators": [
+        {
+          "name": "Omalizumab plus a second-generation H1 antihistamine",
+          "rationale": "Guidelines recommend adding omalizumab when second-generation H1 antihistamines remain inadequate after dose escalation.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 530,
+        "high": 590,
+        "note": "Approximate statutory health insurance population. Coding, over-the-counter antihistamine use, fluctuating symptoms and uncertain prior anti-IgE use limited the estimate.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study identified for this patient group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The dossier contained no comparative data for eligible adults and adolescents aged 12 years or older."
+        ],
+        "decision_drivers": [
+          "No comparison with omalizumab added to a second-generation H1 antihistamine."
+        ],
+        "decision_rationale": "For patients aged 12 years or older with persistent symptoms despite second-generation H1 antihistamines, the G-BA followed the guideline sequence of dose escalation up to four times the licensed dose and then adding omalizumab. The combination was the required comparator.\n\nThe manufacturer supplied no data comparing dupilumab with omalizumab plus a second-generation H1 antihistamine in adults and adolescents aged 12 years or older who had never received anti-IgE treatment for their urticaria. The G-BA had no results for mortality, morbidity, quality of life or harms.\n\nThe G-BA therefore found added benefit unproven for adults and adolescents aged 12 years or older with moderate to severe chronic spontaneous urticaria despite H1 antihistamines.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Comparator after antihistamine escalation",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Missing comparison",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Added benefit",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Omalizumab plus a second-generation H1 antihistamine",
+        "comparative_endpoint_status": {
+          "mortality": "No data.",
+          "morbidity": "No data.",
+          "health_related_quality_of_life": "No data.",
+          "adverse_effects": "No data."
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "group_id": "DE-GBA-2026-05-15-D-1258-01"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "comparator": "Omalizumab + second-generation H1 antihistamines",
+      "price_date": "2026-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dupilumab",
+        "amount": 15759.96,
+        "low": null,
+        "high": null
+      },
+      "comparator_cost": {
+        "name": "Omalizumab",
+        "amount": 10234.12,
+        "low": null,
+        "high": null
+      },
+      "additional_statutory_services": "No additional statutory service costs are included.",
+      "basis": "After statutory rebates. Initial induction is excluded. Second-generation H1 antihistamines are listed separately at €62.01–690.73. They are optional with dupilumab and included in the comparator regimen. The antihistamine range extends from standard to fourfold dosing, including off-label use.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "group_id": "DE-GBA-2026-05-15-D-1258-01",
+      "currency": "EUR",
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "Costing assumptions only. Text extracted from the German consumption section. Check the original PDF for column alignment, superscripts and footnotes.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit vom Körpergewicht (KG) wurden die durchschnittlichen\nKörpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2025 – Körpermaße der\nBevölkerung“ 6 zugrunde gelegt. Der Wirkstoff Dupilumab wird bei Kindern und Jugendlichen\nin Abhängigkeit vom Körpergewicht dosiert. Für die Kostenberechnung werden\nStandardpatientinnen und -patienten mit einem durchschnittlichen Körpergewicht von 48,7\nkg (für Kinder im Alter von 12 Jahren) bzw. 78,3kg (für Erwachsene) herangezogen. Die\nDosierungsempfehlungen für Dupilumab bei diesen Körpergewichten sind der\nFachinformation zu entnehmen.\n\n\n\n6\n Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2025, beide\nGeschlechter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": " Bezeichnung der    Dosierung/     Dosis/         Verbrauch       Behand-        Jahresdurch-\n Therapie           Anwendung      Patientin bzw. nach            lungstage/     schnitts-\n                                   Patient/       Wirkstärke/     Patientin bzw. verbrauch nach\n                                   Behand-        Behandlungs-    Patient/       Wirkstärke\n                                   lungstage      tag             Jahr\n\n Zu bewertendes Arzneimittel\nDupilumab           200 mg –       200 mg–         1 x 200 mg–    26,1           26,1 x 200 mg -\n                    300 mg         300 mg          1 x 300 mg                    26,1 x 300 mg\nggf. in Kombination mit H1-Antihistaminika der 2. Generation:\nLevocetirizin       5 mg -         5 mg -          1 x 5 mg -     365,0          365 x 5 mg -\n                    20 mg          20 mg           4 x 5 mg                      1460 x 5 mg\nFexofenadin         180 mg -       180 mg -        1 x 180 mg -   365,0          365 x 180 mg\n                    720 mg         720 mg          4 x 180 mg                    1460 x 180 mg\n\n Zweckmäßige Vergleichstherapie\n\nOmalizumab          300 mg         300 mg          2 x 150 mg     13,0           26 x 150 mg\nin Kombination mit H1-Antihistaminika der 2. Generation:\nLevocetirizin       5 mg -         5 mg -          1 x 5 mg -     365,0          365 x 5 mg -\n                    20 mg          20 mg           4 x 5 mg                      1460 x 5 mg\nFexofenadin         180 mg -       180 mg -        1 x 180 mg -   365,0          365 x 180 mg\n                    720 mg         720 mg          4 x 180 mg                    1460 x 180 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "reimbursement": {
+    "availability": "separate_funding_decision_not_checked",
+    "authority": null,
+    "status": null,
+    "covered_population": null,
+    "conditions": null,
+    "decision_date": null,
+    "effective_date": null,
+    "review_date": null,
+    "references": null
+  },
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "review_flags": [],
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "Group count, German rating, extent and certainty reconciled with a separate extraction from the G-BA documents.",
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1290/",
+      "sha256": "c78cbc16c4e6385fa355f811854fce13e504b34a17d3143ab323273d00677c68"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-8091/2026-11-05_AM-RL-XII_Dupilumab_D-1258.pdf",
+      "sha256": "8317325a5ae6b2bdb31158357d58eb956775953bd9d693b1193d899ba6b4d475",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-13081/2026-11-05_AM-RL-XII_Dupilumab_D-1258_TrG.pdf",
+      "sha256": "0c53f689a9b0e7c90059fdff6fd16dd5e384a8753fe6793a8b44fee78714c011",
+      "pages": 13
+    }
+  }
+}
