@@ -20,8 +20,6 @@ Independent, source-linked summaries of European health technology assessments (
 
 The 2020–2025 collection includes 673 of the 722 procedures in the project inventory. We held 49 procedures for manual review. The 58 historical procedures preserve earlier decisions. Check later decisions before using them in a current assessment. The 2026 pilot is a separate sample of ten procedures.
 
-**Reading the warnings.** The [source register](docs/source-inconsistencies.md) records 40 audit notes, 5 official corrections and 322 warnings for 2020–2025. The warnings affect 205 procedures. One procedure can have several notes. The [handling policy](docs/inconsistency-handling.md) explains how we preserve the G-BA's reported figures and conclusions. The ten pilot records predate this policy.
-
 ## Explore the 2026 pilot
 
 Each medicine links to its JSON. The last column opens the official decision page. The table abbreviates eligibility criteria. Use the full population in each record for analysis.
