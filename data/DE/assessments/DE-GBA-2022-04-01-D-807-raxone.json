@@ -1,0 +1,1798 @@
+{
+  "record_id": "DE-GBA-2022-04-01-D-807",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Raxone",
+    "indication": "Adolescents and adults with visual impairment due to Leber hereditary optic neuropathy",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Raxone",
+    "active_substance": "Idebenon",
+    "company": "Chiesi GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Idebenon"
+  },
+  "indication": {
+    "population": "Adolescents and adults with visual impairment due to Leber hereditary optic neuropathy",
+    "approved_wording_de": "Raxone wird zur Behandlung von Sehstörungen bei jugendlichen und erwachsenen Patienten mit Leberscher hereditärer Optikusneuropathie (LHON) angewendet.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Idebenon (Neubewertung nach Fristablauf: Lebersche hereditärer Optikusneuropathie)",
+    "disease": "Leber hereditary optic neuropathy",
+    "regimen": "Idebenone",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-04-01-D-807",
+    "decision_date": "2022-09-15",
+    "procedure_start": "2022-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5622/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "15.09.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/raxone",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adolescents and adults with visual impairment due to Leber hereditary optic neuropathy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 1400,
+        "high": 3000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "RHODOS",
+        "LEROS",
+        "PAROS",
+        "RHODOS-OFU",
+        "SNT-EAP-001",
+        "Ishikawa et al. (2021)",
+        "LEROS historical comparison"
+      ],
+      "lead_trial_ids": [
+        "RHODOS"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Exclusions compromised intention-to-treat analyses",
+          "Composite responder definition unclear"
+        ],
+        "decision_drivers": [
+          "No reliable acuity advantage",
+          "No controlled long-term evidence"
+        ],
+        "decision_rationale": "RHODOS measured the larger improvement in visual acuity of either eye over 24 weeks. Estimated changes were −0.15 logMAR on idebenone and −0.09 on placebo, difference −0.06 (95% CI −0.18 to 0.06), p = 0.34. Week 24 measurements were available for 52/55 and 27/30 participants. Ten-letter response analyses also showed no significant advantage.\n\nThe significant composite response combined a return to reading the chart with improvement of at least 0.2 logMAR, but the acuity measure used was unclear. Three exclusions before unblinding and another post hoc placebo exclusion undermined interpretation. Quality of life was unevaluable and adverse effects showed no significant difference.\n\nUncontrolled LEROS and PAROS could not add comparative evidence. Methodological limitations also ruled out the historical comparison against pooled case series, RHODOS-OFU, the early access programme and Ishikawa’s study.\n\nThe G-BA retained a hint of non-quantifiable added benefit under the orphan-drug pathway.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Visual acuity",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Response definition and exclusions",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Long-term evidence",
+            "evidence_paths": [
+              "/trials/1",
+              "/trials/2",
+              "/trials/3",
+              "/trials/4",
+              "/trials/5",
+              "/trials/6"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2022-04-01-D-807-01",
+      "label": "a",
+      "population_de": "Jugendliche und Erwachsene mit Sehstörungen aufgrund von Leberscher hereditärer Optikusneuropathie (LHON)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Idebenon:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle in der RHODOS- Studie auf. Aus den einarmigen Studien ergaben sich keine für die Nutzenbewertung relevanten Ereignisse.",
+          "statement_de": "Es traten keine Todesfälle in der RHODOS- Studie auf. Aus den einarmigen Studien ergaben sich keine für die Nutzenbewertung relevanten Ereignisse.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "RHODOS",
+      "name": "RHODOS",
+      "evidence_status": "accepted_direct",
+      "role": "Only controlled evidence retained at reassessment",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Ages 14–65 with G11778A, G3460A or T14484C",
+        "data_cutoff": null,
+        "intervention": "Idebenone 300 mg three times daily",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 85,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Best improvement in either eye at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Best change in visual acuity in either eye",
+          "population": "All randomised, repeated-measures model",
+          "timing": "Baseline to week 24",
+          "intervention": "−0.15 logMAR (52/55 with week 24 values)",
+          "control": "−0.09 logMAR (27/30 with week 24 values)",
+          "contrast": "Difference −0.06 (95% CI −0.18 to 0.06), p = 0.34",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-01-D-807-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/21788663/",
+        "publication_title": "A randomized placebo-controlled trial of idebenone in Leber's hereditary optic neuropathy.",
+        "registry_id": "NCT00747487",
+        "registry": "https://clinicaltrials.gov/study/NCT00747487",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "LEROS",
+      "name": "LEROS",
+      "evidence_status": "descriptive",
+      "role": "Uncontrolled follow-up added no comparative long-term evidence.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Idebenone",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38428428/",
+        "publication_title": "Therapeutic benefit of idebenone in patients with Leber hereditary optic neuropathy: The LEROS nonrandomized controlled trial.",
+        "registry_id": "NCT02774005",
+        "registry": "https://clinicaltrials.gov/study/NCT02774005",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "PAROS",
+      "name": "PAROS",
+      "evidence_status": "descriptive",
+      "role": "Uncontrolled follow-up added no comparative long-term evidence.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Idebenone",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "RHODOS-OFU",
+      "name": "RHODOS-OFU",
+      "evidence_status": "excluded",
+      "role": "Methodological limitations prevented inclusion in the reassessment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/23388409/",
+        "publication_title": "Persistence of the treatment effect of idebenone in Leber's hereditary optic neuropathy.",
+        "registry_id": "NCT01421381",
+        "registry": "https://clinicaltrials.gov/study/NCT01421381",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SNT-EAP-001",
+      "name": "SNT-EAP-001",
+      "evidence_status": "excluded",
+      "role": "Methodological limitations prevented inclusion in the reassessment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "Ishikawa et al. (2021)",
+      "name": "Ishikawa et al. (2021)",
+      "evidence_status": "excluded",
+      "role": "Methodological limitations prevented inclusion in the reassessment.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "LEROS historical comparison",
+      "name": "LEROS historical comparison",
+      "evidence_status": "excluded",
+      "role": "Methodologically inadequate unanchored comparison with pooled retrospective case series.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [
+          "SNT-CRS-002 and SNT-IR-006"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38428428/",
+        "publication_title": "Therapeutic benefit of idebenone in patients with Leber hereditary optic neuropathy: The LEROS nonrandomized controlled trial.",
+        "registry_id": "NCT02774005",
+        "registry": "https://clinicaltrials.gov/study/NCT02774005",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-04-01-D-807-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Idebenone",
+        "amount": 55261.85,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Idebenon",
+            "label_de": "Idebenon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-08-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 55261.85,
+            "low": null,
+            "high": null,
+            "value_de": "55 261,85 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Jugendliche und Erwachsene mit Sehstörungen aufgrund von Leberscher hereditärer Optikusneuropathie (LHON)",
+      "alternative_de": "Idebenon",
+      "label_de": "Idebenon",
+      "subheading_de": null,
+      "row_de": "Idebenon                                         55 261,85 €",
+      "row_type": "price_line",
+      "amount": 55261.85,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "55 261,85 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-01-D-807-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Jugendliche und Erwachsene mit Sehstörungen aufgrund von Leberscher hereditärer Optikusneuropathie (LHON)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 11
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\n Bezeichnung der           Dosierung/      Dosis/      Verbrauch nach    Behand-         Jahresdurchsc\n Therapie                  Anwendung       Patientin   Wirkstärke/       lungstage/      hnitts-\n                                           bzw.        Behandlungstag    Patientin       verbrauch\n                                           Patient/                      bzw.            nach\n                                           Behand-                       Patient/        Wirkstärke\n                                           lungstage                     Jahr\n\n Zu bewertendes Arzneimittel\n                                                                                         2 190 x 150\n Idebenon                  150 mg          900 mg      6 x 150 mg        365\n                                                                                         mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer angegeben. Ist in der Fachinformation keine maximale Therapiedauer angegeben, wird als Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "angegeben, wird als Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Zeitintervalle zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Idebenon 3 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "811-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle in der RHODOS- Studie auf. Aus den einarmigen Studien ergaben sich keine für die Nutzenbewertung relevanten Ereignisse.",
+            "statement_de": "Es traten keine Todesfälle in der RHODOS- Studie auf. Aus den einarmigen Studien ergaben sich keine für die Nutzenbewertung relevanten Ereignisse.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie RHODOS: Idebenon vs. Placebo; randomisierte, doppelblinde Phase-II-Studie, 24-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine verwertbaren Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine verwertbaren Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "811-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 12,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "811-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie LEROS: Idebenon; prospektiv, nicht-kontrolliert, Interventionsstudie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D012",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Gesundheitsbezogene Lebensqualität wurde nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "811-D013",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt) 198 154 (77,8)",
+            "line": 39,
+            "page": 7
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D015",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie PAROS: Idebenon; prospektiv, nicht-kontrolliert, registerbasierte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "811-D016",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D017",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Sehschärfe Es liegen keine verwertbaren Daten vor.",
+          "Gesichtsfeldbestimmung Es liegen keine verwertbaren Daten vor.",
+          "Farbkontrastempfindlichkeit Es liegen keine verwertbaren Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D018",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Gesundheitsbezogene Lebensqualität wurde nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "811-D019",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt) 224 130 (58,0)",
+            "line": 34,
+            "page": 9
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "811-D020",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 49,
+            "percent": 89.1
+          },
+          {
+            "N": 30,
+            "events": 26,
+            "percent": 86.7
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.26,
+          "ci95": [
+            0.33,
+            4.85
+          ],
+          "p_value": 0.737,
+          "p_operator": "="
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 12,
+            "last_line": 14,
+            "text_de": "  Unerwünschte Ereignisse (ergänzend dargestellt)\n                        55           49 (89,1)           30           26 (86,7)            1,26 [0,33; 4,85];\n                                                                                                 0,737j"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Studie RHODOS                  Idebenon                          Placebo              Idebenon vs. Placebo\n  Endpunkt\n                         Na     Patientinnen und         Na      Patientinnen und            RR [95%-KI];\n                              Patienten mit Ereignis              Patienten mit                p-Werth\n                                      n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "811-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 1,
+            "percent": 1.8
+          },
+          {
+            "N": 30,
+            "events": 1,
+            "percent": 3.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.55,
+          "ci95": [
+            0.04,
+            8.41
+          ],
+          "p_value": 1.0,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 15,
+            "last_line": 17,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        55             1 (1,8)           30            1 (3,3)             0,55 [0,04; 8,41];\n                                                                                                 1,00j"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Studie RHODOS                  Idebenon                          Placebo              Idebenon vs. Placebo\n  Endpunkt\n                         Na     Patientinnen und         Na      Patientinnen und            RR [95%-KI];\n                              Patienten mit Ereignis              Patienten mit                p-Werth\n                                      n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "811-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 2,
+            "percent": 3.6
+          },
+          {
+            "N": 30,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.77,
+          "ci95": [
+            0.14,
+            55.84
+          ],
+          "p_value": 0.54,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 18,
+            "last_line": 20,
+            "text_de": "  Schwere unerwünschte Ereignisse\n                        55             2 (3,6)           30            0 (0,0)            2,77 [0,14; 55,84];\n                                                                                                 0,54j"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Studie RHODOS                  Idebenon                          Placebo              Idebenon vs. Placebo\n  Endpunkt\n                         Na     Patientinnen und         Na      Patientinnen und            RR [95%-KI];\n                              Patienten mit Ereignis              Patienten mit                p-Werth\n                                      n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "811-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Unerwünschten Ereignisse mit Therapieabbruch",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 1,
+            "percent": 1.8
+          },
+          {
+            "N": 30,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.66,
+          "ci95": [
+            0.07,
+            39.55
+          ],
+          "p_value": 1.0,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 21,
+            "last_line": 23,
+            "text_de": "  Unerwünschten Ereignisse mit Therapieabbruch\n                        55             1 (1,8)           30            0 (0,0)            1,66 [0,07; 39,55];\n                                                                                                 1,00j"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Studie RHODOS                  Idebenon                          Placebo              Idebenon vs. Placebo\n  Endpunkt\n                         Na     Patientinnen und         Na      Patientinnen und            RR [95%-KI];\n                              Patienten mit Ereignis              Patienten mit                p-Werth\n                                      n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "811-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-807-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/811/",
+      "sha256": "fe93ca1b54779599537f1ad3f69cb6dac62411003ed346441ccda6096c58cdf4"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5622/2022-09-15_AM-RL-XII_Idebenon_D-807_BAnz.pdf",
+      "sha256": "1a8cf91ac134a29473fddbd1f940b45e862cf9ea3714593a8fe02822065f70b0",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8825/2022-09-15_AM-RL-XII_Idebenon_D-807_TrG.pdf",
+      "sha256": "7eaa609ee38f40aef16946e33fca29234b5185e77890fc95f32b278df86e5777",
+      "pages": 12
+    }
+  }
+}

@@ -1,0 +1,1978 @@
+{
+  "record_id": "DE-GBA-2020-04-01-D-538",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Erleada",
+    "indication": "Adult men with non-metastatic castration-resistant prostate cancer at high risk of developing metastases",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Erleada",
+    "active_substance": "Apalutamid",
+    "company": "Janssen-Cilag GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Apalutamid"
+  },
+  "indication": {
+    "population": "Adult men with non-metastatic castration-resistant prostate cancer at high risk of developing metastases",
+    "approved_wording_de": "Erleada ist indiziert zur Behandlung erwachsener Männer mit nicht-metastasiertem kastrationsresistentem Prostatakarzinom (nmCRPC), die ein hohes Risiko für die Entwicklung von Metastasen aufweisen.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Apalutamid (Neubewertung nach Fristablauf: Prostatakarzinom, nicht metastasiert, hohes Metastasenrisiko)",
+    "disease": "Non-metastatic castration-resistant prostate cancer",
+    "regimen": "Apalutamide with continued ADT",
+    "biomarker": null,
+    "stage": "Non-metastatic, high risk",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-04-01-D-538",
+    "decision_date": "2020-10-01",
+    "procedure_start": "2020-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4483/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "01.10.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/erleada",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adult men with non-metastatic castration-resistant prostate cancer at high risk of developing metastases",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting with continued conventional androgen deprivation therapy (ADT)",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1090,
+        "high": 3800,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SPARTAN"
+      ],
+      "lead_trial_ids": [
+        "SPARTAN"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Follow-on treatment details were missing and 76 controls switched to apalutamide."
+        ],
+        "decision_drivers": [
+          "The updated analysis showed longer survival and later symptomatic progression."
+        ],
+        "decision_rationale": "The SPARTAN reassessment found median survival of 66.10 months on apalutamide versus 58.68 months with watchful waiting, a hazard ratio of 0.77 (95% CI 0.63–0.94). The G-BA considered this a minor survival improvement.\n\nSymptomatic progression occurred in 18.5% versus 25.4%, a hazard ratio of 0.58 (95% CI 0.45–0.75). The endpoint included skeletal events, worsening pain or disease symptoms requiring new systemic treatment and local progression requiring intervention. Reasons for starting chemotherapy were unclear, limiting interpretation of that separate measure.\n\nTime to worsening of overall FACT-P quality of life showed no significant difference, a hazard ratio of 1.04 (95% CI 0.89–1.22).\n\nSevere skin toxicity favoured control and severe renal or urinary events favoured apalutamide. Taken together, adverse effects showed no clear treatment advantage.\n\nThe survival and symptom findings supported an indication of minor added benefit. The G-BA considered survival at low risk of bias despite uncertainty in other outcomes.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Clinical progression",
+            "evidence_paths": [
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "support",
+            "topic": "Safety",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "comparator": "Watchful waiting with continued conventional androgen deprivation therapy (ADT)",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-04-01-D-538-01",
+      "label": "a",
+      "population_de": "Erwachsene Männer mit nicht-metastasiertem kastrationsresistenten Prostatakarzinom (nmCRPC), die ein hohes Risiko für die Entwicklung von Metastasen aufweisen",
+      "agency_comparator_de": "Das abwartende Vorgehen unter Beibehaltung der bestehenden konventionellen Androgendeprivation (ADT).",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Apalutamid gegenüber dem abwartenden Vorgehen unter Beibehaltung der bestehenden konventionellen Androgendeprivation (ADT):",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil in der symptomatischen Progression",
+          "statement_de": "Vorteil in der symptomatischen Progression",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied; Vorteil und Nachteile in einzelnen spezifischen UE",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied; Vorteil und Nachteile in einzelnen spezifischen UE",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SPARTAN",
+      "name": "SPARTAN",
+      "evidence_status": "accepted_direct",
+      "role": "The updated analysis supplied the longer-term evidence requested at the initial assessment. Patients could switch after unblinding.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind with subsequent unblinding",
+        "single_arm": false,
+        "eligibility": "Adult men with non-metastatic castration-resistant prostate cancer at high risk of developing metastases, with PSA doubling time ≤10 months",
+        "data_cutoff": "2019-12-01",
+        "intervention": "Apalutamide plus ADT",
+        "trial_control_arms": [
+          "Placebo plus ADT"
+        ],
+        "randomised_n": 1207,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Metastasis-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "All randomised men",
+          "timing": "Third cut-off, 1 December 2019",
+          "intervention": "Median 66.10 months, 261/806 deaths",
+          "control": "Median 58.68 months, 149/401 deaths",
+          "contrast": "Hazard ratio 0.77 (95% CI 0.63–0.94), p-value unavailable",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-04-01-D-538-01"
+          ]
+        },
+        {
+          "endpoint": "Time to symptomatic progression",
+          "population": "All randomised men",
+          "timing": "Third cut-off, 1 December 2019",
+          "intervention": "149/806 (18.5%)",
+          "control": "102/401 (25.4%)",
+          "contrast": "Hazard ratio 0.58 (95% CI 0.45–0.75), p-value unavailable",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-04-01-D-538-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to grade 3 or higher adverse events",
+          "population": "Safety population",
+          "timing": "Up to 28 days after treatment",
+          "intervention": "Median 21.91 months, 450/803 affected",
+          "control": "Median 24.15 months, 146/398 affected",
+          "contrast": "Hazard ratio 1.10 (95% CI 0.91–1.34), p-value unavailable",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-04-01-D-538-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Time to a decline of at least 10 points in FACT-P total score",
+          "population": "All randomised men",
+          "timing": "Up to 12 months after progression",
+          "intervention": "Median 6.60 months (n = 806)",
+          "control": "Median 8.38 months (n = 401)",
+          "contrast": "Hazard ratio 1.04 (95% CI 0.89–1.22), p-value unavailable",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-04-01-D-538-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/29420164/",
+        "publication_title": "Apalutamide Treatment and Metastasis-free Survival in Prostate Cancer.",
+        "registry_id": "NCT01946204",
+        "registry": "https://clinicaltrials.gov/study/NCT01946204",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-04-01-D-538-01",
+      "comparator": "Watchful waiting with continued conventional androgen deprivation therapy (ADT)",
+      "currency": "EUR",
+      "price_date": "2020-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Apalutamide with continued ADT",
+        "amount": null,
+        "low": 39910.58,
+        "high": 40760.52,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Apalutamid",
+            "label_de": "Apalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 38663.8,
+            "low": null,
+            "high": null,
+            "value_de": "38.663,80 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "GnRH-Agonist/GnRH-Antagonist",
+            "label_de": "GnRH-Agonist/GnRH-Antagonist",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1246.78,
+            "high": 2096.72,
+            "value_de": "1.246,78 € - 2.096,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 39910.58,
+            "high": 40760.52,
+            "value_de": "39.910,58 € - 40.760,52 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting with continued conventional androgen deprivation therapy (ADT)",
+        "amount": null,
+        "low": 1246.78,
+        "high": 2096.72,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "GnRH-Agonist/GnRH-Antagonist",
+            "label_de": "GnRH-Agonist/GnRH-Antagonist",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1246.78,
+            "high": 2096.72,
+            "value_de": "1.246,78 € - 2.096,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Apalutamid",
+      "label_de": "Apalutamid",
+      "subheading_de": null,
+      "row_de": "Apalutamid                                  38.663,80 €",
+      "row_type": "price_line",
+      "amount": 38663.8,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "38.663,80 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-04-01-D-538-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "GnRH-Agonist/GnRH-Antagonist",
+      "label_de": "GnRH-Agonist/GnRH-Antagonist",
+      "subheading_de": null,
+      "row_de": "GnRH-Agonist/GnRH-Antagonist               1.246,78 € - 2.096,72 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1246.78,
+      "high": 2096.72,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1.246,78 € - 2.096,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-04-01-D-538-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                   39.910,58 € - 40.760,52 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 39910.58,
+      "high": 40760.52,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "39.910,58 € - 40.760,52 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-04-01-D-538-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "GnRH-Agonist/GnRH-Antagonist",
+      "label_de": "GnRH-Agonist/GnRH-Antagonist",
+      "subheading_de": null,
+      "row_de": "GnRH-Agonist/GnRH-Antagonist                1.246,78 € - 2.096,72 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1246.78,
+      "high": 2096.72,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1.246,78 € - 2.096,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-04-01-D-538-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung    Dosierung/     Dosis/      Verbrauch      Behand-    Jahresdurchschnitts-\n der Therapie   Anwendung      Patient/    nach           lungstage/ verbrauch nach\n                               Behand-     Wirkstärke/    Patient/   Wirkstärke\n                               lungstage   Behandlungs-   Jahr\n                                           tag\n Zu bewertendes Arzneimittel\n Apalutamid     240 mg         240 mg      4 x 60 mg      365        1460 x 60 mg\n ADT\n Buserelin      9,45 mg        9,45 mg     1 x 9,45 mg    4          4 x 9,45 mg\n Goserelin      10,8 mg        10,8 mg     1 x 10,8 mg    4          4 x 10,8 mg\n Leuprorelin    11,25 mg       11,25 mg    1 x 11,25 mg   4          4 x 11,25 mg\n Triptorelin    22,5 mg        22,5 mg     1 x 22,5 mg    2          2 x 22,5 mg\n Degarelix      80 mg          80 mg       1 x 80 mg      12         12 x 80 mg\n Zweckmäßige Vergleichstherapie\n ADT\n Buserelin      9,45 mg        9,45 mg     1 x 9,45 mg    4          4 x 9,45 mg\n Goserelin      10,8 mg        10,8 mg     1 x 10,8 mg    4          4 x 10,8 mg\n Leuprorelin    11,25 mg       11,25 mg    1 x 11,25 mg   4          4 x 11,25 mg\n Triptorelin    22,5 mg        22,5 mg     1 x 22,5 mg    2          2 x 22,5 mg\n Degarelix      80 mg          80 mg       1 x 80 mg      12         12 x 80 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-09-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-09-15",
+        "anchor_de": "der Lauer-Taxe (Stand: 15. September 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 6 Monate 2 1 2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x monatlich 12 1 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 3 Monate 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 6 Monate 2 1 2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x monatlich 12 1 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "542-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten 1:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "542-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "542-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand (EQ-5D VAS)"
+        ],
+        "availability_statements_de": [
+          "keine verwertbaren Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "FACT-P Gesamtscoreh",
+          "FACT-P Subskalen (ergänzend dargestellt)i"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "FACT-P Subskalen (ergänzend dargestellt)i",
+            "line": 25,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "542-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 49,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "542-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "542-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil in der symptomatischen Progression",
+            "statement_de": "Vorteil in der symptomatischen Progression",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied; Vorteil und Nachteile in einzelnen spezifischen UE",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied; Vorteil und Nachteile in einzelnen spezifischen UE",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 261,
+            "percent": 32.4,
+            "median_cell_de": "66,10"
+          },
+          {
+            "N": 401,
+            "events": 149,
+            "percent": 37.2,
+            "median_cell_de": "58,68"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.77,
+          "ci95": [
+            0.63,
+            0.94
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 24,
+            "last_line": 24,
+            "text_de": "    Gesamtüberleben"
+          },
+          {
+            "page": 3,
+            "first_line": 26,
+            "last_line": 28,
+            "text_de": "                              806         66,10          401         58,68                 0,77\n                                       [61,34; n. b.]             [52,70; n. b.]       [0,63; 0,94]\n                                        261 (32,4)                 149 (37,2)              k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 12,
+            "last_line": 14,
+            "text_de": "    Endpunkt                    Apalutamid + ADT              Placebo + ADT2           Intervention\n                                                                                            vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 16,
+            "last_line": 23,
+            "text_de": "                               N     Mediane Zeit bis     N     Mediane Zeit bis       Hazard Ratio\n                                     zum Ereignis in            zum Ereignis in             (HR)\n                                        Monaten                    Monaten               [95 %-KI]a\n                                       [95 %-KI]                   [95 %-KI]               p-Wert\n                                                                                          Absolute\n                                      Patienten mit              Patienten mit\n                                                                                      Differenz (AD)b\n                                      Ereignis n (%)             Ereignis n (%)"
+          }
+        ],
+        "section_id": "542-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "FACT-P Gesamtscoreh",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 544,
+            "percent": 67.5,
+            "median_cell_de": "6,60"
+          },
+          {
+            "N": 401,
+            "events": 230,
+            "percent": 57.4,
+            "median_cell_de": "8,38"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.04,
+          "ci95": [
+            0.89,
+            1.22
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 19,
+            "text_de": "    FACT-P Gesamtscoreh"
+          },
+          {
+            "page": 5,
+            "first_line": 21,
+            "last_line": 23,
+            "text_de": "                           806         6,60         401        8,38               1,04\n                                   [5,55; 8,28]            [6,47; 12,95]      [0,89; 1,22]\n                                    544 (67,5)              230 (57,4)            k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 9,
+            "text_de": "    Endpunkt                 Apalutamid + ADT           Placebo + ADT2        Intervention\n                                                                                   vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 18,
+            "text_de": "                            N    Mediane Zeit bis   N     Mediane Zeit bis    Hazard Ratio\n                                 zum Ereignis in          zum Ereignis in          (HR)\n                                    Monaten                  Monaten            [95 %-KI]a\n                                   [95 %-KI]                [95 %-KI]             p-Wert\n                                                                                 Absolute\n                                  Patienten mit            Patienten mit\n                                                                             Differenz (AD)b\n                                  Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "physisches Wohlbefinden (PWB)",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 530,
+            "percent": 65.8,
+            "median_cell_de": "6,57"
+          },
+          {
+            "N": 401,
+            "events": 234,
+            "percent": 58.4,
+            "median_cell_de": "7,43"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.97,
+          "ci95": [
+            0.83,
+            1.14
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 31,
+            "last_line": 33,
+            "text_de": "    physisches             806         6,57         401        7,43               0,97\n    Wohlbefinden (PWB)             [5,55; 8,38]            [5,59; 11,11]      [0,83; 1,14]\n                                    530 (65,8)              234 (58,4)            k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 9,
+            "text_de": "    Endpunkt                 Apalutamid + ADT           Placebo + ADT2        Intervention\n                                                                                   vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 18,
+            "text_de": "                            N    Mediane Zeit bis   N     Mediane Zeit bis    Hazard Ratio\n                                 zum Ereignis in          zum Ereignis in          (HR)\n                                    Monaten                  Monaten            [95 %-KI]a\n                                   [95 %-KI]                [95 %-KI]             p-Wert\n                                                                                 Absolute\n                                  Patienten mit            Patienten mit\n                                                                             Differenz (AD)b\n                                  Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "qualifier": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 25,
+            "text_de": "    FACT-P Subskalen (ergänzend dargestellt)i"
+          }
+        ],
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "soziales/familiäres Wohlbefinden (SWB)",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 473,
+            "percent": 58.7,
+            "median_cell_de": "7,49"
+          },
+          {
+            "N": 401,
+            "events": 223,
+            "percent": 55.6,
+            "median_cell_de": "4,90"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.87,
+          "ci95": [
+            0.73,
+            1.02
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 35,
+            "last_line": 37,
+            "text_de": "    soziales/familiäres    806        7,49          401         4,90              0,87\n    Wohlbefinden (SWB)            [5,62; 11,11]             [3,84; 8,38]      [0,73; 1,02]\n                                    473 (58,7)              223 (55,6)            k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 9,
+            "text_de": "    Endpunkt                 Apalutamid + ADT           Placebo + ADT2        Intervention\n                                                                                   vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 18,
+            "text_de": "                            N    Mediane Zeit bis   N     Mediane Zeit bis    Hazard Ratio\n                                 zum Ereignis in          zum Ereignis in          (HR)\n                                    Monaten                  Monaten            [95 %-KI]a\n                                   [95 %-KI]                [95 %-KI]             p-Wert\n                                                                                 Absolute\n                                  Patienten mit            Patienten mit\n                                                                             Differenz (AD)b\n                                  Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "qualifier": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 25,
+            "text_de": "    FACT-P Subskalen (ergänzend dargestellt)i"
+          }
+        ],
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "emotionales Wohlbefinden (EWB)",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 459,
+            "percent": 56.9,
+            "median_cell_de": "14,69"
+          },
+          {
+            "N": 401,
+            "events": 181,
+            "percent": 45.1,
+            "median_cell_de": "14,82"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.06,
+          "ci95": [
+            0.89,
+            1.27
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 41,
+            "text_de": "    emotionales            806        14,69         401        14,82              1,06\n    Wohlbefinden (EWB)            [11,07; 18,63]           [10,61; 32,99]     [0,89; 1,27]\n                                    459 (56,9)              181 (45,1)            k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 9,
+            "text_de": "    Endpunkt                 Apalutamid + ADT           Placebo + ADT2        Intervention\n                                                                                   vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 18,
+            "text_de": "                            N    Mediane Zeit bis   N     Mediane Zeit bis    Hazard Ratio\n                                 zum Ereignis in          zum Ereignis in          (HR)\n                                    Monaten                  Monaten            [95 %-KI]a\n                                   [95 %-KI]                [95 %-KI]             p-Wert\n                                                                                 Absolute\n                                  Patienten mit            Patienten mit\n                                                                             Differenz (AD)b\n                                  Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "qualifier": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 25,
+            "text_de": "    FACT-P Subskalen (ergänzend dargestellt)i"
+          }
+        ],
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "funktionales Wohlbefinden (FWB)",
+        "arm_columns": [
+          {
+            "N": 806,
+            "events": 558,
+            "percent": 69.2,
+            "median_cell_de": "4,63"
+          },
+          {
+            "N": 401,
+            "events": 229,
+            "percent": 57.1,
+            "median_cell_de": "6,51"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.15,
+          "ci95": [
+            0.98,
+            1.35
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 43,
+            "last_line": 45,
+            "text_de": "    funktionales           806         4,63         401         6,51              1,15\n    Wohlbefinden (FWB)             [3,78; 5,59]             [4,70; 9,27]      [0,98; 1,35]\n                                    558 (69,2)              229 (57,1)            k. A."
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 9,
+            "text_de": "    Endpunkt                 Apalutamid + ADT           Placebo + ADT2        Intervention\n                                                                                   vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 18,
+            "text_de": "                            N    Mediane Zeit bis   N     Mediane Zeit bis    Hazard Ratio\n                                 zum Ereignis in          zum Ereignis in          (HR)\n                                    Monaten                  Monaten            [95 %-KI]a\n                                   [95 %-KI]                [95 %-KI]             p-Wert\n                                                                                 Absolute\n                                  Patienten mit            Patienten mit\n                                                                             Differenz (AD)b\n                                  Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "qualifier": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 25,
+            "text_de": "    FACT-P Subskalen (ergänzend dargestellt)i"
+          }
+        ],
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "542-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 26,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "542-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 47,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 19,
+        "mention_de": "FACT-P Gesamtscoreh",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "542-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-04-01-D-538-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 25,
+        "mention_de": "FACT-P Subskalen (ergänzend dargestellt)i",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/542/",
+      "sha256": "1fb37cd022b7e85ae2ce17ea6bd72c1ebb43689309cbf6aff81d28acf7a66f17"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4483/2020-10-01_AM-RL-XII_Apalutamid_D-538_BAnz.pdf",
+      "sha256": "c2751592f4ebef8d77db0c24335c3245e4e7c4e98d0660c7ee26321ca34a199d",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6910/2020-10-01_AM-RL-XII_Apalutamid_D-538_TrG.pdf",
+      "sha256": "15b0bae68b840b7d62fb1e299859801c5ef48a1f453d29bb698b6630f3670b43",
+      "pages": 17
+    }
+  }
+}

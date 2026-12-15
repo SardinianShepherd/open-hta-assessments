@@ -1,0 +1,1242 @@
+{
+  "record_id": "DE-GBA-2021-06-15-D-667",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Elzonris",
+    "indication": "Adults receiving first-line treatment for blastic plasmacytoid dendritic cell neoplasm",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Elzonris",
+    "active_substance": "Tagraxofusp",
+    "company": "Stemline Therapeutics B.V.",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tagraxofusp"
+  },
+  "indication": {
+    "population": "Adults receiving first-line treatment for blastic plasmacytoid dendritic cell neoplasm",
+    "approved_wording_de": "Elzonris wird angewendet als Monotherapie zur Erstlinien-Behandlung erwachsener Patienten mit blastischer plasmazytoider dendritischer Zellneoplasie (BPDCN).",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tagraxofusp (Blastische plasmazytoide dendritische Zellneoplasie, Erstlinie)",
+    "disease": "Blastic plasmacytoid dendritic cell neoplasm",
+    "regimen": "First-line tagraxofusp",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-06-15-D-667",
+    "decision_date": "2021-12-02",
+    "procedure_start": "2021-06-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5157/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "02.12.2021",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/elzonris",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line treatment for blastic plasmacytoid dendritic cell neoplasm",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 30,
+        "high": 90,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "STML-401-0114"
+      ],
+      "lead_trial_ids": [
+        "STML-401-0114"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Remission definitions changed during the study",
+          "No quality of life data"
+        ],
+        "decision_drivers": [
+          "Uncontrolled survival and safety results"
+        ],
+        "decision_rationale": "At the March 2020 cut, 18/29 patients (62.1%) across stages 1–3 had died. Median survival was 25.8 months (95% CI 9.7–53.9). In the nested pivotal stage, 8/13 died and median survival was 18.9 months. The G-BA presented complete or clinical complete remission in 7/13 (53.8%) only as supplementary.\n\nRemission criteria evolved and skin assessments lacked reliable validation. Quality of life was unmeasured. The uncontrolled study could not determine the comparative impact of adverse events such as capillary leak syndrome.\n\nWithout a concurrent comparison, the G-BA assigned a hint of non-quantifiable added benefit for this orphan medicine.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Clinical observations",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Evidence limitations",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-06-15-D-667-01",
+      "label": "a",
+      "population_de": "Erwachsene mit blastischer plasmazytoider dendritischer Zellneoplasie (BPDCN)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Tagraxofusp:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "STML-401-0114",
+      "name": "STML-401-0114",
+      "evidence_status": "descriptive",
+      "role": "Pivotal stage 3 nested within pooled stages 1–3. Final survival and remission analysis, with earlier cuts for transplantation and progression.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Adults receiving first-line treatment for blastic plasmacytoid dendritic cell neoplasm",
+        "data_cutoff": "2020-03-13",
+        "intervention": "Tagraxofusp",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Complete or clinical complete remission in stage 3"
+      ],
+      "secondary_endpoints": [
+        "Progression-free survival"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "First-line stages 1–3, including pivotal stage 3",
+          "timing": "13 March 2020",
+          "intervention": "18/29 deaths (62.1%), median 25.8 months (95% CI 9.7–53.9). Stage 3 alone had 8/13 deaths (61.5%), median 18.9 months.",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-06-15-D-667-01"
+          ]
+        },
+        {
+          "endpoint": "Complete or clinical complete remission, supplementary",
+          "population": "First-line stage 3",
+          "timing": "13 March 2020",
+          "intervention": "7/13 (53.8%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-06-15-D-667-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31018069/",
+        "publication_title": "Tagraxofusp in Blastic Plasmacytoid Dendritic-Cell Neoplasm.",
+        "registry_id": "NCT02113982",
+        "registry": "https://clinicaltrials.gov/study/NCT02113982",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-06-15-D-667-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2021-10-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "First-line tagraxofusp",
+        "amount": null,
+        "low": 2478338.48,
+        "high": 2546838.0,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tagraxofusp",
+            "label_de": "Tagraxofusp",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-10-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2478338.48,
+            "high": 2546838.0,
+            "value_de": "2 478 338,48 € - 2 546 838,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit blastischer plasmazytoider dendritischer Zellneoplasie (BPDCN)",
+      "alternative_de": "Tagraxofusp",
+      "label_de": "Tagraxofusp",
+      "subheading_de": null,
+      "row_de": "Tagraxofusp                                             2 478 338,48 € - 2 546 838,00 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2478338.48,
+      "high": 2546838.0,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 478 338,48 € - 2 546 838,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-06-15-D-667-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit blastischer plasmazytoider dendritischer Zellneoplasie (BPDCN)",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Kosten 2",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten 2                      Nicht bezifferbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "Nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit blastischer plasmazytoider dendritischer Zellneoplasie (BPDCN)",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Tagraxofusp         Zuschlag für die    81 €                     5                  82                 6 642 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der           Dosierung/         Dosis/         Verbrauch nach        Behand-           Jahresdurch-\n Therapie                  Anwendung          Patientin      Wirkstärke/           lungstage/        schnitts-\n                                              bzw.           Behandlungstag        Patientin         verbrauch\n                                              Patient/                             bzw.              nach\n                                              Behand-                              Patient /         Wirkstärke\n                                              lungstage                            Jahr\n\n Zu bewertendes Arzneimittel\n Tagraxofusp               12 µg/kg =         924 µg         1 x 1 mg              87                87 x 1 mg\n                           924 µg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-10-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-11-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-10-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Oktober 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-11-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. November 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-11-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. November 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-11-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. November 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "stationär erfolgen. In nachfolgenden Behandlungszyklen kann Tagraxofusp im Rahmen eines",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tagraxofusp an Tag 1-5 eines 17,4 5 87",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "4 Die erste Behandlung mit Tagraxofusp soll laut Fachinformation stationär erfolgen. Bei nachfolgenden Behandlungszyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "707-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "707-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "707-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie STML-401-0114: multizentrische, offene, einarmige Phase-I/II-Studie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "707-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "707-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Progressionsfreies Überlebena (ergänzend dargestellt)",
+            "line": 16,
+            "page": 4
+          },
+          {
+            "text_de": "Komplettremission (CR/CRc)b (ergänzend dargestellt)",
+            "line": 27,
+            "page": 4
+          },
+          {
+            "text_de": "Rate der Stammzelltransplantation (ergänzend dargestellt)",
+            "line": 37,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "707-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "707-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (UE) gesamt (ergänzend dargestellt)",
+            "line": 19,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "707-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-06-15-D-667-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "gba-707-cost-price_dates",
+      "category": "price_dates",
+      "issue": "The decision and reasoning each report Lauer-Taxe dates. The sets differ.",
+      "status": "documented",
+      "field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "handling": "Retain the published totals and component-specific dates. Do not infer a single date across items or reprice the assessment.",
+      "sources": [
+        {
+          "component": "decision_medicine",
+          "date": "2021-10-15",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Oktober 2021)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_calculation",
+          "date": "2021-11-15",
+          "anchor_de": "Lauer-Taxe (Stand: 15. November 2021).",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2021-11-15",
+          "anchor_de": "Stand Lauer-Taxe: 15. November 2021",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2021-11-15",
+          "anchor_de": "Stand Lauer-Taxe: 15. November 2021",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Decision p. 9 gives 2021-10-15. Reasons p. 11 gives 2021-11-15. Reasons p. 13 gives 2021-11-15. Check the price date for each item.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both sources separately. Verify applicable population, medicine and service dates.",
+      "previous_field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Pricing basis",
+      "input_sha256": "d534e002ae86aa4cb4ee4c9104b8e379eabca6759fa816c02c519383d602129c"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "gba-707-cost-price_dates"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/707/",
+      "sha256": "7855887d691779cecc1cadb88d713270cb69cbf4a063452ceafa91a6f140627c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5157/2021-12-02_AM-RL-XII_Tagraxofusp_D-667_BAnz.pdf",
+      "sha256": "708e0f3a384393cb2a4880d74e8a0be3ea3f4e0ca7a3aabc2e9afeb5b7c74e87",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8075/2021-12-02_AM-RL-XII_Tagraxofusp_D-667_TrG.pdf",
+      "sha256": "94fae6150c06ebc8391b268f982826825a6e32782f733c570ea2dbd493f5eaa8",
+      "pages": 15
+    }
+  }
+}

@@ -1,0 +1,1290 @@
+{
+  "record_id": "DE-GBA-2021-02-15-D-633",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tecartus",
+    "indication": "Adults with relapsed or refractory mantle cell lymphoma after at least two systemic therapies including a Bruton tyrosine kinase inhibitor",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tecartus",
+    "active_substance": "Brexucabtagen-Autoleucel/Autologe Anti-CD19-transduzierte CD3+ Zellen",
+    "company": "Gilead Sciences GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Brexucabtagen-Autoleucel/Autologe Anti-CD19-transduzierte CD3+ Zellen"
+  },
+  "indication": {
+    "population": "Adults with relapsed or refractory mantle cell lymphoma after at least two systemic therapies including a Bruton tyrosine kinase inhibitor",
+    "approved_wording_de": "Tecartus wird angewendet zur Behandlung von erwachsenen Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-)Inhibitor einschließen.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Brexucabtagen-Autoleucel/Autologe Anti-CD19-transduzierte CD3+ Zellen (Mantelzell-Lymphom, vorbehandelte Patienten)",
+    "disease": "Mantle cell lymphoma",
+    "regimen": "Brexucabtagene autoleucel",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": "At least two systemic therapies including a BTK inhibitor"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-02-15-D-633",
+    "decision_date": "2021-08-05",
+    "procedure_start": "2021-02-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4964/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "05.08.2021",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecartus",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory mantle cell lymphoma after at least two systemic therapies including a Bruton tyrosine kinase inhibitor",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 105,
+        "high": 150,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ZUMA-2",
+        "External control meta-analysis",
+        "SCHOLAR-2"
+      ],
+      "lead_trial_ids": [
+        "ZUMA-2"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No credible external comparison to estimate its extent."
+        ],
+        "decision_drivers": [
+          "Orphan-drug status established added benefit by law."
+        ],
+        "decision_rationale": "Of 74 patients enrolled in cohort 1, 68 received an infusion. At the December 2020 update 32 of 74 had died and median survival from enrolment was unreached. Investigators recorded 46 complete responses. The single arm precluded attribution of these outcomes to treatment.\n\nAmong infused patients, 67 of 68 had grade 3 or higher events and 62 had cytokine release syndrome. Collection became selective after three months. No quality-of-life data were available.\n\nThe eight external studies lacked the information needed to establish comparable populations and endpoints. SCHOLAR-2 included too few suitable controls to resolve differences in fitness and prior therapy.\n\nThe statutory orphan-drug benefit could not be quantified. The G-BA assigned a hint because no adequate comparison was available.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Clinical outcomes",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Safety ascertainment",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  3,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-02-15-D-633-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-) Inhibitor einschließen",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Autologe Anti-CD19- transduzierte CD3-positive Zellen:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ZUMA-2",
+      "name": "ZUMA-2",
+      "evidence_status": "descriptive",
+      "role": "The G-BA prioritised the December 2020 update with median follow-up of 25.5 months from infusion.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Adults with relapsed or refractory mantle cell lymphoma after at least two systemic therapies including a Bruton tyrosine kinase inhibitor",
+        "data_cutoff": "2020-12-31",
+        "intervention": "Brexucabtagene autoleucel following conditioning",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": 68
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "ZUMA-2 cohort 1, full analysis set",
+          "timing": "From enrolment to the December 2020 cut-off",
+          "intervention": "Median not reached, 32/74 deaths (43%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-15-D-633-01"
+          ]
+        },
+        {
+          "endpoint": "Investigator-assessed complete response",
+          "population": "ZUMA-2 cohort 1, full analysis set",
+          "timing": "By the December 2020 cut-off",
+          "intervention": "46/74 (62%, 95% CI 50.1–73.2)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-15-D-633-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Grade 3 or higher adverse events",
+          "population": "Infused patients in cohort 1",
+          "timing": "Comprehensive collection for three months after infusion, then selected events up to 24 months or progression",
+          "intervention": "67/68 (99%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-15-D-633-01"
+          ]
+        },
+        {
+          "endpoint": "Cytokine release syndrome",
+          "population": "Infused patients in cohort 1",
+          "timing": "Comprehensive collection for three months after infusion, then selected events up to 24 months or progression",
+          "intervention": "62/68 (91%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-15-D-633-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Mean change on EQ-5D visual analogue scale",
+          "population": "ZUMA-2 patients with health status data",
+          "timing": "Month 3, 24 July 2019 analysis",
+          "intervention": "−2.4 points (95% CI −7.0 to 2.3)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-15-D-633-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32242358/",
+        "publication_title": "KTE-X19 CAR T-Cell Therapy in Relapsed or Refractory Mantle-Cell Lymphoma.",
+        "registry_id": "NCT02601313",
+        "registry": "https://clinicaltrials.gov/study/NCT02601313",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "External control meta-analysis",
+      "name": "External control meta-analysis",
+      "evidence_status": "excluded",
+      "role": "The eight studies lacked adequate detail on baseline factors, patient selection and outcome definitions for matching.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SCHOLAR-2",
+      "name": "SCHOLAR-2",
+      "evidence_status": "excluded",
+      "role": "Retrospective external control with few comparable patients and no adequate sensitivity analyses.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-02-15-D-633-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2021-07-15",
+      "unit": "per_patient_once",
+      "intervention": {
+        "name": "Brexucabtagene autoleucel",
+        "amount": 360000.0,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Autologe Anti-CD19-transduzierte CD3-positive Zellen 3,4,5",
+            "label_de": "Autologe Anti-CD19-transduzierte CD3-positive Zellen 3,4,5",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-07-15",
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 360000.0,
+            "low": null,
+            "high": null,
+            "value_de": "360 000,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-) Inhibitor einschließen",
+      "alternative_de": "Autologe Anti-CD19-transduzierte CD3-positive Zellen 3,4,5",
+      "label_de": "Autologe Anti-CD19-transduzierte CD3-positive Zellen 3,4,5",
+      "subheading_de": null,
+      "row_de": "Autologe Anti-CD19-transduzierte CD3-             360 000,00 €",
+      "row_type": "price_line",
+      "amount": 360000.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "360 000,00 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2021-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-15-D-633-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-) Inhibitor einschließen",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen         779,61 €",
+      "row_type": "additional_service",
+      "amount": 779.61,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "779,61 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-) Inhibitor einschließen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cyclophosphamid Zuschlag für die    81 €                    3                3                243 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit rezidiviertem oder refraktärem Mantelzell-Lymphom (MCL) nach zwei oder mehr systemischen Therapien, die einen Bruton-Tyrosinkinase-(BTK-) Inhibitor einschließen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Fludarabin          Zuschlag für die       81 €             3                3                243 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n    Bezeichnung der         Dosierung/       Dosis/        Verbrauch nach       Behand-            Verbrauch\n    Therapie                Anwendung        Patient/      Wirkstärke/          lungstage/         nach\n                                             Behand-       Behandlungstag       Patient            Wirkstärke\n                                             lungstage\n\n    Zu bewertendes Arzneimittel\n    Autologe Anti-\n                            106 – 2 × 106 – 2 × 1         Einzel- 1                                1       Einzel-\n    CD19-transduzierte\n                            106/kg2   106/kg    Infusions-beutel                                   Infusions-\n    CD3-positive Zellen\n                                                                                                   beutel\n\n\n2\n    Für Patienten über 100 kg beträgt die Maximaldosis 2 × 108 CAR-positive, lebensfähige T-Zellen."
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": "    Bezeichnung der         Dosierung/   Dosis/      Verbrauch nach      Behand-        Verbrauch\n    Therapie                Anwendung    Patient/    Wirkstärke/         lungstage/     nach\n                                         Behand-     Behandlungstag      Patient        Wirkstärke\n                                         lungstage"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-07-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-07-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-07-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juli 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-07-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juli 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_once",
+    "assessment": "explicit_period",
+    "interpretation": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Therapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Therapiekosten/Patient 2",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "single_administration"
+        ],
+        "anchor_de": "Autologe Anti-CD19-transduzierte CD3-positive Zellen wird einmalig angewendet.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "single_administration"
+        ],
+        "anchor_de": "Tecartus wird entsprechend der Angaben in der Fachinformation als einmalige intravenöse Infusion verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "657-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "657-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "657-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ZUMA-2: Nicht-kontrollierte, multizentrische Phase-II-Studie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "657-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "657-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ 5D-VASb"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "657-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "657-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungenc",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "ausschließlich in der primären Analyse betrachtet wurden. Es liegen keine Daten für den aktuellen"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "657-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "657-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-15-D-633-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 29,
+        "mention_de": "EQ 5D-VASb",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/657/",
+      "sha256": "98f656aa1f76b92d7600d45fb7a226db17e03741b70161706921eb7db0149b85"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4964/2021-08-05_AM-RL-XII_Autologe-Anti-CD19-transduzierte-CD3-positive-Zellen_D-633_BAnz.pdf",
+      "sha256": "dc310fac9e05d840ed0e2eda241db8e642dfa7860b971deb1f921abcf872086a",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7740/2021-08-05_AM-RL-XII_Autologe-Anti-CD19-transduzierte-CD3-positive-Zellen_D-633_TrG.pdf",
+      "sha256": "d5b2bebecafeb9dfeae8d4c5c66e6a45bc06f2087b0d43aed5f272b8320099c9",
+      "pages": 16
+    }
+  }
+}

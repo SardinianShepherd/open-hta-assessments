@@ -1,0 +1,4585 @@
+{
+  "record_id": "DE-GBA-2021-04-01-D-652",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "People aged ≥3 with relapsed or refractory classical Hodgkin lymphoma after failed autologous stem cell transplantation or at least two previous therapies if transplantation is unsuitable",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Keytruda",
+    "active_substance": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pembrolizumab"
+  },
+  "indication": {
+    "population": "People aged ≥3 with relapsed or refractory classical Hodgkin lymphoma after failed autologous stem cell transplantation or at least two previous therapies if transplantation is unsuitable",
+    "approved_wording_de": "Keytruda ist als Monotherapie zur Behandlung des rezidivierenden oder refraktären klassischen Hodgkin-Lymphoms bei Kindern und Jugendlichen ab 3 Jahren und Erwachsenen nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt, angezeigt.",
+    "decision_scope_de": "Es handelt sich um eine Indikationserweiterung für Pembrolizumab als Monotherapie zur Behandlung des rezidivierenden oder refraktären klassischen Hodgkin-Lymphoms nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt, auf Kinder und Jugendliche sowie auf eine frühere Therapiesituation in der Behandlung Erwachsener. Die Indikation zur Behandlung Erwachsener in der Therapiesituation nach Versagen einer autologen Stammzelltransplantation (auto-SZT) und einer Behandlung mit Brentuximab Vedotin (BV), oder nach Versagen einer Behandlung mit BV, wenn eine auto-SZT nicht in Frage kommt, ist Gegenstand des Beschlusses über die Nutzenbewertung von Pembrolizumab vom 17.11.2017.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pembrolizumab (Neues Anwendungsgebiet: Hodgkin-Lymphom, vorbehandelte Patienten, ≥ 3 Jahre)",
+    "disease": "Classical Hodgkin lymphoma",
+    "regimen": "Pembrolizumab",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-04-01-D-652",
+    "decision_date": "2021-09-16",
+    "procedure_start": "2021-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5017/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "16.09.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication",
+    "amendment_summary": [
+      {
+        "source": "amendment1",
+        "date": "2021-12-07",
+        "effective_date": "2021-12-09",
+        "description": "Updated the treatment cost table. See the amended rows and the original decision.",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory classical Hodgkin lymphoma after failed autologous stem cell transplantation or at least two previous therapies if transplantation is unsuitable for whom brentuximab vedotin is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Physician-directed therapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10,
+                13,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 110–220 adults across the two brentuximab suitability groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 110,
+          "high": 220,
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-652-01",
+            "DE-GBA-2021-04-01-D-652-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "KEYNOTE-204"
+      ],
+      "lead_trial_ids": [
+        "KEYNOTE-204"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Open trial and declining, unequal questionnaire returns",
+          "No survival analysis for the relevant subgroup"
+        ],
+        "decision_drivers": [
+          "Later symptom and functional deterioration"
+        ],
+        "decision_rationale": "In KEYNOTE-204 adults with at least two prior therapies, a first ≥10-point increase in EORTC QLQ-C30 fatigue occurred in 49/121 (40.5%) on pembrolizumab versus 64/124 (51.6%) on brentuximab vedotin, hazard ratio 0.57 (95% CI 0.39–0.83), p = 0.004. Global health fell ≥10 points in 43/121 (35.5%) versus 52/124 (41.9%), hazard ratio 0.57 (95% CI 0.37–0.87), p = 0.009. Several functional domains also favoured pembrolizumab.\n\nGrade 3 or 4 events arose later through treatment plus 30 days despite similar crude proportions, 55/121 (45.5%) versus 55/125 (44.0%), hazard ratio 0.67 (95% CI 0.46–0.99), p = 0.043. This was insufficient for an overall safety advantage. Mortality data covered only the wider trial.\n\nSymptom and quality-of-life gains supported considerable added benefit. Open assessment, falling and unequal returns and routine questionnaires ending by progression or one year, supplemented at discontinuation and 30 days later, limited confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Patient reports",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Safety and survival",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  8,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Brentuximab vedotin",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Advantage",
+          "adverse_effects": "Advantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-04-01-D-652-01",
+      "label": "a1",
+      "population_de": "Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt und für welche Brentuximab Vedotin die geeignete Therapie nach ärztlicher Maßgabe darstellt.",
+      "parent_population_de": "Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt.",
+      "agency_comparator_de": "- Eine Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pembrolizumab gegenüber Brentuximab Vedotin:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile in den Endpunkten Erschöpfung, Schmerzen und Appetitverlust",
+          "statement_de": "Vorteile in den Endpunkten Erschöpfung, Schmerzen und Appetitverlust",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile in den Endpunkten globaler Gesundheitsstatus, körperliche, emotionale und soziale Funktion und Rollenfunktion",
+          "statement_de": "Vorteile in den Endpunkten globaler Gesundheitsstatus, körperliche, emotionale und soziale Funktion und Rollenfunktion",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ statistisch signifikanter Vorteil im Endpunkt schwere UE, aber kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "statistisch signifikanter Vorteil im Endpunkt schwere UE, aber kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with relapsed or refractory classical Hodgkin lymphoma after failed autologous stem cell transplantation or at least two previous therapies if transplantation is unsuitable for whom brentuximab vedotin is inappropriate",
+      "agency_comparators": [
+        {
+          "name": "Physician-directed therapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 110–220 adults across the two brentuximab suitability groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 110,
+          "high": 220,
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-652-01",
+            "DE-GBA-2021-04-01-D-652-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "KEYNOTE-204"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Brentuximab alone covered only one adult subgroup"
+        ],
+        "decision_drivers": [
+          "No suitable alternative control"
+        ],
+        "decision_rationale": "KEYNOTE-204 used a fixed brentuximab vedotin comparator. No data addressed other physician-selected regimens when that drug was inappropriate.\n\nThe G-BA found no proven added benefit for these adults.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician-directed therapy",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-04-01-D-652-02",
+      "label": "a2",
+      "population_de": "Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt und für welche Brentuximab Vedotin nicht die geeignete Therapie nach ärztlicher Maßgabe darstellt.",
+      "parent_population_de": "Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt.",
+      "agency_comparator_de": "- Eine Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pembrolizumab gegenüber allen weiteren Behandlungsoptionen im Rahmen einer Therapie nach ärztlicher Maßgabe:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children and adolescents aged ≥3 with relapsed or refractory classical Hodgkin lymphoma after failed autologous stem cell transplantation or at least two previous therapies if transplantation is unsuitable",
+      "agency_comparators": [
+        {
+          "name": "Physician-directed therapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10,
+        "high": 20,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "KEYNOTE-204",
+        "KEYNOTE-051"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No randomised paediatric comparison and different prior exposure"
+        ],
+        "decision_drivers": [
+          "Paediatric control differed from adult treatment"
+        ],
+        "decision_rationale": "Single-arm KEYNOTE-051 could not establish comparative benefit. The G-BA rejected extrapolation from KEYNOTE-204 because children would receive brentuximab with chemotherapy rather than alone, and many had already received it.\n\nAdult patient-reported gains did not establish added benefit in children and adolescents.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/2/agency_comparators",
+              "/patient_groups/2/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician-directed therapy",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-04-01-D-652-03",
+      "label": "b",
+      "population_de": "Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt.",
+      "agency_comparator_de": "- Eine Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pembrolizumab gegenüber einer Therapie nach ärztlicher Maßgabe:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        6,
+        7
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "KEYNOTE-204",
+      "name": "KEYNOTE-204",
+      "evidence_status": "accepted_direct",
+      "role": "Only the subgroup after at least two therapies (124 and 125) supported the adult comparison with brentuximab vedotin.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Adults with relapsed or refractory classical Hodgkin lymphoma",
+        "data_cutoff": "2020-01-16",
+        "intervention": "Pembrolizumab",
+        "trial_control_arms": [
+          "Brentuximab vedotin"
+        ],
+        "randomised_n": 304,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival",
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Symptoms",
+        "Health status",
+        "B symptoms",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [
+        {
+          "endpoint": "Time to CTCAE grade 3 or 4 events",
+          "population": "Relevant safety subgroup",
+          "timing": "Treatment plus 30 days",
+          "intervention": "55/121 (45.5%)",
+          "control": "55/125 (44.0%)",
+          "contrast": "Hazard ratio 0.67 (95% CI 0.46–0.99), p = 0.043",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-652-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "First ≥10-point EORTC QLQ-C30 fatigue increase",
+          "population": "Adults after at least two prior therapies",
+          "timing": "Through progression or one year, plus assessment at discontinuation and 30 days later",
+          "intervention": "49/121 (40.5%)",
+          "control": "64/124 (51.6%)",
+          "contrast": "Hazard ratio 0.57 (95% CI 0.39–0.83), p = 0.004",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-652-01"
+          ]
+        },
+        {
+          "endpoint": "First ≥10-point EORTC QLQ-C30 global health decline",
+          "population": "Adults after at least two prior therapies",
+          "timing": "Through progression or one year, plus assessment at discontinuation and 30 days later",
+          "intervention": "43/121 (35.5%)",
+          "control": "52/124 (41.9%)",
+          "contrast": "Hazard ratio 0.57 (95% CI 0.37–0.87), p = 0.009",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-652-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33721562/",
+        "publication_title": "Pembrolizumab versus brentuximab vedotin in relapsed or refractory classical Hodgkin lymphoma (KEYNOTE-204): an interim analysis of a multicentre, randomised, open-label, phase 3 study.",
+        "registry_id": "NCT02684292",
+        "registry": "https://clinicaltrials.gov/study/NCT02684292",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "KEYNOTE-051",
+      "name": "KEYNOTE-051",
+      "evidence_status": "excluded",
+      "role": "Uncontrolled paediatric evidence could not bridge the comparator mismatch.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Pembrolizumab",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Objective response rate"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "B symptoms",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31812554/",
+        "publication_title": "Pembrolizumab in paediatric patients with advanced melanoma or a PD-L1-positive, advanced, relapsed, or refractory solid tumour or lymphoma (KEYNOTE-051): interim analysis of an open-label, single-arm, phase 1-2 trial.",
+        "registry_id": "NCT02332668",
+        "registry": "https://clinicaltrials.gov/study/NCT02332668",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-652-01",
+      "comparator": "Physician-directed therapy",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pembrolizumab",
+        "amount": 99706.18,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 99706.18,
+            "low": null,
+            "high": null,
+            "value_de": "99 706,18 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician-directed therapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Brentuximab Vedotin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 77633.04,
+            "high": 155266.08,
+            "value_de": "77 633,04 € - 155 266,08 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Vinblastin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 5891.99,
+            "high": 11783.98,
+            "value_de": "5 891,99 € - 11 783,98 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Strahlentherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "allogene Stammzelltransplantation",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "autologe Stammzelltransplantation",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Replacement prices come from the linked amendment. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            20,
+            21
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-652-02",
+      "comparator": "Physician-directed therapy",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pembrolizumab",
+        "amount": 99706.18,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 99706.18,
+            "low": null,
+            "high": null,
+            "value_de": "99 706,18 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician-directed therapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Brentuximab Vedotin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 77633.04,
+            "high": 155266.08,
+            "value_de": "77 633,04 € - 155 266,08 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Vinblastin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 5891.99,
+            "high": 11783.98,
+            "value_de": "5 891,99 € - 11 783,98 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "Strahlentherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "allogene Stammzelltransplantation",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Therapie nach ärztlicher Maßgabea",
+            "label_de": "autologe Stammzelltransplantation",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Replacement prices come from the linked amendment. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            20,
+            21
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-04-01-D-652-03",
+      "comparator": "Physician-directed therapy",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pembrolizumab",
+        "amount": null,
+        "low": 49853.09,
+        "high": 99706.18,
+        "headline_line_index": 6,
+        "options": [
+          {
+            "line_index": 6,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 49853.09,
+            "high": 99706.18,
+            "value_de": "49 853,09 € - 99 706,18 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician-directed therapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 7,
+        "options": [
+          {
+            "line_index": 7,
+            "alternative_de": "Therapie nach ärztlicher Maßgabeb b Alle Arzneimitteltherapien, die einen geeigneten Komparator für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe darstellen, sind im",
+            "label_de": "vorliegenden AWG nicht zugelassen, weshalb für diese Arzneimittel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "keine Kosten",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            20,
+            21
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                             99 706,18 €",
+      "row_type": "price_line",
+      "amount": 99706.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "99 706,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 1,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Brentuximab Vedotin",
+      "subheading_de": null,
+      "row_de": "Brentuximab Vedotin                           77 633,04 € - 155 266,08 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 77633.04,
+      "high": 155266.08,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "77 633,04 € - 155 266,08 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Vinblastin",
+      "subheading_de": null,
+      "row_de": "Vinblastin                                    5 891,99 € - 11 783,98 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 5891.99,
+      "high": 11783.98,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "5 891,99 € - 11 783,98 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Strahlentherapie",
+      "subheading_de": null,
+      "row_de": "Strahlentherapie                              patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "allogene Stammzelltransplantation",
+      "subheading_de": null,
+      "row_de": "allogene Stammzelltransplantation             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "autologe Stammzelltransplantation",
+      "subheading_de": null,
+      "row_de": "autologe Stammzelltransplantation             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-01",
+        "DE-GBA-2021-04-01-D-652-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                    49 853,09 € - 99 706,18 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 49853.09,
+      "high": 99706.18,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "49 853,09 € - 99 706,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 13,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-03"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabeb b Alle Arzneimitteltherapien, die einen geeigneten Komparator für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe darstellen, sind im",
+      "label_de": "vorliegenden AWG nicht zugelassen, weshalb für diese Arzneimittel",
+      "subheading_de": null,
+      "row_de": "vorliegenden AWG nicht zugelassen, weshalb für diese Arzneimittel keine Kosten",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "keine Kosten",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 13,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-652-03"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für die            71 €           1               8,7 – 17,4       617,02 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 29,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                                           1 234,05 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Brentuximab         Zuschlag für die      81 €           1               8 - 16           648 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Vedotin             Herstellung einer                                                     1 296 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Vinblastin          Zuschlag für die    81 €             1               52,1             4 220,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review",
+      "row_source": "decision",
+      "row_page": 13
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für 71 €                         1                17,4                1 234,05 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review",
+      "row_source": "decision",
+      "row_page": 13,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 22,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der      Dosierung/ Dosis/           Verbrauch          Behand-         Jahresdurchs\n Therapie             Anwendung Patient/          nach               lungstage/      chnitts-\n                                 Behand-          Wirkstärke/        Patient/        verbrauch\n                                 lungstag         Behandlungs-       Jahr            nach\n                                 e                tag                                Wirkstärke\n\n Zu bewertendes Arzneimittel\n a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-\n Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach\n mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt\n Pembrolizumab        200 mg          200 mg      2 x 100 mg         17,4            34,8 x 100\n                                                                                     mg\n                      oder\n                      400 mg          400 mg      4 x 100 mg         8,7             34,8 x 100\n                                                                                     mg\n b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen\n Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)\n oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in\n Frage kommt.\n Pembrolizumab        2 mg/ kg =      32,4 mg - 1 x 100 mg -         17,4            17,4 x 100\n                      32,4 mg -                                                      mg -\n                      134 mg          134 mg      2 x 100 mg                         34,8 x 100\n                                                                                     mg\n\n Zweckmäßige Vergleichstherapie\n a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-\n Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach\n mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt\n Therapie nach\n ärztlicher\n Maßgabea"
+      },
+      {
+        "pdf_page": 23,
+        "table_layout_de": " Bezeichnung der      Dosierung/ Dosis/           Verbrauch          Behand-         Jahresdurchs\n Therapie             Anwendung Patient/          nach               lungstage/      chnitts-\n                                 Behand-          Wirkstärke/        Patient/        verbrauch\n                                 lungstag         Behandlungs-       Jahr            nach\n                                 e                tag                                Wirkstärke\n Brentuximab          1,8 mg/kg =     138,6 kg    3 x 50 mg          17,4            52,2 x 50 mg\n vedotin              138,6 kg\n Vinblastin           4 mg/m2 -       7,6 mg -    1 x 10 mg -        52,1            52,1 x 10 mg\n                                                                                     -\n                      6 mg/m2         11,4 mg     2 x 10 mg                          104,2 x 10\n                                                                                     mg\n Strahlentherapie     patientenindividuell unterschiedlich\n allogene             patientenindividuell unterschiedlich\n Stammzelltranspl\n antation\n autologe             patientenindividuell unterschiedlich\n Stammzelltranspl\n antation\n b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen\n Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)\n oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in\n Frage kommt.\n Therapie nach        patientenindividuell unterschiedlich\n ärztlicher\n Maßgabeb\n\n a Es werden nur für die Wirkstoffe Brentuximab vedotin und Vinblastin Kosten dargestellt. Neben\n\n diesen stellen auch die Arzneimittel Etoposid, Vinorelbin, Gemcitabin, Bendamustin und\n Lenalidomid geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer\n Therapie nach ärztlicher Maßgabe dar. Diese Arzneimittel sind jedoch in dem vorliegenden\n Anwendungsgebiet nicht zugelassen, weshalb für diese Arzneimittel keine Kosten dargestellt\n werden.\n\n b Alle Arzneimitteltherapien, die einen geeigneten Komparator für die vorliegende\n\n Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe darstellen, sind im\n vorliegenden AWG nicht zugelassen, weshalb für diese Arzneimittel keine Kosten dargestellt\n werden"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          22,
+          23
+        ]
+      }
+    ],
+    "amendments": [
+      {
+        "source": "amendment1_reasons",
+        "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+        "pages": [
+          {
+            "pdf_page": 4,
+            "table_layout_de": "Verbrauch:\n\n Bezeichnung der         Dosierung/ Dosis/              Verbrauch             Behand-        Jahresdurchs\n Therapie                Anwendung Patient/             nach                  lungstage/     chnitts-\n                                    Behand-             Wirkstärke/           Patient/       verbrauch\n                                    lungstag            Behandlungs-          Jahr           nach\n                                    e                   tag                                  Wirkstärke\n\n Zu bewertendes Arzneimittel\n a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-\n Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach\n mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt\n Pembrolizumab           200 mg           200 mg        2 x 100 mg            17,4           34,8 x 100\n                                                                                             mg\n                         oder\n                         400 mg           400 mg        4 x 100 mg            8,7            34,8 x 100\n                                                                                             mg\n\n Zweckmäßige Vergleichstherapie\n a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-\n Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach\n mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt\n\n\n2 Laut Fachinformation (Teva, Stand Januar 2020) wird empfohlen, Vinorelbin nicht häufiger als einmal innerhalb\nvon 7 Tagen anzuwenden. Die Gabe kann auch seltener erfolgen."
+          },
+          {
+            "pdf_page": 5,
+            "table_layout_de": " Bezeichnung der      Dosierung/ Dosis/           Verbrauch          Behand-       Jahresdurchs\n Therapie             Anwendung Patient/          nach               lungstage/    chnitts-\n                                 Behand-          Wirkstärke/        Patient/      verbrauch\n                                 lungstag         Behandlungs-       Jahr          nach\n                                 e                tag                              Wirkstärke\n Therapie nach ärztlicher Maßgabea\n Brentuximab          1,8 mg/kg =     138,6 mg 3 x 50 mg             8 - 16        24 x 50 mg –\n vedotin              138,6 mg                                                     48 x 50 mg\n Vinblastin           4 mg/m2 -       7,6 mg -    1 x 10 mg -        52,1          52,1 x 10 mg\n                                                                                   -\n                      6 mg/m2         11,4 mg     2 x 10 mg                        104,2 x 10\n                                                                                   mg\n Strahlentherapie     patientenindividuell unterschiedlich\n allogene             patientenindividuell unterschiedlich\n Stammzelltranspl\n antation\n autologe             patientenindividuell unterschiedlich\n Stammzelltranspl\n antation\n a Es werden nur für die Wirkstoffe Brentuximab vedotin und Vinblastin Kosten dargestellt. Neben\n\n diesen stellen auch die Arzneimittel Etoposid, Vinorelbin, Gemcitabin, Bendamustin und\n Lenalidomid geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer\n Therapie nach ärztlicher Maßgabe dar. Diese Arzneimittel sind jedoch in dem vorliegenden\n Anwendungsgebiet nicht zugelassen, weshalb für diese Arzneimittel keine Kosten dargestellt\n werden."
+          }
+        ],
+        "references": [
+          {
+            "source": "amendment1_reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      }
+    ],
+    "original_decision_inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "replacement_inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "amendment_reasons_inputs": [
+      {
+        "component": "medicine_table",
+        "date": "2021-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2021",
+        "references": [
+          {
+            "source": "amendment1_reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Für Kinder im Altern von 3 Jahren wurde ein durchschnittliches Körpergewicht von 16,2 kg und für Jugendliche im Alter von 17-Jahren ein durchschnittliches Körpergewicht von 67,0 kg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pembrolizumab 1 x pro 21- 17,4 Zyklen 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 42- 8,7 Zyklen 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pembrolizumab 1 x pro 21- 17,4 Zyklen 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Brentuximab vedotin 1 x pro 21- 17,4 Zyklen 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Vinblastin max. 1 x pro 52,1 Zyklen 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "von 7 Tagen anzuwenden. Die Gabe kann auch seltener erfolgen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              23
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen Hodgkin-Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          20,
+          21
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "670-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D002",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a1) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D003",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile in den Endpunkten Erschöpfung, Schmerzen und Appetitverlust",
+            "statement_de": "Vorteile in den Endpunkten Erschöpfung, Schmerzen und Appetitverlust",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile in den Endpunkten globaler Gesundheitsstatus, körperliche, emotionale und soziale Funktion und Rollenfunktion",
+            "statement_de": "Vorteile in den Endpunkten globaler Gesundheitsstatus, körperliche, emotionale und soziale Funktion und Rollenfunktion",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ statistisch signifikanter Vorteil im Endpunkt schwere UE, aber kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "statistisch signifikanter Vorteil im Endpunkt schwere UE, aber kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D004",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D005",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Symptomatik (EORTC QLQ-C30; Zeit bis zur erstmaligen Verschlechterungg)",
+          "Gesundheitszustand (EQ-5D VAS)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 (Zeit bis zur erstmaligen Verschlechterungk)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungenl",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 17,
+            "page": 8
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          10,
+          11,
+          12,
+          13,
+          14
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "670-D009",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2021-04-01-D-652-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a2) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D011",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2021-04-01-D-652-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D012",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-04-01-D-652-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Kinder und Jugendliche ab 3 Jahren mit rezidivierendem oder refraktärem klassischen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D013",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-04-01-D-652-03",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Übelkeit und Erbrechen",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 41,
+            "percent": 33.9,
+            "median_cell_de": "24,8"
+          },
+          {
+            "N": 124,
+            "events": 41,
+            "percent": 33.1,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.72,
+          "ci95": [
+            0.46,
+            1.13
+          ],
+          "p_value": 0.155,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 43,
+            "last_line": 45,
+            "text_de": "  Übelkeit und          121          24,8          124          n. e.               0,72\n  Erbrechen                       [10,3; n. b.]              [5,8; n. b.]       [0,46; 1,13]\n                                   41 (33,9)                  41 (33,1)            0,155"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin      Intervention vs.\n                                                                                 Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis    Effektschätzer\n                                zum Ereignis in           zum Ereignis in     HR [95 %-KI] c\n                                  Monaten                   Monatenb              p-Wertd\n                                  [95 %-KI]                 [95 %-KI]            Absolute\n                                                                              Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Dyspnoe",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 37,
+            "percent": 30.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 124,
+            "events": 37,
+            "percent": 29.8,
+            "median_cell_de": "12,3"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.75,
+          "ci95": [
+            0.47,
+            1.2
+          ],
+          "p_value": 0.239,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 50,
+            "last_line": 52,
+            "text_de": "  Dyspnoe               121          n. e.         124         12,3                 0,75\n                                  [15,1; n. b.]             [10,8; n. b.]       [0,47; 1,20]\n                                   37 (30,6)                 37 (29,8)             0,239"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin      Intervention vs.\n                                                                                 Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis    Effektschätzer\n                                zum Ereignis in           zum Ereignis in     HR [95 %-KI] c\n                                  Monaten                   Monatenb              p-Wertd\n                                  [95 %-KI]                 [95 %-KI]            Absolute\n                                                                              Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Appetitverlust",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 26,
+            "percent": 21.5,
+            "median_cell_de": "25,7"
+          },
+          {
+            "N": 124,
+            "events": 45,
+            "percent": 36.3,
+            "median_cell_de": "11,0"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.37,
+          "ci95": [
+            0.22,
+            0.61
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 19,
+            "last_line": 21,
+            "text_de": "  Appetitverlust        121           25,7          124          11,0                0,37\n                                   [25,7; n. b.]              [4,5; n. b.]       [0,22; 0,61]\n                                    26 (21,5)                  45 (36,3)           <0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                     Pembrolizumab          Brentuximab Vedotin      Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 9,
+            "last_line": 15,
+            "text_de": "                        N        Mediane Zeit bis    N     Mediane Zeit bis    Effektschätzer\n                                 zum Ereignis in           zum Ereignis in     HR [95 %-KI] c\n                                   Monaten                   Monatenb              p-Wertd\n                                   [95 %-KI]                 [95 %-KI]            Absolute\n                                                                               Differenz (AD)a\n                                  Patienten mit             Patienten mit\n                                  Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Verstopfung",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 33,
+            "percent": 27.3,
+            "median_cell_de": "24,9"
+          },
+          {
+            "N": 124,
+            "events": 31,
+            "percent": 25.0,
+            "median_cell_de": "27,0"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.81,
+          "ci95": [
+            0.48,
+            1.36
+          ],
+          "p_value": 0.424,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "  Verstopfung           121           24,9          124         27,0                 0,81\n                                   [24,9; n. b.]             [12,2; 27,0]        [0,48; 1,36]\n                                    33 (27,3)                 31 (25,0)             0,424"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                     Pembrolizumab          Brentuximab Vedotin      Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 9,
+            "last_line": 15,
+            "text_de": "                        N        Mediane Zeit bis    N     Mediane Zeit bis    Effektschätzer\n                                 zum Ereignis in           zum Ereignis in     HR [95 %-KI] c\n                                   Monaten                   Monatenb              p-Wertd\n                                   [95 %-KI]                 [95 %-KI]            Absolute\n                                                                               Differenz (AD)a\n                                  Patienten mit             Patienten mit\n                                  Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Globaler Gesundheits- status",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 43,
+            "percent": 35.5,
+            "median_cell_de": "19,5"
+          },
+          {
+            "N": 124,
+            "events": 52,
+            "percent": 41.9,
+            "median_cell_de": "6,5"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.57,
+          "ci95": [
+            0.37,
+            0.87
+          ],
+          "p_value": 0.009,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 18,
+            "last_line": 20,
+            "text_de": "  Globaler              121          19,5          124             6,5              0,57\n  Gesundheits-                    [11,1; 26,2]                 [4,4; 11,6]      [0,37; 0,87]\n  status                           43 (35,5)                    52 (41,9)          0,009"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Körperliche Funktion",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 38,
+            "percent": 31.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 124,
+            "events": 49,
+            "percent": 39.5,
+            "median_cell_de": "8,5"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.52,
+          "ci95": [
+            0.33,
+            0.8
+          ],
+          "p_value": 0.003,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 22,
+            "last_line": 24,
+            "text_de": "  Körperliche           121          n. e.         124             8,5               0,52\n  Funktion                        [12,9; n. b.]                [6,2; 19,5]       [0,33; 0,80]\n                                   38 (31,4)                    49 (39,5)           0,003"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Rollenfunktion",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 47,
+            "percent": 38.8,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 124,
+            "events": 63,
+            "percent": 50.8,
+            "median_cell_de": "4,5"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.51,
+          "ci95": [
+            0.35,
+            0.76
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 25,
+            "last_line": 27,
+            "text_de": "  Rollenfunktion        121           n. e.        124            4,5                0,51\n                                   [8,4; n. b.]                [3,0; 8,5]        [0,35; 0,76]\n                                    47 (38,8)                  63 (50,8)           <0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Emotionale Funktion",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 41,
+            "percent": 33.9,
+            "median_cell_de": "25,7"
+          },
+          {
+            "N": 124,
+            "events": 53,
+            "percent": 42.7,
+            "median_cell_de": "6,4"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.53,
+          "ci95": [
+            0.35,
+            0.82
+          ],
+          "p_value": 0.004,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 30,
+            "last_line": 32,
+            "text_de": "  Emotionale            121          25,7          124             6,4               0,53\n  Funktion                        [11,1; n. b.]                [4,5; 10,8]       [0,35; 0,82]\n                                   41 (33,9)                    53 (42,7)           0,004"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Kognitive Funktion",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 52,
+            "percent": 43.0,
+            "median_cell_de": "13,1"
+          },
+          {
+            "N": 124,
+            "events": 50,
+            "percent": 40.3,
+            "median_cell_de": "6,1"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.83,
+          "ci95": [
+            0.56,
+            1.24
+          ],
+          "p_value": 0.375,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "  Kognitive             121           13,1         124             6,1               0,83\n  Funktion                         [5,7; n. b.]                [4,2; n. b.]      [0,56; 1,24]\n                                    52 (43,0)                   50 (40,3)           0,375"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Soziale Funktion",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 46,
+            "percent": 38.0,
+            "median_cell_de": "17,0"
+          },
+          {
+            "N": 124,
+            "events": 50,
+            "percent": 40.3,
+            "median_cell_de": "7,9"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.54,
+          "ci95": [
+            0.35,
+            0.83
+          ],
+          "p_value": 0.005,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 37,
+            "last_line": 39,
+            "text_de": "  Soziale Funktion      121           17,0         124             7,9              0,54\n                                  [11,1; n. b.]                [4,2; 11,4]      [0,35; 0,83]\n                                   46 (38,0)                    50 (40,3)          0,005"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab          Brentuximab Vedotin       Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                        N       Mediane Zeit bis   N      Mediane Zeit bis     Effektschätzer\n                                zum Ereignis in           zum Ereignis in      HR [95 %-KI] c\n                                  Monaten                   Monatenb               p-Wertd\n                                  [95 %-KI]                 [95 %-KI]             Absolute\n                                                                               Differenz (AD)a\n                                 Patienten mit             Patienten mit\n                                 Ereignis n (%)            Ereignis n (%)"
+          }
+        ],
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 36,
+            "percent": 29.8,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 125,
+            "events": 30,
+            "percent": 24.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.92,
+          "ci95": [
+            0.56,
+            1.51
+          ],
+          "p_value": 0.736,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 21,
+            "last_line": 24,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        121             n. e.            125             n. e.                    0,92\n                                    [25,9; n. b.]m                   [13,7; n. b.]m           [0,56; 1,51]\n                                      36 (29,8)                        30 (24,0)                 0,736"
+          }
+        ],
+        "header": [
+          {
+            "page": 8,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab                 Brentuximab Vedotin             Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 8,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N     Mediane Zeit bis zum        N    Mediane Zeit bis zum        Effektschätzer\n                                     Ereignis                         Ereignis              HR [95 %-KI] c\n                                  in Monaten                       in Monatenb                  p-Wertd\n                                    [95 %-KI]                        [95 %-KI]                 Absolute\n                                                                                            Differenz (AD)a\n                               Patienten mit Ereignis           Patienten mit Ereignis\n                                       n (%)                            n (%)"
+          }
+        ],
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 55,
+            "percent": 45.5,
+            "median_cell_de": "13,4"
+          },
+          {
+            "N": 125,
+            "events": 55,
+            "percent": 44.0,
+            "median_cell_de": "10,5"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.67,
+          "ci95": [
+            0.46,
+            0.99
+          ],
+          "p_value": 0.043,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 25,
+            "last_line": 28,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        121              13,4            125             10,5                     0,67\n                                     [9,2; n. b.]m                   [5,6; n. b.]m           [0,46; 0,99]\n                                      55 (45,5)                       55 (44,0)                  0,043"
+          }
+        ],
+        "header": [
+          {
+            "page": 8,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab                 Brentuximab Vedotin             Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 8,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N     Mediane Zeit bis zum        N    Mediane Zeit bis zum        Effektschätzer\n                                     Ereignis                         Ereignis              HR [95 %-KI] c\n                                  in Monaten                       in Monatenb                  p-Wertd\n                                    [95 %-KI]                        [95 %-KI]                 Absolute\n                                                                                            Differenz (AD)a\n                               Patienten mit Ereignis           Patienten mit Ereignis\n                                       n (%)                            n (%)"
+          }
+        ],
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 16,
+            "percent": 13.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 125,
+            "events": 21,
+            "percent": 16.8,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.54,
+          "ci95": [
+            0.28,
+            1.06
+          ],
+          "p_value": 0.072,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 30,
+            "last_line": 33,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        121             n. e.            125             n. e.                    0,54\n                                      16 (13,2)                        21 (16,8)              [0,28; 1,06]\n                                                                                                 0,072"
+          }
+        ],
+        "header": [
+          {
+            "page": 8,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab                 Brentuximab Vedotin             Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 8,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N     Mediane Zeit bis zum        N    Mediane Zeit bis zum        Effektschätzer\n                                     Ereignis                         Ereignis              HR [95 %-KI] c\n                                  in Monaten                       in Monatenb                  p-Wertd\n                                    [95 %-KI]                        [95 %-KI]                 Absolute\n                                                                                            Differenz (AD)a\n                               Patienten mit Ereignis           Patienten mit Ereignis\n                                       n (%)                            n (%)"
+          }
+        ],
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Immunvermittelte SUEs",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 11,
+            "percent": 9.1,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 125,
+            "events": 5,
+            "percent": 4.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.8,
+          "ci95": [
+            0.62,
+            5.27
+          ],
+          "p_value": 0.282,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 34,
+            "last_line": 37,
+            "text_de": "  Immunvermittelte SUEs\n                        121             n. e.            125             n. e.                    1,80\n                                       11 (9,1)                         5 (4,0)               [0,62; 5,27]\n                                                                                                 0,282"
+          }
+        ],
+        "header": [
+          {
+            "page": 8,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab                 Brentuximab Vedotin             Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 8,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N     Mediane Zeit bis zum        N    Mediane Zeit bis zum        Effektschätzer\n                                     Ereignis                         Ereignis              HR [95 %-KI] c\n                                  in Monaten                       in Monatenb                  p-Wertd\n                                    [95 %-KI]                        [95 %-KI]                 Absolute\n                                                                                            Differenz (AD)a\n                               Patienten mit Ereignis           Patienten mit Ereignis\n                                       n (%)                            n (%)"
+          }
+        ],
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Immunvermittelte schwere UEs (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 121,
+            "events": 10,
+            "percent": 8.3,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 125,
+            "events": 5,
+            "percent": 4.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.45,
+          "ci95": [
+            0.49,
+            4.32
+          ],
+          "p_value": 0.506,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 38,
+            "last_line": 41,
+            "text_de": "  Immunvermittelte schwere UEs (CTCAE-Grad 3 oder 4)\n                        121             n. e.            125             n. e.                    1,45\n                                       10 (8,3)                         5 (4,0)               [0,49; 4,32]\n                                                                                                 0,506"
+          }
+        ],
+        "header": [
+          {
+            "page": 8,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Pembrolizumab                 Brentuximab Vedotin             Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 8,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N     Mediane Zeit bis zum        N    Mediane Zeit bis zum        Effektschätzer\n                                     Ereignis                         Ereignis              HR [95 %-KI] c\n                                  in Monaten                       in Monatenb                  p-Wertd\n                                    [95 %-KI]                        [95 %-KI]                 Absolute\n                                                                                            Differenz (AD)a\n                               Patienten mit Ereignis           Patienten mit Ereignis\n                                       n (%)                            n (%)"
+          }
+        ],
+        "section_id": "670-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 39,
+        "mention_de": "Symptomatik (EORTC QLQ-C30; Zeit bis zur erstmaligen Verschlechterungg)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 29,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "670-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2021-04-01-D-652-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "EORTC QLQ-C30 (Zeit bis zur erstmaligen Verschlechterungk)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": true,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [
+    {
+      "source": "amendment1",
+      "groups": [
+        "a"
+      ],
+      "operation": "replace_group_tables",
+      "old_count": 11,
+      "new_count": 12,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "superseded_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                            99 706,18 €",
+      "row_type": "price_line",
+      "amount": 99706.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "99 706,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Brentuximab Vedotin",
+      "subheading_de": null,
+      "row_de": "Brentuximab Vedotin                      168 851,86 €",
+      "row_type": "price_line",
+      "amount": 168851.86,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "168 851,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Vinblastin",
+      "subheading_de": null,
+      "row_de": "Vinblastin                               5 891,99 € - 11 783,98 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 5891.99,
+      "high": 11783.98,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "5 891,99 € - 11 783,98 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "Strahlentherapie",
+      "subheading_de": null,
+      "row_de": "Strahlentherapie                         patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "allogene Stammzelltransplantation",
+      "subheading_de": null,
+      "row_de": "allogene Stammzelltransplantation                patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": "Therapie nach ärztlicher Maßgabea",
+      "label_de": "autologe Stammzelltransplantation",
+      "subheading_de": null,
+      "row_de": "autologe Stammzelltransplantation                patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für die               71 €           1               8,7 – 17,4       617,02 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                                              1 234,05 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 27,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Brentuximab            Zuschlag für die      81 €           1               17,4             1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 32,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene Patienten mit rezidivierendem oder refraktärem klassischen Hodgkin- Lymphom nach Versagen einer autologen Stammzelltransplantation (auto-SZT) oder nach mindestens zwei vorangegangenen Therapien, wenn eine auto-SZT nicht in Frage kommt",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Vinblastin             Zuschlag für die    81 €             1               52,1             4 220,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    }
+  ],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/670/",
+      "sha256": "b8320a4ba0ccc0d381c9baf217f4fcb0c07364cfc4343d581586de04bfa97cb8"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5017/2021-09-16_AM-RL-XII_Pembrolizumab_D-652_BAnz.pdf",
+      "sha256": "21b6d8fb7e4248d8e6eeb064e61a83b46e7632ea16ba1d023c10a40f84ce4bf3",
+      "pages": 14
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7842/2021-09-16_AM-RL-XII_Pembrolizumab_D-652_TrG.pdf",
+      "sha256": "b304647ce720ec7c231bff399d755162a2e6701bff0aa1b046aa6f27d58035d2",
+      "pages": 27
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-5167/2021-12-07_AM-RL-XII_Pembrolizumab_Aenderung_Therapiekosten_D-652_BAnz.pdf",
+      "sha256": "1f5b98374af56c9ef16a4d4f03eb2a352f365d3585fce2cabab99483973c8aec",
+      "pages": 3
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8094/2021-12-07_AM-RL-XII_Pembrolizumab_Aenderung_Therapiekosten_D-652_TrG.pdf",
+      "sha256": "d6081f162456986a9fa6fc44e97e8820fa9649b942b25c026616091de8a37cd4",
+      "pages": 7
+    }
+  }
+}

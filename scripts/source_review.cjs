@@ -1,6 +1,7 @@
 'use strict';
 // Extra source-review checks. Do not write to an assessment or assign approval.
 const METHOD = '2026.2';
+const additionalSource = k => /^(?:amendment[0-9]*|suspension)(?:_reasons)?$/.test(k);
 const controls = ['endpoint', 'observation', 'pricing', 'population', 'period', 'comparator'];
 const digest = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
 const nonempty = value => typeof value === 'string' && value.trim().length > 0;
@@ -66,7 +67,7 @@ function evaluate(doc, review, actual) {
   if (roles.some(role => !role) || new Set(roles).size !== roles.length)
     issue('Require separate named passes for all five roles');
   const keys = new Set(['decision', 'reasons', ...Object.keys(doc.sources)
-    .filter(k => k.startsWith('amendment'))]);
+    .filter(additionalSource)]);
   for (const key of keys) {
     const file = doc.sources[key];
     if (!digest(file?.sha256) || !Number.isInteger(file.pages) || file.pages < 1 ||
@@ -94,8 +95,20 @@ function evaluate(doc, review, actual) {
   }
   if (pending.size) issue('Missing checks ' + [...pending].join(', '));
   if (![0, 1].includes(review.revision)) issue('Revision must be 0 or 1');
-  if (doc.source_inconsistencies.some(n => !['documented','verified_against_source'].includes(n.status)))
-    hold = true;
+  // Use the same validator as the catalogue. Legacy alerts may be screened
+  // without a policy, but a fresh handoff must account for every discrepancy.
+  if (doc.inconsistency_policy !== undefined || doc.source_inconsistencies?.length ||
+      doc.extraction_errors !== undefined || doc.publication_check?.held_fields !== undefined ||
+      !Array.isArray(doc.source_inconsistencies)) {
+    const policy = require('node:child_process').spawnSync('python3',
+      [require('node:path').join(__dirname, 'inconsistencies.py')],
+      {input: JSON.stringify(doc), encoding: 'utf8'});
+    if (policy.status !== 0) {
+      hold = true;
+      issue(policy.status === 2 ? 'Review held fields and open extraction errors' :
+        (policy.stderr?.trim() || 'Inconsistency check unavailable'));
+    }
+  }
   if (hold || (revise && review.revision === 1)) return result('hold');
   if (errors.length) return result('incomplete');
   return result(revise ? 'revise' : 'awaiting_human_review');
@@ -122,7 +135,7 @@ if (require.main === module) {
     const review = JSON.parse(fs.readFileSync(handoff, 'utf8'));
     const actual = {draft: hash(bytes)};
     for (const k of Object.keys(doc.sources)) {
-      if (['decision', 'reasons'].includes(k) || k.startsWith('amendment')) {
+      if (['decision', 'reasons'].includes(k) || additionalSource(k)) {
         if (!/^[a-zA-Z0-9_-]+$/.test(k)) throw Error('Invalid source name');
         actual[k] = hash(fs.readFileSync(require('node:path').join(dir, k + '.pdf')));
       }

@@ -1,0 +1,2434 @@
+{
+  "record_id": "DE-GBA-2019-12-01-D-501",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with metastatic or unresectable recurrent head and neck squamous cell carcinoma and tumour PD-L1 combined positive score (CPS) ≥1, first-line treatment",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Keytruda",
+    "active_substance": "Pembrolizumab",
+    "company": "MSD SHARP & DOHME GMBH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pembrolizumab"
+  },
+  "indication": {
+    "population": "Adults with metastatic or unresectable recurrent head and neck squamous cell carcinoma and tumour PD-L1 combined positive score (CPS) ≥1, first-line treatment",
+    "approved_wording_de": "KEYTRUDA ist als Monotherapie oder in Kombination mit Platin- und 5-Fluorouracil (5-FU)- Chemotherapie zur Erstlinienbehandlung des metastasierenden oder nicht resezierbaren rezidivierenden Plattenepithelkarzinoms der Kopf-Hals-Region (HNSCC) bei Erwachsenen mit PD-L1-exprimierenden Tumoren (Combined Positive Score [CPS] ≥ 1) angezeigt.",
+    "decision_scope_de": "Hinweis: Die vorliegende Bewertung bezieht sich ausschließlich auf die Bewertung des Zusatznutzens von Pembrolizumab als Monotherapie. Für die Bewertung des Zusatznutzens von Pembrolizumab in Kombination mit Platin- und 5-Fluorouracil (5-FU)-Chemotherapie wird auf das separate Nutzenbewertungsverfahren für diese Kombinationstherapie verwiesen.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pembrolizumab (neues Anwendungsgebiet: Plattenepithelkarzinom Kopf-Hals-Bereich, PD-L1-Expression ≥ 1%, Erstlinie, Monotherapie)",
+    "disease": "Head and neck squamous cell carcinoma",
+    "regimen": "Pembrolizumab monotherapy",
+    "biomarker": "PD-L1 CPS ≥1",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-12-01-D-501",
+    "decision_date": "2020-05-14",
+    "procedure_start": "2019-12-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4284/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "14.05.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with metastatic or unresectable recurrent head and neck squamous cell carcinoma and tumour PD-L1 combined positive score (CPS) ≥1, first-line treatment",
+      "agency_comparators": [
+        {
+          "name": "Cetuximab plus cisplatin or carboplatin and fluorouracil",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4950,
+        "high": 5370,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "KEYNOTE 048"
+      ],
+      "lead_trial_ids": [
+        "KEYNOTE 048"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Crossing survival curves",
+          "Uncertain subgroup findings",
+          "Questionnaires stopped at progression"
+        ],
+        "decision_drivers": [
+          "Fewer severe events and discontinuations",
+          "Modest survival improvement"
+        ],
+        "decision_rationale": "At the 25 February 2019 KEYNOTE 048 analysis, 197/257 (76.7%) on pembrolizumab alone and 229/255 (89.8%) on cetuximab with chemotherapy had died. Median survival was 12.3 versus 10.3 months, hazard ratio 0.74 (95% CI 0.61–0.90), p = 0.003. The curves crossed after about eight months. Apparent differences by disease status and CPS were too uncertain to split the rating.\n\nAt the same cut-off grade ≥3 events affected 140/256 (54.7%) versus 203/245 (82.9%), hazard ratio 0.41 (95% CI 0.33–0.51), p < 0.001. Adverse events prompted discontinuation in 30/256 (11.7%) versus 67/245 (27.3%), hazard ratio 0.39 (95% CI 0.25–0.60), p < 0.001. Serious events showed no significant difference.\n\nReduced toxicity alongside a modest survival gain supported considerable added benefit. Early progression, particularly on monotherapy, ended questionnaire collection before deterioration could be confirmed. Missing symptom and quality-of-life evidence and uncertainty over the survival effect limited certainty to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Avoiding toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen.",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Cetuximab plus cisplatin or carboplatin and fluorouracil",
+        "comparative_endpoint_status": {
+          "mortality": "Longer survival",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "Less severe toxicity and fewer discontinuations"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-12-01-D-501-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit metastasierendem oder nicht resezierbarem rezidivierendem Plattenepithelkarzinom der Kopf-Hals-Region (HNSCC) mit PD-L1-exprimierenden Tumoren (Combined Positive Score [CPS] ≥ 1); Erstlinienbehandlung",
+      "agency_comparator_de": "• Cetuximab + Cisplatin oder Carboplatin + 5-FU",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pembrolizumab als Monotherapie gegenüber Cetuximab in Kombination mit Platin- und 5-Fluorouracil (5-FU)-Chemotherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität Keine für die Nutzenbewertung geeigneten n.b. Daten.",
+          "statement_de": "Keine für die Nutzenbewertung geeigneten Daten.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Keine für die Nutzenbewertung geeigneten n.b. Lebensqualität Daten.",
+          "statement_de": "Keine für die Nutzenbewertung geeigneten Daten.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen Vorteile in den Endpunkten schwere UE ↑ (CTCAE-Grad ≥ 3), Therapieabbrüche wegen UE; überwiegend Vorteile in einzelnen spezifischen UE.",
+          "statement_de": "Vorteile in den Endpunkten schwere UE (CTCAE-Grad ≥ 3), Therapieabbrüche wegen UE; überwiegend Vorteile in einzelnen spezifischen UE.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "KEYNOTE 048",
+      "name": "KEYNOTE 048",
+      "evidence_status": "accepted_direct",
+      "role": "Comparison of monotherapy against cetuximab with chemotherapy in patients with CPS ≥1.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Previously untreated recurrent or metastatic disease regardless of PD-L1 status",
+        "data_cutoff": "2019-02-25",
+        "intervention": "Pembrolizumab monotherapy",
+        "trial_control_arms": [
+          "Cetuximab plus cisplatin or carboplatin and fluorouracil"
+        ],
+        "randomised_n": 882,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival",
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Symptoms",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "CPS ≥1, relevant comparison",
+          "timing": "25 February 2019",
+          "intervention": "197/257 (76.7%), median 12.3 months",
+          "control": "229/255 (89.8%), median 10.3 months",
+          "contrast": "hazard ratio 0.74 (95% CI 0.61–0.90), p = 0.003",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-501-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Grade ≥3 adverse events",
+          "population": "Safety analysis",
+          "timing": "25 February 2019",
+          "intervention": "140/256 (54.7%)",
+          "control": "203/245 (82.9%)",
+          "contrast": "hazard ratio 0.41 (95% CI 0.33–0.51), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-501-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "Safety analysis",
+          "timing": "25 February 2019",
+          "intervention": "30/256 (11.7%)",
+          "control": "67/245 (27.3%)",
+          "contrast": "hazard ratio 0.39 (95% CI 0.25–0.60), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-501-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31679945/",
+        "publication_title": "Pembrolizumab alone or with chemotherapy versus cetuximab with chemotherapy for recurrent or metastatic squamous cell carcinoma of the head and neck (KEYNOTE-048): a randomised, open-label, phase 3 study.",
+        "registry_id": "NCT02358031",
+        "registry": "https://clinicaltrials.gov/study/NCT02358031",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-12-01-D-501-01",
+      "comparator": "Cetuximab plus cisplatin or carboplatin and fluorouracil",
+      "currency": "EUR",
+      "price_date": "2020-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pembrolizumab monotherapy",
+        "amount": 101243.99,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 101243.99,
+            "low": null,
+            "high": null,
+            "value_de": "101.243,99 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Cetuximab plus cisplatin or carboplatin and fluorouracil",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2486.11,
+            "low": null,
+            "high": null,
+            "value_de": "2.486,11 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "+ 5-Fluorouracil",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 928.19,
+            "low": null,
+            "high": null,
+            "value_de": "928,19 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "+ Cetuximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 73218.36,
+            "low": null,
+            "high": null,
+            "value_de": "73.218,36 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 76632.66,
+            "low": null,
+            "high": null,
+            "value_de": "76.632,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 6858.73,
+            "low": null,
+            "high": null,
+            "value_de": "6.858,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "+ 5-Fluorouracil",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 928.19,
+            "low": null,
+            "high": null,
+            "value_de": "928,19 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "+ Cetuximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 73218.36,
+            "low": null,
+            "high": null,
+            "value_de": "73.218,36 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 81005.28,
+            "low": null,
+            "high": null,
+            "value_de": "81.005,28 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                      101.243,99 €",
+      "row_type": "price_line",
+      "amount": 101243.99,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "101.243,99 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 55,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                          2.486,11 €",
+      "row_type": "price_line",
+      "amount": 2486.11,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2.486,11 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 58,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "+ 5-Fluorouracil",
+      "subheading_de": null,
+      "row_de": "+ 5-Fluorouracil                                928,19 €",
+      "row_type": "price_line",
+      "amount": 928.19,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "928,19 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "+ Cetuximab",
+      "subheading_de": null,
+      "row_de": "+ Cetuximab                                     73.218,36 €",
+      "row_type": "price_line",
+      "amount": 73218.36,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "73.218,36 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                        76.632,66 €",
+      "row_type": "published_total",
+      "amount": 76632.66,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "76.632,66 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                     6.858,73 €",
+      "row_type": "price_line",
+      "amount": 6858.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "6.858,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "+ 5-Fluorouracil",
+      "subheading_de": null,
+      "row_de": "+ 5-Fluorouracil                                928,19 €",
+      "row_type": "price_line",
+      "amount": 928.19,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "928,19 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "+ Cetuximab",
+      "subheading_de": null,
+      "row_de": "+ Cetuximab                                     73.218,36 €",
+      "row_type": "price_line",
+      "amount": 73218.36,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "73.218,36 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                        81.005,28 €",
+      "row_type": "published_total",
+      "amount": 81005.28,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "81.005,28 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-501-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Cisplatin + 5-Fluorouracil + Cetuximab",
+      "label_de": "Zusätzlich notwendige GKV-Leistung",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistung              328,58 € - 421,62 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 328.58,
+      "high": 421.62,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "328,58 € - 421,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für die Herstellung             71 €      1        8,7       617,70 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "mit monoklonalen Antikörpern                                17,4      1.235,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin               Zuschlag für die Herstellung   81 €      1        17,4      1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "5-Fluorouracil          Zuschlag für die Herstellung   81 €      4        69,6      5637,60 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cetuximab               Zuschlag für die Herstellung   71 €      1        52,1      3.699,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\nBezeichnung der     Dosierung/     Dosis/     Verbrauch      Behand-      Jahresdurchsc\nTherapie            Anwendung      Patient/   nach           lungstage/   hnitts-\n                                   Behand-    Wirkstärke/    Patient/     verbrauch\n                                   lungstag   Behandlungs-   Jahr         nach\n                                   e          tag                         Wirkstärke\n\nZu bewertendes Arzneimittel\nPembrolizumab\n                    200 mg         200 mg     2 x 100 mg     17,4         34,8 x 100 mg\n\n                    oder\n\n                    400 mg         400 mg     4 x 100 mg     8,7          34,8 x 100 mg\n\n\n\n\nZweckmäßige Vergleichstherapie\nCisplatin + 5-Fluorouracil + Cetuximab\n                    100 mg/m²\nCisplatin                          190 mg     2 x 100 mg     17,4         34,8 x 100 mg\n                    KOF\n\n                    1.000                                                 139,2 x 1.000\n+ 5-Fluorouracil                   1900 mg    2 x 1.000 mg   69,6\n                    mg/m² KOF                                             mg\n\n+ Cetuximab         Initialdosis in Woche 1\n\n                    400 mg/m²\n                              760 mg          3 x 100 mg     1            3 x 100 mg\n                    KOF\n\n                                              1 x 500 mg                  1 x 500 mg\n\n                    Dosierung ab Woche 2:\n\n\n                    250 mg/m² 475 mg          1 x 500 mg     51,1         51,1 x 500 mg\n                    KOF\n\nCarboplatin + 5-Fluorouracil + Cetuximab\nCarboplatin         400 mg/m²\n                    KOF            756 mg     1 x 50 mg      17,4         17,4 x 50 mg\n\n                                              1 x 150 mg                  17,4 x 150 mg\n\n                                              1 x 600 mg                  17,4 x 600 mg\n\n                    1.000                                                 139,2 x 1.000\n+ 5-Fluorouracil                   1900 mg    2 x 1.000 mg   69,6\n                    mg/m² KOF                                             mg\n                    Initialdosis in Woche 1"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": " Bezeichnung der      Dosierung/       Dosis/        Verbrauch          Behand-       Jahresdurchsc\n Therapie             Anwendung        Patient/      nach               lungstage/    hnitts-\n                                       Behand-       Wirkstärke/        Patient/      verbrauch\n                                       lungstag      Behandlungs-       Jahr          nach\n                                       e             tag                              Wirkstärke\n\n + Cetuximab          400 mg/m²\n                                760 mg               3 x 100 mg         1             3 x 100 mg\n                      KOF\n\n                                                     1 x 500 mg                       1 x 500 mg\n\n                      Dosierung ab Woche 2:\n\n\n                      250 mg/m² 475 mg               1 x 500 mg         51,1          51,1 x 500 mg\n                      KOF"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-04-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-04-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-04-15",
+        "anchor_de": "der Lauer-Taxe (Stand: 15. April 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-04-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. April 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pembrolizumab 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 42-Tage- 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ 5-Fluorouracil 4 x pro 21-Tage- 17,4 4 69,6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Cetuximab 1 x pro 7-Tage- 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ 5-Fluorouracil 4 x pro 21-Tage- 17,4 4 69,6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Cetuximab 1 x pro 7-Tage- 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "512-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "512-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Symptomatik (EORTC QLQ-C30 Symptomskalen)",
+          "Symptomatik (EORTC QLQ-H&N35 Symptomskalen)",
+          "Gesundheitszustand (EQ-5D VAS)",
+          "Gesundheitszustand (EQ-5D VAS) (ergänzend dargestellt)"
+        ],
+        "availability_statements_de": [
+          "Keine verwertbaren Daten"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Gesundheitszustand (EQ-5D VAS) (ergänzend dargestellt)",
+            "line": 41,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "512-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 Funktionsskalen",
+          "EORTC QLQ-H&N35 Funktionsskalen"
+        ],
+        "availability_statements_de": [
+          "Keine verwertbaren Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 35,
+            "page": 5
+          },
+          {
+            "text_de": "UEs (ergänzend [9,0; 21,4]",
+            "line": 18,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "512-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität Keine für die Nutzenbewertung geeigneten n.b. Daten.",
+            "statement_de": "Keine für die Nutzenbewertung geeigneten Daten.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Keine für die Nutzenbewertung geeigneten n.b. Lebensqualität Daten.",
+            "statement_de": "Keine für die Nutzenbewertung geeigneten Daten.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen Vorteile in den Endpunkten schwere UE ↑ (CTCAE-Grad ≥ 3), Therapieabbrüche wegen UE; überwiegend Vorteile in einzelnen spezifischen UE.",
+            "statement_de": "Vorteile in den Endpunkten schwere UE (CTCAE-Grad ≥ 3), Therapieabbrüche wegen UE; überwiegend Vorteile in einzelnen spezifischen UE.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 257,
+            "events": 197,
+            "percent": 76.7,
+            "median_cell_de": "12,3"
+          },
+          {
+            "N": 255,
+            "events": 229,
+            "percent": 89.8,
+            "median_cell_de": "10,3"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.74,
+          "ci95": [
+            0.61,
+            0.9
+          ],
+          "p_value": 0.003,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 28,
+            "last_line": 32,
+            "text_de": "    Gesamtüberleben\n                        257          12,3           255           10,3                 0,74\n                                  [10,8; 14,3]                 [9,0; 11,5]         [0,61; 0,90]\n                                   197 (76,7)                  229 (89,8)             0,003\n                                                                                 AD = 2,0 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 18,
+            "last_line": 27,
+            "text_de": "    Endpunkt                  Pembrolizumab               Cetuximab +            Intervention vs.\n                                                     Cisplatin/Carboplatin +         Kontrolle\n                                                              5-FU\n                        N       Mediane Zeit bis     N      Mediane Zeit bis       Hazard Ratio\n                                zum Ereignis in             zum Ereignis in          [95 %-KI]\n                                   Monaten                     Monaten                 p-Wert\n                                   [95 %-KI]                  [95 %-KI]               Absolute\n                                                                                  Differenz (AD)a\n                                 Patienten mit               Patienten mit\n                                 Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 106,
+            "percent": 41.4,
+            "median_cell_de": "21,4"
+          },
+          {
+            "N": 245,
+            "events": 121,
+            "percent": 49.4,
+            "median_cell_de": "10,6"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.78,
+          "ci95": [
+            0.6,
+            1.02
+          ],
+          "p_value": 0.067,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 42,
+            "text_de": " Schwerwiegende unerwünschte Ereignisse (SUE)\n                            256            21,4             245            10,6                 0,78\n                                        [9,7; n. b.]                    [5,2; n. b.]        [0,60; 1,02]\n                                        106 (41,4)                      121 (49,4)             0,067"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 34,
+            "text_de": " Endpunkt                         Pembrolizumab                  Cetuximab +             Intervention vs.\n                                                            Cisplatin/Carboplatin +         Kontrolle\n                                                                     5-FU\n                             N       Mediane Zeit bis       N        Mediane Zeit bis      Hazard Ratio\n                                     zum Ereignis in                 zum Ereignis in         [95 %-KI]\n                                        Monaten                         Monaten                p-Wert\n                                        [95 %-KI]                       [95 %-KI]             Absolute\n                                                                                          Differenz (AD)a\n                                      Patienten mit                   Patienten mit\n                                      Ereignis n (%)                  Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 140,
+            "percent": 54.7,
+            "median_cell_de": "5,5"
+          },
+          {
+            "N": 245,
+            "events": 203,
+            "percent": 82.9,
+            "median_cell_de": "0,9"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.41,
+          "ci95": [
+            0.33,
+            0.51
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 43,
+            "last_line": 47,
+            "text_de": " Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)\n                            256            5,5              245            0,9                 0,41\n                                        [3,2; 9,0]                      [0,7; 1,2]         [0,33; 0,51]\n                                        140 (54,7)                      203 (82,9)           < 0,001\n                                                                                         AD = 4,6 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 34,
+            "text_de": " Endpunkt                         Pembrolizumab                  Cetuximab +             Intervention vs.\n                                                            Cisplatin/Carboplatin +         Kontrolle\n                                                                     5-FU\n                             N       Mediane Zeit bis       N        Mediane Zeit bis      Hazard Ratio\n                                     zum Ereignis in                 zum Ereignis in         [95 %-KI]\n                                        Monaten                         Monaten                p-Wert\n                                        [95 %-KI]                       [95 %-KI]             Absolute\n                                                                                          Differenz (AD)a\n                                      Patienten mit                   Patienten mit\n                                      Ereignis n (%)                  Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 30,
+            "percent": 11.7,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 245,
+            "events": 67,
+            "percent": 27.3,
+            "median_cell_de": "39,3"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.39,
+          "ci95": [
+            0.25,
+            0.6
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 48,
+            "last_line": 51,
+            "text_de": " Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                            256            n. e.            245           39,3                  0,39\n                                                                       [39,3; n. b.]        [0,25; 0,60]\n                                        30 (11,7)                       67 (27,3)             < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 34,
+            "text_de": " Endpunkt                         Pembrolizumab                  Cetuximab +             Intervention vs.\n                                                            Cisplatin/Carboplatin +         Kontrolle\n                                                                     5-FU\n                             N       Mediane Zeit bis       N        Mediane Zeit bis      Hazard Ratio\n                                     zum Ereignis in                 zum Ereignis in         [95 %-KI]\n                                        Monaten                         Monaten                p-Wert\n                                        [95 %-KI]                       [95 %-KI]             Absolute\n                                                                                          Differenz (AD)a\n                                      Patienten mit                   Patienten mit\n                                      Ereignis n (%)                  Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "immunvermittelte SUEs",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 18,
+            "percent": 7.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 245,
+            "events": 10,
+            "percent": 4.1,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.66,
+          "ci95": [
+            0.76,
+            3.61
+          ],
+          "p_value": 0.204,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 20,
+            "last_line": 22,
+            "text_de": "     immunvermittelte      256           n. e.        245         n. e.               1,66\n     SUEs                                                                         [0,76; 3,61]\n                                       18 (7,0)                  10 (4,1)            0,204"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "    Endpunkt                     Pembrolizumab             Cetuximab +          Intervention vs.\n                                                      Cisplatin/Carboplatin +      Kontrolle\n                                                               5-FU\n                           N       Mediane Zeit bis   N     Mediane Zeit bis     Hazard Ratio\n                                   zum Ereignis in          zum Ereignis in        [95 %-KI]\n                                      Monaten                  Monaten               p-Wert\n                                      [95 %-KI]                [95 %-KI]            Absolute\n                                                                                Differenz (AD)a\n                                    Patienten mit            Patienten mit\n                                    Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "immunvermittelte schwere UEs (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 21,
+            "percent": 8.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 245,
+            "events": 27,
+            "percent": 11.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.65,
+          "ci95": [
+            0.36,
+            1.16
+          ],
+          "p_value": 0.142,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "     immunvermittelte      256           n. e.        245         n. e.               0,65\n     schwere UEs                                                                  [0,36; 1,16]\n     (CTCAE-Grad ≥ 3)                  21 (8,2)                 27 (11,0)            0,142"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "    Endpunkt                     Pembrolizumab             Cetuximab +          Intervention vs.\n                                                      Cisplatin/Carboplatin +      Kontrolle\n                                                               5-FU\n                           N       Mediane Zeit bis   N     Mediane Zeit bis     Hazard Ratio\n                                   zum Ereignis in          zum Ereignis in        [95 %-KI]\n                                      Monaten                  Monaten               p-Wert\n                                      [95 %-KI]                [95 %-KI]            Absolute\n                                                                                Differenz (AD)a\n                                    Patienten mit            Patienten mit\n                                    Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Ohrs und Labyrinths (SOC, UEs)",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 21,
+            "percent": 8.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 245,
+            "events": 44,
+            "percent": 18.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.44,
+          "ci95": [
+            0.26,
+            0.75
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "     Erkrankungen des      256           n. e.        245          n. e.              0,44\n     Ohrs und Labyrinths                                       [33,3; n. b.]      [0,26; 0,75]\n     (SOC, UEs)                        21 (8,2)                  44 (18,0)           0,002"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "    Endpunkt                     Pembrolizumab             Cetuximab +          Intervention vs.\n                                                      Cisplatin/Carboplatin +      Kontrolle\n                                                               5-FU\n                           N       Mediane Zeit bis   N     Mediane Zeit bis     Hazard Ratio\n                                   zum Ereignis in          zum Ereignis in        [95 %-KI]\n                                      Monaten                  Monaten               p-Wert\n                                      [95 %-KI]                [95 %-KI]            Absolute\n                                                                                Differenz (AD)a\n                                    Patienten mit            Patienten mit\n                                    Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Untersuchungen (SOC, UEs [CTCAE- Grad ≥ 3]) c",
+        "arm_columns": [
+          {
+            "N": 256,
+            "events": 26,
+            "percent": 10.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 245,
+            "events": 55,
+            "percent": 22.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.42,
+          "ci95": [
+            0.26,
+            0.67
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 19,
+            "last_line": 21,
+            "text_de": "     Untersuchungen    256                n. e.       245           n. e.                0,42\n     (SOC, UEs [CTCAE-                                                               [0,26; 0,67]\n     Grad ≥ 3]) c                    26 (10,2)                    55 (22,4)            < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": " Endpunkt                       Pembrolizumab              Cetuximab +            Intervention vs.\n                                                      Cisplatin/Carboplatin +        Kontrolle\n                                                               5-FU\n                           N      Mediane Zeit bis     N     Mediane Zeit bis       Hazard Ratio\n                                  zum Ereignis in            zum Ereignis in          [95 %-KI]\n                                     Monaten                    Monaten                 p-Wert\n                                     [95 %-KI]                  [95 %-KI]              Absolute\n                                                                                   Differenz (AD)a\n                                   Patienten mit               Patienten mit\n                                   Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "512-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "512-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 22,
+        "mention_de": "Symptomatik (EORTC QLQ-C30 Symptomskalen)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 24,
+        "mention_de": "Symptomatik (EORTC QLQ-H&N35 Symptomskalen)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 26,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 41,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS) (ergänzend dargestellt)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "EORTC QLQ-C30 Funktionsskalen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "512-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-501-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 19,
+        "mention_de": "EORTC QLQ-H&N35 Funktionsskalen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/512/",
+      "sha256": "8c15d3e67af0e5857f1b9d2f5efd13edd2738b0087fc5a5c5e8d340258f823e4"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4284/2020-05-14_AM-RL-XII_Pembrolizumab_D-501_BAnz.pdf",
+      "sha256": "5b674fd000d216d33a1d53654e35b0fdc498b3a9d517e008d925e87e31532b3b",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6560/2020-05-14_AM-RL-XII_Pembrolizumab_D-501_TrG.pdf",
+      "sha256": "e638acb384a50a030fe35a7d29fd83e53bb7af57e8b62571a02e3a7a17e054bc",
+      "pages": 18
+    }
+  }
+}

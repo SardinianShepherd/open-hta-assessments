@@ -1,0 +1,1708 @@
+{
+  "record_id": "DE-GBA-2021-07-15-D-704",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Jardiance",
+    "indication": "Adults with symptomatic chronic heart failure and reduced ejection fraction",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Jardiance",
+    "active_substance": "Empagliflozin",
+    "company": "Boehringer Ingelheim Pharma GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Empagliflozin"
+  },
+  "indication": {
+    "population": "Adults with symptomatic chronic heart failure and reduced ejection fraction",
+    "approved_wording_de": "Jardiance wird zur Behandlung von Erwachsenen mit symptomatischer, chronischer Herzinsuffizienz mit reduzierter Ejektionsfraktion angewendet.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Empagliflozin (Neues Anwendungsgebiet: chronische Herzinsuffizienz mit linksventrikulärer Ejektionsfraktion LVEF ≤ 40 %)",
+    "disease": "Chronic heart failure with reduced ejection fraction",
+    "regimen": "Empagliflozin with standard therapy",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-07-15-D-704",
+    "decision_date": "2022-01-06",
+    "procedure_start": "2021-07-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5228/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "06.01.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jardiance",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with symptomatic chronic heart failure and reduced ejection fraction",
+      "agency_comparators": [
+        {
+          "name": "Optimised standard therapy for heart failure, underlying conditions and associated symptoms",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2061700,
+        "high": 2273000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "EMPEROR-Reduced",
+        "SUGAR-DM-HF",
+        "EMPA-TROPISM"
+      ],
+      "lead_trial_ids": [
+        "EMPEROR-Reduced"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unclear if background care was fully optimised",
+          "Selection by NT-proBNP"
+        ],
+        "decision_drivers": [
+          "Fewer hospitalisations",
+          "More five-point quality-of-life responses",
+          "Serious event advantage in NYHA II"
+        ],
+        "decision_rationale": "In EMPEROR-Reduced, with median treatment of 1.2 years, adding empagliflozin to standard care reduced first hospitalisations for any cause versus placebo, 688/1863 (36.9%) versus 796/1867 (42.6%), hazard ratio 0.82 (95% CI 0.74–0.90), p <0.001. All-cause mortality showed no significant difference.\n\nAt week 52 more patients gained at least five points in the Kansas City Cardiomyopathy Questionnaire overall score, 876/1740 (50.3%) versus 800/1709 (46.8%), risk ratio 1.07 (95% CI 1.01–1.14), p = 0.035. A 15-point improvement did not differ significantly.\n\nExcluding specified disease events, serious adverse events favoured empagliflozin, 540/1863 (29.0%) versus 605/1863 (32.5%), risk ratio 0.89 (95% CI 0.81–0.98), p = 0.023. The benefit was confined to NYHA class II (interaction p = 0.038). Withdrawals did not differ significantly.\n\nFewer admissions, modest quality-of-life gains and the class-specific safety benefit supported minor added benefit. Uncertainty about optimising background care limited confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Hospitalisation",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "driver",
+            "topic": "Serious events",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Optimised standard therapy for heart failure, underlying conditions and associated symptoms",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Advantage",
+          "adverse_effects": "Advantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-07-15-D-704-01",
+      "label": "a",
+      "population_de": "Erwachsene mit einer symptomatischen, chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "agency_comparator_de": "Eine optimierte Standardtherapie zur Behandlung der symptomatischen, chronischen Herzinsuffizienz und der zugrundeliegenden Erkrankungen, wie z. B. Hypertonie, Herz- rhythmusstörungen, Koronare Herzkrankheit, Diabetes mellitus, Hypercholesterinämie sowie der Begleitsymptome",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Empagliflozin gegenüber der optimierten Standardtherapie der symptomatischen, chronischen Herzinsuffizienz:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ kein statistisch signifikanter bzw. relevanter Unterschied",
+          "statement_de": "kein statistisch signifikanter bzw. relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ statistisch signifikanter Vorteil bei der Gesamthospitalisierung",
+          "statement_de": "statistisch signifikanter Vorteil bei der Gesamthospitalisierung",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Verbesserung um ≥ 5 Punkte im KCCQ-OSS; kein statistisch signifikanter Unterschied für eine Verbesserung um ≥ 15 Punkte (entspricht 15 %)",
+          "statement_de": "Verbesserung um ≥ 5 Punkte im KCCQ-OSS; kein statistisch signifikanter Unterschied für eine Verbesserung um ≥ 15 Punkte (entspricht 15 %)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ statistisch signifikanter Vorteil bei SUE sowie im Detail bei spezifischen UE",
+          "statement_de": "statistisch signifikanter Vorteil bei SUE sowie im Detail bei spezifischen UE",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "EMPEROR-Reduced",
+      "name": "EMPEROR-Reduced",
+      "evidence_status": "accepted_direct",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "NYHA II–IV with reduced ejection fraction and raised NT-proBNP",
+        "data_cutoff": null,
+        "intervention": "Empagliflozin plus standard therapy",
+        "trial_control_arms": [
+          "Placebo plus standard therapy"
+        ],
+        "randomised_n": 3730,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "First all-cause hospitalisation",
+          "population": "Adults in EMPEROR-Reduced",
+          "timing": "Median treatment 1.2 years",
+          "intervention": "688/1863 (36.9%)",
+          "control": "796/1867 (42.6%)",
+          "contrast": "hazard ratio 0.82 (95% CI 0.74–0.90), p <0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-704-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious events excluding prespecified disease-related events",
+          "population": "Adults in EMPEROR-Reduced",
+          "timing": "Median treatment 1.2 years",
+          "intervention": "540/1863 (29.0%)",
+          "control": "605/1863 (32.5%)",
+          "contrast": "risk ratio 0.89 (95% CI 0.81–0.98), p = 0.023",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-704-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "KCCQ overall summary score improvement ≥5 points",
+          "population": "Adults in EMPEROR-Reduced",
+          "timing": "Week 52",
+          "intervention": "876/1740 (50.3%)",
+          "control": "800/1709 (46.8%)",
+          "contrast": "risk ratio 1.07 (95% CI 1.01–1.14), p = 0.035",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-704-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32865377/",
+        "publication_title": "Cardiovascular and Renal Outcomes with Empagliflozin in Heart Failure.",
+        "registry_id": "NCT03057977",
+        "registry": "https://clinicaltrials.gov/study/NCT03057977",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SUGAR-DM-HF",
+      "name": "SUGAR-DM-HF",
+      "evidence_status": "excluded",
+      "role": "Supplementary study not used by the G-BA. The reasons refer readers to the IQWiG assessment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33186500/",
+        "publication_title": "Effect of Empagliflozin on Left Ventricular Volumes in Patients With Type 2 Diabetes, or Prediabetes, and Heart Failure With Reduced Ejection Fraction (SUGAR-DM-HF).",
+        "registry_id": "NCT03485092",
+        "registry": "https://clinicaltrials.gov/study/NCT03485092",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "EMPA-TROPISM",
+      "name": "EMPA-TROPISM",
+      "evidence_status": "excluded",
+      "role": "Supplementary study not used by the G-BA. The reasons refer readers to the IQWiG assessment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33197559/",
+        "publication_title": "Randomized Trial of Empagliflozin in Nondiabetic Patients With Heart Failure and Reduced Ejection Fraction.",
+        "registry_id": "NCT03485222",
+        "registry": "https://clinicaltrials.gov/study/NCT03485222",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-07-15-D-704-01",
+      "comparator": "Optimised standard therapy for heart failure, underlying conditions and associated symptoms",
+      "currency": "EUR",
+      "price_date": "2021-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Empagliflozin with standard therapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Empagliflozin",
+            "label_de": "Empagliflozin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 659.15,
+            "low": null,
+            "high": null,
+            "value_de": "659,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ optimierte Standardtherapie",
+            "label_de": "+ optimierte Standardtherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Optimised standard therapy for heart failure, underlying conditions and associated symptoms",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "optimierte Standardtherapie",
+            "label_de": "optimierte Standardtherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer symptomatischen, chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "alternative_de": "Empagliflozin",
+      "label_de": "Empagliflozin",
+      "subheading_de": null,
+      "row_de": "Empagliflozin                                    659,15 €",
+      "row_type": "price_line",
+      "amount": 659.15,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "659,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-704-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer symptomatischen, chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "alternative_de": "+ optimierte Standardtherapie",
+      "label_de": "+ optimierte Standardtherapie",
+      "subheading_de": null,
+      "row_de": "+ optimierte Standardtherapie                    patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-704-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer symptomatischen, chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "alternative_de": "optimierte Standardtherapie",
+      "label_de": "optimierte Standardtherapie",
+      "subheading_de": null,
+      "row_de": "optimierte Standardtherapie                      patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-704-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer symptomatischen, chronischen Herzinsuffizienz mit reduzierter Ejektionsfraktion",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/ Dosis/          Verbrauch        Behand-       Jahresdurchs\n Therapie           Anwendung Patient/         nach             lungstage/    chnitts-\n                               Behand-         Wirkstärke/      Patient/      verbrauch\n                               lungstag        Behandlungs-     Jahr          nach\n                               e               tag                            Wirkstärke\n\n Zu bewertendes Arzneimittel\n\n Empagliflozin      10 mg         10 mg        1 x 10 mg        365           365 x 10 mg\n\n + optimierte       patientenindividuell unterschiedlich\n Standardtherapie\n\n Zweckmäßige Vergleichstherapie\n optimierte         patientenindividuell unterschiedlich\n Standardtherapie"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Empagliflozin Kontinuierlich, 1 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "716-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "716-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ kein statistisch signifikanter bzw. relevanter Unterschied",
+            "statement_de": "kein statistisch signifikanter bzw. relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ statistisch signifikanter Vorteil bei der Gesamthospitalisierung",
+            "statement_de": "statistisch signifikanter Vorteil bei der Gesamthospitalisierung",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Verbesserung um ≥ 5 Punkte im KCCQ-OSS; kein statistisch signifikanter Unterschied für eine Verbesserung um ≥ 15 Punkte (entspricht 15 %)",
+            "statement_de": "Verbesserung um ≥ 5 Punkte im KCCQ-OSS; kein statistisch signifikanter Unterschied für eine Verbesserung um ≥ 15 Punkte (entspricht 15 %)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ statistisch signifikanter Vorteil bei SUE sowie im Detail bei spezifischen UE",
+            "statement_de": "statistisch signifikanter Vorteil bei SUE sowie im Detail bei spezifischen UE",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "716-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie EMPEROR-Reduced: Empagliflozin vs. Placebo (jeweils zusätzlich zur optimierten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "716-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "716-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D VAS 1733 495 (28,6) 1710 420 (24,6) 1,13"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "ergänzend dargestellt",
+            "line": 22,
+            "page": 4
+          },
+          {
+            "text_de": "ergänzend dargestellt",
+            "line": 44,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "716-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Domänen (ergänzend dargestellt)",
+            "line": 34,
+            "page": 5
+          },
+          {
+            "text_de": "Domänen (ergänzend dargestellt)",
+            "line": 47,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "716-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "UE (ergänzend 1863 1325 (71,1) 1863 1362 (73,1) –",
+            "line": 21,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "716-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. sofern nicht anders angegeben, HR, 95 %-KI und p-Wert: Cox-Proportional-Hazards-Modell; adjustiert",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "EQ-5D VAS Verbesserung ≥ 15 Punktef, g",
+        "arm_columns": [
+          {
+            "N": 1733,
+            "events": 495,
+            "percent": 28.6
+          },
+          {
+            "N": 1710,
+            "events": 420,
+            "percent": 24.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.13,
+          "ci95": [
+            1.02,
+            1.25
+          ],
+          "p_value": 0.021,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 17,
+            "last_line": 20,
+            "text_de": "  EQ-5D VAS          1733           495 (28,6)      1710         420 (24,6)            1,13\n  Verbesserung                                                                     [1,02; 1,25];\n  ≥ 15 Punktef, g                                                                     0,021\n                                                                                    AD = 4,0 %"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 15,
+            "text_de": "  Endpunkt                     Empagliflozin                  Placebo            Intervention vs.\n                               + optimierte                 + optimierte            Kontrolle\n                             Standardtherapie             Standardtherapie\n                         Nd      Patientinnen und    Nd       Patientinnen und          RR\n                                  Patienten mit                Patienten mit         [95 %-KI]\n                                   Ereignis n (%)               Ereignis n (%)        p-Werte\n                                                                                     Absolute\n                                                                                  Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Symptome (KCCQ-TSS) soziale Einschränkung psychische Einschränkung",
+        "arm_columns": [
+          {
+            "N": 1740,
+            "events": 466,
+            "percent": 26.8
+          },
+          {
+            "N": 1709,
+            "events": 396,
+            "percent": 23.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.11,
+          "ci95": [
+            0.99,
+            1.23
+          ],
+          "p_value": null,
+          "p_operator": null
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 37,
+            "last_line": 42,
+            "text_de": "   Symptome         1740         466 (26,8)         1709         396 (23,2)            1,11\n   (KCCQ-TSS)                                                                      [0,99; 1,23]\n   soziale              k. A.          k. A.        k. A.           k. A.              k. A.\n   Einschränkung\n   psychische           k. A.          k. A.        k. A.           k. A.              k. A.\n   Einschränkung"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 23,
+            "last_line": 30,
+            "text_de": "  Endpunkt                     Empagliflozin                  Placebo            Intervention vs.\n                               + optimierte                 + optimierte            Kontrolle\n                             Standardtherapie             Standardtherapie\n                         N       Patientinnen und    N        Patientinnen und          RR\n                                  Patienten mit                Patienten mit         [95 %-KI]\n                                   Ereignis n (%)               Ereignis n (%)        p-Wertb\n                                                                                     Absolute\n                                                                                  Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "SUEi",
+        "arm_columns": [
+          {
+            "N": 1863,
+            "events": 540,
+            "percent": 29.0
+          },
+          {
+            "N": 1863,
+            "events": 605,
+            "percent": 32.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.89,
+          "ci95": [
+            0.81,
+            0.98
+          ],
+          "p_value": 0.023,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 23,
+            "last_line": 26,
+            "text_de": "  SUEi                  1863        540 (29,0)       1863        605 (32,5)             0,89\n                                                                                    [0,81; 0,98];\n                                                                                       0,023\n                                                                                     AD = 3,5 %"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 12,
+            "last_line": 19,
+            "text_de": "   Endpunkt                   Empagliflozin                   Placebo              Intervention vs.\n                               + optimierte                 + optimierte              Kontrolle\n                            Standardtherapie             Standardtherapie\n                          Na      Patientinnen und    Na\n                                                              Patientinnen und      RR [95 %-KI];\n                                   Patienten mit               Patienten mit           p-Wertb\n                                       Ereignis                    Ereignis            Absolute\n                                        n (%)                       n (%)           Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Abbruch wegen UE",
+        "arm_columns": [
+          {
+            "N": 1863,
+            "events": 322,
+            "percent": 17.3
+          },
+          {
+            "N": 1863,
+            "events": 328,
+            "percent": 17.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.98,
+          "ci95": [
+            0.85,
+            1.13
+          ],
+          "p_value": 0.855,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 35,
+            "last_line": 37,
+            "text_de": "  Abbruch wegen         1863        322 (17,3)       1863        328 (17,6)             0,98\n  UE                                                                                [0,85; 1,13];\n                                                                                       0,855"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 12,
+            "last_line": 19,
+            "text_de": "   Endpunkt                   Empagliflozin                   Placebo              Intervention vs.\n                               + optimierte                 + optimierte              Kontrolle\n                            Standardtherapie             Standardtherapie\n                          Na      Patientinnen und    Na\n                                                              Patientinnen und      RR [95 %-KI];\n                                   Patienten mit               Patienten mit           p-Wertb\n                                       Ereignis                    Ereignis            Absolute\n                                        n (%)                       n (%)           Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Harnwegs- infektion (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 1863,
+            "events": 69,
+            "percent": 3.7
+          },
+          {
+            "N": 1863,
+            "events": 72,
+            "percent": 3.9
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.96,
+          "ci95": [
+            0.69,
+            1.32
+          ],
+          "p_value": 0.866,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 39,
+            "last_line": 41,
+            "text_de": "  Harnwegs-             1863         69 (3,7)        1863         72 (3,9)              0,96\n  infektion (PT, UE)                                                                [0,69; 1,32];\n                                                                                       0,866"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 12,
+            "last_line": 19,
+            "text_de": "   Endpunkt                   Empagliflozin                   Placebo              Intervention vs.\n                               + optimierte                 + optimierte              Kontrolle\n                            Standardtherapie             Standardtherapie\n                          Na      Patientinnen und    Na\n                                                              Patientinnen und      RR [95 %-KI];\n                                   Patienten mit               Patienten mit           p-Wertb\n                                       Ereignis                    Ereignis            Absolute\n                                        n (%)                       n (%)           Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankung der Geschlechtsorga- ne und der Brust- drüse (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 1863,
+            "events": 57,
+            "percent": 3.1
+          },
+          {
+            "N": 1863,
+            "events": 49,
+            "percent": 2.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.16,
+          "ci95": [
+            0.8,
+            1.69
+          ],
+          "p_value": 0.533,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 42,
+            "last_line": 45,
+            "text_de": "  Erkrankung der        1863         57 (3,1)        1863         49 (2,6)              1,16\n  Geschlechtsorga-                                                                  [0,80; 1,69];\n  ne und der Brust-                                                                    0,533\n  drüse (SOC, UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 12,
+            "last_line": 19,
+            "text_de": "   Endpunkt                   Empagliflozin                   Placebo              Intervention vs.\n                               + optimierte                 + optimierte              Kontrolle\n                            Standardtherapie             Standardtherapie\n                          Na      Patientinnen und    Na\n                                                              Patientinnen und      RR [95 %-KI];\n                                   Patienten mit               Patienten mit           p-Wertb\n                                       Ereignis                    Ereignis            Absolute\n                                        n (%)                       n (%)           Differenz (AD)"
+          }
+        ],
+        "section_id": "716-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "716-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-704-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 17,
+        "mention_de": "EQ-5D VAS 1733 495 (28,6) 1710 420 (24,6) 1,13",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/716/",
+      "sha256": "43b1d963e26e258eacdf33dc78198e49d4ba3a5f19277c29d104f234402299f9"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5228/2022-01-06_AM-RL-XII_Empagliflozin_D-704_BAnz.pdf",
+      "sha256": "cb791010659ce7f8a98dac2bfbd0a0f59af002e13da0d32875420b3739e5f1fc",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8161/2022-01-06_AM-RL-XII_Empagliflozin_D-704_TrG.pdf",
+      "sha256": "294d67965c70bfa9ead9358a220d3d9d9fcdb2017c76dc5c74b7e6c6d3d74ebe",
+      "pages": 19
+    }
+  }
+}

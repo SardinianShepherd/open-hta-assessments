@@ -1,0 +1,1820 @@
+{
+  "record_id": "DE-GBA-2021-10-01-D-720",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Ultomiris",
+    "indication": "Children weighing at least 10 kg with paroxysmal nocturnal haemoglobinuria with active haemolysis or clinically stable on eculizumab for at least six months",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Ultomiris",
+    "active_substance": "Ravulizumab",
+    "company": "Alexion Pharma Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Ravulizumab"
+  },
+  "indication": {
+    "population": "Children weighing at least 10 kg with paroxysmal nocturnal haemoglobinuria with active haemolysis or clinically stable on eculizumab for at least six months",
+    "approved_wording_de": "Ultomiris wird angewendet zur Behandlung erwachsener und pädiatrischer Patienten ab einem Körpergewicht von 10 kg mit Paroxysmaler Nächtlicher Hämoglobinurie (PNH): • bei Patienten mit Hämolyse zusammen mit einem oder mehreren klinischen Symptomen als Hinweis auf eine hohe Krankheitsaktivität, • bei Patienten, die klinisch stabil sind, nachdem sie mindestens während der vergangenen 6 Monate mit Eculizumab behandelt wurden",
+    "decision_scope_de": "Ultomiris wird angewendet zur Behandlung pädiatrischer Patienten ab einem Körpergewicht von 10 kg mit Paroxysmaler Nächtlicher Hämoglobinurie (PNH): • bei Patienten mit Hämolyse zusammen mit einem oder mehreren klinischen Symptomen als Hinweis auf eine hohe Krankheitsaktivität, • bei Patienten, die klinisch stabil sind, nachdem sie mindestens während der vergangenen 6 Monate mit Eculizumab behandelt wurden",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Ravulizumab (Neues Anwendungsgebiet: Paroxysmale Hämoglobinurie, pädiatrische Patienten)",
+    "disease": "Paroxysmal nocturnal haemoglobinuria",
+    "regimen": "Ravulizumab",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-10-01-D-720",
+    "decision_date": "2022-03-18",
+    "procedure_start": "2021-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5335/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "18.03.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ultomiris",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children weighing at least 10 kg with paroxysmal nocturnal haemoglobinuria and high disease activity evidenced by clinical symptoms of haemolysis",
+      "agency_comparators": [
+        {
+          "name": "Eculizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 0,
+        "high": 35,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ALXN1210-PNH-304",
+        "M07-005"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Only 12 weeks for eculizumab"
+        ],
+        "decision_drivers": [
+          "Incompatible observation periods"
+        ],
+        "decision_rationale": "Four of the 12 children in ALXN1210-PNH-304 had high disease activity. The company compared 26 weeks on ravulizumab descriptively with 12 weeks on eculizumab in seven children in M07-005. For lifelong treatment the G-BA required at least 24 weeks.\n\nThis short comparison could not establish added benefit in active disease.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Eculizumab",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-10-01-D-720-01",
+      "label": "a",
+      "population_de": "Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "agency_comparator_de": "• Eculizumab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Ravulizumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children weighing at least 10 kg with paroxysmal nocturnal haemoglobinuria who are clinically stable after at least six months on eculizumab",
+      "agency_comparators": [
+        {
+          "name": "Eculizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 0,
+        "high": 14,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ALXN1210-PNH-304",
+        "M07-005"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Comparator cohort had active disease"
+        ],
+        "decision_drivers": [
+          "No evidence on continuing eculizumab in stable children"
+        ],
+        "decision_rationale": "The G-BA broadly assigned eight ravulizumab recipients in ALXN1210-PNH-304 to the stable group. All seven children in the external eculizumab study M07-005 belonged to the active disease group.\n\nThe evidence could not establish added benefit from switching clinically stable children to ravulizumab.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Eculizumab",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-10-01-D-720-02",
+      "label": "b",
+      "population_de": "Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "agency_comparator_de": "• Eculizumab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Ravulizumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ALXN1210-PNH-304",
+      "name": "ALXN1210-PNH-304",
+      "evidence_status": "excluded",
+      "role": "Primary analysis after 26 weeks followed by an extension of up to four years. No suitable external control.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "12 children under 18 years",
+        "data_cutoff": null,
+        "intervention": "Ravulizumab",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT03406507",
+        "registry": "https://clinicaltrials.gov/study/NCT03406507",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "M07-005",
+      "name": "M07-005",
+      "evidence_status": "excluded",
+      "role": "External cohort with just 12 weeks of treatment, exclusively active disease.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Seven children aged 2 to under 18 years",
+        "data_cutoff": null,
+        "intervention": "Eculizumab",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/24777716/",
+        "publication_title": "Efficacy and safety of eculizumab in children and adolescents with paroxysmal nocturnal hemoglobinuria.",
+        "registry_id": "NCT00867932",
+        "registry": "https://clinicaltrials.gov/study/NCT00867932",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-10-01-D-720-01",
+      "comparator": "Eculizumab",
+      "currency": "EUR",
+      "price_date": "2022-03-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ravulizumab",
+        "amount": null,
+        "low": 136872.06,
+        "high": 375947.91,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Ravulizumab",
+            "label_de": "Ravulizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-03-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 136872.06,
+            "high": 375947.91,
+            "value_de": "136 872,06 € - 375 947,91 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Eculizumab",
+        "amount": null,
+        "low": 144619.84,
+        "high": 433859.52,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Eculizumab",
+            "label_de": "Eculizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-03-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 144619.84,
+            "high": 433859.52,
+            "value_de": "144 619,84 € - 433 859,52 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-10-01-D-720-02",
+      "comparator": "Eculizumab",
+      "currency": "EUR",
+      "price_date": "2022-03-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ravulizumab",
+        "amount": null,
+        "low": 136872.06,
+        "high": 375947.91,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Ravulizumab",
+            "label_de": "Ravulizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-03-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 136872.06,
+            "high": 375947.91,
+            "value_de": "136 872,06 € - 375 947,91 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Eculizumab",
+        "amount": null,
+        "low": 144619.84,
+        "high": 433859.52,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Eculizumab",
+            "label_de": "Eculizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-03-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 144619.84,
+            "high": 433859.52,
+            "value_de": "144 619,84 € - 433 859,52 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": "Ravulizumab",
+      "label_de": "Ravulizumab",
+      "subheading_de": null,
+      "row_de": "Ravulizumab                                      136 872,06 € - 375 947,91 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 136872.06,
+      "high": 375947.91,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "136 872,06 € - 375 947,91 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-10-01-D-720-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": "Eculizumab",
+      "label_de": "Eculizumab",
+      "subheading_de": null,
+      "row_de": "Eculizumab                                       144 619,84 € - 433 859,52 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 144619.84,
+      "high": 433859.52,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "144 619,84 € - 433 859,52 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-10-01-D-720-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": "Ravulizumab",
+      "label_de": "Ravulizumab",
+      "subheading_de": null,
+      "row_de": "Ravulizumab                                      136 872,06 € - 375 947,91 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 136872.06,
+      "high": 375947.91,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "136 872,06 € - 375 947,91 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-10-01-D-720-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": "Eculizumab",
+      "label_de": "Eculizumab",
+      "subheading_de": null,
+      "row_de": "Eculizumab                                       144 619,84 € - 433 859,52 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 144619.84,
+      "high": 433859.52,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "144 619,84 € - 433 859,52 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-10-01-D-720-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ravulizumab      Zuschlag für die               71 €        1           6,5              461,50 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "parenteralen Lösung mit                                13,0             923,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 33,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH) mit einer hohen Krankheitsaktivität, gekennzeichnet durch klinische Symptome einer Hämolyse",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Eculizumab       Zuschlag für die               71 €        1           26,1             1 853,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ravulizumab      Zuschlag für die               71 €        1           6,5              461,50 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "parenteralen Lösung mit                                13,0             923,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 23,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Eculizumab       Zuschlag für die               71 €        1           26,1             1 853,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der                 Dosierung   Dosis/      Verbrauch     Behand-     Jahresdurchsch\n Therapie                        /           Patientin   nach          lungstag    nittsverbrauch\n                                 Anwendun    bzw.        Wirkstärke/   e/          nach Wirkstärke\n                                 g           Patient/    Behandlung    Patientin\n                                             Behand-     stag          bzw.\n                                             lungstag                  Patient/\n                                             e                         Jahr\n\n Zu bewertendes Arzneimittel\n Ravulizumab\n ≥ 10 bis < 20 kg KG             600 mg      600 mg      2 x 300 mg    13,0        26,0 x 300 mg\n\n ≥ 60 bis < 100 kg KG            3300 mg     3300 mg     3 x 1100 mg 6,5           19,5 x 1100 mg\n\n Zweckmäßige Vergleichstherapie\n Patientenpopulation a) und b)\n Eculizumab\n\n ≥ 10 bis < 20 kg KG             300 mg      300 mg      1 x 300 mg    26,1        26,1 x 300 mg\n\n ≥ 40kg KG                       900 mg      900 mg      3 x 300 mg    26,1        78,3 x 300 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-03-01"
+    ],
+    "reasons_medicine_dates": [
+      "2022-03-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-03-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2022-03-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-03-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. März 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-03-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. März 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "mit paroxysmaler nächtlicher Hämoglobinurie (PNH), die Eculizumab seit ≥ 6 Monaten erhalten und klinisch stabil sind",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine Erkrankung mit kontinuierlichem Therapiebedarf",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "≥ 10 bis < 20 kg KG 1 x alle 28 Tage 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "≥ 60 bis < 100 kg KG 1 x alle 56 Tage 6,5 1 6,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "≥ 10 bis < 20 kg KG 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "≥ 40kg KG 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "742-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "742-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-10-01-D-720-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "742-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-10-01-D-720-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "742-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-10-01-D-720-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Pädiatrische Patientinnen und Patienten mit einem Körpergewicht von 10 kg oder mehr",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "742-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-10-01-D-720-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/742/",
+      "sha256": "1e62269b610dc0dc76059d2e68d41fc8edf7ba25a817f3eb443bb79d67983b7c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5335/2022-03-18_AM-RL-XII_Ravulizumab_D-720_BAnz.pdf",
+      "sha256": "6667022a2a2e47030da3dd7f5c71babc882227882f978e33cc1c2608b5bb155d",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8360/2022-03-18_AM-RL-XII_Ravulizumab_D-720_TrG.pdf",
+      "sha256": "6e111e0fd3c4998090cc77e961485200d1d613ecffaef253f14d22e7b961293a",
+      "pages": 13
+    }
+  }
+}

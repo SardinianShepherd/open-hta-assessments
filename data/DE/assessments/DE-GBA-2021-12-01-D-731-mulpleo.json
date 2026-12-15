@@ -1,0 +1,1324 @@
+{
+  "record_id": "DE-GBA-2021-12-01-D-731",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Mulpleo",
+    "indication": "Adults with severe thrombocytopenia due to chronic liver disease requiring an invasive procedure",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Mulpleo",
+    "active_substance": "Lusutrombopag",
+    "company": "Shionogi GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Lusutrombopag"
+  },
+  "indication": {
+    "population": "Adults with severe thrombocytopenia due to chronic liver disease requiring an invasive procedure",
+    "approved_wording_de": "Mulpleo wird angewendet zur Behandlung von schwerer Thrombozytopenie bei Erwachsenen mit chronischer Lebererkrankung, die sich invasiven Eingriffen unterziehen müssen.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Lusutrombopag (Thrombozytopenie bei chronischer Lebererkrankung)",
+    "disease": "Severe thrombocytopenia in chronic liver disease",
+    "regimen": "Lusutrombopag before an invasive procedure",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-12-01-D-731",
+    "decision_date": "2022-05-19",
+    "procedure_start": "2021-12-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5431/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "19.05.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/mulpleo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with severe thrombocytopenia due to chronic liver disease requiring an invasive procedure",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting with platelet transfusions as individually indicated",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1790,
+        "high": 24130,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "L-PLUS 2",
+        "L-PLUS 1",
+        "M0626",
+        "L-PLUS 2, L-PLUS 1 and M0626 meta-analysis"
+      ],
+      "lead_trial_ids": [
+        "L-PLUS 2",
+        "L-PLUS 1",
+        "M0626"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Missing procedure-specific bleeding risk",
+          "Follow-up too short for late complications"
+        ],
+        "decision_drivers": [
+          "Fewer transfusions of uncertain necessity",
+          "No demonstrated reduction in bleeding or complications"
+        ],
+        "decision_rationale": "In L-PLUS 2, 68/108 (63.0%) on lusutrombopag versus 31/107 (29.0%) on placebo avoided preoperative transfusion and bleeding rescue through seven days after the procedure, risk ratio 2.20 (95% CI 1.60–3.04), p < 0.001. Both smaller trials also favoured treatment for avoiding preoperative transfusion alone. The platelet threshold could trigger transfusion even for low-risk procedures. Clinical need was unclear and follow-up ended by day 35, too early to assess late complications.\n\nOnly L-PLUS 2 graded bleeding by WHO criteria. Grade 2 or higher bleeding affected 1/107 (0.9%) in each arm, risk ratio 1.00 (95% CI 0.06–15.78), p > 0.999. Three versus zero deaths were inconclusive. Serious events across the three trials also showed no significant difference, risk ratio 0.79 (95% CI 0.30–2.13), p = 0.419. Neither thromboembolism nor discontinuation for adverse events differed significantly.\n\nWith no demonstrated clinical advantage from avoiding transfusions and no quality-of-life assessment, the G-BA found added benefit over watchful waiting unproven.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Transfusion avoidance",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1/results/0",
+              "/trials/2/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Clinical consequences",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2",
+              "/trials/3/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Watchful waiting with platelet transfusions as individually indicated",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-12-01-D-731-01",
+      "label": "a",
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, die sich invasiven Eingriffen unterziehen müssen",
+      "agency_comparator_de": "Beobachtendes Abwarten",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Lusutrombopag gegenüber beobachtendem Abwarten:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "L-PLUS 2",
+      "name": "L-PLUS 2",
+      "evidence_status": "accepted_direct",
+      "role": "Platelet transfusion available to both arms. Prophylaxis mandatory below 50 × 10⁹/L.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Child-Pugh A/B, platelets below 50 × 10⁹/L, planned procedure on days 9–14",
+        "data_cutoff": null,
+        "intervention": "Lusutrombopag for seven days",
+        "trial_control_arms": [
+          "Placebo for seven days"
+        ],
+        "randomised_n": 215,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "No preoperative platelet transfusion and no rescue for bleeding from randomisation through seven days after the procedure"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "No preoperative platelet transfusion and no rescue for bleeding from randomisation through seven days after the procedure",
+          "population": "L-PLUS 2",
+          "timing": "Through seven days after procedure",
+          "intervention": "68/108 (63.0%)",
+          "control": "31/107 (29.0%)",
+          "contrast": "risk ratio 2.20 (95% CI 1.60–3.04), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        },
+        {
+          "endpoint": "WHO grade ≥2 bleeding",
+          "population": "L-PLUS 2",
+          "timing": "Up to 35 days from randomisation",
+          "intervention": "1/107 (0.9%)",
+          "control": "1/107 (0.9%)",
+          "contrast": "risk ratio 1.00 (95% CI 0.06–15.78), p > 0.999",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        },
+        {
+          "endpoint": "Mortality",
+          "population": "L-PLUS 2",
+          "timing": "Up to 35 days from randomisation",
+          "intervention": "3/107 (2.8%)",
+          "control": "0/107 (0%)",
+          "contrast": "risk ratio 7.00 (95% CI 0.37–133.90), p = 0.095",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02389621",
+        "registry": "https://clinicaltrials.gov/study/NCT02389621",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "L-PLUS 1",
+      "name": "L-PLUS 1",
+      "evidence_status": "accepted_direct",
+      "role": "Platelet transfusion available to both arms. Prophylaxis discretionary below 50 × 10⁹/L.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Child-Pugh A/B, platelets below 50 × 10⁹/L, planned procedure on days 9–14",
+        "data_cutoff": null,
+        "intervention": "Lusutrombopag for seven days",
+        "trial_control_arms": [
+          "Placebo for seven days"
+        ],
+        "randomised_n": 97,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "No preoperative platelet transfusion"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "No preoperative platelet transfusion",
+          "population": "L-PLUS 1",
+          "timing": "Before procedure",
+          "intervention": "38/48 (79.2%)",
+          "control": "6/48 (12.5%)",
+          "contrast": "risk ratio 6.16 (95% CI 2.92–13.00), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "M0626",
+      "name": "M0626",
+      "evidence_status": "accepted_direct",
+      "role": "Platelet transfusion available to both arms. Only the 3 mg and placebo arms contributed.",
+      "design": {
+        "phases": [
+          "2b"
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Child-Pugh A/B, platelets below 50 × 10⁹/L, planned percutaneous liver ablation",
+        "data_cutoff": null,
+        "intervention": "Lusutrombopag for seven days",
+        "trial_control_arms": [
+          "Placebo for seven days"
+        ],
+        "randomised_n": 61,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "No preoperative platelet transfusion"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "No preoperative platelet transfusion",
+          "population": "M0626",
+          "timing": "Before procedure",
+          "intervention": "13/16 (81.3%)",
+          "control": "3/15 (20.0%)",
+          "contrast": "risk ratio 4.08 (95% CI 1.25–13.34), p = 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "L-PLUS 2, L-PLUS 1 and M0626 meta-analysis",
+      "name": "L-PLUS 2, L-PLUS 1 and M0626 meta-analysis",
+      "evidence_status": "accepted_direct",
+      "role": "Pooled safety comparison",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Lusutrombopag",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Three trials",
+          "timing": "Up to 35 days from randomisation",
+          "intervention": "7/107, 1/48 and 1/16",
+          "control": "7/107, 4/48 and 1/15",
+          "contrast": "risk ratio 0.79 (95% CI 0.30–2.13), p = 0.419",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-12-01-D-731-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-12-01-D-731-01",
+      "comparator": "Watchful waiting with platelet transfusions as individually indicated",
+      "currency": "EUR",
+      "price_date": "2022-05-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Lusutrombopag before an invasive procedure",
+        "amount": null,
+        "low": 1442.69,
+        "high": 4328.07,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Lusutrombopag 2",
+            "label_de": "Lusutrombopag 2",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-05-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1442.69,
+            "high": 4328.07,
+            "value_de": "1 442,69 € - 4 328,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting with platelet transfusions as individually indicated",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Beobachtendes Abwarten",
+            "label_de": "Beobachtendes Abwarten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-05-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich 3",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": null,
+      "basis": "The annual calculation assumes one to three invasive procedures per patient. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, die sich invasiven Eingriffen unterziehen müssen",
+      "alternative_de": "Lusutrombopag 2",
+      "label_de": "Lusutrombopag 2",
+      "subheading_de": null,
+      "row_de": "Lusutrombopag 2                                       1 442,69 € - 4 328,07 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1442.69,
+      "high": 4328.07,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 442,69 € - 4 328,07 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-05-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-12-01-D-731-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, die sich invasiven Eingriffen unterziehen müssen",
+      "alternative_de": "Beobachtendes Abwarten",
+      "label_de": "Beobachtendes Abwarten",
+      "subheading_de": null,
+      "row_de": "Beobachtendes Abwarten                                Patientenindividuell unterschiedlich 3",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich 3",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-05-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-12-01-D-731-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/ Dosis/         Verbrauch       Behand-      Jahresdurchs\n Therapie           Anwendung Patientin       nach            lungstage/   chnitts-\n                               bzw.           Wirkstärke/     Patientin    verbrauch\n                               Patient/       Behandlungs-    bzw.         nach\n                               Behand-        tag             Patient/     Wirkstärke\n                               lungstag                       Jahr\n                               e\n\n Zu bewertendes Arzneimittel\n Lusutrombopag7     3 mg          3 mg        1 x 3 mg        7 - 21       7 x 3 mg –\n                                                                           21 x 3 mg\n\n Zweckmäßige Vergleichstherapie\n Beobachtendes      Patientenindividuell unterschiedlich8\n Abwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-05-01"
+    ],
+    "reasons_medicine_dates": [
+      "2022-05-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-05-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Mai 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-05-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Mai 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-05-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Mai 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation assumes one to three invasive procedures per patient.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Lusutrombopag7 1 x täglich 1-3 7 7 - 21",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "763-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "763-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "763-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "• Randomisierte, doppelblinde Phase III-Studie L-PLUS 2: Lusutrombopag vs. Placebo",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "763-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "763-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "763-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Wurde in den Studien L-PLUS 1, L-PLUS 2 und M0626 nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "763-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (UE; ergänzend dargestellt)",
+            "line": 39,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "763-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-12-01-D-731-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/763/",
+      "sha256": "0d29e0e3cfa8424f763fa87fa694d46a02a95e788946f0695ba1b8ca9594209c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5431/2022-05-19_AM-RL-XII_Lusutrombopag_D-731_BAnz.pdf",
+      "sha256": "c033b3f17f6e28347b2c382dc29cd07db396aa1d70f050974bff8b3077cb994a",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8512/2022-05-19_AM-RL-XII_Lusutrombopag_D-731_TrG.pdf",
+      "sha256": "553eb8e4113fc947bfcdf4b0fa2880fba2d3e08517c82835d1fadd63f68d9344",
+      "pages": 17
+    }
+  }
+}

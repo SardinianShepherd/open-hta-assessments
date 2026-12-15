@@ -1,0 +1,2931 @@
+{
+  "record_id": "DE-GBA-2020-02-15-D-522",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Darzalex",
+    "indication": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Darzalex",
+    "active_substance": "Daratumumab",
+    "company": "Janssen-Cilag GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Daratumumab"
+  },
+  "indication": {
+    "population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation",
+    "approved_wording_de": "Darzalex® ist indiziert in Kombination mit Bortezomib, Thalidomid und Dexamethason für die Behandlung erwachsener Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Daratumumab (neues Anwendungsgebiet: Multiples Myelom, neu diagnostiziert, Patienten für autologe Stammzelltransplantation geeignet, Kombination mit Bortezomib, Thalidomid und Dexamethason)",
+    "disease": "Multiple myeloma",
+    "regimen": "Daratumumab with bortezomib, thalidomide and dexamethasone for induction and consolidation around autologous transplantation",
+    "biomarker": null,
+    "stage": "Newly diagnosed",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-02-15-D-522",
+    "decision_date": "2020-08-20",
+    "procedure_start": "2020-02-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4426/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "20.08.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/darzalex",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation",
+      "agency_comparators": [
+        {
+          "name": "Physician-selected bortezomib and dexamethasone-based triplet induction followed by high-dose melphalan and autologous stem cell transplantation",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1800,
+        "high": 1900,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CASSIOPEIA"
+      ],
+      "lead_trial_ids": [
+        "CASSIOPEIA"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Few deaths and nonstandard maintenance clouded survival interpretation.",
+          "Only three scheduled assessments of patient reports."
+        ],
+        "decision_drivers": [
+          "Fewer deaths at both cuts with favourable pain and global health findings."
+        ],
+        "decision_rationale": "CASSIOPEIA compared adding daratumumab during induction and consolidation around transplantation. At the first cut 14/543 versus 32/542 died, hazard ratio 0.43 (95% CI 0.23–0.80), p = 0.007. At the second, after about 29 months of observation, 26/543 versus 48/542 died, hazard ratio 0.52 (95% CI 0.33–0.85), p = 0.007.\n\nBefore maintenance, the combination delayed ten-point deterioration in pain (114/543 versus 138/542, hazard ratio 0.74, 95% CI 0.57–0.95, p = 0.018) and global health (120/543 versus 139/542, hazard ratio 0.77, 95% CI 0.60–0.99, p = 0.043). Serious events (251/536 versus 255/538), grade ≥3 events and withdrawals did not differ significantly.\n\nSurvival extended into part 2 where a new randomisation allocated daratumumab or observation. This reduced the risk of favouring an original arm, but neither maintenance strategy reflected standard lenalidomide treatment.\n\nFew deaths and uncertain applicability prevented grading the size of the survival benefit. The G-BA found a hint of non-quantifiable added benefit over the bortezomib, thalidomide and dexamethasone triplet.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Pre-maintenance outcomes",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Applicability",
+            "evidence_paths": [
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Bortezomib, thalidomide and dexamethasone",
+        "comparative_endpoint_status": {
+          "mortality": "Survival advantage",
+          "morbidity": "Less pain deterioration",
+          "health_related_quality_of_life": "Delayed global health deterioration",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-02-15-D-522-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "agency_comparator_de": "− eine Induktionstherapie bestehend aus: einer Bortezomib-Dexamethason-basierten Dreifach-Kombinationstherapie nach Maßgabe des Arztes − gefolgt von einer Hochdosistherapie mit Melphalan und anschließender autologer Stammzelltransplantation",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Daratumumab in Kombination mit Bortezomib, Thalidomid und Dexamethason gegenüber Bortezomib, Thalidomid und Dexamethason:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile bei Schmerzen",
+          "statement_de": "Vorteile bei Schmerzen",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile im globalen Gesundheitsstatus",
+          "statement_de": "Vorteile im globalen Gesundheitsstatus",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CASSIOPEIA",
+      "name": "CASSIOPEIA",
+      "evidence_status": "accepted_direct",
+      "role": "Part 1 only. Both arms used four induction cycles, high-dose melphalan and autologous transplantation, then two consolidation cycles with the assigned regimen.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Adults with newly diagnosed multiple myeloma eligible for autologous stem cell transplantation",
+        "data_cutoff": null,
+        "intervention": "Daratumumab with bortezomib, thalidomide and dexamethasone",
+        "trial_control_arms": [
+          "Bortezomib, thalidomide and dexamethasone"
+        ],
+        "randomised_n": 1085,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "Patients by first assignment",
+          "timing": "First cut",
+          "intervention": "14/543 deaths",
+          "control": "32/542 deaths",
+          "contrast": "hazard ratio 0.43 (95% CI 0.23–0.80), p = 0.007",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        },
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "Patients by first assignment",
+          "timing": "Second cut, median follow-up 29.3 and 29.2 months respectively",
+          "intervention": "26/543 deaths",
+          "control": "48/542 deaths",
+          "contrast": "hazard ratio 0.52 (95% CI 0.33–0.85), p = 0.007",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Part 1 safety set",
+          "timing": "Before maintenance",
+          "intervention": "251/536",
+          "control": "255/538",
+          "contrast": "risk ratio 0.99 (95% CI 0.87–1.13), p = 0.892",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        },
+        {
+          "endpoint": "Grade ≥3 adverse events",
+          "population": "Part 1 safety set",
+          "timing": "Before maintenance",
+          "intervention": "432/536",
+          "control": "409/538",
+          "contrast": "risk ratio 1.06 (95% CI 1.00–1.13), p = 0.069",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30 time to ≥10-point deterioration in pain",
+          "population": "Part 1",
+          "timing": "First cut, at baseline, after induction and 100 days after transplantation, no later than the second randomisation",
+          "intervention": "114/543",
+          "control": "138/542",
+          "contrast": "hazard ratio 0.74 (95% CI 0.57–0.95), p = 0.018",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        },
+        {
+          "endpoint": "EORTC QLQ-C30 time to ≥10-point deterioration in global health status",
+          "population": "Part 1",
+          "timing": "First cut, at baseline, after induction and 100 days after transplantation, no later than the second randomisation",
+          "intervention": "120/543",
+          "control": "139/542",
+          "contrast": "hazard ratio 0.77 (95% CI 0.60–0.99), p = 0.043",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-02-15-D-522-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31171419/",
+        "publication_title": "Bortezomib, thalidomide, and dexamethasone with or without daratumumab before and after autologous stem-cell transplantation for newly diagnosed multiple myeloma (CASSIOPEIA): a randomised, open-label, phase 3 study.",
+        "registry_id": "NCT02541383",
+        "registry": "https://clinicaltrials.gov/study/NCT02541383",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-02-15-D-522-01",
+      "comparator": "Physician-selected bortezomib and dexamethasone-based triplet induction followed by high-dose melphalan and autologous stem cell transplantation",
+      "currency": "EUR",
+      "price_date": "2020-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Daratumumab with bortezomib, thalidomide and dexamethasone for induction and consolidation around autologous transplantation",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Daratumumab",
+            "label_de": "Daratumumab",
+            "subheading_de": null,
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 69444.24,
+            "low": null,
+            "high": null,
+            "value_de": "69.444,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Bortezomib",
+            "label_de": "Bortezomib",
+            "subheading_de": null,
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 16981.12,
+            "low": null,
+            "high": null,
+            "value_de": "16.981,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Thalidomid",
+            "label_de": "Thalidomid",
+            "subheading_de": null,
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3760.96,
+            "low": null,
+            "high": null,
+            "value_de": "3.760,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Dexamethason",
+            "label_de": "Dexamethason",
+            "subheading_de": null,
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 58.3,
+            "low": null,
+            "high": null,
+            "value_de": "58,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": null,
+            "label_de": "Gesamt Induktion:",
+            "subheading_de": null,
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 90244.62,
+            "low": null,
+            "high": null,
+            "value_de": "90.244,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+            "label_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+            "subheading_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+            "period_de": "Induktion",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19170.82,
+            "low": null,
+            "high": null,
+            "value_de": "19.170,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Daratumumab",
+            "label_de": "Daratumumab",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 23148.08,
+            "low": null,
+            "high": null,
+            "value_de": "23.148,08 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Bortezomib",
+            "label_de": "Bortezomib",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 8490.56,
+            "low": null,
+            "high": null,
+            "value_de": "8.490,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Thalidomid",
+            "label_de": "Thalidomid",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1880.48,
+            "low": null,
+            "high": null,
+            "value_de": "1.880,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Dexamethason",
+            "label_de": "Dexamethason",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 35.48,
+            "low": null,
+            "high": null,
+            "value_de": "35,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": null,
+            "label_de": "Gesamt Konsolidierung:",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 33554.6,
+            "low": null,
+            "high": null,
+            "value_de": "33.554,60 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": null,
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": "Konsolidierung",
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 142970.04,
+            "low": null,
+            "high": null,
+            "value_de": "142.970,04 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician-selected bortezomib and dexamethasone-based triplet induction followed by high-dose melphalan and autologous stem cell transplantation",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 12,
+            "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+            "label_de": "Bortezomib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 16981.12,
+            "high": 25471.68,
+            "value_de": "16.981,12 € – 25.471,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+            "label_de": "Thalidomid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 6581.86,
+            "high": 10342.64,
+            "value_de": "6.581,86 € – 10.342,64 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+            "label_de": "Dexamethason",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 181.25,
+            "low": null,
+            "high": null,
+            "value_de": "181,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 23744.23,
+            "high": 35995.57,
+            "value_de": "23.744,23 € – 35.995,57 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+            "label_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+            "subheading_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-07-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19170.82,
+            "low": null,
+            "high": null,
+            "value_de": "19.170,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Daratumumab",
+      "label_de": "Daratumumab",
+      "subheading_de": null,
+      "row_de": "Daratumumab                              69.444,24 €",
+      "row_type": "price_line",
+      "amount": 69444.24,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "69.444,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Bortezomib",
+      "label_de": "Bortezomib",
+      "subheading_de": null,
+      "row_de": "Bortezomib                               16.981,12 €",
+      "row_type": "price_line",
+      "amount": 16981.12,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "16.981,12 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Thalidomid",
+      "label_de": "Thalidomid",
+      "subheading_de": null,
+      "row_de": "Thalidomid                               3.760,96 €",
+      "row_type": "price_line",
+      "amount": 3760.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3.760,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Dexamethason",
+      "label_de": "Dexamethason",
+      "subheading_de": null,
+      "row_de": "Dexamethason                             58,30 €",
+      "row_type": "price_line",
+      "amount": 58.3,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "58,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 51,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": "Gesamt Induktion:",
+      "subheading_de": null,
+      "row_de": "Gesamt Induktion:                        90.244,62 €",
+      "row_type": "published_total",
+      "amount": 90244.62,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "90.244,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 53,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+      "label_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+      "subheading_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+      "row_de": "19.170,82 €",
+      "row_type": "price_line",
+      "amount": 19170.82,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19.170,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktion",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 57,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Daratumumab",
+      "label_de": "Daratumumab",
+      "subheading_de": null,
+      "row_de": "Daratumumab                                   23.148,08 €",
+      "row_type": "price_line",
+      "amount": 23148.08,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "23.148,08 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Bortezomib",
+      "label_de": "Bortezomib",
+      "subheading_de": null,
+      "row_de": "Bortezomib                                    8.490,56 €",
+      "row_type": "price_line",
+      "amount": 8490.56,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "8.490,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Thalidomid",
+      "label_de": "Thalidomid",
+      "subheading_de": null,
+      "row_de": "Thalidomid                                    1.880,48 €",
+      "row_type": "price_line",
+      "amount": 1880.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1.880,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Dexamethason",
+      "label_de": "Dexamethason",
+      "subheading_de": null,
+      "row_de": "Dexamethason                                  35,48 €",
+      "row_type": "price_line",
+      "amount": 35.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "35,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": "Gesamt Konsolidierung:",
+      "subheading_de": null,
+      "row_de": "Gesamt Konsolidierung:                        33.554,60 €",
+      "row_type": "published_total",
+      "amount": 33554.6,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "33.554,60 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 10
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                       142.970,04 €",
+      "row_type": "published_total",
+      "amount": 142970.04,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "142.970,04 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+      "label_de": "Bortezomib",
+      "subheading_de": null,
+      "row_de": "Bortezomib                                    16.981,12 € – 25.471,68 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 16981.12,
+      "high": 25471.68,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "16.981,12 € – 25.471,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+      "label_de": "Thalidomid",
+      "subheading_de": null,
+      "row_de": "Thalidomid                                    6.581,86 € – 10.342,64 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 6581.86,
+      "high": 10342.64,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "6.581,86 € – 10.342,64 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 13
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+      "label_de": "Dexamethason",
+      "subheading_de": null,
+      "row_de": "Dexamethason                                  181,25 €",
+      "row_type": "price_line",
+      "amount": 181.25,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 14
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                       23.744,23 € – 35.995,57 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 23744.23,
+      "high": 35995.57,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "23.744,23 € – 35.995,57 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 15
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": "Induktionstherapie: Bortezomib-Dexamethason-basierte Dreifach-Kombinationstherapie nach Maßgabe des Arztesa Bortezomib, Thalidomid, Dexamethason",
+      "label_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+      "subheading_de": "Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation",
+      "row_de": "19.170,82 €",
+      "row_type": "price_line",
+      "amount": 19170.82,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19.170,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-02-15-D-522-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 16
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Kosten:",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten:             414,53 € – 415,86 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 414.53,
+      "high": 415.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "414,53 € – 415,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Konsolidierung",
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Bortezomib             Zuschlag für die    81 €          4            16 - 24       1.296 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 57,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit neu diagnostiziertem multiplen Myelom, die für eine autologe Stammzelltransplantation geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                            1.944 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 58,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Bezeichnung der    Dosierung/    Dosis/     Verbrauch      Behand-         Jahresdurch-\nTherapie           Anwendung     Patient/   nach           lungstage/      schnitts-\n                                 Behand-    Wirkstärke/    Patient/        verbrauch\n                                 lungs-     Behandlungs-   Jahr            nach\n                                 tage       tag                            Wirkstärke\n\nZu bewertendes Arzneimittel\n\nDaratumumab        16 mg/kg = 1.232 mg 1 x 1.800 mg                   12 12 x\n                   1.232 mg                                              1.800 mg\n\nBortezomib         1,3 mg/m2     2,5 mg     1 x 2,5 mg                16 16 x 2,5 mg\n\nThalidomid         100 mg        100 mg     2 x 50 mg                112 224 x 50 mg\n\nDexamethason3      Zyklen 1 – 2 40 mg       1 x 40 mg      Zyklen 1 – 2: 10 x 40 mg\n                   und Zyklen                                         8\n                   3-4 Tag 1 –\n                                                           Zyklen 3 – 4:\n                   2:\n                                                                      2\n                   40 mg\n\nDexamethason3      Zyklen 3 – 4 20 mg       1 x 20 mg                  6 6 x 20 mg\n                   Tag 8, 9, 15,\n                   16:\n                   20 mg\n\nHochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation\n\n                   einmalig\n\nKonsolidierung\n\n                   16 mg/kg = 1.232 mg 1 x 1.800 mg        4               4 x 1.800 mg\nDaratumumab        1.232 mg\n\nBortezomib         1,3 mg/m2     2,5mg      1 x 2,5 mg     8               8 x 2,5 mg\n\nThalidomid         100 mg        100 mg     2 x 50 mg      56              112 x 50 mg\n\nDexamethason3      20 mg         20 mg      1 x 20 mg      8               8 x 20 mg\n\nZweckmäßige Vergleichstherapie\n\neine Induktionstherapie bestehend aus:\neiner Bortezomib-Dexamethason-basierten Dreifach-Kombinationstherapie nach Maßgabe\ndes Arztesa\n\nBortezomib, Thalidomid Dexamethason\n\nBortezomib         1,3 mg/m2     2,5 mg     1 x 2,5 mg     16 – 24         16 – 24 x\n                                                                           2,5 mg\n\nThalidomid         Zyklus 1: 50 50 – 200 1 x 50 mg bis     112 – 168       378 – 602 x\n                   mg an Tag mg          4 x 50 mg                         50 mg\n                   1-14,   100"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung der    Dosierung/        Dosis/      Verbrauch        Behand-      Jahresdurch-\n Therapie           Anwendung         Patient/    nach             lungstage/   schnitts-\n                                      Behand-     Wirkstärke/      Patient/     verbrauch\n                                      lungs-      Behandlungs-     Jahr         nach\n                                      tage        tag                           Wirkstärke\n                    mg an Tag\n                    15-28;\n                    Zyklus 2-6:\n                    200 mg\n\n Dexamethason       40 mg             40 mg       1 x 40 mg        32 – 48      32 – 48 x\n                                                                                40 mg\n\n Hochdosischemotherapie mit Melphalan und autologe Stammzelltransplantation\n\n                    einmalig\n a\n   Neben der aufgeführten Kombinationstherapie Bortezomib + Thalidomid + Dexamethason\n (VTD) stellt auch die Dreifachkombination Bortezomib + Cyclophosphamid + Dexamethason\n (VCD) einen geeigneten Komparator für die vorliegende Nutzenbewertung im Rahmen einer\n Induktionstherapie nach Maßgabe des Arztes dar. Diese Dreifachkombination ist in dem\n vorliegenden Anwendungsgebiet nicht zugelassen, weshalb die Kosten nicht dargestellt\n werden."
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-07-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-07-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-07-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juli 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-07-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juli 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-07-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juli 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Daratumumab 28-Tage- 4 Zyklus 1 – 2: 12 Zyklus:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 7 Tage, Zyklus 3 – 4:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 14 Tage Bortezomib an Tag 1, 4, 8 4 4 16",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Bortezomib an Tag 1, 4, 8 4 4 16",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Thalidomid Tag 1 – 28 4 28 112",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dexamethason 3 Zyklus 1 – 2: 2 4 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklus 3 – 4: 2 4 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Daratumumab 28-Tage- 2 2 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 14 Tage Bortezomib an Tag 1, 4, 8 2 4 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Bortezomib an Tag 1, 4, 8 2 4 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Thalidomid Tag 1 – 28 2 28 56",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dexamethason3 1, 2, 8, 9, 15, 2 4 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Bortezomib an Tag 1, 4, 8 4 – 6 4 16 – 24",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Thalidomid Tag 1 – 28 4 – 6 28 112 – 168",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dexamethason Tag 1, 2, 3, 4, 4 – 6 8 32 – 48",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dexamethason3 Zyklen 1 – 2 40 mg 1 x 40 mg Zyklen 1 – 2: 10 x 40 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "und Zyklen 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklen 3 – 4:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dexamethason3 Zyklen 3 – 4 20 mg 1 x 20 mg 6 6 x 20 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "(Zyklen 1 – 2,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklen 3 – 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "(Zyklen 3 – 4,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "zyklen 5 – 6)4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "522-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "522-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Symptomskalenc 1. Datenschnitt",
+          "Gesundheitszustand (EQ-5D VAS)",
+          "Gesundheitszustand (EQ-5D VAS)g"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "522-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Funktionsskalen 1. Datenschnitt"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "zum Ausgangswert. Der Fragebogen wurde lediglich zu 3 Zeitpunkten erhoben: zu Studienbeginn,",
+          "dem Ausgangswert. Der Fragebogen wurde lediglich zu 3 Zeitpunkten erhoben: zu Studienbeginn,"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse UEs (ergänzend dargestellt)",
+            "line": 42,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0,
+          1,
+          2
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "522-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile bei Schmerzen",
+            "statement_de": "Vorteile bei Schmerzen",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile im globalen Gesundheitsstatus",
+            "statement_de": "Vorteile im globalen Gesundheitsstatus",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 536,
+            "events": 251,
+            "percent": 46.8
+          },
+          {
+            "N": 538,
+            "events": 255,
+            "percent": 47.4
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.99,
+          "ci95": [
+            0.87,
+            1.13
+          ],
+          "p_value": 0.892,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 44,
+            "last_line": 47,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        536        251 (46,8)       538        255 (47,4)                 0,99\n                                                                                      [0,87; 1,13]\n                                                                                         0,892"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 41,
+            "text_de": "  Endpunkt                    Daratumumab +                Bortezomib +             Intervention vs.\n                               Bortezomib +                Thalidomid +                 Kontrolle\n                               Thalidomid +               Dexamethason\n                              Dexamethason\n                        N                            N                             Relatives Risiko\n                                 Patienten mit                Patienten mit\n                                                                                      [95 %-KI]\n                                 Ereignis n (%)               Ereignis n (%)\n                                                                                        p-Wert"
+          }
+        ],
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 536,
+            "events": 432,
+            "percent": 80.6
+          },
+          {
+            "N": 538,
+            "events": 409,
+            "percent": 76.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.06,
+          "ci95": [
+            1.0,
+            1.13
+          ],
+          "p_value": 0.069,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 48,
+            "last_line": 51,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)\n                        536        432 (80,6)       538         409 (76,0)                1,06\n                                                                                      [1,00; 1,13]\n                                                                                         0,069"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 41,
+            "text_de": "  Endpunkt                    Daratumumab +                Bortezomib +             Intervention vs.\n                               Bortezomib +                Thalidomid +                 Kontrolle\n                               Thalidomid +               Dexamethason\n                              Dexamethason\n                        N                            N                             Relatives Risiko\n                                 Patienten mit                Patienten mit\n                                                                                      [95 %-KI]\n                                 Ereignis n (%)               Ereignis n (%)\n                                                                                        p-Wert"
+          }
+        ],
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Abbruch wegen UEs",
+        "arm_columns": [
+          {
+            "N": 536,
+            "events": 124,
+            "percent": 23.1
+          },
+          {
+            "N": 538,
+            "events": 124,
+            "percent": 23.1
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.2,
+          "ci95": [
+            0.95,
+            1.51
+          ],
+          "p_value": 0.135,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 52,
+            "last_line": 55,
+            "text_de": "  Abbruch wegen UEs\n                        536        124 (23,1)       538         124 (23,1)                1,20\n                                                                                      [0,95; 1,51]\n                                                                                         0,135"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 41,
+            "text_de": "  Endpunkt                    Daratumumab +                Bortezomib +             Intervention vs.\n                               Bortezomib +                Thalidomid +                 Kontrolle\n                               Thalidomid +               Dexamethason\n                              Dexamethason\n                        N                            N                             Relatives Risiko\n                                 Patienten mit                Patienten mit\n                                                                                      [95 %-KI]\n                                 Ereignis n (%)               Ereignis n (%)\n                                                                                        p-Wert"
+          }
+        ],
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "522-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 40,
+        "mention_de": "EORTC QLQ-C30 – Symptomskalenc 1. Datenschnitt",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 21,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 38,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)g",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 56,
+        "mention_de": "EORTC QLQ-C30 – Funktionsskalen 1. Datenschnitt",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 9,
+        "mention_de": "zum Ausgangswert. Der Fragebogen wurde lediglich zu 3 Zeitpunkten erhoben: zu Studienbeginn,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "522-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-02-15-D-522-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 13,
+        "mention_de": "dem Ausgangswert. Der Fragebogen wurde lediglich zu 3 Zeitpunkten erhoben: zu Studienbeginn,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-02-15-D-522-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Reasons p. 6 calls the four-drug regimen the control in the induction description. Decision p. 2 and Reasons p. 7 support treating the daratumumab combination as the intervention.",
+      "handling": "Use the corroborated study-specific treatment roles. Preserve the conflicting description in the source note.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Treatment or comparator label",
+      "input_sha256": "d1a4ec2ac7c14f6b4c10882e50a8d4c2e4caa3376f9391b86c56ce4f78896ca8"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2020-02-15-D-522-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/522/",
+      "sha256": "18dbe8fa2e26b0922e36f473ceccb61e23d971b7c42c58ff105d5ec8a47ed3c8"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4426/2020-08-20_AM-RL-XII_Daratumumab_D-522_BAnz.pdf",
+      "sha256": "f9d878108a933c9bf576e4adb7dc08a8c4d3c38099ccb506119c25b6bdc2a18b",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6794/2020-08-20_AM-RL-XII_Daratumumab_D-522_TrG.pdf",
+      "sha256": "9584138b7635db0ed309897a682dded10fa07bb0f152ee3b5936cc98115c5b8b",
+      "pages": 20
+    }
+  }
+}

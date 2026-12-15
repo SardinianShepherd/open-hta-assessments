@@ -1,0 +1,2078 @@
+{
+  "record_id": "DE-GBA-2021-03-15-D-650",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Inrebic",
+    "indication": "Adults with disease-related splenomegaly or symptoms of primary myelofibrosis, post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis without prior JAK inhibition or after ruxolitinib",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Inrebic",
+    "active_substance": "Fedratinib",
+    "company": "Celgene GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Fedratinib"
+  },
+  "indication": {
+    "population": "Adults with disease-related splenomegaly or symptoms of primary myelofibrosis, post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis without prior JAK inhibition or after ruxolitinib",
+    "approved_wording_de": "Inrebic wird angewendet für die Behandlung krankheitsbedingter Splenomegalie oder Symptome bei erwachsenen Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera- Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die nicht mit einem Janus-assoziierten Kinase (JAK)-Inhibitor vorbehandelt sind oder die mit Ruxolitinib behandelt wurden.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Fedratinib (Myelofibrose)",
+    "disease": "Myelofibrosis",
+    "regimen": "Fedratinib for disease-related splenomegaly or symptoms",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-03-15-D-650",
+    "decision_date": "2021-09-02",
+    "procedure_start": "2021-03-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5003/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "02.09.2021",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/inrebic",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with disease-related splenomegaly or symptoms of primary myelofibrosis, post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis and no prior JAK inhibitor",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 740,
+        "high": 3590,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "JAKARTA"
+      ],
+      "lead_trial_ids": [
+        "JAKARTA"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "A clinical hold curtailed follow-up. Placebo no longer reflected German practice."
+        ],
+        "decision_drivers": [
+          "The improvement in spleen response was accompanied by substantial symptom relief."
+        ],
+        "decision_rationale": "Confirmed spleen responses favoured fedratinib at cycle 6, a risk ratio of 35.00 (95% CI 4.89–250.36), p < 0.0001. Early termination after cases of Wernicke encephalopathy left only a short post hoc mortality comparison, with no significant difference.\n\nThe G-BA considered the spleen response meaningful alongside symptom relief. At least a halving of the symptom score occurred in 40.4% versus 8.6%, a risk ratio of 4.68 (95% CI 2.21–9.92), p < 0.0001.\n\nGrade 3 or higher adverse events occurred in 54.2% versus 36.8%, a hazard ratio of 1.67 (95% CI 1.09–2.57), p = 0.0178 for time to first event. Serious events and discontinuations showed no significant difference.\n\nShort observation and a placebo comparator that no longer represented German practice prevented quantification of the statutory orphan-drug benefit. The G-BA assigned a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Spleen response and survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Symptoms",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Adverse effects",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  3,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-03-15-D-650-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera- Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die nicht mit einem Janus-assoziierten Kinase (JAK)-Inhibitor vorbehandelt sind, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Fedratinib:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ kein statistisch signifikanter bzw. relevanter Unterschied",
+          "statement_de": "kein statistisch signifikanter bzw. relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil in Milzansprechen und Symptomansprechen",
+          "statement_de": "Vorteil in Milzansprechen und Symptomansprechen",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine für die Nutzenbewertung Lebensqualität verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓↓",
+          "text_de": "Nebenwirkungen ↓↓ Nachteil in schweren UE CTCAE-Grad ≥ 3, Vor- und Nachteil bei UE von besonderem Interesse",
+          "statement_de": "Nachteil in schweren UE CTCAE-Grad ≥ 3, Vor- und Nachteil bei UE von besonderem Interesse",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with disease-related splenomegaly or symptoms of primary myelofibrosis, post-polycythaemia vera myelofibrosis or post-essential thrombocythaemia myelofibrosis after prior ruxolitinib",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 630,
+        "high": 1690,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "JAKARTA-2"
+      ],
+      "lead_trial_ids": [
+        "JAKARTA-2"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Early termination, dose escalation and limited follow-up."
+        ],
+        "decision_drivers": [
+          "No control arm allowed estimation of the effect after ruxolitinib."
+        ],
+        "decision_rationale": "JAKARTA-2 recorded a spleen response in 20 of 97 patients at cycle 6 when those escalated above the licensed dose were counted as non-responders. The clinical hold truncated survival follow-up. Four deaths were reported without a control group.\n\nGrade 3 or higher events affected 59 of 97 patients. The uncontrolled design precluded estimating excess harm or a comparative quality-of-life effect.\n\nThe G-BA assigned a hint of non-quantifiable statutory added benefit after ruxolitinib and limited this assessment to 1 March 2025 pending FREEDOM2.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Spleen response and mortality",
+            "evidence_paths": [
+              "/trials/1/results/0",
+              "/trials/1/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Safety and quality of life",
+            "evidence_paths": [
+              "/trials/1/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9,
+              10,
+              12
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 3,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-03-15-D-650-02",
+      "label": "b",
+      "population_de": "Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera- Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die mit Ruxolitinib behandelt wurden, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Fedratinib:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. nicht bewertbar",
+          "statement_de": "nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "JAKARTA",
+      "name": "JAKARTA",
+      "evidence_status": "accepted_direct",
+      "role": "Only the 400 mg arm matched the authorised dose. Placebo participants could switch after six cycles or earlier progression.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Intermediate-2 or high-risk myelofibrosis without prior JAK2 inhibition",
+        "data_cutoff": "2013-05-01",
+        "intervention": "Fedratinib 400 mg daily",
+        "trial_control_arms": [
+          "Placebo",
+          "Fedratinib 500 mg daily, excluded dose arm"
+        ],
+        "randomised_n": 288,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "At least 35% spleen volume reduction by CT or MRI at cycle 6 confirmed four weeks later"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Confirmed spleen response",
+          "population": "Response analysis with missing responses imputed as non-response",
+          "timing": "End of cycle 6 with confirmation four weeks later",
+          "intervention": "35/96 (36.5%)",
+          "control": "1/96 (1.0%) as tabulated",
+          "contrast": "Risk ratio 35.00 (95% CI 4.89–250.36), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-01"
+          ]
+        },
+        {
+          "endpoint": "Deaths, post hoc analysis",
+          "population": "Safety population",
+          "timing": "Through cycle 6",
+          "intervention": "7/96 (7.3%)",
+          "control": "12/95 (12.6%)",
+          "contrast": "Risk ratio 0.58 (95% CI 0.24–1.40), p = 0.2188",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to first grade 3 or higher adverse event",
+          "population": "Safety population, excluding post-crossover events",
+          "timing": "Through 30 days after cycle 6",
+          "intervention": "52/96 (54.2%)",
+          "control": "35/95 (36.8%)",
+          "contrast": "Hazard ratio 1.67 (95% CI 1.09–2.57), p = 0.0178",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "At least 50% reduction in modified MFSAF total symptom score",
+          "population": "Patients evaluable for symptom response",
+          "timing": "End of cycle 6",
+          "intervention": "36/89 (40.4%)",
+          "control": "7/81 (8.6%)",
+          "contrast": "Risk ratio 4.68 (95% CI 2.21–9.92), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT01437787",
+        "registry": "https://clinicaltrials.gov/study/NCT01437787",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "JAKARTA-2",
+      "name": "JAKARTA-2",
+      "evidence_status": "descriptive",
+      "role": "The single-arm study allowed dose escalation beyond the approved dose in 33 of 97 participants.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Patients resistant or intolerant to ruxolitinib with symptomatic intermediate-1, intermediate-2 or high-risk disease",
+        "data_cutoff": "2014-05-07",
+        "intervention": "Fedratinib initially 400 mg daily",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "At least 35% reduction in spleen volume by CT or MRI after six cycles"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Spleen response with non-response imputed after unlicensed dose escalation",
+          "population": "All 97 participants",
+          "timing": "End of cycle 6",
+          "intervention": "20/97 (20.6%, 95% CI 13.1–30.0)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-02"
+          ]
+        },
+        {
+          "endpoint": "Deaths",
+          "population": "Safety population",
+          "timing": "At the final cut-off",
+          "intervention": "4/97 (4.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Grade 3 or higher adverse events",
+          "population": "Safety population",
+          "timing": "By the final cut-off",
+          "intervention": "59/97 (60.8%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                12
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-15-D-650-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            12
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28602585/",
+        "publication_title": "Janus kinase-2 inhibitor fedratinib in patients with myelofibrosis previously treated with ruxolitinib (JAKARTA-2): a single-arm, open-label, non-randomised, phase 2, multicentre study.",
+        "registry_id": "NCT01523171",
+        "registry": "https://clinicaltrials.gov/study/NCT01523171",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-03-15-D-650-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2021-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Fedratinib for disease-related splenomegaly or symptoms",
+        "amount": 65005.77,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Fedratinib",
+            "label_de": "Fedratinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-08-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 65005.77,
+            "low": null,
+            "high": null,
+            "value_de": "65.005,77 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-03-15-D-650-02",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2021-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Fedratinib for disease-related splenomegaly or symptoms",
+        "amount": 65005.77,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Fedratinib",
+            "label_de": "Fedratinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-08-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 65005.77,
+            "low": null,
+            "high": null,
+            "value_de": "65.005,77 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  15
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die nicht mit einem Janus- assoziierten Kinase (JAK)-Inhibitor vorbehandelt sind, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome und b) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die mit Ruxolitinib behandelt wurden, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome",
+      "alternative_de": "Fedratinib",
+      "label_de": "Fedratinib",
+      "subheading_de": null,
+      "row_de": "Fedratinib                                       65.005,77 €",
+      "row_type": "price_line",
+      "amount": 65005.77,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "65.005,77 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 15,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-03-15-D-650-01",
+        "DE-GBA-2021-03-15-D-650-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die nicht mit einem Janus- assoziierten Kinase (JAK)-Inhibitor vorbehandelt sind, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome und b) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-Myelofibrose oder Post-Essentielle Thrombozythämie-Myelofibrose, die mit Ruxolitinib behandelt wurden, zur Behandlung krankheitsbedingter Splenomegalie oder Symptome",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen             156,10 €",
+      "row_type": "additional_service",
+      "amount": 156.1,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "156,10 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            15
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 15,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der           Dosierung/         Dosis/       Verbrauch nach      Behand-       Jahresdurchsc\n Therapie                  Anwendung          Patient/     Wirkstärke/         lungstage/    hnitts-\n                                              Behand-      Behandlungstag      Patient/      verbrauch\n                                              lungstage                        Jahr          nach\n                                                                                             Wirkstärke\n\n Zu bewertendes Arzneimittel\n Fedratinib                400 mg             400 mg       4 x 100 mg          365           1460 x\n                                                                                             100 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Fedratinib kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "während der ersten 3 Monate und danach alle 3 Monate, (und wie klinisch angezeigt) erfolgen. Demgemäß wird vorliegend von 7 Bestimmungen pro Jahr ausgegangen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          15
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "662-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ kein statistisch signifikanter bzw. relevanter Unterschied",
+            "statement_de": "kein statistisch signifikanter bzw. relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil in Milzansprechen und Symptomansprechen",
+            "statement_de": "Vorteil in Milzansprechen und Symptomansprechen",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine für die Nutzenbewertung Lebensqualität verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓↓",
+            "text_de": "Nebenwirkungen ↓↓ Nachteil in schweren UE CTCAE-Grad ≥ 3, Vor- und Nachteil bei UE von besonderem Interesse",
+            "statement_de": "Nachteil in schweren UE CTCAE-Grad ≥ 3, Vor- und Nachteil bei UE von besonderem Interesse",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "662-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand - EQ 5D-VASe"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "662-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es wurden keine Daten erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "662-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Die Auswertung erfolgte auf Grundlage der ITT-Population anhand der für die Auswertung der EQ-5D-VAS",
+          "geeigneten Population (EQ-5D-VAS HRQoL-evaluable Population), definiert als alle Personen der ITT-"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↓↓",
+        "outcome_indices": [
+          0,
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "662-D009",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen: CTCAE = Common Terminology Criteria for Adverse Events (gemeinsame",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene Patienten mit primärer Myelofibrose, Post-Polycythaemia Vera-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. nicht bewertbar",
+            "statement_de": "nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D012",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "JAKARTA2: einarmige Phase II-Studie, Patienten nach Behandlung mit Ruxolitinib",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D013",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "662-D014",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Symptomskalen"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "662-D015",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Funktionsskalen"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "662-D016",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12,
+              13,
+              14
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "662-D017",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 96,
+            "events": 52,
+            "percent": 54.2,
+            "median_cell_de": "115,0 [60,00; n.b.]"
+          },
+          {
+            "N": 95,
+            "events": 35,
+            "percent": 36.8,
+            "median_cell_de": "n.b. [168,00; n.b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.67,
+          "ci95": [
+            1.09,
+            2.57
+          ],
+          "p_value": 0.0178,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 22,
+            "last_line": 24,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)\n                        96    115,0 [60,00; n.b.]     95     n.b. [168,00; n.b.]    1,67 [1,09; 2,57]\n                                  52 (54,2)                       35 (36,8)              0,0178"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                     Fedratinib                     Placebo                Fedratinib vs.\n                                (400 mg)                                               Placebo"
+          },
+          {
+            "page": 6,
+            "first_line": 10,
+            "last_line": 14,
+            "text_de": "                        N           Median            N           Median              HR [95 %-KI]\n                                   in Tagen                      in Tagen               p-Wert\n                                   [95 %-KI]                     [95 %-KI]\n                             Patienten mit Ereignis        Patienten mit Ereignis\n                                     n (%)                         n (%)"
+          }
+        ],
+        "section_id": "662-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 96,
+            "events": 13,
+            "percent": 13.5,
+            "median_cell_de": "n.b."
+          },
+          {
+            "N": 95,
+            "events": 8,
+            "percent": 8.4,
+            "median_cell_de": "n.b."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.41,
+          "ci95": [
+            0.58,
+            3.42
+          ],
+          "p_value": 0.4511,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 28,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        96           n.b.             95            n.b.            1,41 [0,58; 3,42]\n                                   13 (13,5)                       8 (8,4)               0,4511"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                     Fedratinib                     Placebo                Fedratinib vs.\n                                (400 mg)                                               Placebo"
+          },
+          {
+            "page": 6,
+            "first_line": 10,
+            "last_line": 14,
+            "text_de": "                        N           Median            N           Median              HR [95 %-KI]\n                                   in Tagen                      in Tagen               p-Wert\n                                   [95 %-KI]                     [95 %-KI]\n                             Patienten mit Ereignis        Patienten mit Ereignis\n                                     n (%)                         n (%)"
+          }
+        ],
+        "section_id": "662-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "662-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 37,
+        "mention_de": "Gesundheitszustand - EQ 5D-VASe",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 9,
+        "mention_de": "Die Auswertung erfolgte auf Grundlage der ITT-Population anhand der für die Auswertung der EQ-5D-VAS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-03-15-D-650-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 10,
+        "mention_de": "geeigneten Population (EQ-5D-VAS HRQoL-evaluable Population), definiert als alle Personen der ITT-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D014",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 15,
+        "mention_de": "EORTC QLQ-C30 – Symptomskalen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "662-D015",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-03-15-D-650-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 44,
+        "mention_de": "EORTC QLQ-C30 – Funktionsskalen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-03-15-D-650-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Check analysis population",
+      "note": "Decision p. 4 uses 96 placebo patients for spleen response but 95 for mortality. Reasons p. 4 reports 95 allocated to placebo. Preserve the printed analysis denominators separately.",
+      "handling": "Keep the published endpoint-specific sets and arm order. Do not infer missing denominators or interchange analysis populations.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Analysis population or denominator",
+      "input_sha256": "5a6fd00e6529f7da70dd9902ffc938d0688e69fc508b9f0ad4cacdb0b841e462"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2021-03-15-D-650-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/662/",
+      "sha256": "c0662a24b125d4d8f480a35ccd0b09830ae0de5242e127d4faa15e5e135a4a51"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5003/2021-09-02_AM-RL-XII_Fedratinib_D-650_BAnz.pdf",
+      "sha256": "23af83b243a037bafab336a001f9f41511971bd68a225b052ccdc2bc60942dbb",
+      "pages": 16
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7820/2021-09-02_AM-RL-XII_Fedratinib_D-650_TrG.pdf",
+      "sha256": "bf58ee167431a7457d6b9ea445255256d5cd98ca75d91bc688b46c81d17dabc0",
+      "pages": 17
+    }
+  }
+}

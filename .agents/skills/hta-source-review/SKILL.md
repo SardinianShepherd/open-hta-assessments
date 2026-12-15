@@ -11,8 +11,8 @@ Read [the workflow and six controls](../../../docs/workflow.md) and [field guide
 
 1. Record the procedure identifier, original URLs, any amendments, one-based PDF page counts and SHA-256 of the original bytes. Open the pages. Check that the procedure and patient groups match the record. Make separate working notes for each group.
 2. Give the extractor and independent source reviewer the same originals in separate contexts. The independent reviewer must finish a source account before seeing the draft. Keep publication comparisons separate. Assign the economics reviewer both the tables and the calculation section.
-3. Reconcile the German ratings, comparators, study roles, analysis sets and costs. Copy adopted agency values exactly. Refer conflicting values back to both passages. Leave unsupported fields empty. Preserve open questions.
-4. Give the writer only reconciled claims with references. Explain the agency's reasoning using the exact endpoint, comparator, analysis population, time point, estimate, uncertainty and agency interpretation where available. Name relevant harms and the metric used. Link each paragraph to the specific result or evidence gap. Explain uncertainty without inventing a motive.
+3. Reconcile the German ratings, comparators, study roles, analysis sets and costs. Copy adopted agency values exactly. Refer conflicting values back to both passages. Leave unsupported fields empty. Apply [inconsistency policy 1.0](../../../docs/inconsistency-handling.md) to each difference. Separate extraction errors from conflicting G-BA passages. Record a case-specific ruling backed by the exact input and page anchors. Never reuse stale rulings.
+4. Give the writer reconciled claims with citations and visible level 3 cautions. Withhold level 4 claims and unresolved extraction errors from analysis and release. Explain the agency's reasoning using the exact endpoint, comparator, analysis population, time point, estimate, uncertainty and agency interpretation where available. Name relevant harms and the metric used. Link each paragraph to the specific result or evidence gap. Explain uncertainty without inventing a motive.
 5. A separate claim reviewer opens the sources, then checks the final prose and fields. Check every group against all six controls. Confirm that each short German anchor actually occurs on the page and supports the claim. Review tables visually when text extraction loses arm headings. Identify the affected JSON Pointer and suggested correction for each problem.
 6. Run validation. Save the original, each change, source versions and the result. Recheck any affected group after one correction. Hold unresolved items and continue the batch. Submit eligible records to human review. Never infer approval from a completed review or a successful command.
 
@@ -38,6 +38,7 @@ python scripts/catalog.py
 python -m unittest discover -s tests
 node tests/test_source_review.cjs
 python scripts/check_rationales.py /work/draft.json
+python3 scripts/inconsistencies.py /work/draft.json
 node scripts/source_review.cjs /work/draft.json /work/handoff.json /work/pdfs
 ```
 

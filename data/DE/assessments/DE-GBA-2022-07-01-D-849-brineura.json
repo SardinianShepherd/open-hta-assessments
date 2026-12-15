@@ -1,0 +1,1532 @@
+{
+  "record_id": "DE-GBA-2022-07-01-D-849",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Brineura",
+    "indication": "Patients with neuronal ceroid lipofuscinosis type 2 (CLN2, tripeptidyl peptidase 1 deficiency)",
+    "patient_groups": 1,
+    "added_benefit": "major",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Brineura",
+    "active_substance": "Cerliponase alfa",
+    "company": "BioMarin Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Cerliponase alfa"
+  },
+  "indication": {
+    "population": "Patients with neuronal ceroid lipofuscinosis type 2 (CLN2, tripeptidyl peptidase 1 deficiency)",
+    "approved_wording_de": "Brineura ist angezeigt zur Behandlung der neuronalen Ceroid-Lipofuszinose (NCL) Typ 2, auch als Tripeptidyl-Peptidase 1 (TPP1) -Mangel bezeichnet.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Cerliponase alfa (Neubewertung nach Fristablauf: Neuronale Ceroid-Lipofuszinose Typ 2)",
+    "disease": "Neuronal ceroid lipofuscinosis type 2",
+    "regimen": "Cerliponase alfa",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-07-01-D-849",
+    "decision_date": "2022-12-15",
+    "procedure_start": "2022-07-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5775/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "15.12.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/brineura",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients with neuronal ceroid lipofuscinosis type 2 (CLN2, tripeptidyl peptidase 1 deficiency)",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 40,
+        "high": 58,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "190-201/202",
+        "190-203",
+        "DEM CHILD RX",
+        "190-901",
+        "190-504"
+      ],
+      "lead_trial_ids": [
+        "190-201/202",
+        "190-203",
+        "DEM CHILD RX",
+        "190-901"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Single-arm studies with residual confounding",
+          "No comparative quality of life or adverse event data"
+        ],
+        "decision_drivers": [
+          "Better survival than historical controls",
+          "Slower loss of mobility and speech"
+        ],
+        "decision_rationale": "After a median 286 weeks of treatment in 190-201/202, the matched analysis recorded no deaths among 21 treated children versus 6/21 (29%) in the 190-901 NH3 natural history cohort. Median survival from baseline was unreached versus 313 weeks (p = 0.0003). The absence of treated deaths precluded a reliable hazard ratio. The G-BA considered the difference too large and consistent to attribute solely to bias in this predictably fatal disease.\n\nLoss on the six-point motor and language scale averaged 0.4 versus 2.2 points per 48 weeks in those 21 pairs. The difference favouring treatment was 1.79 points (95% CI 1.23–2.35), p < 0.0001. Separate matched analyses of 190-203 and DEM CHILD RX supported this preservation of skills such as independent walking.\n\nParent-reported PedsQL scores did not establish improvement. No discontinuations due to adverse events were observed, but no comparable historical safety or quality of life data were available.\n\nSurvival and preservation of function supported major added benefit. The G-BA limited confidence to a hint because the comparisons relied on single-arm studies and historical controls.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  9,
+                  10,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Functional decline",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/1/results/0",
+              "/trials/2/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Uncontrolled outcomes",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/4",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              13,
+              16,
+              17
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen erheblichen Zusatznutzen",
+        "extent": "major",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2022-07-01-D-849-01",
+      "label": "a",
+      "population_de": "Patientinnen und Patienten mit neuronaler Ceroid-Lipofuszinose (NCL) Typ 2, auch als Tripeptidyl-Peptidase 1 (TPP1)-Mangel bezeichnet",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Cerliponase alfa:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben (historischer Vergleich)",
+          "statement_de": "Vorteil im Gesamtüberleben (historischer Vergleich)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile in den motorischen Fähigkeiten und im Sprachvermögen (historischer Vergleich)",
+          "statement_de": "Vorteile in den motorischen Fähigkeiten und im Sprachvermögen (historischer Vergleich)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "190-201/202",
+      "name": "190-201/202",
+      "evidence_status": "accepted_indirect",
+      "role": "Pivotal study with open extension and a historical comparison to 190-901 NH3.",
+      "design": {
+        "phases": [
+          1,
+          2
+        ],
+        "randomised": false,
+        "masking": "Open",
+        "single_arm": true,
+        "eligibility": "CLN2, age 3–15 years, ML score 3–6 and at least one point in each domain. Of 24 enrolled, 23 continued to extension.",
+        "data_cutoff": "2020-12-10",
+        "intervention": "Intraventricular cerliponase alfa, stable dose 300 mg every two weeks",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Safety",
+        "Motor and language function versus untreated controls"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "21 pairs matched on baseline ML/HML score and age within 12 months",
+          "timing": "Baseline to death with historical follow-up restricted by the corresponding treated observation period",
+          "intervention": "0/21 deaths (0%), median not reached",
+          "control": "6/21 deaths (29%), median 313 weeks in 190-901 NH3",
+          "contrast": "Hazard ratio not reliably estimable, p = 0.0003",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-07-01-D-849-01"
+          ]
+        },
+        {
+          "endpoint": "Mean loss of motor and language function on the six-point ML/HML scale",
+          "population": "21 matched pairs versus 190-901 NH3",
+          "timing": "Points lost per 48 weeks",
+          "intervention": "0.4",
+          "control": "2.2",
+          "contrast": "Control minus treatment 1.79 points (95% CI 1.23–2.35), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                12,
+                13,
+                16
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-07-01-D-849-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            9,
+            10,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "190-203",
+      "name": "190-203",
+      "evidence_status": "accepted_indirect",
+      "role": "Post-authorisation efficacy study with historical controls. The serious event update used 26 April 2021.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open",
+        "single_arm": true,
+        "eligibility": "14 patients under 18 years with CLN2 and ML score 3–6",
+        "data_cutoff": "2020-04-26",
+        "intervention": "Cerliponase alfa",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Delay in progression on the ML scale"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Mean loss of motor and language function on the six-point ML/HML scale",
+          "population": "12 treated and 29 historical controls from NH2 matched by baseline score, age and genotype",
+          "timing": "Points lost per 48 weeks",
+          "intervention": "0.1",
+          "control": "1.2",
+          "contrast": "Control minus treatment 1.10 points (95% CI 0.69–1.52)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                12,
+                13,
+                16
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-07-01-D-849-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            12,
+            13,
+            16
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02678689",
+        "registry": "https://clinicaltrials.gov/study/NCT02678689",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "DEM CHILD RX",
+      "name": "DEM CHILD RX",
+      "evidence_status": "accepted_indirect",
+      "role": "Matched progression analysis in a treated registry. The unmatched survival comparison was supplementary only because of censoring and uncertain baseline balance.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": "2020-12",
+        "intervention": "Cerliponase alfa",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Mean loss of motor and language function on the six-point ML/HML scale",
+          "population": "21 matched pairs versus NH3",
+          "timing": "Points lost per 48 weeks",
+          "intervention": "0.5",
+          "control": "1.9",
+          "contrast": "Control minus treatment 1.42 points (95% CI 0.74–2.10), p = 0.0003",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                12,
+                13,
+                16
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-07-01-D-849-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            10,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "190-901",
+      "name": "190-901",
+      "evidence_status": "descriptive",
+      "role": "Untreated natural history controls from updates NH2 (August 2016) and NH3 (February 2021).",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "190-504",
+      "name": "190-504",
+      "evidence_status": "descriptive",
+      "role": "Observational safety follow-up. Median observation after enrolment was 0.9 years. Most had started therapy earlier.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": "Open",
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": "2022-04-26",
+        "intervention": "Cerliponase alfa",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": 38
+      },
+      "primary_endpoints": [
+        "Long-term safety"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-07-01-D-849-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-11-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Cerliponase alfa",
+        "amount": 616664.7,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Cerliponase alfa",
+            "label_de": "Cerliponase alfa",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-11-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 616664.7,
+            "low": null,
+            "high": null,
+            "value_de": "616 664,70 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten mit neuronaler Ceroid-Lipofuszinose (NCL) Typ 2, auch als Tripeptidyl-Peptidase 1 (TPP1)-Mangel bezeichnet",
+      "alternative_de": "Cerliponase alfa",
+      "label_de": "Cerliponase alfa",
+      "subheading_de": null,
+      "row_de": "Cerliponase alfa                                        616 664,70 €",
+      "row_type": "price_line",
+      "amount": 616664.7,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "616 664,70 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-11-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-07-01-D-849-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten mit neuronaler Ceroid-Lipofuszinose (NCL) Typ 2, auch als Tripeptidyl-Peptidase 1 (TPP1)-Mangel bezeichnet",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                    nicht bezifferbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 20,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\nDie gemäß Fachinformation empfohlene Dosis (für Patienten ab 2 Jahren) beträgt 300 mg\nCerliponase alfa und wird jede zweite Woche einmal durch intracerebroventrikuläre Infusion\nverabreicht. Bei Patienten unter 2 Jahren wird eine geringere Dosierung empfohlen. Für die\nKostenberechnung wird jedoch nur die Dosierungsangabe für Patienten ab 2 Jahren\nberücksichtigt."
+      },
+      {
+        "pdf_page": 21,
+        "table_layout_de": " Bezeichnung der          Dosierung/       Dosis/      Verbrauch nach     Behand-           Jahresdurchsc\n Therapie                 Anwendung        Patientin   Wirkstärke/        lungstage/        hnitts-\n                                           bzw.        Behandlungstag     Patientin         verbrauch\n                                           Patient/                       bzw.              nach\n                                           Behand-                        Patient/          Wirkstärke\n                                           lungstage                      Jahr\n\n Zu bewertendes Arzneimittel\n Cerliponase alfa         300 mg           300 mg      2 x 150 mg         26,1              52,2 x 150 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-11-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-11-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-11-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. November 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-11-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. November 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-11-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. November 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cerliponase alfa 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die gemäß Fachinformation empfohlene Dosis (für Patienten ab 2 Jahren) beträgt 300 mg Cerliponase alfa und wird jede zweite Woche einmal durch intracerebroventrikuläre Infusion",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "verabreicht. Bei Patienten unter 2 Jahren wird eine geringere Dosierung empfohlen. Für die Kostenberechnung wird jedoch nur die Dosierungsangabe für Patienten ab 2 Jahren",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kostenberechnung wird jedoch nur die Dosierungsangabe für Patienten ab 2 Jahren berücksichtigt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          20
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          20
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "843-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben (historischer Vergleich)",
+            "statement_de": "Vorteil im Gesamtüberleben (historischer Vergleich)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile in den motorischen Fähigkeiten und im Sprachvermögen (historischer Vergleich)",
+            "statement_de": "Vorteile in den motorischen Fähigkeiten und im Sprachvermögen (historischer Vergleich)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie 190-201/202: einarmige Phase-I/II-Interventionsstudie und Extensionsstudie; finaler",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "ergänzend",
+            "line": 27,
+            "page": 4
+          },
+          {
+            "text_de": "ergänzend",
+            "line": 35,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "843-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Gemäß Modul 4 wurde das Gesamtüberleben von Baseline bis zum Tod erhoben.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D-VAS"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "843-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) ITT-Population",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQLb) (Parent Report for Toddlers)c), Baselined)",
+          "PedsQLb) (Parent Report for Toddlers)c), Veränderung von Baseline zu Woche 243e)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "843-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) ITT-Population",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "843-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Die Erhebung von allen UE/SUE erfolgte ab Implantation des ICV-Zugangs in Studie 190-201/202 und ab Baseline in",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "843-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 42,
+        "mention_de": "EQ-5D-VAS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 64,
+        "mention_de": "PedsQLb) (Parent Report for Toddlers)c), Baselined)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "843-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-07-01-D-849-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 14,
+        "mention_de": "PedsQLb) (Parent Report for Toddlers)c), Veränderung von Baseline zu Woche 243e)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-07-01-D-849-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 4 suggests a log-rank test in footnote f and identifies a Cox likelihood test in footnote j. Retain the reported p-value without assigning a test.",
+      "handling": "Use only the supported interpretation. Leave disputed test or model details unspecified.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Statistical method",
+      "input_sha256": "bc2f85288647e2782d534decabb082b089fcce689fc69bddcf31e60489538c44"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2022-07-01-D-849-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/843/",
+      "sha256": "38be3f8bb6cda231a3feb312414395a2b0a956e470c875fd0b1ab4b0ffdd85eb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5775/2022-12-15_AM-RL-XII_Cerliponase%20alfa_D-849_BAnz.pdf",
+      "sha256": "1ab175774fae7b50476b3275047d85371e9ad3375620bb9522fb64cb2c68305b",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9111/2022-12-15_AM-RL-XII_Cerliponase%20alfa_D-849_TrG.pdf",
+      "sha256": "248a4b430207e06d729281c28659939a90fa98a9714618ac5314c3d6c6f731b2",
+      "pages": 24
+    }
+  }
+}

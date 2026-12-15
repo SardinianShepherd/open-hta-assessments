@@ -18,12 +18,17 @@ flowchart TD
     C --> F
     D --> F
     E -. "Flag external differences only" .-> F
-    F --> G["Rationale writer · cited findings only"]
+    F --> Q{"Coordinator · identify discrepancy origin"}
+    Q -->|Extraction error| K
+    Q -->|Source discrepancy| R["Audit, apply amendment, warn or hold"]
+    Q -->|Consistent| G["Rationale writer · cited findings only"]
+    R -->|Levels 1 to 3| G
+    R -->|Level 4| L
+    K --> F
     G --> H["Independent claim reviewer · six checks"]
     H --> I{"Software · review complete and sources match?"}
     I -->|No| J{"One correction available?"}
     J -->|Yes| K["Revise affected fields and recheck"]
-    K --> H
     J -->|No| L["Hold this record and continue the batch"]
     I -->|Yes| M["Human verification against original pages"]
     M --> N["Maintainer checks exact revision and approves publication"]
@@ -66,7 +71,7 @@ Include a manufacturer's claim only where the G-BA expressly adopts or uses it. 
 
 ## Corrections and publication
 
-Preserve the input, the method revision, the source hashes and the original field values. Route an unsupported extraction to a correction log. Route inconsistent official statements to `source_inconsistencies`, including the competing statements, both pages, affected paths and proposed handling. Keep existing open notes until individually resolved. Track a journal discrepancy separately. Do not count a flag twice.
+Preserve the input, the method revision, the source hashes and the original field values. Route an unsupported extraction to a correction log. Route inconsistent official statements to `source_inconsistencies`, including the competing statements, both pages, affected paths and proposed handling. Apply [inconsistency policy 1.0](inconsistency-handling.md) to each note separately. Display warnings in the reader, retain amended fields and hold unresolved claims from analysis. Every open extraction error or manual hold blocks release of the record. Track a journal discrepancy separately. Do not count a flag twice.
 
 On the first failed check, return only the affected record for correction. Recheck its group, related results, narrative, cost entries and notes. Hold unresolved cases after that correction and continue the remaining records. Changed content requires a new review. An empty queue, matching model outputs or a successful script cannot grant human verification or publication approval.
 
@@ -84,6 +89,14 @@ For [adult Blincyto](../data/DE/assessments/DE-GBA-2026-06-01-D-1328-blincyto.js
 Use the date of the final G-BA decision for the reporting year. For new batches, order final procedures by descending decision date and then descending numeric procedure code. Keep ten indications per batch and preserve the last partial batch. Retain any existing batch assignments and log later additions separately. Count groups within an indication. Distinguish reassessments from duplicates and attach corrections to the procedure they modify. Exclude generics and biosimilars, retain originator biologics and flag unclear product status for review.
 
 Record each candidate, inclusion decision, exclusion reason and held item. Compare the count of eligible procedures with the distinct drafts, list missing IDs and report the cutoff. Recheck the reference examples when the extraction instructions, model or source layout changes. Use fresh contexts and record versions. A recurring error should lead to a new regression example and a review of affected records.
+
+## Publication history
+
+The 2020–2022 publication covers 341 procedures and 533 patient groups. The maintainer approved the summaries on 15 December 2026. This collection includes procedures with no discrepancies and those with levels 1–3. The 15 procedures containing a level 4 hold remain outside the public dataset, including any lower-level notes in those procedures.
+
+The project used archived G-BA documents, separate clinical and cost extraction, bibliographic checks, a second reading of the benefit findings and targeted review. The publication checks compared the approved drafts with the exported clinical and cost fields, checked source file digests and page references and matched ratings and amounts to cited pages. These checks cannot establish that every reported number belongs to the correct arm, endpoint or time point. The full independent handoff and human verification of each claim remain pending.
+
+The target workflow above reserves a fully verified release for records that have completed those checks. Maintainer-approved summaries can be read publicly while `human_source_verification` is pending and `released` remains false. The [index](../data/index.json) reports publication approval and source verification separately.
 
 ## Version and limits
 

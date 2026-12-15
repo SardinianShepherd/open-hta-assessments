@@ -1,0 +1,2510 @@
+{
+  "record_id": "DE-GBA-2021-04-01-D-661",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Keytruda",
+    "indication": "Adults with previously untreated locally advanced or metastatic urothelial carcinoma, PD-L1 CPS ≥10 and cisplatin ineligibility",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Keytruda",
+    "active_substance": "Pembrolizumab",
+    "company": "MSD Sharp & Dohme GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pembrolizumab"
+  },
+  "indication": {
+    "population": "Adults with previously untreated locally advanced or metastatic urothelial carcinoma, PD-L1 CPS ≥10 and cisplatin ineligibility",
+    "approved_wording_de": "Urothelkarzinom KEYTRUDA ist als Monotherapie zur Behandlung des lokal fortgeschrittenen oder metastasierenden Urothelkarzinoms nach vorheriger Platin-basierter Therapie bei Er- wachsenen angezeigt. KEYTRUDA ist als Monotherapie zur Behandlung des lokal fortgeschrittenen oder metastasierenden Urothelkarzinoms bei Erwachsenen, die nicht für eine Cisplatin-basierte Therapie geeignet sind und deren Tumoren PD-L1 mit einem kombinierten positiven Score (CPS) ≥ 10 exprimieren, angezeigt.",
+    "decision_scope_de": "KEYTRUDA ist als Monotherapie zur Behandlung des lokal fortgeschrittenen oder metastasierenden Urothelkarzinoms bei Erwachsenen, die nicht für eine Cisplatin-basierte Therapie geeignet sind und deren Tumoren PD-L1 mit einem kombinierten positiven Score (CPS) ≥ 10 exprimieren, angezeigt.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pembrolizumab (Neubewertung nach Fristablauf: Urothelkarzinom, CPS ≥ 10, Erstlinie)",
+    "disease": "Urothelial carcinoma",
+    "regimen": "First-line pembrolizumab monotherapy",
+    "biomarker": "PD-L1 CPS ≥10",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-04-01-D-661",
+    "decision_date": "2021-09-16",
+    "procedure_start": "2021-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5019/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "16.09.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/keytruda",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with previously untreated locally advanced or metastatic urothelial carcinoma, PD-L1 CPS ≥10 and cisplatin ineligibility",
+      "agency_comparators": [
+        {
+          "name": "Carboplatin plus gemcitabine",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 225,
+        "high": 380,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "KEYNOTE-361"
+      ],
+      "lead_trial_ids": [
+        "KEYNOTE-361"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Mixed specific adverse effects"
+        ],
+        "decision_drivers": [
+          "Delayed severe toxicity insufficient in isolation"
+        ],
+        "decision_rationale": "At the April 2020 KEYNOTE-361 cut, 40/56 (71.4%) on pembrolizumab and 49/63 (77.8%) on carboplatin plus gemcitabine had died. Median survival of 14.5 versus 12.1 months did not establish an advantage, hazard ratio 0.93 (95% CI 0.61–1.42), p = 0.740.\n\nAppetite loss worsened by ≥10 EORTC QLQ-C30 points in 28/50 (56.0%) versus 17/55 (30.9%), hazard ratio 1.92 (95% CI 1.04–3.55), p = 0.038. The G-BA judged the impact small and found no relevant overall difference in symptoms, health status or quality of life.\n\nGrade 3 or 4 events occurred in 40/55 (72.7%) versus 55/62 (88.7%) after a median 3.6 versus 1.1 months, hazard ratio 0.36 (95% CI 0.23–0.58), p < 0.001. Serious events and discontinuations showed no significant difference. Metabolic and vascular harms contrasted with gastrointestinal and haematological advantages.\n\nThe isolated improvement in severe toxicity was insufficient for the G-BA to establish added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Symptoms",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "driver",
+            "topic": "Toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician-selected chemotherapy (carboplatin plus gemcitabine)",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "Advantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-04-01-D-661-01",
+      "label": "a",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasierendem Urothelkarzinom, die nicht für eine Cisplatin-basierte Therapie geeignet sind und deren Tumoren PD-L1 mit einem kombinierten positiven Score (CPS) ≥ 10 exprimieren; Erstlinie",
+      "agency_comparator_de": "- Carboplatin in Kombination mit Gemcitabin (vgl. Anlage VI zum Abschnitt K der Arzneimittel-Richtlinie)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pembrolizumab gegenüber einer Chemotherapie nach ärztlicher Maßgabe:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ Positiver Effekt bei den schweren UE, aber insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Positiver Effekt bei den schweren UE, aber insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "KEYNOTE-361",
+      "name": "KEYNOTE-361",
+      "evidence_status": "accepted_direct",
+      "role": "Monotherapy versus the preselected carboplatin doublet within a three-arm trial. Pembrolizumab plus chemotherapy was outside the comparison.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Advanced or metastatic urothelial carcinoma without prior systemic chemotherapy",
+        "data_cutoff": "2020-04-29",
+        "intervention": "Pembrolizumab alone",
+        "trial_control_arms": [
+          "Gemcitabine with carboplatin or cisplatin, only carboplatin relevant"
+        ],
+        "randomised_n": 1010,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival",
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "KEYNOTE-361 cisplatin-ineligible CPS ≥10 subgroup",
+          "timing": "29 April 2020",
+          "intervention": "40/56 deaths (71.4%), median 14.5 months",
+          "control": "49/63 (77.8%), median 12.1 months",
+          "contrast": "Hazard ratio 0.93 (95% CI 0.61–1.42), p = 0.740",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-661-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "CTCAE grade 3 or 4 events",
+          "population": "KEYNOTE-361 cisplatin-ineligible CPS ≥10 subgroup",
+          "timing": "29 April 2020",
+          "intervention": "40/55 (72.7%), median 3.6 months",
+          "control": "55/62 (88.7%), median 1.1 months",
+          "contrast": "Hazard ratio 0.36 (95% CI 0.23–0.58), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-661-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30 appetite loss worsening by ≥10 points",
+          "population": "KEYNOTE-361 cisplatin-ineligible CPS ≥10 subgroup",
+          "timing": "29 April 2020",
+          "intervention": "28/50 (56.0%)",
+          "control": "17/55 (30.9%)",
+          "contrast": "Hazard ratio 1.92 (95% CI 1.04–3.55), p = 0.038",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-661-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34051178/",
+        "publication_title": "Pembrolizumab alone or combined with chemotherapy versus chemotherapy as first-line therapy for advanced urothelial carcinoma (KEYNOTE-361): a randomised, open-label, phase 3 trial.",
+        "registry_id": "NCT02853305",
+        "registry": "https://clinicaltrials.gov/study/NCT02853305",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-661-01",
+      "comparator": "Carboplatin plus gemcitabine",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "First-line pembrolizumab monotherapy",
+        "amount": 99597.03,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 99597.03,
+            "low": null,
+            "high": null,
+            "value_de": "99 597,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Carboplatin plus gemcitabine",
+        "amount": null,
+        "low": 2215.04,
+        "high": 3322.56,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 746.96,
+            "high": 1120.44,
+            "value_de": "746,96 € - 1 120,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+            "label_de": "Gemcitabin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1468.08,
+            "high": 2202.12,
+            "value_de": "1 468,08 € - 2 202,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+            "label_de": "Gesamtkosten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 2215.04,
+            "high": 3322.56,
+            "value_de": "2 215,04 € - 3 322,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                    99 597,03 €",
+      "row_type": "price_line",
+      "amount": 99597.03,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "99 597,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-661-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                      746,96 € - 1 120,44 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 746.96,
+      "high": 1120.44,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "746,96 € - 1 120,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-661-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+      "label_de": "Gemcitabin",
+      "subheading_de": null,
+      "row_de": "Gemcitabin                                       1 468,08 € - 2 202,12 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1468.08,
+      "high": 2202.12,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 468,08 € - 2 202,12 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-661-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Carboplatin in Kombination mit Gemcitabin",
+      "label_de": "Gesamtkosten",
+      "subheading_de": null,
+      "row_de": "Gesamtkosten                                     2 215,04 € - 3 322,56 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 2215.04,
+      "high": 3322.56,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 215,04 € - 3 322,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-661-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für die              71 €         1      8,7 – 17,4     617,02 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                                1 234,05 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin in     Zuschlag für die         81 €         2       8 – 12         648,00 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination        Herstellung einer                                             972,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/        Dosis/      Verbrauch nach     Behand-        Jahresdurchsc\n Therapie            Anwendung         Patient/    Wirkstärke/        lungstage/     hnitts-\n                                       Behand-     Behandlungstag     Patient/       verbrauch\n                                       lungstag                       Jahr           nach\n                                                                                     Wirkstärke\n\n Zu bewertendes Arzneimittel\n Pembrolizumab       200 mg            200 mg      2 x 100 mg         17,4           34,8\n                     oder\n                     400 mg            400 mg      4 x 100 mg         8,7            34,8\n\n Zweckmäßige Vergleichstherapie\n Carboplatin in Kombination mit Gemcitabin\n Carboplatin         4,5 x             337,5 mg    2 x 150 mg,        4-6            8 bis 12 x\n                     [GFR+25] mg                   1 x 50 mg                         150 mg,\n                     über 1                                                          4 bis 6 x\n                     Stunde                                                          50 mg\n Gemcitabin          1 000 mg/m2       1 900 mg    1 x 2 000 mg       8-12           8 bis 12 x\n                                                                                     2 000 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "dauer rechnerisch ein Jahr angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Als Berechnungsgrundlage wurden die Dosierungshinweise und Behandlungsdauer aus dem Beschluss zur Anlage VI (Off-Label-Use) vom 20. Mai 2021 und die medianen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pembrolizumab alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 42 Tage 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin alle 21 Tage 4-6 1 4-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Gemcitabin Tag 1 und 8, 8-12 1 8-12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "672-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "672-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ Positiver Effekt bei den schweren UE, aber insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Positiver Effekt bei den schweren UE, aber insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "672-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie KEYNOTE 361",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "672-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Symptomskalenb",
+          "Gesundheitszustand (EQ-5D VAS)"
+        ],
+        "availability_statements_de": [
+          "für die relevante Teilpopulation sind keine Daten im Dossier dargestellt"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1,
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Funktionsskalenb"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 18,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "672-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 56,
+            "events": 40,
+            "percent": 71.4,
+            "median_cell_de": "14,5 [8,0; 18,0]"
+          },
+          {
+            "N": 63,
+            "events": 49,
+            "percent": 77.8,
+            "median_cell_de": "12,1 [8,5; 19,2]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.93,
+          "ci95": [
+            0.61,
+            1.42
+          ],
+          "p_value": 0.74,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 50,
+            "last_line": 52,
+            "text_de": "   Gesamtüberleben\n                           56         14,5 [8,0; 18,0]         63        12,1 [8,5; 19,2]   0,93 [0,61; 1,42];\n                                         40 (71,4)                          49 (77,8)             0,740"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 41,
+            "last_line": 42,
+            "text_de": "   Endpunkt                      Pembrolizumab                 Carboplatin + Gemcitabin      Intervention vs.\n                                                                                                Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 44,
+            "last_line": 49,
+            "text_de": "                            N          Mediane                  N          Mediane                  HR\n                                    Überlebenszeit in                   Überlebenszeit in        [95 %-KI]\n                                       Monaten                             Monaten                p-Wert\n                                       [95 %-KI]                           [95 %-KI]\n                                      Patienten mit                       Patienten mit\n                                      Ereignis n (%)                      Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Übelkeit und Erbrechen",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 18,
+            "percent": 36.0,
+            "median_cell_de": "8,1 [4,2; n. b.]"
+          },
+          {
+            "N": 55,
+            "events": 20,
+            "percent": 36.4,
+            "median_cell_de": "n. e. [2,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.74,
+          "ci95": [
+            0.37,
+            1.5
+          ],
+          "p_value": 0.406,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 21,
+            "last_line": 22,
+            "text_de": "  Übelkeit und          50       8,1 [4,2; n. b.]     55      n. e. [2,4; n. b.]    0,74 [0,37; 1,50];\n  Erbrechen                        18 (36,0)                      20 (36,4)               0,406"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab           Carboplatin + Gemcitabin        Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis       N       Mediane Zeit bis             HR\n                               zum Ereignis in                zum Ereignis in           [95 %-KI]\n                                 Monaten                        Monaten                  p-Wert\n                                 [95 %-KI]                      [95 %-KI]               Absolute\n                                                                                     Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Appetitverlust",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 28,
+            "percent": 56.0,
+            "median_cell_de": "3,9 [1,4; 7,9]"
+          },
+          {
+            "N": 55,
+            "events": 17,
+            "percent": 30.9,
+            "median_cell_de": "6,1 [6,1; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.92,
+          "ci95": [
+            1.04,
+            3.55
+          ],
+          "p_value": 0.038,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 29,
+            "last_line": 31,
+            "text_de": "  Appetitverlust        50       3,9 [1,4; 7,9]       55       6,1 [6,1; n. b.]     1,92 [1,04; 3,55];\n                                   28 (56,0)                     17 (30,9)                0,038\n                                                                                    AD = 2,2 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab           Carboplatin + Gemcitabin        Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis       N       Mediane Zeit bis             HR\n                               zum Ereignis in                zum Ereignis in           [95 %-KI]\n                                 Monaten                        Monaten                  p-Wert\n                                 [95 %-KI]                      [95 %-KI]               Absolute\n                                                                                     Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Verstopfung",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 19,
+            "percent": 38.0,
+            "median_cell_de": "8,1 [2,4; n. b.]"
+          },
+          {
+            "N": 55,
+            "events": 21,
+            "percent": 38.2,
+            "median_cell_de": "n. e. [1,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.85,
+          "ci95": [
+            0.45,
+            1.61
+          ],
+          "p_value": 0.626,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 32,
+            "last_line": 33,
+            "text_de": "  Verstopfung           50       8,1 [2,4; n. b.]     55      n. e. [1,4; n. b.]    0,85 [0,45; 1,61];\n                                   19 (38,0)                      21 (38,2)               0,626"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab           Carboplatin + Gemcitabin        Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis       N       Mediane Zeit bis             HR\n                               zum Ereignis in                zum Ereignis in           [95 %-KI]\n                                 Monaten                        Monaten                  p-Wert\n                                 [95 %-KI]                      [95 %-KI]               Absolute\n                                                                                     Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "globaler Gesundheits- status",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 28,
+            "percent": 56.0,
+            "median_cell_de": "5,3 [2,1; 8,1]"
+          },
+          {
+            "N": 55,
+            "events": 29,
+            "percent": 52.7,
+            "median_cell_de": "4,1 [1,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.74,
+          "ci95": [
+            0.42,
+            1.3
+          ],
+          "p_value": 0.294,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 18,
+            "last_line": 20,
+            "text_de": "  globaler              50      5,3 [2,1; 8,1]      55      4,1 [1,4; n. b.]     0,74 [0,42; 1,30];\n  Gesundheits-                    28 (56,0)                   29 (52,7)                0,294\n  status"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "körperliche Funktion",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 32,
+            "percent": 64.0,
+            "median_cell_de": "3,5 [0,8; 5,3]"
+          },
+          {
+            "N": 55,
+            "events": 29,
+            "percent": 52.7,
+            "median_cell_de": "3,1 [1,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.09,
+          "ci95": [
+            0.64,
+            1.85
+          ],
+          "p_value": 0.748,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 21,
+            "last_line": 22,
+            "text_de": "  körperliche           50      3,5 [0,8; 5,3]      55      3,1 [1,4; n. b.]     1,09 [0,64; 1,85];\n  Funktion                        32 (64,0)                   29 (52,7)                0,748"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Rollenfunktion",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 30,
+            "percent": 60.0,
+            "median_cell_de": "2,0 [0,8; 6,8]"
+          },
+          {
+            "N": 55,
+            "events": 30,
+            "percent": 54.5,
+            "median_cell_de": "1,9 [1,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.1,
+          "ci95": [
+            0.65,
+            1.86
+          ],
+          "p_value": 0.728,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 23,
+            "last_line": 24,
+            "text_de": "  Rollenfunktion        50      2,0 [0,8; 6,8]      55      1,9 [1,4; n. b.]     1,10 [0,65; 1,86];\n                                  30 (60,0)                   30 (54,5)                0,728"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "emotionale Funktion",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 14,
+            "percent": 28.0,
+            "median_cell_de": "n. e. [2,4; n. b.]"
+          },
+          {
+            "N": 55,
+            "events": 14,
+            "percent": 25.5,
+            "median_cell_de": "n. e. [4,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.18,
+          "ci95": [
+            0.55,
+            2.52
+          ],
+          "p_value": 0.669,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 25,
+            "last_line": 26,
+            "text_de": "  emotionale            50     n. e. [2,4; n. b.]   55      n. e. [4,4; n. b.]   1,18 [0,55; 2,52];\n  Funktion                         14 (28,0)                    14 (25,5)              0,669"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "kognitive Funktion",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 24,
+            "percent": 48.0,
+            "median_cell_de": "5,1 [2,2; 18,4]"
+          },
+          {
+            "N": 55,
+            "events": 28,
+            "percent": 50.9,
+            "median_cell_de": "2,2 [1,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.7,
+          "ci95": [
+            0.4,
+            1.25
+          ],
+          "p_value": 0.232,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 28,
+            "text_de": "  kognitive             50      5,1 [2,2; 18,4]     55      2,2 [1,4; n. b.]     0,70 [0,40; 1,25];\n  Funktion                        24 (48,0)                   28 (50,9)                0,232"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "soziale Funktion",
+        "arm_columns": [
+          {
+            "N": 50,
+            "events": 30,
+            "percent": 60.0,
+            "median_cell_de": "3,5 [1,4; 6,8]"
+          },
+          {
+            "N": 55,
+            "events": 24,
+            "percent": 43.6,
+            "median_cell_de": "4,4 [1,7; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.23,
+          "ci95": [
+            0.7,
+            2.17
+          ],
+          "p_value": 0.478,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  soziale Funktion      50      3,5 [1,4; 6,8]      55      4,4 [1,7; n. b.]     1,23 [0,70; 2,17];\n                                  30 (60,0)                   24 (43,6)                0,478"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin     Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 16,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 30,
+            "percent": 54.5,
+            "median_cell_de": "4,9 [3,1; n. b.]"
+          },
+          {
+            "N": 62,
+            "events": 25,
+            "percent": 40.3,
+            "median_cell_de": "n. e. [3,1; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.24,
+          "ci95": [
+            0.72,
+            2.14
+          ],
+          "p_value": 0.431,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 21,
+            "last_line": 23,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        55      4,9 [3,1; n. b.]    62      n. e. [3,1; n. b.]   1,24 [0,72; 2,14];\n                                  30 (54,5)                     25 (40,3)              0,431"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin      Intervention vs.\n                                                                                     Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]               Absolute\n                                                                                  Differenz (AD)a\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 40,
+            "percent": 72.7,
+            "median_cell_de": "3,6 [1,9; 5,3]"
+          },
+          {
+            "N": 62,
+            "events": 55,
+            "percent": 88.7,
+            "median_cell_de": "1,1 [0,7; 1,9]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.36,
+          "ci95": [
+            0.23,
+            0.58
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 24,
+            "last_line": 27,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        55       3,6 [1,9; 5,3]     62       1,1 [0,7; 1,9]      0,36 [0,23; 0,58];\n                                   40 (72,7)                   55 (88,7)              < 0,001\n                                                                                 AD = 2,5 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin      Intervention vs.\n                                                                                     Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]               Absolute\n                                                                                  Differenz (AD)a\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 11,
+            "percent": 20.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 62,
+            "events": 7,
+            "percent": 11.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.32,
+          "ci95": [
+            0.48,
+            3.63
+          ],
+          "p_value": 0.597,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 28,
+            "last_line": 30,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        55           n. e.          62            n. e.          1,32 [0,48; 3,63];\n                                   11 (20,0)                    7 (11,3)               0,597"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin      Intervention vs.\n                                                                                     Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]               Absolute\n                                                                                  Differenz (AD)a\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Immunvermittelte schwere unerwünschte Ereignisse",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 4,
+            "percent": 7.3,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 62,
+            "events": 1,
+            "percent": 1.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.56,
+          "ci95": [
+            0.37,
+            34.19
+          ],
+          "p_value": 0.272,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "  Immunvermittelte schwere unerwünschte Ereignisse\n                        55           n. e.          62            n. e.          3,56 [0,37; 34,19];\n                                    4 (7,3)                      1 (1,6)                0,272"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                   Pembrolizumab          Carboplatin + Gemcitabin      Intervention vs.\n                                                                                     Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis     N      Mediane Zeit bis             HR\n                               zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                 Monaten                     Monaten                  p-Wert\n                                 [95 %-KI]                   [95 %-KI]               Absolute\n                                                                                  Differenz (AD)a\n                                Patienten mit               Patienten mit\n                                Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Blutes und des Lymph- systems (SOC, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 9,
+            "percent": 16.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 62,
+            "events": 49,
+            "percent": 79.0,
+            "median_cell_de": "2,1 [1,4; 2,6]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.13,
+          "ci95": [
+            0.06,
+            0.27
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 21,
+            "last_line": 25,
+            "text_de": "      Erkrankungen         55              n. e.            62        2,1 [1,4; 2,6]        0,13 [0,06; 0,27];\n      des Blutes und                     9 (16,4)                       49 (79,0)                < 0,001\n      des Lymph-\n      systems (SOC,\n      schwere UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                       Pembrolizumab             Carboplatin + Gemcitabin          Intervention vs.\n                                                                                                Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 9,
+            "last_line": 15,
+            "text_de": "                            N       Mediane Zeit bis        N       Mediane Zeit bis               HR\n                                    zum Ereignis in                 zum Ereignis in             [95 %-KI]\n                                      Monaten                         Monaten                    p-Wert\n                                      [95 %-KI]                       [95 %-KI]                 Absolute\n                                                                                             Differenz (AD)a\n                                     Patienten mit                    Patienten mit\n                                     Ereignis n (%)                   Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stoffwechsel- und Ernährungs- störungen (SOC, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 55,
+            "events": 11,
+            "percent": 20.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 62,
+            "events": 4,
+            "percent": 6.5,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.4,
+          "ci95": [
+            1.08,
+            10.67
+          ],
+          "p_value": 0.036,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 26,
+            "last_line": 29,
+            "text_de": "      Stoffwechsel-        55             n. e.             62             n. e.            3,40 [1,08; 10,67];\n      und Ernährungs-                   11 (20,0)                         4 (6,5)                  0,036\n      störungen (SOC,\n      schwere UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                       Pembrolizumab             Carboplatin + Gemcitabin          Intervention vs.\n                                                                                                Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 9,
+            "last_line": 15,
+            "text_de": "                            N       Mediane Zeit bis        N       Mediane Zeit bis               HR\n                                    zum Ereignis in                 zum Ereignis in             [95 %-KI]\n                                      Monaten                         Monaten                    p-Wert\n                                      [95 %-KI]                       [95 %-KI]                 Absolute\n                                                                                             Differenz (AD)a\n                                     Patienten mit                    Patienten mit\n                                     Ereignis n (%)                   Ereignis n (%)"
+          }
+        ],
+        "section_id": "672-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 18,
+        "mention_de": "EORTC QLQ-C30 – Symptomskalenb",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "672-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 36,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "672-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-661-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "EORTC QLQ-C30 – Funktionsskalenb",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/672/",
+      "sha256": "01754a7bad26fcf51bf4a829ca503e2435ca77ee2c4f549beac9c2587d34164a"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5019/2021-09-16_AM-RL-XII_Pembrolizumab_D-661_BAnz.pdf",
+      "sha256": "371f7b5a39bf1e67ae07e1bd2ccb4b43a2537f35e209c5ec2722470e11acb7e6",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7844/2021-09-16_AM-RL-XII_Pembrolizumab_D-661_TrG.pdf",
+      "sha256": "f64263eb9df3110e2ee9620959377479bcf95245bb8452221ec47789e8330b11",
+      "pages": 16
+    }
+  }
+}

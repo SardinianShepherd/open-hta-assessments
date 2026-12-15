@@ -1,0 +1,1399 @@
+{
+  "record_id": "DE-GBA-2020-09-01-D-584",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Kaftrio",
+    "indication": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+    "patient_groups": 1,
+    "added_benefit": "major",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Kaftrio",
+    "active_substance": "Ivacaftor/Tezacaftor/Elexacaftor",
+    "company": "Vertex Pharmaceuticals (Ireland) Limited",
+    "metadata_source": "procedure",
+    "active_substance_de": "Ivacaftor/Tezacaftor/Elexacaftor"
+  },
+  "indication": {
+    "population": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+    "approved_wording_de": "Kaftrio wird angewendet als Kombinationsbehandlung mit Ivacaftor 150 mg Tabletten zur Behandlung der zystischen Fibrose (CF) bei Patienten ab 12 Jahren, die homozygot für die F508del-Mutation im CFTR-Gen (Cystic Fibrosis Transmembrane Conductance Regulator) sind oder heterozygot für die F508del-Mutation im CFTR-Gen und eine Minimalfunktions (MF)- Mutation aufweisen.",
+    "decision_scope_de": "Kaftrio wird angewendet als Kombinationsbehandlung mit Ivacaftor 150 mg Tabletten zur Behandlung der zystischen Fibrose (CF) bei Patienten ab 12 Jahren, die heterozygot für die F508del-Mutation im CFTR-Gen und eine Minimalfunktions (MF)-Mutation aufweisen.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Ivacaftor/Tezacaftor/Elexacaftor (Zystische Fibrose, Kombinationsbehandlung mit Ivacaftor bei Patienten ab 12 Jahren (heterozygot bzgl. F508del und MF-Mutation))",
+    "disease": "Cystic fibrosis",
+    "regimen": "Ivacaftor/tezacaftor/elexacaftor with additional ivacaftor",
+    "biomarker": "F508del plus a minimal-function mutation on the other CFTR allele",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-09-01-D-584",
+    "decision_date": "2021-02-18",
+    "procedure_start": "2020-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4707/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "18.02.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kaftrio",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+      "agency_comparators": [
+        {
+          "name": "Individually optimised best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1000,
+        "high": 1000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "VX17-445-102"
+      ],
+      "lead_trial_ids": [
+        "VX17-445-102"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unclear adjustment of background therapy"
+        ],
+        "decision_drivers": [
+          "Large reduction in pulmonary exacerbations and related admissions",
+          "Improved respiratory symptoms and quality of life"
+        ],
+        "decision_rationale": "During 24 weeks in VX17-445-102, the combination and placebo groups on supportive care recorded 41 versus 113 pulmonary exacerbations among 200 versus 203 patients, rate ratio 0.37 (95% CI 0.25–0.55), p < 0.0001. The rate of related hospitalisation also fell, rate ratio 0.29 (95% CI 0.14–0.61).\n\nCFQ-R respiratory scores improved by ≥15 points in 103/200 (51.5%) versus 14/203 (6.9%), risk ratio 7.55 (95% CI 4.48–12.72), p < 0.0001. Quality-of-life domains also favoured treatment. Serious events excluding infectious exacerbations occurred in 20/202 versus 16/201 with no significant difference.\n\nThe G-BA judged the respiratory and quality-of-life gains major. Missing information on dose and frequency adjustments of symptomatic care limited confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Exacerbation burden",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Patient reports and harms",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen erheblichen Zusatznutzen",
+        "extent": "major",
+        "certainty_grade": "hint",
+        "comparator": "Individually optimised best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Advantage",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-09-01-D-584-01",
+      "label": "a",
+      "population_de": "Patienten ab 12 Jahren mit zystischer Fibrose, die heterozygot sind und eine F508del-Mutation im CFTR-Gen sowie eine Mutation mit Minimalfunktion auf dem zweiten Allel aufweisen:",
+      "agency_comparator_de": "Best Supportive Care",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Ivacaftor in Kombination mit Ivacaftor/Tezacaftor/Elexacaftor gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile im Endpunkt pulmonale Exazerbationen, Hospitalisierung wegen pulmonaler Exazerbationen, sowie in den Domänen des CFQ-R Atmungssystem und Gewichtsprobleme",
+          "statement_de": "Vorteile im Endpunkt pulmonale Exazerbationen, Hospitalisierung wegen pulmonaler Exazerbationen, sowie in den Domänen des CFQ-R Atmungssystem und Gewichtsprobleme",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile in allen Domänen des CFQ-R in der Kategorie Lebensqualität",
+          "statement_de": "Vorteile in allen Domänen des CFQ-R in der Kategorie Lebensqualität",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "VX17-445-102",
+      "name": "VX17-445-102",
+      "evidence_status": "accepted_direct",
+      "role": "Placebo-controlled comparison with supportive therapy in both arms.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele with screening FEV1 40–90% predicted",
+        "data_cutoff": null,
+        "intervention": "Ivacaftor/tezacaftor/elexacaftor with additional ivacaftor plus best supportive care",
+        "trial_control_arms": [
+          "Placebo plus best supportive care"
+        ],
+        "randomised_n": 405,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Pulmonary exacerbations",
+          "population": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+          "timing": "24 weeks",
+          "intervention": "41 events in analysis of 200 participants",
+          "control": "113 events in analysis of 203 participants",
+          "contrast": "Rate ratio 0.37 (95% CI 0.25–0.55), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-09-01-D-584-01"
+          ]
+        },
+        {
+          "endpoint": "Hospitalisation for pulmonary exacerbations",
+          "population": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+          "timing": "24 weeks",
+          "intervention": "9 events in 7/200 patients",
+          "control": "32 events in 27/203 patients",
+          "contrast": "Rate ratio 0.29 (95% CI 0.14–0.61), p = 0.0010",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-09-01-D-584-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events excluding infectious pulmonary exacerbation",
+          "population": "Safety set",
+          "timing": "24 weeks",
+          "intervention": "20/202 (9.9%)",
+          "control": "16/201 (8.0%)",
+          "contrast": "risk ratio 1.24 (95% CI 0.66–2.33), p = 0.496",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-09-01-D-584-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "CFQ-R respiratory improvement ≥15 points",
+          "population": "Patients aged ≥12 years with cystic fibrosis and F508del plus a minimal-function mutation on the other CFTR allele",
+          "timing": "24 weeks",
+          "intervention": "103/200 (51.5%)",
+          "control": "14/203 (6.9%)",
+          "contrast": "risk ratio 7.55 (95% CI 4.48–12.72), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-09-01-D-584-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31697873/",
+        "publication_title": "Elexacaftor-Tezacaftor-Ivacaftor for Cystic Fibrosis with a Single Phe508del Allele.",
+        "registry_id": "NCT03525444",
+        "registry": "https://clinicaltrials.gov/study/NCT03525444",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-09-01-D-584-01",
+      "comparator": "Individually optimised best supportive care",
+      "currency": "EUR",
+      "price_date": "2021-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ivacaftor/tezacaftor/elexacaftor with additional ivacaftor",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Ivacaftor/Tezacaftor/Elexacaftor",
+            "label_de": "Ivacaftor/Tezacaftor/Elexacaftor",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 158139.51,
+            "low": null,
+            "high": null,
+            "value_de": "158.139,51 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ Ivacaftor",
+            "label_de": "+ Ivacaftor",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 100977.84,
+            "low": null,
+            "high": null,
+            "value_de": "100.977,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamtkosten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 259117.35,
+            "low": null,
+            "high": null,
+            "value_de": "259.117,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individually optimised best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 4,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Ivacaftor/Tezacaftor/Elexacaftor",
+      "label_de": "Ivacaftor/Tezacaftor/Elexacaftor",
+      "subheading_de": null,
+      "row_de": "Ivacaftor/Tezacaftor/Elexacaftor                    158.139,51 €",
+      "row_type": "price_line",
+      "amount": 158139.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "158.139,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-09-01-D-584-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "+ Ivacaftor",
+      "label_de": "+ Ivacaftor",
+      "subheading_de": null,
+      "row_de": "+ Ivacaftor                                         100.977,84 €",
+      "row_type": "price_line",
+      "amount": 100977.84,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "100.977,84 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-09-01-D-584-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Gesamtkosten",
+      "subheading_de": null,
+      "row_de": "Gesamtkosten                                        259.117,35 €",
+      "row_type": "published_total",
+      "amount": 259117.35,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "259.117,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 51,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-09-01-D-584-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                                Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 52,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-09-01-D-584-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                                Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 54,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-09-01-D-584-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 58,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n  Bezeichnung       Dosierung/        Dosis/            Verbrauch          Behand     Jahresdurch-\n  der Therapie      Anwendung         Patient/          nach               lungs-     schnittsver-\n                                      Behandlungs       Wirkstärke/        tage/      brauch nach\n                                      -tage             Behandlungs        Patient/   Wirkstärke\n                                                        -tag               Jahr\n  Zu bewertendes Arzneimittel\n  Ivacaftor/Teza    150 mg/100        150 mg/100        2 x 75 mg/50       365        730 x 75\n  caftor/Elexacaf   mg/200 mg         mg/200 mg         mg/100 mg                     mg/50\n  tor                                                                                 mg/100 mg\n  Ivacaftor         150 mg            150 mg            1 x 150 mg         365        365 x 150\n                                                                                      mg\n  Best-             Patientenindividuell unterschiedlich\n  Supportive-\n  Care\n  Zweckmäßige Vergleichstherapie\n  Best-             Patientenindividuell unterschiedlich\n  Supportive-\n  Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Therapiedauer nicht begrenzt, bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt. Patientenindividuelle Dosisanpassungen, z.B. aufgrund von",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ivacaftor/Tezacaftor/ kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ivacaftor kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ivacaftor/Teza 150 mg/100 150 mg/100 2 x 75 mg/50 365 730 x 75",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "583-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "583-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile im Endpunkt pulmonale Exazerbationen, Hospitalisierung wegen pulmonaler Exazerbationen, sowie in den Domänen des CFQ-R Atmungssystem und Gewichtsprobleme",
+            "statement_de": "Vorteile im Endpunkt pulmonale Exazerbationen, Hospitalisierung wegen pulmonaler Exazerbationen, sowie in den Domänen des CFQ-R Atmungssystem und Gewichtsprobleme",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteile in allen Domänen des CFQ-R in der Kategorie Lebensqualität",
+            "statement_de": "Vorteile in allen Domänen des CFQ-R in der Kategorie Lebensqualität",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "583-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "583-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Schweißchloridkonzentration [mmol/l] (ergänzend dargestellt)",
+            "line": 56,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "583-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "583-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "583-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-09-01-D-584-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "1) Alle randomisierten Patientinnen und Patienten mit einer CFTR-Mutation, die ≥ 1 Dosis der",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-09-01-D-584-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 4 reports 9 versus 32 hospitalisations. The companion assessment for the same regimen gives different counts on its Decision p. 4 despite an identical rate ratio. Keep each decision’s own figures.",
+      "handling": "Keep each decision’s own supported figures and context. Do not reconcile separate analyses by calculating a replacement.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Conflicting source counts or summaries",
+      "input_sha256": "963a4b7c3a79017d19855c71d6ef1d595747d92242ce8d39425345960f4e317b"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2020-09-01-D-584-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/583/",
+      "sha256": "188cfa51f41b8f2db772af18e17cebec1935182eca22db338581c70405b35b60"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4707/2021-02-18_AM-RL-XII_Ivacaftor-Tezacaftor-Elexacaftor_D-584_BAnz.pdf",
+      "sha256": "448e573e06edc636597559e9a31eb56318f6b7fcf7657a2a34695238c1baefa3",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7316/2021-02-18_AM-RL-XII_Ivacaftor-Tezacaftor-Elexacaftor_D-584_TrG.pdf",
+      "sha256": "59af1c117d80b75f459ff8ab617221e4b174d5082602b93f092cefb83c38d288",
+      "pages": 15
+    }
+  }
+}

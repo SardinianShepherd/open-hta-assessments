@@ -46,6 +46,30 @@ function testReview() {
   verify('incomplete', (d,r) => r.checks[0].evidence[0].anchor = '');
   verify('incomplete', (d,r) => r.checks[0].outcome = 'approved');
   verify('hold', d => d.source_inconsistencies.push({status: 'open'}));
+  function policy(d) {
+    d.sources.decision.url = 'https://www.g-ba.de/example';
+    d.inconsistency_policy = '1.0';
+    d.review_status = 'draft_pending_human_verification';
+    d.extraction_errors = [];
+    d.publication_check = {released: false, held_fields: [], review_flags: [], warning_ids: ['a'], open_error_ids: []};
+    d.summary = {source_inconsistencies: 1, review_flags: 0};
+    d.source_inconsistencies = [{id: 'a', level: 3, action: 'warning', origin: 'source_inconsistency',
+      status: 'documented', field_paths: ['/patient_groups/0'], note: 'Difference in labels.',
+      handling: 'Preserve the printed group.', scope: 'Group label',
+      references: [{source:'decision', pdf_pages:[1]}]}];
+  }
+  verify('awaiting_human_review', policy);
+  verify('hold', d => { policy(d); d.publication_check.warning_ids = []; });
+  verify('hold', d => { policy(d); delete d.inconsistency_policy; });
+  verify('hold', d => { policy(d); d.source_inconsistencies[0].level = 4; });
+  verify('hold', d => {
+    policy(d);
+    d.extraction_errors.push({id:'b', origin:'extraction_error', status:'open', scope:'Group label',
+      handling:'Check the group.', references:[{source:'decision', pdf_pages:[1]}],
+      field_paths:['/patient_groups/0/group_id'], before:{'/patient_groups/0/group_id':'a'}});
+    d.publication_check.open_error_ids.push('b');
+    d.publication_check.held_fields.push({id:'b',path:'/patient_groups/0/group_id',scope:'Group label'});
+  });
   verify('hold', (d,r) => r.checks[1].outcome = 'hold');
   verify('revise', (d,r) => r.checks[1].outcome = 'revise');
   verify('hold', (d,r) => { r.revision = 1; r.checks[1].outcome = 'revise'; });

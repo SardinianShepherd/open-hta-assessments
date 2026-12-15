@@ -1,0 +1,2244 @@
+{
+  "record_id": "DE-GBA-2021-11-15-D-742",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Deltyba",
+    "indication": "Adults and children weighing at least 10 kg with multidrug-resistant pulmonary tuberculosis when resistance or intolerance prevents construction of another effective regimen",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Deltyba",
+    "active_substance": "Delamanid",
+    "company": "Otsuka Novel Products GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Delamanid"
+  },
+  "indication": {
+    "population": "Adults and children weighing at least 10 kg with multidrug-resistant pulmonary tuberculosis when resistance or intolerance prevents construction of another effective regimen",
+    "approved_wording_de": "Deltyba ist zur Anwendung im Rahmen einer geeigneten Kombinationsbehandlung für multiresistente Lungentuberkulose (MDR-TB) bei Erwachsenen, Jugendlichen, Kindern und Kleinkindern mit einem Körpergewicht von mindestens 10 kg indiziert, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann. Die offiziellen Richtlinien für die angemessene Anwendung von Antibiotika sind zu beachten.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Delamanid (Aufhebung der Freistellung: Multiresistente pulmonale Tuberkulose, ≥ 10 kg)",
+    "disease": "Multidrug-resistant pulmonary tuberculosis",
+    "regimen": "Delamanid as part of an appropriate combination regimen",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-11-15-D-742",
+    "decision_date": "2022-05-05",
+    "procedure_start": "2021-11-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5416/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "05.05.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/deltyba",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with multidrug-resistant pulmonary tuberculosis when resistance or intolerance prevents construction of another effective regimen",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 70,
+        "high": 100,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "242-09-213",
+        "242-07-204",
+        "208",
+        "116",
+        "401"
+      ],
+      "lead_trial_ids": [
+        "242-09-213"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Incomplete baseline culture confirmation",
+          "Older background regimens differ from German practice"
+        ],
+        "decision_drivers": [
+          "No clear difference in cure, mortality or serious harm"
+        ],
+        "decision_rationale": "After 26 weeks of delamanid or placebo alongside optimised background therapy, study 213 followed patients to week 130. Cure required treatment completion and sustained culture clearance based on at least five samples in the final year. Cure occurred in 264/339 (77.9%) versus 130/170 (76.5%), risk ratio 1.02 (95% CI 0.92–1.13), p = 0.7209. Deaths were also similar at 18/341 versus 8/170.\n\nSymptoms improved descriptively through month 18 in both groups without an effect estimate. Quality of life was not measured. Serious adverse events affected 89/341 versus 47/170, risk ratio 0.94 (95% CI 0.70–1.28), p = 0.7095.\n\nDespite low study-level risk of bias, incomplete culture confirmation at baseline and outdated background regimens limited transferability. The G-BA found a hint of non-quantifiable added benefit under the orphan provisions.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Cure and mortality",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Symptoms and safety",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-11-15-D-742-01",
+      "label": "a",
+      "population_de": "Erwachsene mit multiresistenter Lungentuberkulose, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Delamanid:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children and adolescents weighing at least 10 kg with multidrug-resistant pulmonary tuberculosis when resistance or intolerance prevents construction of another effective regimen",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 10,
+        "high": 14,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "233",
+        "232"
+      ],
+      "lead_trial_ids": [
+        "233"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Small cohort and non-conforming dosing in other age bands",
+          "Prior exposure could mask harms"
+        ],
+        "decision_drivers": [
+          "Uncontrolled evidence confined to ages 3–5"
+        ],
+        "decision_rationale": "Only 12 children aged 3–5 in study 233 received sufficiently label-concordant dosing for assessment. In this uncontrolled 24-month study, three were classified as cured, one died and one was lost to follow-up. Two had serious adverse events through day 365. Persisting events from the earlier ten-day study 232 could be missed.\n\nSmall numbers, no control and no quality-of-life data precluded grading the magnitude of statutory orphan benefit. The G-BA assigned a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/5/results/0",
+              "/trials/5/safety/0",
+              "/trials/6"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 3,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-11-15-D-742-02",
+      "label": "b",
+      "population_de": "Kinder und Jugendliche mit multiresistenter Lungentuberkulose und einem Körpergewicht von mindestens 10 kg, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Delamanid:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "242-09-213",
+      "name": "242-09-213",
+      "evidence_status": "accepted_direct",
+      "role": "Confirmatory comparison over 26 weeks with background therapy continued thereafter.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with sputum-confirmed pulmonary multidrug-resistant disease at enrolment",
+        "data_cutoff": "2016-07-04",
+        "intervention": "Delamanid plus optimised background treatment",
+        "trial_control_arms": [
+          "Placebo plus optimised background treatment"
+        ],
+        "randomised_n": 511,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [
+        "Cure"
+      ],
+      "results": [
+        {
+          "endpoint": "All-cause mortality",
+          "population": "Intention to treat",
+          "timing": "Week 130",
+          "intervention": "18/341 (5.3%)",
+          "control": "8/170 (4.7%)",
+          "contrast": "risk ratio 1.12 (95% CI 0.50–2.53), p = 0.7815",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-11-15-D-742-01"
+          ]
+        },
+        {
+          "endpoint": "Cure",
+          "population": "Adults evaluated",
+          "timing": "Week 130",
+          "intervention": "264/339 (77.9%)",
+          "control": "130/170 (76.5%)",
+          "contrast": "risk ratio 1.02 (95% CI 0.92–1.13), p = 0.7209",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-11-15-D-742-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Safety population",
+          "timing": "Throughout study",
+          "intervention": "89/341 (26.1%)",
+          "control": "47/170 (27.6%)",
+          "contrast": "risk ratio 0.94 (95% CI 0.70–1.28), p = 0.7095",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-11-15-D-742-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30630778/",
+        "publication_title": "Efficacy and safety of delamanid in combination with an optimised background regimen for treatment of multidrug-resistant tuberculosis: a multicentre, randomised, double-blind, placebo-controlled, parallel group phase 3 trial.",
+        "registry_id": "NCT01424670",
+        "registry": "https://clinicaltrials.gov/study/NCT01424670",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "242-07-204",
+      "name": "242-07-204",
+      "evidence_status": "excluded",
+      "role": "Eight weeks fell short of the 24-week authorised treatment duration.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with multidrug-resistant tuberculosis",
+        "data_cutoff": null,
+        "intervention": "Delamanid plus optimised background treatment",
+        "trial_control_arms": [
+          "Placebo plus optimised background treatment"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/22670901/",
+        "publication_title": "Delamanid for multidrug-resistant pulmonary tuberculosis.",
+        "registry_id": "NCT00685360",
+        "registry": "https://clinicaltrials.gov/study/NCT00685360",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "208",
+      "name": "208",
+      "evidence_status": "excluded",
+      "role": "Open continuation of 204. Uncontrolled data added little alongside study 213.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02573350",
+        "registry": "https://clinicaltrials.gov/study/NCT02573350",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "116",
+      "name": "116",
+      "evidence_status": "excluded",
+      "role": "Follow-up data. Uncontrolled data added little alongside study 213.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "401",
+      "name": "401",
+      "evidence_status": "excluded",
+      "role": "Compassionate use programme. Uncontrolled data added little alongside study 213.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "233",
+      "name": "233",
+      "evidence_status": "descriptive",
+      "role": "Only ages 3–5 met dosing requirements sufficiently.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Children completing study 232",
+        "data_cutoff": null,
+        "intervention": "Delamanid plus optimised background treatment",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Cure",
+          "population": "Ages 3–5",
+          "timing": "24-month study",
+          "intervention": "3/12 (25%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-11-15-D-742-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Ages 3–5",
+          "timing": "First dose in study 233 to day 365",
+          "intervention": "2/12 (17%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-11-15-D-742-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35404075/",
+        "publication_title": "Delamanid Added to an Optimized Background Regimen in Children with Multidrug-Resistant Tuberculosis: Results of a Phase I/II Clinical Trial.",
+        "registry_id": "NCT01859923",
+        "registry": "https://clinicaltrials.gov/study/NCT01859923",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "232",
+      "name": "232",
+      "evidence_status": "excluded",
+      "role": "Ten-day pharmacokinetic study with insufficient duration and follow-up.",
+      "design": {
+        "phases": [
+          1
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Delamanid plus optimised background treatment",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35404075/",
+        "publication_title": "Delamanid Added to an Optimized Background Regimen in Children with Multidrug-Resistant Tuberculosis: Results of a Phase I/II Clinical Trial.",
+        "registry_id": "NCT01856634",
+        "registry": "https://clinicaltrials.gov/study/NCT01856634",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-11-15-D-742-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Delamanid as part of an appropriate combination regimen",
+        "amount": 23748.34,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Delamanid",
+            "label_de": "Delamanid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 23748.34,
+            "low": null,
+            "high": null,
+            "value_de": "23 748,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": null,
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-11-15-D-742-02",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Delamanid as part of an appropriate combination regimen",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Delamanid FTA",
+            "label_de": "Delamanid FTA",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 11874.17,
+            "high": 23748.34,
+            "value_de": "11 874,17 € - 23 748,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Delamanid TSE 2",
+            "label_de": "Delamanid TSE 2",
+            "subheading_de": "Delamanid TSE 2",
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": null,
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit multiresistenter Lungentuberkulose (MDR-TB), wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann",
+      "alternative_de": "Delamanid",
+      "label_de": "Delamanid",
+      "subheading_de": null,
+      "row_de": "Delamanid                                         23 748,34 €",
+      "row_type": "price_line",
+      "amount": 23748.34,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "23 748,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-11-15-D-742-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche mit multiresistenter Lungentuberkulose (MDR-TB) und einem Körpergewicht von mindestens 10 kg, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann",
+      "alternative_de": "Delamanid FTA",
+      "label_de": "Delamanid FTA",
+      "subheading_de": null,
+      "row_de": "Delamanid FTA                                            11 874,17 € - 23 748,34 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 11874.17,
+      "high": 23748.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "11 874,17 € - 23 748,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 13,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-11-15-D-742-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche mit multiresistenter Lungentuberkulose (MDR-TB) und einem Körpergewicht von mindestens 10 kg, wenn eine andere wirksame Behandlung aufgrund von Resistenzen oder aus Gründen der Verträglichkeit nicht zusammengestellt werden kann",
+      "alternative_de": "Delamanid TSE 2",
+      "label_de": "Delamanid TSE 2",
+      "subheading_de": "Delamanid TSE 2",
+      "row_de": "nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 13,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-11-15-D-742-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Verbrauch:\n\n\nFür die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden die\ndurchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2017\n– Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliches Körpergewicht 17-\nJähriger: 67,0 kg). 2\n\n\n\n\n2 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": " Bezeichnung der      Dosierung/     Dosis/       Verbrauch nach        Behand-      Jahresdurch-\n Therapie             Anwendung      Patientin    Wirkstärke/           lungstage/   schnitts-\n                                     bzw.         Behandlungstag        Patientin    verbrauch\n                                     Patient/                           bzw.         nach\n                                     Behand-                            Patient/     Wirkstärke\n                                     lungstage                          Jahr\n\n Zu bewertendes Arzneimittel\n\n Patientenpopulation a)\n Delamanid            100 mg         200 mg       4 x 50 mg             168          672 x 50 mg\n Patientenpopulation b)\n Delamanid            Patientinnen bzw. Patienten ≥ 10 kg bis < 20 kg\n                      25 mg          50 mg        2 x 25 mg             168          336 x 25 mg\n                      Patientinnen bzw. Patienten ≥ 20 kg bis < 30 kg\n                      50 mg; 25\n                      mg             75 mg        3 x 25mg              168          504 x 25 mg\n                      Patientinnen bzw. Patienten ≥ 30 kg bis < 50 kg\n                      50 mg          100 mg       2 x 50 mg             168          336 x 50 mg\n                      Patientinnen bzw. Patienten ≥ 50 kg\n                      100 mg         200 mg       4 x 50 mg             168          672 x 50 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-04-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-04-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2022-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-04-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. April 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-04-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. April 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die Anwendung von Delamanid ist auf 24 Wochen begrenzt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Wochen 168 1 168",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "754-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit multiresistenter Lungentuberkulose, wenn eine andere wirksame",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "RCT 213: Delamanid plus OBR vs. Placebo plus OBR, 130 Wochen (ITT-Population)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "754-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Dauerhafte Sputumkulturkonversion (ergänzend dargestellt)",
+            "line": 25,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "754-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Studie 213 nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "754-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend 0,6155",
+            "line": 25,
+            "page": 7
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "754-D009",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) p-Wert basierend auf Cochran-Mantel-Haenszel-Test. Keine Angaben zu Stratifizierungsvariablen.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Kinder und Jugendliche mit multiresistenter Lungentuberkulose und einem",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D012",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie 233 (einarmig, offen): Delamanid plus OBR; Altersgruppe 3- bis 5-Jährige Kinder; 24",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "754-D013",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "754-D014",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "754-D015",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Studie 233 Nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "754-D016",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "754-D017",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-11-15-D-742-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Sicherheitspopulation",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamt- mortalität",
+        "arm_columns": [
+          {
+            "N": 341,
+            "events": 18,
+            "percent": 5.3
+          },
+          {
+            "N": 170,
+            "events": 8,
+            "percent": 4.7
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.12,
+          "ci95": [
+            0.5,
+            2.53
+          ],
+          "p_value": 0.7815,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 46,
+            "last_line": 47,
+            "text_de": "  Gesamt-               341            18 (5,3)             170             8 (4,7)              1,12 [0,50; 2,53];\n  mortalität                                                                                          0,7815"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 39,
+            "last_line": 40,
+            "text_de": "  Studie 213              Delamanid plus OBR                     Placebo plus OBR                Intervention vs.\n  Endpunkt                                                                                          Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 42,
+            "last_line": 45,
+            "text_de": "                         N                                   N                                 Relatives Risiko für\n                                  Todesfälle n (%)                     Todesfälle n (%)\n                                                                                              Versterben [95%-KI];\n                                                                                                     p-Werta"
+          }
+        ],
+        "section_id": "754-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Heilung",
+        "arm_columns": [
+          {
+            "N": 339,
+            "events": 264,
+            "percent": 77.9
+          },
+          {
+            "N": 170,
+            "events": 130,
+            "percent": 76.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.02,
+          "ci95": [
+            0.92,
+            1.13
+          ],
+          "p_value": 0.7209,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Heilung               339           264 (77,9)      170             130 (76,5)           1,02 [0,92; 1,13];\n                                                                                                0,7209"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Studie 213              Delamanid plus OBR                Placebo plus OBR               Intervention vs.\n  Endpunkt                                                                                    Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 10,
+            "last_line": 14,
+            "text_de": "                         N                             N                                   Relatives Risiko\n                                  Patientinnen und              Patientinnen und\n                                                                                          [95%-KI]; p-Werta\n                                   Patienten mit                 Patienten mit\n                                   Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "754-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Schwerwiegende UEe",
+        "arm_columns": [
+          {
+            "N": 341,
+            "events": 89,
+            "percent": 26.1
+          },
+          {
+            "N": 170,
+            "events": 47,
+            "percent": 27.6
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.94,
+          "ci95": [
+            0.7,
+            1.28
+          ],
+          "p_value": 0.7095,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 27,
+            "last_line": 28,
+            "text_de": "  Schwerwiegende        341           89 (26,1)       170         47 (27,6)         0,94 [0,70; 1,28];\n  UEe                                                                                    0,7095"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 16,
+            "last_line": 17,
+            "text_de": "  Studie 213                  Delamanid plus OBR            Placebo plus OBR         Intervention vs.\n  Endpunkt                                                                              Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 19,
+            "last_line": 22,
+            "text_de": "                         Nd                           Nd                                 Relatives\n                                        n (%)                       n (%)\n                                                                                     Risiko[95 %-KI];\n                                                                                         p-Wert)a"
+          }
+        ],
+        "section_id": "754-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "UE, das zum Abbruch von Delamanid bzw.",
+        "arm_columns": [
+          {
+            "N": 341,
+            "events": 8,
+            "percent": 2.3
+          },
+          {
+            "N": 170,
+            "events": 3,
+            "percent": 1.8
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.33,
+          "ci95": [
+            0.36,
+            4.95
+          ],
+          "p_value": 0.6699,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 29,
+            "last_line": 31,
+            "text_de": "  UE, das zum           341             8 (2,3)       170           3 (1,8)          1,33 [0,36; 4,95];\n  Abbruch von                                                                             0,6699\n  Delamanid bzw."
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 16,
+            "last_line": 17,
+            "text_de": "  Studie 213                  Delamanid plus OBR            Placebo plus OBR         Intervention vs.\n  Endpunkt                                                                              Kontrolle"
+          },
+          {
+            "page": 7,
+            "first_line": 19,
+            "last_line": 22,
+            "text_de": "                         Nd                           Nd                                 Relatives\n                                        n (%)                       n (%)\n                                                                                     Risiko[95 %-KI];\n                                                                                         p-Wert)a"
+          }
+        ],
+        "section_id": "754-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-11-15-D-742-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/754/",
+      "sha256": "6b6669e8b4052c93d7c08f1732c89b40addb01308e5526814bb0659fc97e167f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5416/2022-05-05_AM-RL-XII_Delamanid_D-742_BAnz.pdf",
+      "sha256": "ab77d2a2ec49c74421d46de7b3a1fb600eb3dfd0c3ac96a4576b2dc50317f9e2",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8490/2022-05-05_AM-RL-XII_Delamanid_D-742_TrG.pdf",
+      "sha256": "bf7a0d66114be1a47f5d91138800e2effb2b4cb6731e85ad6be22358ebcbcd26",
+      "pages": 19
+    }
+  }
+}

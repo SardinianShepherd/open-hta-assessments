@@ -1,0 +1,2109 @@
+{
+  "record_id": "DE-GBA-2019-09-01-D-474",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Cyramza",
+    "indication": "Adults with advanced or inoperable hepatocellular carcinoma, serum AFP ≥400 ng/mL and prior sorafenib, without curative intent and unsuitable for locoregional therapy",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "proof",
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Cyramza",
+    "active_substance": "Ramucirumab",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Ramucirumab"
+  },
+  "indication": {
+    "population": "Adults with advanced or inoperable hepatocellular carcinoma, serum AFP ≥400 ng/mL and prior sorafenib, without curative intent and unsuitable for locoregional therapy",
+    "approved_wording_de": "Cyramza ist als Monotherapie indiziert zur Behandlung von erwachsenen Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom, die ein Serum-Alpha- Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Ramucirumab (neues Anwendungsgebiet: Hepatozelluläres Karzinom)",
+    "disease": "Hepatocellular carcinoma",
+    "regimen": "Ramucirumab monotherapy",
+    "biomarker": "Serum AFP ≥400 ng/mL",
+    "stage": "Advanced or inoperable",
+    "prior_therapy_condition": "After sorafenib"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-09-01-D-474",
+    "decision_date": "2020-02-20",
+    "procedure_start": "2019-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4168/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "20.02.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/cyramza",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with advanced or inoperable hepatocellular carcinoma, serum AFP ≥400 ng/mL and prior sorafenib, without curative intent and unsuitable for locoregional therapy",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cabozantinib",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 500,
+        "high": 2200,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "REACH",
+        "REACH-2"
+      ],
+      "lead_trial_ids": [
+        "REACH",
+        "REACH-2"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unvalidated symptom threshold",
+          "No suitable quality-of-life data",
+          "High risk of bias for symptoms and adverse events"
+        ],
+        "decision_drivers": [
+          "Consistent survival benefit in the high-AFP population",
+          "Delayed symptom deterioration"
+        ],
+        "decision_rationale": "The overall REACH trial missed its survival goal. REACH-2 prospectively enrolled the high-AFP population identified in REACH and confirmed the survival advantage. Across both relevant populations median survival was 8.08 versus 5.03 months, a gain the G-BA rated minor.\n\nThe G-BA considered the delay to a five-point decline in the FHSI-8 clinically relevant despite the lack of validation for that threshold. Neither trial provided suitable quality-of-life data, a particular limitation in palliative treatment.\n\nThe time-to-event analyses accounted for unequal observation. Hypertension occurred earlier and more frequently, while severe hyperbilirubinaemia was less frequent. Serious events showed no clear difference and the G-BA found no overall safety advantage or disadvantage.\n\nBoth direct trials and their survival findings had low risk of bias. Higher risk for symptoms and harms did not warrant a downgrade. The G-BA concluded there was proof of minor added benefit over best supportive care.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1/results/0",
+              "/trials/1/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Symptoms",
+            "evidence_paths": [
+              "/trials/1/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Tolerability",
+            "evidence_paths": [
+              "/trials/1/safety/0",
+              "/trials/1/safety/1",
+              "/trials/1/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              10
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Beleg für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "proof",
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-09-01-D-474-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "agency_comparator_de": "- Best-Supportive-Care oder - Cabozantinib",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Ramucirumab gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil in der Symptomatik",
+          "statement_de": "Vorteil in der Symptomatik",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "REACH",
+      "name": "REACH",
+      "evidence_status": "accepted_direct",
+      "role": "The trial missed its survival objective overall. A post hoc high-AFP subgroup generated the hypothesis for REACH-2.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Advanced or inoperable hepatocellular carcinoma after sorafenib, ECOG 0–1 and Child–Pugh A",
+        "data_cutoff": null,
+        "intervention": "Ramucirumab plus best supportive care",
+        "trial_control_arms": [
+          "Placebo plus best supportive care"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "High-AFP subgroup",
+          "timing": "March 2015 final analysis",
+          "intervention": "99/119 deaths, median 7.82 months",
+          "control": "116/131 deaths, median 4.21 months",
+          "contrast": "hazard ratio 0.67 (95% CI 0.51–0.90), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/26095784/",
+        "publication_title": "Ramucirumab versus placebo as second-line treatment in patients with advanced hepatocellular carcinoma following first-line therapy with sorafenib (REACH): a randomised, double-blind, multicentre, phase 3 trial.",
+        "registry_id": "NCT01140347",
+        "registry": "https://clinicaltrials.gov/study/NCT01140347",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "REACH-2",
+      "name": "REACH-2",
+      "evidence_status": "accepted_direct",
+      "role": "Confirmatory high-AFP trial. The pooled analyses combine all participants here with the eligible REACH subgroup.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Advanced or inoperable hepatocellular carcinoma after sorafenib, ECOG 0–1 and Child–Pugh A with AFP ≥400 ng/mL",
+        "data_cutoff": null,
+        "intervention": "Ramucirumab plus best supportive care",
+        "trial_control_arms": [
+          "Placebo plus best supportive care"
+        ],
+        "randomised_n": 292,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "All REACH-2 patients",
+          "timing": "March 2018 final analysis",
+          "intervention": "147/197 deaths, median 8.51 months",
+          "control": "74/95 deaths, median 7.29 months",
+          "contrast": "hazard ratio 0.71 (95% CI 0.53–0.95), p = 0.020",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        },
+        {
+          "endpoint": "Pooled overall survival",
+          "population": "REACH subgroup with AFP ≥400 ng/mL and all REACH-2 patients",
+          "timing": "Final analyses in March 2015 and March 2018 respectively",
+          "intervention": "246/316 deaths, median 8.08 months",
+          "control": "190/226 deaths, median 5.03 months",
+          "contrast": "hazard ratio 0.69 (95% CI 0.57–0.84), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Pooled time to serious adverse events",
+          "population": "REACH subgroup with AFP ≥400 ng/mL and all REACH-2 patients",
+          "timing": "Final analyses in March 2015 and March 2018 respectively",
+          "intervention": "109/316 (34.5%)",
+          "control": "74/223 (33.2%)",
+          "contrast": "hazard ratio 0.88 (95% CI 0.64–1.20), p = 0.41",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        },
+        {
+          "endpoint": "Pooled time to grade ≥3 hypertension",
+          "population": "REACH subgroup with AFP ≥400 ng/mL and all REACH-2 patients",
+          "timing": "Final analyses in March 2015 and March 2018 respectively",
+          "intervention": "38/316 (12.0%)",
+          "control": "8/223 (3.6%)",
+          "contrast": "hazard ratio 2.87 (95% CI 1.32–6.24), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        },
+        {
+          "endpoint": "Pooled time to grade ≥3 hyperbilirubinaemia",
+          "population": "REACH subgroup with AFP ≥400 ng/mL and all REACH-2 patients",
+          "timing": "Final analyses in March 2015 and March 2018 respectively",
+          "intervention": "3/316 (0.9%)",
+          "control": "12/223 (5.4%)",
+          "contrast": "hazard ratio 0.22 (95% CI 0.06–0.78), p = 0.010",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Pooled time to first ≥5-point decrease in FHSI-8 symptom score",
+          "population": "REACH subgroup with AFP ≥400 ng/mL and all REACH-2 patients",
+          "timing": "Final analyses in March 2015 and March 2018 respectively",
+          "intervention": "32/119 and 72/197 events",
+          "control": "46/131 and 31/95 events",
+          "contrast": "hazard ratio 0.61 (95% CI 0.45–0.84), p = 0.002",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-474-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6,
+            8,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30665869/",
+        "publication_title": "Ramucirumab after sorafenib in patients with advanced hepatocellular carcinoma and increased α-fetoprotein concentrations (REACH-2): a randomised, double-blind, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT02435433",
+        "registry": "https://clinicaltrials.gov/study/NCT02435433",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-09-01-D-474-01",
+      "comparator": "Best supportive care | Cabozantinib",
+      "currency": "EUR",
+      "price_date": "2020-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Ramucirumab monotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Ramucirumab",
+            "label_de": "Ramucirumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 74410.58,
+            "low": null,
+            "high": null,
+            "value_de": "74.410,58 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ Best-Supportive-Care2",
+            "label_de": "+ Best-Supportive-Care2",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Best supportive care | Cabozantinib",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Cabozantinib",
+            "label_de": "Cabozantinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 65515.31,
+            "low": null,
+            "high": null,
+            "value_de": "65.515,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Cabozantinib",
+            "label_de": "+ Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": "Ramucirumab",
+      "label_de": "Ramucirumab",
+      "subheading_de": null,
+      "row_de": "Ramucirumab                                  74.410,58 €",
+      "row_type": "price_line",
+      "amount": 74410.58,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "74.410,58 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-474-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": "+ Best-Supportive-Care2",
+      "label_de": "+ Best-Supportive-Care2",
+      "subheading_de": null,
+      "row_de": "+ Best-Supportive-Care2                      patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-474-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                         patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-474-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": "Cabozantinib",
+      "label_de": "Cabozantinib",
+      "subheading_de": null,
+      "row_de": "Cabozantinib                                 65.515,31 €",
+      "row_type": "price_line",
+      "amount": 65515.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "65.515,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-474-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": "Cabozantinib",
+      "label_de": "+ Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "+ Best-Supportive-Care                       patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-474-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "line": 6,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 12
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit fortgeschrittenem oder inoperablem hepatozellulärem Karzinom ohne kurative Therapieintention und für die eine lokoregionäre Therapie nicht in Frage kommt, die ein Serum-Alpha-Fetoprotein (AFP) von ≥ 400 ng/ml aufweisen und die zuvor mit Sorafenib behandelt wurden",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ramucirumab Zuschlag für 71 €                  1             26,1       1.853,1 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "line": 13,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 12,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\n Für die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden die\n durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2017 –\n Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliches Körpergewicht: 77,0 kg). 2.\n\n  Bezeichnung der        Dosierung/       Dosis/       Verbrauch        Behand-      Jahresdurch\n  Therapie               Anwendung        Patient/     nach             lungstage/   schnitts-\n                                          Behand-      Wirkstärke/      Patient/     verbrauch\n                                          lungstag     Behandlungs-     Jahr         nach\n                                          e            tag                           Wirkstärke\n\n  Zu bewertendes Arzneimittel\n  Ramucirumab\n                         8 mg/kg KG       616 mg       1 x 500 mg +     26,1         26,1 x 500\n                                                                                     mg +\n                                                       2 x 100 mg\n                                                                                     52,2 x 100\n                                                                                     mg\n  + Best-\n                         Patientenindividuell unterschiedlich\n  Supportive-Care\n\n  Zweckmäßige Vergleichstherapie\n\n  Best-Supportive-Care\n  Best-Supportive-       Patientenindividuell unterschiedlich\n  Care\n  Cabozantinib\n  Cabozantinib\n                         60 mg            60 mg        1 x 60 mg        365,0        365 x 60 mg\n  + Best-\n                         Patientenindividuell unterschiedlich\n  Supportive-Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2020-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, alle 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "14 Tage + Best-Supportive-",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cabozantinib kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "480-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D VAS 119 1,87 131 1,48 0,810",
+          "EQ-5D VAS 119 1,91 131 1,58 0,846",
+          "EQ-5D VAS 197 2,96 95 1,87 0,723",
+          "EQ-5D VAS 197 2,96 95 1,87 0,715",
+          "EQ-5D VAS 316 2,83 226 1,64 0,769",
+          "EQ-5D VAS 316 2,86 226 1,64 0,782"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "480-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Endpunkt nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "480-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungeng",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 50,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "480-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil in der Symptomatik",
+            "statement_de": "Vorteil in der Symptomatik",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 7 mm",
+        "arm_columns": [
+          {
+            "N": 119,
+            "events": 64,
+            "percent": 53.8,
+            "median_cell_de": "1,87"
+          },
+          {
+            "N": 131,
+            "events": 69,
+            "percent": 52.7,
+            "median_cell_de": "1,48"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.81,
+          "ci95": [
+            0.547,
+            1.143
+          ],
+          "p_value": 0.2179,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 45,
+            "last_line": 47,
+            "text_de": "EQ-5D VAS               119         1,87          131           1,48              0,810\nMID ≥ 7 mm                      [1,51; 2,96]                [1,45; 1,68]      [0,547; 1,143]\n                                 64 (53,8)                   69 (52,7)            0,2179"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 16,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 10 mm",
+        "arm_columns": [
+          {
+            "N": 119,
+            "events": 63,
+            "percent": 52.9,
+            "median_cell_de": "1,91"
+          },
+          {
+            "N": 131,
+            "events": 66,
+            "percent": 50.4,
+            "median_cell_de": "1,58"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.846,
+          "ci95": [
+            0.596,
+            1.2
+          ],
+          "p_value": 0.3276,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 48,
+            "last_line": 50,
+            "text_de": "EQ-5D VAS               119         1,91          131           1,58              0,846\nMID ≥ 10 mm                     [1,51; 2,96]                [1,48; 1,84]      [0,596; 1,200]\n                                 63 (52,9)                   66 (50,4)            0,3276"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 16,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 7 mm",
+        "arm_columns": [
+          {
+            "N": 197,
+            "events": 96,
+            "percent": 48.7,
+            "median_cell_de": "2,96"
+          },
+          {
+            "N": 95,
+            "events": 42,
+            "percent": 44.2,
+            "median_cell_de": "1,87"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.723,
+          "ci95": [
+            0.498,
+            1.049
+          ],
+          "p_value": 0.0851,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 17,
+            "last_line": 19,
+            "text_de": "EQ-5D VAS               197         2,96          95            1,87              0,723\nMID ≥ 7 mm                      [2,79; 4,67]                [1,54; 2,79]      [0,498; 1,049]\n                                 96 (48,7)                   42 (44,2)            0,0851"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 10 mm",
+        "arm_columns": [
+          {
+            "N": 197,
+            "events": 96,
+            "percent": 48.7,
+            "median_cell_de": "2,96"
+          },
+          {
+            "N": 95,
+            "events": 42,
+            "percent": 44.2,
+            "median_cell_de": "1,87"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.715,
+          "ci95": [
+            0.493,
+            1.037
+          ],
+          "p_value": 0.0753,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 20,
+            "last_line": 22,
+            "text_de": "EQ-5D VAS               197         2,96          95            1,87              0,715\nMID ≥ 10 mm                     [2,79; 4,67]                [1,54; 2,79]      [0,493; 1,037]\n                                 96 (48,7)                   42 (44,2)            0,0753"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 7 mm",
+        "arm_columns": [
+          {
+            "N": 316,
+            "events": 160,
+            "percent": 50.6,
+            "median_cell_de": "2,83"
+          },
+          {
+            "N": 226,
+            "events": 111,
+            "percent": 49.1,
+            "median_cell_de": "1,64"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.769,
+          "ci95": [
+            0.596,
+            0.991
+          ],
+          "p_value": 0.0388,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 26,
+            "text_de": "EQ-5D VAS               316         2,83          226           1,64              0,769\nMID ≥ 7 mm                      [2,33; 3,25]                [1,48; 1,87]      [0,596; 0,991]\n                                 160 (50,6)                  111 (49,1)           0,0388"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "EQ-5D VAS MID ≥ 10 mm",
+        "arm_columns": [
+          {
+            "N": 316,
+            "events": 159,
+            "percent": 50.3,
+            "median_cell_de": "2,86"
+          },
+          {
+            "N": 226,
+            "events": 108,
+            "percent": 47.8,
+            "median_cell_de": "1,64"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.782,
+          "ci95": [
+            0.605,
+            1.011
+          ],
+          "p_value": 0.055,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 29,
+            "text_de": "EQ-5D VAS               316         2,86          226           1,64              0,782\nMID ≥ 10 mm                     [2,33; 3,29]                [1,51; 1,94]      [0,605; 1,011]\n                                 159 (50,3)                  108 (47,8)           0,0550"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 15,
+            "text_de": "Endpunkt                 Ramucirumab + BSC              Placebo + BSC        Ramucirumab +\n                                                                             BSC vs. Placebo\n                                                                                 + BSC\n                        N        Mediane          N         Mediane            Hazard Ratio\n                              Überlebenszeit in          Überlebenszeit in       [95 %-KI]\n                                 Monaten                    Monaten               p-Werta\n                                 [95 %-KI]                  [95 %-KI]             Absolute\n                                                                              Differenz (AD)b\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 45,
+        "mention_de": "EQ-5D VAS 119 1,87 131 1,48 0,810",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 48,
+        "mention_de": "EQ-5D VAS 119 1,91 131 1,58 0,846",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 17,
+        "mention_de": "EQ-5D VAS 197 2,96 95 1,87 0,723",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 20,
+        "mention_de": "EQ-5D VAS 197 2,96 95 1,87 0,715",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 24,
+        "mention_de": "EQ-5D VAS 316 2,83 226 1,64 0,769",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "480-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-474-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 27,
+        "mention_de": "EQ-5D VAS 316 2,86 226 1,64 0,782",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2019-09-01-D-474-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Check reported estimate against table",
+      "note": "Decision pp. 7–8 report 31 events (11.7%) among 316 patients for the pooled injury category, inconsistent with the separate counts of 11 and 26. Omit this disputed estimate.",
+      "handling": "Keep the agency interpretation and the figures as documented. Leave omitted estimates blank and do not repair numbers by calculation.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Numerical inconsistency",
+      "input_sha256": "b31bc62653e3bba2c35d5ab77a9b77784d582c02df957adfc4a6552ff55be54a"
+    },
+    {
+      "id": "DE-GBA-2019-09-01-D-474-E02",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 6 labels the severe event total grades 3 or 4 while Reasons p. 7 uses grade ≥3. Preserve the qualitative assessment and use separate serious event data.",
+      "handling": "Retain the study-specific definition and the differing table label. Do not pool across grade definitions without checking the source.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Event severity threshold",
+      "input_sha256": "b31bc62653e3bba2c35d5ab77a9b77784d582c02df957adfc4a6552ff55be54a"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2019-09-01-D-474-E01",
+      "DE-GBA-2019-09-01-D-474-E02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/480/",
+      "sha256": "ba2c516ba7f4a87aac28133d86ab689e4b129340903934c8d0c3615075a911d5"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4168/2020-02-20_AM-RL-XII_Ramucirumab_D-474_BAnz.pdf",
+      "sha256": "bd16282e1eaaff180853b6159c35b0eb00d953537aded2517a7a1f5b7a63320d",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6359/2020-02-20_AM-RL-XII_Ramucirumab_D-474_TrG.pdf",
+      "sha256": "47b7dc044d22822633db162e7b6a8641fbe6adcb531492c7296be46f474d952d",
+      "pages": 14
+    }
+  }
+}

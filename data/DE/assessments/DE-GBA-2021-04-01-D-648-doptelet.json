@@ -1,0 +1,1126 @@
+{
+  "record_id": "DE-GBA-2021-04-01-D-648",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Doptelet",
+    "indication": "Adults with severe thrombocytopenia from chronic liver disease undergoing a planned invasive procedure",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Doptelet",
+    "active_substance": "Avatrombopag",
+    "company": "Swedish Orphan Biovitrum GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Avatrombopag"
+  },
+  "indication": {
+    "population": "Adults with severe thrombocytopenia from chronic liver disease undergoing a planned invasive procedure",
+    "approved_wording_de": "Doptelet wird angewendet zur Behandlung einer schweren Thrombozytopenie bei erwachsenen Patienten mit chronischer Lebererkrankung, bei denen ein invasiver Eingriff geplant ist. Anwendungsgebiet (laut Zulassung vom 18. Januar 2021): Doptelet wird angewendet zur Behandlung von primärer chronischer Immunthrombozytopenie (ITP) bei erwachsenen Patienten, die auf andere Therapien (z. B. Kortikosteroide, Immunglobuline) nicht ansprechen.",
+    "decision_scope_de": "Doptelet wird angewendet zur Behandlung einer schweren Thrombozytopenie bei erwachsenen Patienten mit chronischer Lebererkrankung, bei denen ein invasiver Eingriff geplant ist.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Avatrombopag (Thrombozytopenie bei chronischer Lebererkrankung)",
+    "disease": "Severe thrombocytopenia in chronic liver disease",
+    "regimen": "Avatrombopag before an invasive procedure",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-04-01-D-648",
+    "decision_date": "2021-09-16",
+    "procedure_start": "2021-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5024/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "16.09.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/doptelet",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with severe thrombocytopenia from chronic liver disease undergoing a planned invasive procedure",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting with individualised platelet transfusions as indicated",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1790,
+        "high": 24130,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ADAPT-1 and ADAPT-2"
+      ],
+      "lead_trial_ids": [
+        "ADAPT-1 and ADAPT-2"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Need for prophylactic transfusion undocumented",
+          "Short follow-up"
+        ],
+        "decision_drivers": [
+          "Fewer transfusions did not establish patient benefit",
+          "No clear bleeding reduction"
+        ],
+        "decision_rationale": "In ADAPT-1 and ADAPT-2, 111/149 (74.5%) versus 24/82 (29.3%) and 101/128 (78.9%) versus 26/76 (34.2%) avoided both platelet transfusion and bleeding rescue through seven days after the planned procedure, pooled risk ratio 2.42 (95% CI 1.91–3.07), p < 0.001. The G-BA could not verify individual indications for transfusion or infer avoidance of long-term complications from this short comparison.\n\nWHO grade ≥2 bleeding occurred in 9/149 (6.0%) versus 4/82 (4.9%) and 2/128 (1.6%) versus 2/76 (2.6%), pooled risk ratio 1.03 (95% CI 0.39–2.72), p = 0.957. Follow-up ended within 35 days of randomisation.\n\nMortality, serious events, thromboembolism and discontinuations showed no significant difference. Quality of life was unmeasured. Added benefit over watchful waiting remained unproven.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Transfusion avoidance",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Bleeding",
+            "evidence_paths": [
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Watchful waiting with individualised platelet transfusions as indicated",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-04-01-D-648-01",
+      "label": "a",
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, bei denen ein invasiver Eingriff geplant ist",
+      "agency_comparator_de": "Beobachtendes Abwarten",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Avatrombopag gegenüber beobachtendem Abwarten:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ADAPT-1 and ADAPT-2",
+      "name": "ADAPT-1 and ADAPT-2",
+      "evidence_status": "accepted_direct",
+      "role": "Pooled phase III comparisons with transfusion permitted when clinically indicated.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with severe thrombocytopenia from chronic liver disease undergoing a planned invasive procedure",
+        "data_cutoff": null,
+        "intervention": "Avatrombopag",
+        "trial_control_arms": [
+          "Placebo with observation"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "No platelet transfusion or rescue intervention for bleeding"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "No platelet transfusion or bleeding rescue",
+          "population": "ADAPT-1 and ADAPT-2",
+          "timing": "Randomisation to seven days after planned procedure",
+          "intervention": "111/149 (74.5%) and 101/128 (78.9%)",
+          "control": "24/82 (29.3%) and 26/76 (34.2%)",
+          "contrast": "Pooled risk ratio 2.42 (95% CI 1.91–3.07), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-648-01"
+          ]
+        },
+        {
+          "endpoint": "WHO grade ≥2 bleeding",
+          "population": "ADAPT-1 and ADAPT-2",
+          "timing": "Trial observation up to 35 days after randomisation",
+          "intervention": "9/149 (6.0%) and 2/128 (1.6%)",
+          "control": "4/82 (4.9%) and 2/76 (2.6%)",
+          "contrast": "Pooled risk ratio 1.03 (95% CI 0.39–2.72), p = 0.957",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-04-01-D-648-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-04-01-D-648-01",
+      "comparator": "Watchful waiting with individualised platelet transfusions as indicated",
+      "currency": "EUR",
+      "price_date": "2021-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Avatrombopag before an invasive procedure",
+        "amount": null,
+        "low": 1189.38,
+        "high": 5305.59,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Avatrombopag",
+            "label_de": "Avatrombopag",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1189.38,
+            "high": 5305.59,
+            "value_de": "1 189,38 € - 5 305,59 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting with individualised platelet transfusions as indicated",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Beobachtendes Abwarten",
+            "label_de": "Beobachtendes Abwarten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich 3",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation assumes one to three invasive procedures per patient. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, bei denen ein invasiver Eingriff geplant ist",
+      "alternative_de": "Avatrombopag",
+      "label_de": "Avatrombopag",
+      "subheading_de": null,
+      "row_de": "Avatrombopag                                        1 189,38 € - 5 305,59 € 2",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1189.38,
+      "high": 5305.59,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 189,38 € - 5 305,59 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-648-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, bei denen ein invasiver Eingriff geplant ist",
+      "alternative_de": "Beobachtendes Abwarten",
+      "label_de": "Beobachtendes Abwarten",
+      "subheading_de": null,
+      "row_de": "Beobachtendes Abwarten                              Patientenindividuell unterschiedlich 3",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich 3",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-04-01-D-648-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einer schweren Thrombozytopenie aufgrund einer chronischen Lebererkrankung, bei denen ein invasiver Eingriff geplant ist",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n    Bezeichnung der        Dosierung/ Dosis/                Verbrauch           Behand-         Jahresdurchs\n    Therapie               Anwendung Patientin              nach                lungstage/      chnitts-\n                                      bzw.                  Wirkstärke/         Patientin       verbrauch\n                                      Patient/              Behandlungs-        bzw.            nach\n                                      Behand-               tag                 Patient/        Wirkstärke\n                                      lungstage                                 Jahr\n\n    Zu bewertendes Arzneimittel\n    Avatrombopag7          40 mg –           40 mg –        2 x 20 mg –         5 - 15          10 x 20 mg –\n                           60 mg             60 mg          3 x 20 mg                           45 x 20 mg\n\n    Zweckmäßige Vergleichstherapie\n    Beobachtendes          Patientenindividuell unterschiedlich8\n    Abwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation assumes one to three invasive procedures per patient.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Avatrombopag7 1x täglich 1-3 5 5 - 15",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "668-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten 1:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "668-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "668-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "• Randomisierte, doppelblinde Phase III-Studie ADAPT-1: Avatrombopag versus Placebo",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "668-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "668-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "668-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Wurde in den Studien ADAPT-1 und ADAPT-2 nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "668-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (UE; ergänzend dargestellt)f",
+            "line": 38,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "668-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "a Berechnung des IQWiG aus separaten Angaben pro Kohorte mit niedrigem bzw. höherem"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "668-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "668-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-04-01-D-648-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 32,
+        "mention_de": "a Berechnung des IQWiG aus separaten Angaben pro Kohorte mit niedrigem bzw. höherem",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/668/",
+      "sha256": "d2450743461a77bc4b28625977717650d87a0a6a22f76474cf00655440776d94"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5024/2021-09-16_AM-RL-XII_Avatrombopag_D-648_BAnz.pdf",
+      "sha256": "733fff7e0679ab684ea9baa4af0758662e42b517fe9b34d794ae43986610feaa",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7849/2021-09-16_AM-RL-XII_Avatrombopag_D-648_TrG.pdf",
+      "sha256": "72208ec57c8c18bbdf78d3f1827e70deeaf849437589f9eb1338601ea13289d9",
+      "pages": 16
+    }
+  }
+}

@@ -1,0 +1,1306 @@
+{
+  "record_id": "DE-GBA-2022-04-01-D-800",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Ngenla",
+    "indication": "Children and adolescents aged ≥3 with growth failure due to insufficient growth hormone secretion, bone age ≤14 years in girls or ≤16 years in boys",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Ngenla",
+    "active_substance": "Somatrogon",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Somatrogon"
+  },
+  "indication": {
+    "population": "Children and adolescents aged ≥3 with growth failure due to insufficient growth hormone secretion, bone age ≤14 years in girls or ≤16 years in boys",
+    "approved_wording_de": "Ngenla wird für die Behandlung von Kindern und Jugendlichen ab einem Alter von 3 Jahren mit Wachstumsstörung durch unzureichende Ausschüttung von Wachstumshormon angewendet.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Somatrogon (Wachstumsstörung durch Wachstumshormonmangel, ≥ 3 bis < 18 Jahre)",
+    "disease": "Growth hormone deficiency",
+    "regimen": "Somatrogon",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-04-01-D-800",
+    "decision_date": "2022-09-15",
+    "procedure_start": "2022-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5619/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "15.09.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ngenla",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children and adolescents aged ≥3 with growth failure due to insufficient growth hormone secretion, bone age ≤14 years in girls or ≤16 years in boys",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 5710,
+        "high": 6550,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CP-4-006"
+      ],
+      "lead_trial_ids": [
+        "CP-4-006"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Open trial",
+          "Growth hormone testing threshold differed from guidelines",
+          "Older bone ages underrepresented"
+        ],
+        "decision_drivers": [
+          "No demonstrable difference in standardised height or quality of life",
+          "No overall safety advantage"
+        ],
+        "decision_rationale": "CP-4-006 compared weekly somatrogon with daily Genotropin. At month 12 the adjusted height z-score gains were 0.92 versus 0.87, difference 0.05 (95% CI −0.06 to 0.16), p = 0.388. Measurements were available for 108/109 versus 113/115 children. Annual growth velocity, the primary endpoint, was supplementary.\n\nWhere validated translations were available, children aged seven or older reported quality of life and parents answered for younger children. At 12 months 17/49 (34.7%) versus 14/59 (23.7%) improved by ≥15 QoLISSY points, risk ratio 1.43 (95% CI 0.81–2.50), p = 0.218. This did not establish an advantage.\n\nInjection-site pain was more frequent over 12 months, 43/109 (39.4%) versus 29/115 (25.2%), risk ratio 1.37 (95% CI 1.02–1.85), p = 0.021. Serious and severe events and treatment discontinuation did not differ significantly. The G-BA found no net safety difference.\n\nThe open design, eligibility based on peak growth hormone ≤10 ng/mL despite a guideline threshold below 8, and uncertain applicability to older bone ages limited confidence. The G-BA found a hint of non-quantifiable statutory orphan-drug benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Growth",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Local tolerability",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2022-04-01-D-800-01",
+      "label": "a",
+      "population_de": "Kinder und Jugendliche ab 3 Jahren mit Wachstumsstörung durch unzureichende Ausschüttung von Wachstumshormon",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Somatrogon:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CP-4-006",
+      "name": "CP-4-006",
+      "evidence_status": "accepted_direct",
+      "role": "Randomised comparison before the uncontrolled extension",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Girls aged 3 to under 11 and boys aged 3 to under 12 with growth hormone deficiency",
+        "data_cutoff": null,
+        "intervention": "Somatrogon 0.66 mg/kg weekly",
+        "trial_control_arms": [
+          "Genotropin 0.034 mg/kg daily"
+        ],
+        "randomised_n": 224,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Annual height velocity after 12 months, supplementary"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Change in height z-score",
+          "population": "CP-4-006",
+          "timing": "12 months",
+          "intervention": "+0.92 (108 month-12 values)",
+          "control": "+0.87 (113 month-12 values)",
+          "contrast": "Least-squares mean difference 0.05 (95% CI −0.06 to 0.16), p = 0.388",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-01-D-800-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Injection-site pain",
+          "population": "CP-4-006",
+          "timing": "12 months",
+          "intervention": "43/109 (39.4%)",
+          "control": "29/115 (25.2%)",
+          "contrast": "Risk ratio 1.37 (95% CI 1.02–1.85), p = 0.021",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-01-D-800-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "QoLISSY gain ≥15 points",
+          "population": "CP-4-006 countries with validated translations",
+          "timing": "12 months",
+          "intervention": "17/49 (34.7%)",
+          "control": "14/59 (23.7%)",
+          "contrast": "Risk ratio 1.43 (95% CI 0.81–2.50), p = 0.218",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-01-D-800-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35405011/",
+        "publication_title": "Efficacy and Safety of Weekly Somatrogon vs Daily Somatropin in Children With Growth Hormone Deficiency: A Phase 3 Study.",
+        "registry_id": "NCT02968004",
+        "registry": "https://clinicaltrials.gov/study/NCT02968004",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-04-01-D-800-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Somatrogon",
+        "amount": null,
+        "low": 13899.84,
+        "high": 56051.85,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Somatrogon",
+            "label_de": "Somatrogon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-08-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 13899.84,
+            "high": 56051.85,
+            "value_de": "13 899,84 € - 56 051,85 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder und Jugendliche ab einem Alter von 3 Jahren mit Wachstumsstörung durch unzureichende Ausschüttung von Wachstumshormon",
+      "alternative_de": "Somatrogon",
+      "label_de": "Somatrogon",
+      "subheading_de": null,
+      "row_de": "Somatrogon                                       13 899,84 € - 56 051,85 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 13899.84,
+      "high": 56051.85,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "13 899,84 € - 56 051,85 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-01-D-800-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder und Jugendliche ab einem Alter von 3 Jahren mit Wachstumsstörung durch unzureichende Ausschüttung von Wachstumshormon",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße zugrunde gelegt (durchschnittliches\nKörpergewicht eines Kindes mit 3 Jahren: 16,2 kg, durchschnittliches Körpergewicht eines\nJugendlichen mit 17 Jahren: 67,0 kg). 2\n\n\n\n\n2 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": " Bezeichnung der            Dosierung/         Dosis/         Verbrauch nach        Behand-        Jahresdurch-\n Therapie\n                            Anwendung          Patientin      Wirkstärke/           lungstage/     schnitts-\n                                               bzw.           Behandlungstag                       verbrauch\n                                                                                    Patientin\n                                               Patient/                                            nach\n                                                                                    bzw.           Wirkstärke\n                                               Behand-\n                                                                                    Patient/\n                                               lungstage\n                                                                                    Jahr\n\n Zu bewertendes Arzneimittel\n\n Somatrogon                 Patientinnen und Patienten ≥ 3 – unter 4 Jahre\n\n                            0,66 mg/ KG        10,7 mg        10,8 mg 3             52,1           52,1 x\n                            = 10,7 mg                                                              10,8 mg\n\n                            Patientinnen und Patienten ≥ 17 – unter 18 Jahre\n\n                            0,66 mg/ KG        44.2 mg        44,0 mg 4             52,1           52,1 x\n                            = 44,2 mg                                                              44,0 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder und Jugendliche ab einem Alter von 3 Jahren mit Wachstumsstörung durch unzureichende Ausschüttung von Wachstumshormon",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Somatrogon 1 x alle 7 Tage 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Körpergewicht eines Kindes mit 3 Jahren: 16,2 kg, durchschnittliches Körpergewicht eines Jugendlichen mit 17 Jahren: 67,0 kg). 2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Jugendlichen mit 17 Jahren: 67,0 kg). 2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Somatrogon Patientinnen und Patienten ≥ 3 – unter 4 Jahre 0,66 mg/ KG 10,7 mg 10,8 mg 3 52,1 52,1 x",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patientinnen und Patienten ≥ 17 – unter 18 Jahre 0,66 mg/ KG 44.2 mg 44,0 mg 4 52,1 52,1 x",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "815-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "815-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "815-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie CP-4-006: offene RCT, Somatrogon vs. Genotropin, 12 Monate",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "815-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "815-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Wachstumsgeschwindigkeit [cm/Jahr]b) (ergänzend dargestellt)",
+            "line": 20,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "815-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "815-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 16,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0,
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "815-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Ergebnisse für die Baseline-Werte liegen für 109 Personen im Somatrogon-Arm und 115 im",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 109,
+            "events": 3,
+            "percent": 2.8
+          },
+          {
+            "N": 115,
+            "events": 2,
+            "percent": 1.7
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.99,
+          "ci95": [
+            0.45,
+            8.72
+          ],
+          "p_value": 0.229,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 18,
+            "last_line": 20,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        109        3 (2,8)             115        2 (1,7)               1,99 [0,45; 8,72];\n                                                                                            0,229"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 8,
+            "text_de": "  Endpunkt                                                                               Genotropin"
+          },
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 15,
+            "text_de": "                         N                             N                                     RRc)\n                              Patientinnen und               Patientinnen und\n                                                                                          [95 %-KI];\n                               Patienten mit                  Patienten mit\n                                                                                           p-Wert\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "815-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 109,
+            "events": 1,
+            "percent": 0.9
+          },
+          {
+            "N": 115,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 6.0,
+          "ci95": [
+            0.31,
+            116.61
+          ],
+          "p_value": 0.127,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 26,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        109        1 (0,9)             115         0 (0)              6,00 [0,31; 116,61];\n                                                                                             0,127"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 8,
+            "text_de": "  Endpunkt                                                                               Genotropin"
+          },
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 15,
+            "text_de": "                         N                             N                                     RRc)\n                              Patientinnen und               Patientinnen und\n                                                                                          [95 %-KI];\n                               Patienten mit                  Patienten mit\n                                                                                           p-Wert\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "815-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-01-D-800-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/815/",
+      "sha256": "1c3c990fc25067bb28bd0fe0104ac4581e57e5478dead1059f7a4a6aad468039"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5619/2022-09-15_AM-RL-XII_Somatrogon_D-800_BAnz.pdf",
+      "sha256": "fc574f4276ba98505aa76e2c608b78f8f4d3a0b74604e2ee34d532fd37102b96",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8822/2022-09-15_AM-RL-XII_Somatrogon_D-800_TrG.pdf",
+      "sha256": "9522e9c2f9a00cfd59c77cd127801c71028ffad4217b5a7100f7650fc425da2d",
+      "pages": 13
+    }
+  }
+}

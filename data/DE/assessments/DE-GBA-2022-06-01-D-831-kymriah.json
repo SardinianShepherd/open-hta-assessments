@@ -1,0 +1,1376 @@
+{
+  "record_id": "DE-GBA-2022-06-01-D-831",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Kymriah",
+    "indication": "Adults with relapsed or refractory follicular lymphoma after at least two systemic treatments",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Kymriah",
+    "active_substance": "Tisagenlecleucel",
+    "company": "Novartis Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tisagenlecleucel"
+  },
+  "indication": {
+    "population": "Adults with relapsed or refractory follicular lymphoma after at least two systemic treatments",
+    "approved_wording_de": "Kymriah wird angewendet zur Behandlung von erwachsenen Patienten mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tisagenlecleucel (Neues Anwendungsgebiet: Follikuläres Lymphom, vorbehandelte Patienten)",
+    "disease": "Follicular lymphoma",
+    "regimen": "Tisagenlecleucel",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-06-01-D-831",
+    "decision_date": "2022-12-01",
+    "procedure_start": "2022-06-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5751/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "01.12.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kymriah",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory follicular lymphoma after at least two systemic treatments",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 650,
+        "high": 690,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ELARA",
+        "ReCORD-FL"
+      ],
+      "lead_trial_ids": [
+        "ELARA"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No concurrent control",
+          "Early loss of patient reports"
+        ],
+        "decision_drivers": [
+          "Inadequate adjustment for prognostic factors"
+        ],
+        "decision_rationale": "At the August 2021 cut after median observation of 19.5 months, 10/98 ELARA participants (10.2%) had died. Estimated 18-month survival was 93.2% (95% CI 85.5–96.9). Between infusion and week eight, 27/97 recipients (27.8%) had serious adverse events and 69/97 (71.1%) had grade 3 or higher events. Questionnaire returns fell below 70% by month three.\n\nThe ReCORD-FL comparison left important prognostic differences unresolved after propensity weighting. The unweighted findings could still be explained by bias.\n\nELARA alone could not quantify a comparative effect. The G-BA recorded a hint of non-quantifiable added benefit for this orphan indication.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Clinical observations",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Evidence limitations",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2022-06-01-D-831-01",
+      "label": "a",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Tisagenlecleucel:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ELARA",
+      "name": "ELARA",
+      "evidence_status": "descriptive",
+      "role": "Multicentre study, 98 enrolled and 97 infused.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Adults with relapsed or refractory follicular lymphoma after at least two systemic treatments",
+        "data_cutoff": "2021-08-03",
+        "intervention": "Tisagenlecleucel",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": 97
+      },
+      "primary_endpoints": [
+        "Independent review of complete remission"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "Enrolled patients",
+          "timing": "Median observation 19.5 months at 3 August 2021",
+          "intervention": "10/98 deaths (10.2%). Kaplan–Meier survival at month 18 was 93.2% (95% CI 85.5–96.9).",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-06-01-D-831-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious events and grade 3 or higher events",
+          "population": "Infused patients",
+          "timing": "Infusion to week 8",
+          "intervention": "27/97 serious (27.8%), 69/97 grade 3 or higher (71.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-06-01-D-831-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34921238/",
+        "publication_title": "Tisagenlecleucel in adult relapsed or refractory follicular lymphoma: the phase 2 ELARA trial.",
+        "registry_id": "NCT03568461",
+        "registry": "https://clinicaltrials.gov/study/NCT03568461",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ReCORD-FL",
+      "name": "ReCORD-FL",
+      "evidence_status": "excluded",
+      "role": "External cohort. Incomplete ascertainment of prognostic factors precluded credible propensity weighting.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-06-01-D-831-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-11-01",
+      "unit": "per_patient_once",
+      "intervention": {
+        "name": "Tisagenlecleucel",
+        "amount": 265000.0,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tisagenlecleucel 2,3",
+            "label_de": "Tisagenlecleucel 2,3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-11-01",
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 265000.0,
+            "low": null,
+            "high": null,
+            "value_de": "265 000,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input. The G-BA uses the manufacturer’s direct selling price for tisagenlecleucel. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "alternative_de": "Tisagenlecleucel 2,3",
+      "label_de": "Tisagenlecleucel 2,3",
+      "subheading_de": null,
+      "row_de": "Tisagenlecleucel 2,3                                  265 000,00 €",
+      "row_type": "price_line",
+      "amount": 265000.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "265 000,00 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2022-11-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "role_basis": "single_block_with_named_intervention",
+      "group_ids": [
+        "DE-GBA-2022-06-01-D-831-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "alternative_de": null,
+      "label_de": "Lymphozytendepletion",
+      "subheading_de": null,
+      "row_de": "Lymphozytendepletion                                  395,40 €",
+      "row_type": "additional_service",
+      "amount": 395.4,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "395,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "role_basis": "single_block_with_named_intervention"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "alternative_de": null,
+      "label_de": "Prämedikation",
+      "subheading_de": null,
+      "row_de": "Prämedikation                                         Nicht bezifferbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "Nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "role_basis": "single_block_with_named_intervention"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Fludarabin        Zuschlag für die Herstellung                    100 €        3             3              300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "role_basis": "consult_source_table",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom (FL) nach zwei oder mehr Linien einer systemischen Therapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cyclophosphamid Zuschlag für die Herstellung                      100 €        3             3              300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "role_basis": "consult_source_table",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nIm Folgenden wird der Verbrauch an Infusionsbeuteln entsprechend den Angaben der\nFachinformation dargestellt. Diese werden dem Patienten in Abhängigkeit der Zellzahl pro\nInfusionsbeutel im Rahmen einer einmaligen Infusion verabreicht. Die Jahrestherapiekosten\nvon Tisagenlecleucel sind unabhängig von der konkreten Anzahl der verbrauchten\nInfusionsbeutel.\n\n Bezeichnung der          Dosierung/       Dosis/       Verbrauch nach   Behand-      Jahresdurchsc\n Therapie                 Anwendung        Patientin    Wirkstärke/      lungstage/   hnitts-\n                                           bzw.         Behandlungstag   Patientin    verbrauch\n                                           Patient/                      bzw.         nach\n                                           Behand-                       Patient/     Wirkstärke\n                                           lungstage                     Jahr\n\n Zu bewertendes Arzneimittel\n Tisagenlecleucel         0,6 bis 6 x      0,6 bis 6    1 oder           1            1 oder\n                          108 CAR-         x 108        mehrere                       mehrere\n                          positive         CAR-         Infusions-                    Infusions-\n                          lebens-          positive     beutel                        beutel\n                          fähige T-        lebens-\n                          Zellen           fähige T-\n                                           Zellen"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-11-01"
+    ],
+    "reasons_medicine_dates": [
+      "2022-10-01",
+      "2022-11-01"
+    ],
+    "service_pack_dates": [
+      "2022-11-01"
+    ],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-11-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. November 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-10-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Oktober 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-11-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. November 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_pack",
+        "date": "2022-11-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. November 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_once",
+    "assessment": "annual_heading_with_single_use_input",
+    "interpretation": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input. The G-BA uses the manufacturer’s direct selling price for tisagenlecleucel.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Tisagenlecleucel wird entsprechend der Angaben in der Fachinformation als einmalige intravenöse Infusion verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Tisagenlecleucel Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Infusionsbeutel im Rahmen einer einmaligen Infusion verabreicht. Die Jahrestherapiekosten von Tisagenlecleucel sind unabhängig von der konkreten Anzahl der verbrauchten",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "bevorzugt ein Schema aus Fludarabin (täglich 25 mg/m2 intravenös über 3 Tage) und Cyclophosphamid (täglich 250 mg/m2 intravenös über 3 Tage) verwendet werden. Bei",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Cyclophosphamid (täglich 250 mg/m2 intravenös über 3 Tage) verwendet werden. Bei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF) wurden",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Art der Leistung Kosten Kosten nach Kosten pro Behandlungs- Kosten pro pro Abzug gesetzlich Leistung tage pro Jahr Patientin/Patient",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "840-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "840-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "840-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ELARA: Nicht-kontrollierte Phase-II-Studie, Datenschnitt vom 03.08.2021",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "840-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "840-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ 5D-VAS"
+        ],
+        "availability_statements_de": [
+          "Es liegen keine verwertbaren Daten vor."
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Komplettremissionsrate (ergänzend IRC Ärztliches Prüfpersonala",
+            "line": 9,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "840-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "FACT-Lym",
+          "SF-36"
+        ],
+        "availability_statements_de": [
+          "Es liegen keine verwertbaren Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "840-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "840-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "840-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 13,
+        "mention_de": "EQ 5D-VAS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "840-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 20,
+        "mention_de": "FACT-Lym",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "840-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-06-01-D-831-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 22,
+        "mention_de": "SF-36",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "gba-840-cost-price_dates",
+      "category": "price_dates",
+      "issue": "The decision and reasoning each report Lauer-Taxe dates. The sets differ.",
+      "status": "documented",
+      "field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "handling": "Retain the published totals and component-specific dates. Do not infer a single date across items or reprice the assessment.",
+      "sources": [
+        {
+          "component": "decision_medicine",
+          "date": "2022-11-01",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. November 2022)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_calculation",
+          "date": "2022-10-01",
+          "anchor_de": "Lauer-Taxe (Stand: 1. Oktober 2022).",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2022-11-01",
+          "anchor_de": "Stand Lauer-Taxe: 1. November 2022",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Decision p. 9 gives 2022-11-01. Reasons p. 13 gives 2022-10-01. Reasons p. 14 gives 2022-11-01. Check the price date for each item.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both sources separately. Verify applicable population, medicine and service dates.",
+      "previous_field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Pricing basis",
+      "input_sha256": "439157b9dbeaf5deaf4260a7f179e4d107a0cec7cf4f0f7e2b1de73fac5fec16"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "gba-840-cost-price_dates"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/840/",
+      "sha256": "f173b60ad55470b1850a545ac21f9f98a02f1478e91cad29a8c9e42223a3ec9f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5751/2022-12-01_AM-RL-XII_Tisagenlecleucel_D-831_BAnz.pdf",
+      "sha256": "f4ef32e78497746b4f1ee2c0ee37d5ac79144b6807ec26474b2b3920faede4b9",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9076/2022-12-01_AM-RL-XII_Tisagenlecleucel_D-831_TrG.pdf",
+      "sha256": "c7675e2f6231b6a485b69db763873d5c2924183f5b21b677d174f6a5b8dca4d2",
+      "pages": 18
+    }
+  }
+}

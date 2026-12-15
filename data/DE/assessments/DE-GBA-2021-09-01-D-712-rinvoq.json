@@ -1,0 +1,3015 @@
+{
+  "record_id": "DE-GBA-2021-09-01-D-712",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Rinvoq",
+    "indication": "Patients aged ≥12 years with moderate to severe atopic dermatitis eligible for continuous systemic therapy",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Rinvoq",
+    "active_substance": "Upadacitinib",
+    "company": "AbbVie Deutschland GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Upadacitinib"
+  },
+  "indication": {
+    "population": "Patients aged ≥12 years with moderate to severe atopic dermatitis eligible for continuous systemic therapy",
+    "approved_wording_de": "Rinvoq wird angewendet zur Behandlung der mittelschweren bis schweren atopischen Dermatitis bei Erwachsenen und Jugendlichen ab 12 Jahren, die für eine systemische Therapie infrage kommen.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Upadacitinib (Neues Anwendungsgebiet: atopische Dermatitis, ≥ 12 Jahre)",
+    "disease": "Atopic dermatitis",
+    "regimen": "Upadacitinib",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-09-01-D-712",
+    "decision_date": "2022-02-17",
+    "procedure_start": "2021-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5283/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "17.02.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rinvoq",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with moderate to severe atopic dermatitis eligible for continuous systemic therapy for whom 30 mg upadacitinib is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 57,300–62,600 across all dose and age groups combined. No separate count.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 57300,
+          "high": 62600,
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01",
+            "DE-GBA-2021-09-01-D-712-02",
+            "DE-GBA-2021-09-01-D-712-03"
+          ]
+        }
+      },
+      "trial_ids": [
+        "Heads-Up"
+      ],
+      "lead_trial_ids": [
+        "Heads-Up"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No reduction to 15 mg after adequate response",
+          "Quality of life not measured"
+        ],
+        "decision_drivers": [
+          "More complete remission and itch relief",
+          "More severe adverse events"
+        ],
+        "decision_rationale": "At 24 weeks in Heads-Up, upadacitinib 30 mg produced more complete clearance (EASI 100) than dupilumab, 100/348 (28.7%) versus 48/344 (14.0%), risk ratio 2.05 (95% CI 1.50–2.79), p <0.001. More patients reported no itch on the worst-pruritus scale, 92/348 (26.4%) versus 29/344 (8.4%), risk ratio 3.14 (95% CI 2.12–4.63), p <0.001. The EASI 75 response showed no significant difference. Health-related quality of life was not measured.\n\nGrade 3 or worse events excluding atopic dermatitis increased, 29/348 (8.3%) versus 13/344 (3.8%), risk ratio 2.21 (95% CI 1.17–4.17), p = 0.015. Serious events and withdrawals showed no significant difference. Infections and acne favoured dupilumab, whereas conjunctivitis and eye disorders favoured upadacitinib.\n\nThe G-BA judged remission and symptom relief to outweigh these harms and found an indication of considerable added benefit. The blinded trial had low overall risk of bias, although responders could not reduce to 15 mg as in practice.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Clearance and itch",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Severe events",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-09-01-D-712-01",
+      "label": "a",
+      "population_de": "Erwachsene mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen, für die 30 mg Upadacitinib die geeignete Dosis darstellt",
+      "parent_population_de": "Patientinnen und Patienten ab 12 Jahren mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen",
+      "agency_comparator_de": "Die zweckmäßige Vergleichstherapie für Upadacitinib zur Behandlung von mittelschwerer bis schwerer atopischer Dermatitis bei Patientinnen und Patienten ab 12 Jahren, die für eine kontinuierliche systemische Therapie in Betracht kommen, ist - Dupilumab (ggf. in Kombination mit TCS und/oder TCI)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Upadacitinib gegenüber Dupilumab (ggf. in Kombination mit TCS und/oder TCI):",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑↑",
+          "text_de": "Morbidität ↑↑ Vorteile bei Remission, EASI 90, Juckreiz und patientenberichteter Symptomatik",
+          "statement_de": "Vorteile bei Remission, EASI 90, Juckreiz und patientenberichteter Symptomatik",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteil bei der der Gesamtrate schwerer UEs",
+          "statement_de": "Nachteil bei der der Gesamtrate schwerer UEs",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with moderate to severe atopic dermatitis eligible for continuous systemic therapy for whom 15 mg upadacitinib is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 57,300–62,600 across all dose and age groups combined. No separate count.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 57300,
+          "high": 62600,
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01",
+            "DE-GBA-2021-09-01-D-712-02",
+            "DE-GBA-2021-09-01-D-712-03"
+          ]
+        }
+      },
+      "trial_ids": [
+        "Heads-Up"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Only the 30 mg dose studied"
+        ],
+        "decision_drivers": [
+          "No trial of the required dose against dupilumab"
+        ],
+        "decision_rationale": "Heads-Up did not test 15 mg against dupilumab or permit a reduction after response. The higher-dose results could not establish benefit at 15 mg.\n\nAdded benefit at the lower adult dose was unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-09-01-D-712-02",
+      "label": "b",
+      "population_de": "Erwachsene mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen, für die 15 mg Upadacitinib die geeignete Dosis darstellt",
+      "parent_population_de": "Patientinnen und Patienten ab 12 Jahren mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen",
+      "agency_comparator_de": "Die zweckmäßige Vergleichstherapie für Upadacitinib zur Behandlung von mittelschwerer bis schwerer atopischer Dermatitis bei Patientinnen und Patienten ab 12 Jahren, die für eine kontinuierliche systemische Therapie in Betracht kommen, ist - Dupilumab (ggf. in Kombination mit TCS und/oder TCI)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Upadacitinib gegenüber Dupilumab (ggf. in Kombination mit TCS und/oder TCI):",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adolescents aged 12 to <18 years with moderate to severe atopic dermatitis eligible for continuous systemic therapy",
+      "agency_comparators": [
+        {
+          "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 57,300–62,600 across all dose and age groups combined. No separate count.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 57300,
+          "high": 62600,
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01",
+            "DE-GBA-2021-09-01-D-712-02",
+            "DE-GBA-2021-09-01-D-712-03"
+          ]
+        }
+      },
+      "trial_ids": [
+        "Heads-Up"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Heads-Up enrolled adults only"
+        ],
+        "decision_drivers": [
+          "No adolescent comparison"
+        ],
+        "decision_rationale": "Heads-Up excluded people under 18 and no suitable comparison with dupilumab addressed adolescents.\n\nThe G-BA found no proven added benefit in this age group.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/2/agency_comparators",
+              "/patient_groups/2/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-09-01-D-712-03",
+      "label": "c",
+      "population_de": "Jugendliche von 12 Jahren bis < 18 Jahren mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen",
+      "parent_population_de": "Patientinnen und Patienten ab 12 Jahren mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine kontinuierliche systemische Therapie in Frage kommen",
+      "agency_comparator_de": "Die zweckmäßige Vergleichstherapie für Upadacitinib zur Behandlung von mittelschwerer bis schwerer atopischer Dermatitis bei Patientinnen und Patienten ab 12 Jahren, die für eine kontinuierliche systemische Therapie in Betracht kommen, ist - Dupilumab (ggf. in Kombination mit TCS und/oder TCI)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Upadacitinib gegenüber Dupilumab (ggf. in Kombination mit TCS und/oder TCI):",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "Heads-Up",
+      "name": "Heads-Up",
+      "evidence_status": "accepted_direct",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults only, 348 and 344 randomised. Topical rescue permitted.",
+        "data_cutoff": null,
+        "intervention": "Upadacitinib 30 mg daily",
+        "trial_control_arms": [
+          "Dupilumab"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "EASI 75"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "EASI 100 remission",
+          "population": "Adults in Heads-Up",
+          "timing": "24 weeks",
+          "intervention": "100/348 (28.7%)",
+          "control": "48/344 (14.0%)",
+          "contrast": "risk ratio 2.05 (95% CI 1.50–2.79), p <0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Grade ≥3 adverse events excluding atopic dermatitis",
+          "population": "Adults in Heads-Up",
+          "timing": "24 weeks",
+          "intervention": "29/348 (8.3%)",
+          "control": "13/344 (3.8%)",
+          "contrast": "risk ratio 2.21 (95% CI 1.17–4.17), p = 0.015",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "No itch (Worst Pruritus Numeric Rating Scale 0)",
+          "population": "Adults in Heads-Up",
+          "timing": "24 weeks",
+          "intervention": "92/348 (26.4%)",
+          "control": "29/344 (8.4%)",
+          "contrast": "risk ratio 3.14 (95% CI 2.12–4.63), p <0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-712-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34347860/",
+        "publication_title": "Efficacy and Safety of Upadacitinib vs Dupilumab in Adults With Moderate-to-Severe Atopic Dermatitis: A Randomized Clinical Trial.",
+        "registry_id": "NCT03738397",
+        "registry": "https://clinicaltrials.gov/study/NCT03738397",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-09-01-D-712-01",
+      "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+      "currency": "EUR",
+      "price_date": "2022-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Upadacitinib",
+        "amount": null,
+        "low": 15237.78,
+        "high": 30068.46,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Upadacitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 15057.14,
+            "high": 29887.82,
+            "value_de": "15 057,14 € - 29 887,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 15237.78,
+            "high": 30068.46,
+            "value_de": "15 237,78 € - 30 068,46 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "amount": 17796.15,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 17796.15,
+            "low": null,
+            "high": null,
+            "value_de": "17 796,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-09-01-D-712-02",
+      "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+      "currency": "EUR",
+      "price_date": "2022-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Upadacitinib",
+        "amount": null,
+        "low": 15237.78,
+        "high": 30068.46,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Upadacitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 15057.14,
+            "high": 29887.82,
+            "value_de": "15 057,14 € - 29 887,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 15237.78,
+            "high": 30068.46,
+            "value_de": "15 237,78 € - 30 068,46 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "amount": 17796.15,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 17796.15,
+            "low": null,
+            "high": null,
+            "value_de": "17 796,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-09-01-D-712-03",
+      "comparator": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+      "currency": "EUR",
+      "price_date": "2022-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Upadacitinib",
+        "amount": null,
+        "low": 15237.78,
+        "high": 30068.46,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Upadacitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 15057.14,
+            "high": 29887.82,
+            "value_de": "15 057,14 € - 29 887,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 15237.78,
+            "high": 30068.46,
+            "value_de": "15 237,78 € - 30 068,46 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Dupilumab, optionally with topical corticosteroids and/or topical calcineurin inhibitors",
+        "amount": 17796.15,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 17796.15,
+            "low": null,
+            "high": null,
+            "value_de": "17 796,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Upadacitinib",
+      "label_de": "Upadacitinib",
+      "subheading_de": null,
+      "row_de": "Upadacitinib                                     15 057,14 € - 29 887,82 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 15057.14,
+      "high": 29887.82,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "15 057,14 € - 29 887,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-712-01",
+        "DE-GBA-2021-09-01-D-712-02",
+        "DE-GBA-2021-09-01-D-712-03"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Upadacitinib",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                         15 237,78 € - 30 068,46 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 15237.78,
+      "high": 30068.46,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "15 237,78 € - 30 068,46 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-712-01",
+        "DE-GBA-2021-09-01-D-712-02",
+        "DE-GBA-2021-09-01-D-712-03"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Dupilumab",
+      "label_de": "Dupilumab",
+      "subheading_de": null,
+      "row_de": "Dupilumab                                        17 796,15 €",
+      "row_type": "price_line",
+      "amount": 17796.15,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "17 796,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-712-01",
+        "DE-GBA-2021-09-01-D-712-02",
+        "DE-GBA-2021-09-01-D-712-03"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen             180,64 €",
+      "row_type": "additional_service",
+      "amount": 180.64,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "180,64 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/ Dosis/           Verbrauch       Behand-      Jahresdurch-\n Therapie            Anwendung Patientin         nach            lungstage/   schnitts-\n                                bzw.             Wirkstärke/     Patientin    verbrauch\n                                Patient/         Behandlungs-    bzw.         nach\n                                Behand-          tag             Patient/     Wirkstärke\n                                lungstage                        Jahr\n\n Zu bewertendes Arzneimittel\n Upadacitinib        Kinder und Jugendliche zwischen 12 und 17 Jahren\n                     15 mg          15 mg        1 x 15 mg       365          365 x 15 mg\n                     Erwachsene\n                     15 mg          15 mg        1 x 15 mg       365          365 x 15 mg\n                     oder"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": " Bezeichnung der           Dosierung/ Dosis/                 Verbrauch      Behand-      Jahresdurch-\n Therapie                  Anwendung Patientin               nach           lungstage/   schnitts-\n                                      bzw.                   Wirkstärke/    Patientin    verbrauch\n                                      Patient/               Behandlungs-   bzw.         nach\n                                      Behand-                tag            Patient/     Wirkstärke\n                                      lungstage                             Jahr\n                           30 mg             30 mg           1 x 30 mg      365          365 x 30 mg\n\n Zweckmäßige Vergleichstherapie\n Dupilumab                 Kinder und Jugendliche zwischen 12 und 17 Jahren < 60 kg KG\n                           200 mg            200 mg          1 x 200 mg     26,1         26,1 x 200\n                                                                                         mg\n                           Jugendliche und Erwachsene > 60 kg KG\n                           300 mg            300 mg          1 x 300 mg     26,1         26,1 x 300\n                                                                                         mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2022-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patientin bzw. Patient/Jahr“, Zeitintervalle",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Upadacitinib 1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Upadacitinib Kinder und Jugendliche zwischen 12 und 17 Jahren 15 mg 15 mg 1 x 15 mg 365 365 x 15 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Dupilumab Kinder und Jugendliche zwischen 12 und 17 Jahren < 60 kg KG 200 mg 200 mg 1 x 200 mg 26,1 26,1 x 200",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13,
+          14,
+          16
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "735-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑↑",
+            "text_de": "Morbidität ↑↑ Vorteile bei Remission, EASI 90, Juckreiz und patientenberichteter Symptomatik",
+            "statement_de": "Vorteile bei Remission, EASI 90, Juckreiz und patientenberichteter Symptomatik",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteil bei der der Gesamtrate schwerer UEs",
+            "statement_de": "Nachteil bei der der Gesamtrate schwerer UEs",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie Heads-Up: RCT, direkter Vergleich von Upadacitinib 30 mg gegenüber Dupilumab bei",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "735-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "(HN-PGIS 0)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          1,
+          2
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "735-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungenc",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "UEs (ergänzend",
+            "line": 50,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "735-D009",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-09-01-D-712-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-09-01-D-712-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D012",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-09-01-D-712-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Es wurden keine geeigneten Daten vorgelegt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D013",
+        "group_label": "c",
+        "group_id": "DE-GBA-2021-09-01-D-712-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "c) Jugendliche von 12 Jahren bis < 18 Jahren mit mittelschwerer bis schwerer atopischer",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D014",
+        "group_label": "c",
+        "group_id": "DE-GBA-2021-09-01-D-712-03",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "735-D015",
+        "group_label": "c",
+        "group_id": "DE-GBA-2021-09-01-D-712-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Es wurden keine geeigneten Daten vorgelegt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberlebenb",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 1,
+            "percent": 0.3
+          },
+          {
+            "N": 344,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.97,
+          "ci95": [
+            0.12,
+            72.55
+          ],
+          "p_value": 0.505,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 47,
+            "last_line": 50,
+            "text_de": "   Gesamtüberlebenb\n                                                                                             2,97 [0,12; 72,55]\n                           348             1 (0,3)            344               0 (0)\n                                                                                                   0,505"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 41,
+            "last_line": 42,
+            "text_de": "   Endpunkt                        Upadacitinib                         Dupilumab            Upadacitinib vs.\n                                                                                               Dupilumab"
+          },
+          {
+            "page": 3,
+            "first_line": 44,
+            "last_line": 46,
+            "text_de": "                                      Patientinnen und                  Patientinnen und       RR [95 %-KI]\n                            N          Patienten mit           N         Patienten mit           p-Werta\n                                        Ereignis n (%)                    Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "EASI 100 (Remission)",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 100,
+            "percent": 28.7
+          },
+          {
+            "N": 344,
+            "events": 48,
+            "percent": 14.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.05,
+          "ci95": [
+            1.5,
+            2.79
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 14,
+            "last_line": 17,
+            "text_de": "        EASI 100                                                          2,05 [1,50; 2,79]\n                        348       100 (28,7)     344       48 (14,0)\n      (Remission)                                                             < 0,001\n                                                                          1,14 [1,01; 1,28]"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 10,
+            "last_line": 12,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Juckreiz (WP-NRS 0)",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 92,
+            "percent": 26.4
+          },
+          {
+            "N": 344,
+            "events": 29,
+            "percent": 8.4
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 3.14,
+          "ci95": [
+            2.12,
+            4.63
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "       Juckreiz                                                           3,14 [2,12; 4,63]\n                        348       92 (26,4)      344       29 (8,4)\n      (WP-NRS 0)                                                              < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 10,
+            "last_line": 12,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "SUEsd",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 13,
+            "percent": 3.7
+          },
+          {
+            "N": 344,
+            "events": 7,
+            "percent": 2.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.84,
+          "ci95": [
+            0.74,
+            4.55
+          ],
+          "p_value": 0.189,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 53,
+            "last_line": 55,
+            "text_de": "                                                                          1,84 [0,74; 4,55]\n         SUEsd          348        13 (3,7)      344        7 (2,0)\n                                                                               0,189e"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere UEs (CTCAE-Grad ≥ 3)d",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 29,
+            "percent": 8.3
+          },
+          {
+            "N": 344,
+            "events": 13,
+            "percent": 3.8
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.21,
+          "ci95": [
+            1.17,
+            4.17
+          ],
+          "p_value": 0.015,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 56,
+            "last_line": 59,
+            "text_de": "     Schwere UEs                                                          2,21 [1,17; 4,17]\n                        348        29 (8,3)      344       13 (3,8)\n   (CTCAE-Grad ≥ 3)d                                                            0,015\n                                                                          8,18 [1,93; 34,67]"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Abbruch wegen UEs",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 11,
+            "percent": 3.2
+          },
+          {
+            "N": 344,
+            "events": 4,
+            "percent": 1.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.72,
+          "ci95": [
+            0.87,
+            8.45
+          ],
+          "p_value": 0.084,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 12,
+            "text_de": "      Abbruch wegen                                                                      2,72 [0,87; 8,45]\n                        348          11 (3,2)          344            4 (1,2)\n           UEs                                                                                 0,084"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Infektionen (SOC, UE)f",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 161,
+            "percent": 46.3
+          },
+          {
+            "N": 344,
+            "events": 133,
+            "percent": 38.7
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.2,
+          "ci95": [
+            1.0,
+            1.43
+          ],
+          "p_value": 0.044,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "   Infektionen (SOC,                                                                     1,20 [1,00; 1,43]\n                        348         161 (46,3)         344          133 (38,7)\n          UE)f                                                                                 0,044"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Infektionen (SOC, SUE)f",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 4,
+            "percent": 1.1
+          },
+          {
+            "N": 344,
+            "events": 2,
+            "percent": 0.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.98,
+          "ci95": [
+            0.36,
+            10.72
+          ],
+          "p_value": 0.533,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 17,
+            "last_line": 20,
+            "text_de": "                                                                                         1,98 [0,36; 10,72]\n   Infektionen (SOC,    348           4 (1,1)          344            2 (0,6)\n                                                                                               0,533g\n          SUE)f"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Konjunktivitis (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 5,
+            "percent": 1.4
+          },
+          {
+            "N": 344,
+            "events": 35,
+            "percent": 10.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.14,
+          "ci95": [
+            0.06,
+            0.36
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 21,
+            "last_line": 23,
+            "text_de": "  Konjunktivitis (PT,                                                                    0,14 [0,06; 0,36]\n                        348           5 (1,4)          344           35 (10,2)\n        UE)                                                                                  < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Akne (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 348,
+            "events": 64,
+            "percent": 18.4
+          },
+          {
+            "N": 344,
+            "events": 11,
+            "percent": 3.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 5.75,
+          "ci95": [
+            3.09,
+            10.71
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 29,
+            "last_line": 31,
+            "text_de": "                                                                                         5,75 [3,09; 10,71]\n      Akne (PT, UE)     348         64 (18,4)          344           11 (3,2)\n                                                                                              < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Endpunkt                    Upadacitinib             Dupilumab          Upadacitinib vs.\n                                                                            Dupilumab"
+          },
+          {
+            "page": 4,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "                              Patientinnen und         Patientinnen und     RR [95 %-KI]\n                        N      Patienten mit     N      Patienten mit         p-Werta\n                                Ereignis n (%)           Ereignis n (%)"
+          }
+        ],
+        "section_id": "735-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "735-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-09-01-D-712-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 35,
+        "mention_de": "(HN-PGIS 0)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-09-01-D-712-stats-6",
+      "issue": "Check statistical interpretation of Infektionen (SOC, UE)f",
+      "category": "clinical",
+      "status": "documented",
+      "note": "/decision_results/outcomes/6 has a discordant confidence interval and p-value. Retain both printed values and check the tests.",
+      "handling": "Keep the printed confidence limits, p-value and G-BA interpretation. Do not infer significance from a single statistic or assume a cause for the difference.",
+      "field_paths": [
+        "/decision_results/outcomes/6"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both printed values for review. Verify methods and population before interpretation.",
+      "previous_field_paths": [
+        "/decision_results/outcomes/6"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Statistical interpretation",
+      "input_sha256": "7fbbacb7c180cbc980477e48734b669c9d8df37b2de71a0bd6e01ac0d8a0183f"
+    },
+    {
+      "id": "DE-GBA-2021-09-01-D-712-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 4 prints 277/348 (65.3%) for EASI 90, an inconsistent fraction. Decision pp. 4–5 also report sex-specific severe event counts that do not sum to the overall totals. Use EASI 100 and the printed aggregate safety analysis pending verification.",
+      "handling": "Keep the agency interpretation and the figures as documented. Leave omitted estimates blank and do not repair numbers by calculation.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Numerical inconsistency",
+      "input_sha256": "7fbbacb7c180cbc980477e48734b669c9d8df37b2de71a0bd6e01ac0d8a0183f"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2021-09-01-D-712-stats-6",
+      "DE-GBA-2021-09-01-D-712-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/735/",
+      "sha256": "57f6007d1aceb39abae0cc742c242668d0c054457b55039013209db1dab771fe"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5283/2022-02-17_AM-RL-XII_Upadacitinib_D-712_BAnz.pdf",
+      "sha256": "aeddfc8595b64c97826dad50cdb9f9ef774106ccb611c939fa2397ae7ee00047",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8266/2022-02-17_AM-RL-XII_Upadacitinib_D-712_TrG.pdf",
+      "sha256": "fe7ab510f6089807bb6ac6e9ee31cce4d3324aaec097cd04b031ae0f11bafcc9",
+      "pages": 17
+    }
+  }
+}

@@ -1,0 +1,2613 @@
+{
+  "record_id": "DE-GBA-2019-10-01-D-470",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tecentriq",
+    "indication": "Adults with unresectable locally advanced or metastatic triple-negative breast cancer with PD-L1 expression ≥1% and no prior chemotherapy for metastatic disease",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tecentriq",
+    "active_substance": "Atezolizumab",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Atezolizumab"
+  },
+  "indication": {
+    "population": "Adults with unresectable locally advanced or metastatic triple-negative breast cancer with PD-L1 expression ≥1% and no prior chemotherapy for metastatic disease",
+    "approved_wording_de": "Tecentriq wird angewendet in Kombination mit nab-Paclitaxel bei erwachsenen Patienten zur Behandlung des nicht resezierbaren lokal fortgeschrittenen oder metastasierten triple- negativen Mammakarzinoms (TNBC – triple-negative breast cancer), deren Tumoren eine PD-L1-Expression ≥ 1 % aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Atezolizumab (neues Anwendungsgebiet: Mammakarzinom, triple-negativ, PD-L1-Expression ≥1%)",
+    "disease": "Triple-negative breast cancer",
+    "regimen": "Atezolizumab plus nab-paclitaxel",
+    "biomarker": "PD-L1 ≥1%",
+    "stage": "Unresectable locally advanced or metastatic",
+    "prior_therapy_condition": "No chemotherapy for metastatic disease"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-10-01-D-470",
+    "decision_date": "2020-04-02",
+    "procedure_start": "2019-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4236/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "02.04.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with unresectable locally advanced or metastatic triple-negative breast cancer with PD-L1 expression ≥1% and no prior chemotherapy for metastatic disease",
+      "agency_comparators": [
+        {
+          "name": "Systemic therapy containing an anthracycline, a taxane or both, within the marketing authorisations",
+          "rationale": "The G-BA accepted nab-paclitaxel in IMpassion130, with reservations about German practice and dosing.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 920,
+        "high": 1110,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "IMpassion130"
+      ],
+      "lead_trial_ids": [
+        "IMpassion130"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Nab-paclitaxel use and dose differed from usual German care",
+          "Patients missing from symptom and function analyses"
+        ],
+        "decision_drivers": [
+          "Seven-month median survival gain",
+          "Earlier pain deterioration and more toxicity"
+        ],
+        "decision_rationale": "The PD-L1-positive analysis showed median survival of 25.0 months with atezolizumab and 18.0 months on control. Radiological progression did not determine the overall judgement.\n\nPain worsened earlier on the combination. Other symptoms and quality of life showed no clear benefit. Adverse events prompted more withdrawals and immune-mediated events were more frequent.\n\nSurvival outweighed these harms. The G-BA accepted nab-paclitaxel in this case but questioned how well its use at 100 mg/m² reflected German practice. Comparator uncertainty prevented grading the magnitude, and incomplete patient reports also limited confidence. The finding was a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Symptoms and tolerability",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Systemic therapy containing an anthracycline, a taxane or both, within the marketing authorisations",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "Disadvantage",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-10-01-D-470-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "agency_comparator_de": "Eine Anthrazyklin- und/oder Taxan-haltige systemische Therapie unter Berücksichtigung der Zulassung der Arzneimittel.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Atezolizumab in Kombination mit nab-Paclitaxel gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↓",
+          "text_de": "Morbidität ↓ Nachteil in der Symptomskala Schmerz",
+          "statement_de": "Nachteil in der Symptomskala Schmerz",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ kein relevanter Unterschied",
+          "statement_de": "kein relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteile in Abbruch wegen UEs und in spezifischen UEs",
+          "statement_de": "Nachteile in Abbruch wegen UEs und in spezifischen UEs",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "IMpassion130",
+      "name": "IMpassion130",
+      "evidence_status": "accepted_direct",
+      "role": "The approved subgroup comprised 185 versus 184 patients.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Unresectable locally advanced or metastatic triple-negative breast cancer, at least 12 months since prior perioperative chemotherapy",
+        "data_cutoff": "2019-01-02",
+        "intervention": "Atezolizumab plus nab-paclitaxel",
+        "trial_control_arms": [
+          "Placebo plus nab-paclitaxel"
+        ],
+        "randomised_n": 902,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Investigator-assessed progression-free survival",
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "PD-L1 expression ≥1% on tumour-infiltrating immune cells",
+          "timing": "2 January 2019",
+          "intervention": "94/185 deaths, median 25.0 months",
+          "control": "110/184 deaths, median 18.0 months",
+          "contrast": "hazard ratio 0.71 (95% CI 0.54–0.93), p = 0.013",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-10-01-D-470-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to withdrawal for adverse events",
+          "population": "PD-L1 expression ≥1% on tumour-infiltrating immune cells",
+          "timing": "3 September 2018, followed for 30 days after treatment",
+          "intervention": "37/185 (20.0%)",
+          "control": "13/181 (7.2%)",
+          "contrast": "hazard ratio 2.34 (95% CI 1.24–4.41), p = 0.007",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-10-01-D-470-01"
+          ]
+        },
+        {
+          "endpoint": "Time to immune-mediated adverse events",
+          "population": "PD-L1 expression ≥1% on tumour-infiltrating immune cells",
+          "timing": "3 September 2018, followed for 30 days after treatment",
+          "intervention": "107/185 (57.8%)",
+          "control": "66/181 (36.5%)",
+          "contrast": "hazard ratio 1.63 (95% CI 1.20–2.22), p = 0.002",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-10-01-D-470-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "First ≥10-point worsening of EORTC QLQ-C30 pain",
+          "population": "PD-L1 expression ≥1% on tumour-infiltrating immune cells with baseline and follow-up reports",
+          "timing": "17 April 2018",
+          "intervention": "123/164, median 3.1 months",
+          "control": "100/158, median 5.1 months",
+          "contrast": "hazard ratio 1.34 (95% CI 1.03–1.76), p = 0.031",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-10-01-D-470-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30345906/",
+        "publication_title": "Atezolizumab and Nab-Paclitaxel in Advanced Triple-Negative Breast Cancer.",
+        "registry_id": "NCT02425891",
+        "registry": "https://clinicaltrials.gov/study/NCT02425891",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "The G-BA used a randomised phase II study reported by Gradishar in 2009 and 2012, clinical input and guidelines to assess the choice of control in IMpassion130. The study compared three nab-paclitaxel schedules with docetaxel. The G-BA accepted nab-paclitaxel as a comparator but questioned how closely its use and dose reflected German practice.",
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-10-01-D-470-01",
+      "comparator": "Systemic therapy containing an anthracycline, a taxane or both, within the marketing authorisations",
+      "currency": "EUR",
+      "price_date": "2020-03-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Atezolizumab plus nab-paclitaxel",
+        "amount": 110183.32,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 80979.34,
+            "low": null,
+            "high": null,
+            "value_de": "80.979,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "nab-Paclitaxel",
+            "label_de": "nab-Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 29203.98,
+            "low": null,
+            "high": null,
+            "value_de": "29.203,98 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 110183.32,
+            "low": null,
+            "high": null,
+            "value_de": "110.183,32 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Systemic therapy containing an anthracycline, a taxane or both, within the marketing authorisations",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "eine Anthrazyklin- oder Taxanhaltige -",
+            "label_de": "eine Anthrazyklin- oder Taxanhaltige -",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2081.55,
+            "high": 56917.24,
+            "value_de": "2.081,55 € - 56.917,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Paclitaxel",
+            "label_de": "Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 230.54,
+            "low": null,
+            "high": null,
+            "value_de": "230,54 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": "Atezolizumab",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                  80.979,34 €",
+      "row_type": "price_line",
+      "amount": 80979.34,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "80.979,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-01-D-470-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": "nab-Paclitaxel",
+      "label_de": "nab-Paclitaxel",
+      "subheading_de": null,
+      "row_de": "nab-Paclitaxel                                29.203,98 €",
+      "row_type": "price_line",
+      "amount": 29203.98,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "29.203,98 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-01-D-470-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                       110.183,32 €",
+      "row_type": "published_total",
+      "amount": 110183.32,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "110.183,32 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-01-D-470-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": "eine Anthrazyklin- oder Taxanhaltige -",
+      "label_de": "eine Anthrazyklin- oder Taxanhaltige -",
+      "subheading_de": null,
+      "row_de": "eine Anthrazyklin- oder Taxanhaltige -        2.081,55 € - 56.917,24 € 2",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2081.55,
+      "high": 56917.24,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2.081,55 € - 56.917,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-01-D-470-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": "Paclitaxel",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                                    230,54 €",
+      "row_type": "price_line",
+      "amount": 230.54,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "230,54 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-01-D-470-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Atezolizumab            Zuschlag für die    71 €          2             26            1.846 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "nab-Paclitaxel          Zuschlag für die    81 €          3             39            3.159 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Docetaxel               Zuschlag für die    81 €          1             17,4          1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin             Zuschlag für die    81 €          1             5 - 11        405 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "(Monotherapie)          Herstellung einer                                             891 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 47,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin (in         Zuschlag für die    81 €   1   9 - 11    729 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 6,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination mit         Herstellung einer                        891 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 7,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin (in  Zuschlag für die    81 €          1   7-9       567 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 11,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination mit  Herstellung einer                               729 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cyclophosphamid         Zuschlag für die    81 €   1   17,4      1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Paclitaxel              Zuschlag für die    81 €   1   17,4      1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin             Zuschlag für die    81 €   1   13        1.053 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin             Zuschlag für die    81 €   1   17,4      1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin              Zuschlag für die    81 €   1   10 - 16   810 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "(Monotherapie)          Herstellung einer                        1.296 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 37,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin (in   Zuschlag für die    81 €          1   12 - 16   972 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination mit  Herstellung einer                               1.296 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin (in          Zuschlag für die    81 €   1   15 - 16   1.215 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination mit         Herstellung einer                        1.296 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 47,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin (in          Zuschlag für die    81 €   1   12 - 13   972 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 51,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Kombination mit         Herstellung einer                        1.053 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 52,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit nicht resezierbarem lokal fortgeschrittenen oder metastasierten triple-negativem Mammakarzinom (TNBC – triple-negative breast cancer), deren Tumore eine PD-L1-Expression ≥ 1% aufweisen und die keine vorherige Chemotherapie zur Behandlung der metastasierten Erkrankung erhalten haben",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Gemcitabin              Zuschlag für die    81 €         2    34,8       2.818,80 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 6,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung     Dosierung/    Dosis/      Verbrauch       Behand-    Jahresdurchschnitts-\n der Therapie    Anwen-        Patient/    nach            lungstage/ verbrauch nach\n                 dung          Behand-     Wirkstärke/     Patient/   Wirkstärke\n                               lungstage   Behandlungs-    Jahr\n                                           tag\n\n Zu bewertendes Arzneimittel\n\n Atezolizumab 840 mg           840 mg      1 x 840 mg      26         26 x 840 mg\n\n nab-            100 mg/m2                 2 x 100 mg      39         78 x 100 mg\n Paclitaxel      = 176 mg\n\n Zweckmäßige Vergleichstherapie: eine Anthrazyklin- oder Taxanhaltige Therapie"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Bezeichnung    Dosierung/   Dosis/      Verbrauch      Behand-    Jahresdurchschnitts-\nder Therapie   Anwen-       Patient/    nach           lungstage/ verbrauch nach\n               dung         Behand-     Wirkstärke/    Patient/   Wirkstärke\n                            lungstage   Behandlungs-   Jahr\n                                        tag\nDocetaxel\n\nDocetaxel      100   mg/ 176 mg         1 x 160 mg +   17,4       17,4 x 160 mg +\n                 2\n               m =\n               176 mg\n\n                                        1 x 20 mg                 17,4 x 20 mg\nDocetaxel + Capecitabin\n\nDocetaxel      75 mg/ m2 132 mg         1 x 140 mg +   17,4       17,4 x 140 mg +\n               = 132 mg\n\nCapecitabin    1.250 mg/ 2500    8 x 500 mg +          243,6      1948,8 x 500 mg +\n                 2\n               m =       mg/m2 =\n               2200 mg   4400 mg\n\n                                        2 x 300 mg                487,2 x 300 mg\nDoxorubicin\n\nDoxorubicin    80 mg/ m2 140,8 mg       1 x 150 mg -   5-         5 x 150 mg -\n               = 140,8 mg\n               -\n\n               50 mg/m2 88 mg           1 x 100 mg     11         11 x 100 mg\n               = 88 mg\nDoxorubicin + Docetaxel\n\nDoxorubicin    50 mg/ m2 88 mg-         1 x 100 mg     9-         9 x 100 mg -\n               = 88 mg -\n\n                                                       11         11 x 100 mg\n\nDocetaxel      75 mg/ m2 132 mg         1 x 140 mg     17,4       17,4 x 140 mg\n               = 132 mg\nDoxorubicin + Cyclophosphamid\n\nDoxorubicin    60 mg/ m2 88 mg-         1 x 100 mg +   7-         7 x 100 mg +\n               = 105,6 mg\n               -\n\n                                        1 x 10 mg                 7 x 10 mg -\n\n                                                       9          9 x 100 mg +"
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": "Bezeichnung    Dosierung/    Dosis/      Verbrauch      Behand-    Jahresdurchschnitts-\nder Therapie   Anwen-        Patient/    nach           lungstage/ verbrauch nach\n               dung          Behand-     Wirkstärke/    Patient/   Wirkstärke\n                             lungstage   Behandlungs-   Jahr\n                                         tag\n\n                                                                   9 x 10 mg\n\nCyclo-         600   mg/ 1056 mg         1 x 1.000 mg 17,4         17,4 x 1.000 mg +\n                 2\nphosphamid     m =                       +\n               1056 mg\n\n                                         1 x 200 mg                17,4 x 200 mg\nDoxorubicin + Paclitaxel\n\nDoxorubicin    50 mg/ m2 88 mg-          1 x 100 mg     9-         9 x 100 mg -\n               = 88 mg -\n\n                                                        11         11 x 100 mg\n\nPaclitaxel     220    mg/ 387,2 mg       1 x 300 mg +   17,4       17,4 x 300 mg +\n                 2\n               m =\n               387,2 mg\n\n                                         1 x 100 mg                17,4 x 100 mg\nDoxorubicin pegyliert, liposomal\n\nDoxorubicin    50 mg/ m2 88 mg           2 x 20 mg +    13         26 x 20 mg +\npegyliert,     = 88 mg\nliposmal\n\n                                         1 x 50 mg                 13 x 50 mg\nliposomales Doxorubicin + Cyclophosphamid\n\nDoxorubicin    60 mg/ m2 105,6 mg 3 x 50 mg             17,4       52,2 x 50 mg\nliposomal      = 105,6 mg -\n               -\n\n               75 mg/ m2 132 mg\n               = 132 mg\n\nCyclo-         600   mg/ 1056 mg         1 x 1.000 mg 17,4         17,4 x 1.000 mg +\nphosphamid     m2 =                      +\n               1056 mg\n\n                                         1 x 200 mg                17,4 x 200 mg\nEpirubicin"
+      },
+      {
+        "pdf_page": 18,
+        "table_layout_de": "Bezeichnung     Dosierung/   Dosis/      Verbrauch      Behand-    Jahresdurchschnitts-\nder Therapie    Anwen-       Patient/    nach           lungstage/ verbrauch nach\n                dung         Behand-     Wirkstärke/    Patient/   Wirkstärke\n                             lungstage   Behandlungs-   Jahr\n                                         tag\n\nEpirubicin      90 mg/ m2 158,4 mg       1 x 150 mg +   10 -       10 x 150 mg +\n                = 158,4 mg\n                -\n\n                                         1 x 10 mg -               10 x 10 mg -\n\n                60 mg/ m2 105,6 mg       1 x 100 mg +   16         16 x 100 mg +\n                = 105,6 mg\n\n                                         1 x 10 mg                 16 x 10 mg\nEpirubicin + Cyclophosphamid\n\nEpirubicin      75 mg/ m2 132 mg         1 x 150 mg -   13 -       13 x 150 mg -\nhydrochlorid    = 132 mg\n\n                60 mg/ m2 105,6 mg       1 x 100 mg +   15         15 x 100 mg +\n                = 105,6 mg\n                -\n\n                                         1 x 10 mg                 15 x 10 mg\n\nCyclo-          600   mg/ 1056 mg        1 x 1.000 mg 17,4         17,4 x 1.000 mg +\n                  2\nphosphamid      m =                      +\n                1056 mg\n\n                                         1 x 200 mg                17,4 x 200 mg\nEpirubicin + Docetaxel\n\nEpirubicin      75 mg/ m2 132 mg         1 x 150 mg     12-        12 x 150 mg -\n                = 132 mg\n\n                                                        13         13 x 150 mg\n\nDocetaxel       75 mg/ m2 132 mg         1 x 140 mg +   17,4       17,4 x 140 mg +\n                = 132 mg\nEpirubicin + Paclitaxel\n\nEpirubicin      60 mg/ m2 105,6 mg       1 x 100 mg +   15 - 16    15 - 16 x 100 mg +\n                = 105,6 mg\n                -\n\n                                         1 x 10 mg                 15 -16 x 10 mg"
+      },
+      {
+        "pdf_page": 19,
+        "table_layout_de": " Bezeichnung    Dosierung/    Dosis/      Verbrauch       Behand-    Jahresdurchschnitts-\n der Therapie   Anwen-        Patient/    nach            lungstage/ verbrauch nach\n                dung          Behand-     Wirkstärke/     Patient/   Wirkstärke\n                              lungstage   Behandlungs-    Jahr\n                                          tag\n\n Paclitaxel     175   mg/ 308 mg          1 x 300 mg +    17,4       17,4 x 300 mg +\n                m2 =\n                308 mg\n\n                                          1 x 30 mg                  17,4 x 30 mg\n Paclitaxel\n\n Paclitaxel     175   mg/ 308 mg          1 x 300 mg +    17,4       17,4 x 300 mg +\n                m2 =\n                308 mg\n\n                                          1 x 30 mg                  17,4 x 30 mg\n Gemcitabin + Paclitaxel\n\n Gemcitabin     1250 mg/ 2200 mg          1 x 2200 mg     34,8       34,8 x 2200 mg\n                m2 =\n                2200 mg\n\n Paclitaxel     175   mg/ 308 mg          1 x 300 mg +    17,4       17,4 x 300 mg +\n                  2\n                m =\n                308 mg\n\n                                          1 x 30 mg                  17,4 x 30 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          17,
+          18,
+          19
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-03-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-03-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-03-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. März 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-03-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. März 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-03-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. März 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab an Tag 1 und 15 13 2 26",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "nab-Paclitaxel an Tag 1, 8 und 13 3 39",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Capecitabin 2 x täglich an 17,4 14 243,6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "21 Tage-Zyklus Doxorubicin",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 5 - 11 4 1 5 - 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 9 - 114 1 9 - 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 7 - 94 1 7-9",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cyclophosphamid 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 9 - 114 1 9 - 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 28 Tage 13 1 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cyclophosphamid 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 10 - 16 5 1 10 - 16",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 12 - 165 1 12 - 16",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 12 - 135 1 12 - 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 15 - 165 1 15 - 16",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Gemcitabin an Tag 1 und 8 17,4 2 34,8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel an Tag 1 eines 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "493-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "493-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 (Symptomskalen) c,d",
+          "EORTC QLQ-BR23 (Symptomskalen) c,d",
+          "Gesundheitszustand (EQ-5D VAS)c,f"
+        ],
+        "availability_statements_de": [
+          "Belastung durch Keine verwertbaren Datene"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "493-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 (Funktionsskalen) c,f",
+          "EORTC QLQ-BR23 (Funktionsskalen) c,f"
+        ],
+        "availability_statements_de": [
+          "Freude am Sex keine verwertbaren Datene"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "493-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (UEs, ergänzend dargestellt)",
+            "line": 40,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "493-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↓",
+            "text_de": "Morbidität ↓ Nachteil in der Symptomskala Schmerz",
+            "statement_de": "Nachteil in der Symptomskala Schmerz",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ kein relevanter Unterschied",
+            "statement_de": "kein relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteile in Abbruch wegen UEs und in spezifischen UEs",
+            "statement_de": "Nachteile in Abbruch wegen UEs und in spezifischen UEs",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 185,
+            "events": 94,
+            "percent": 50.8,
+            "median_cell_de": "25,0"
+          },
+          {
+            "N": 184,
+            "events": 110,
+            "percent": 59.8,
+            "median_cell_de": "18,0"
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.71,
+          "ci95": [
+            0.54,
+            0.93
+          ],
+          "p_value": 0.013,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 17,
+            "last_line": 22,
+            "text_de": " Gesamtüberleben\n                        185          25,0          184          18,0                0,71\n                                  [19,6; 30,7]               [13,6; 20,1]       [0,54; 0,93]\n                                                                                   0,013\n                                   94 (50,8)                  110 (59,8)\n                                                                               + 7,0 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": " Endpunkt                     Atezolizumab +               Placebo +          Intervention vs.\n                              nab-Paclitaxel             nab-Paclitaxel           Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 10,
+            "last_line": 16,
+            "text_de": "                         N      Mediane Zeit bis   N       Mediane Zeit bis   Effektschätzer\n                                zum Ereignis in            zum Ereignis in       [95 %-KI]\n                                   Monaten                    Monaten             p-Wert\n                                  [95 %-KI]                  [95 %-KI]\n                                                                                  Absolute\n                                 Patienten mit              Patienten mit     Differenz (AD)a\n                                 Ereignis n (%)             Ereignis n (%)"
+          }
+        ],
+        "section_id": "493-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "mortality"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "493-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 34,
+        "mention_de": "EORTC QLQ-C30 (Symptomskalen) c,d",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 16,
+        "mention_de": "EORTC QLQ-BR23 (Symptomskalen) c,d",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 35,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)c,f",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 45,
+        "mention_de": "EORTC QLQ-C30 (Funktionsskalen) c,f",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "493-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-10-01-D-470-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 11,
+        "mention_de": "EORTC QLQ-BR23 (Funktionsskalen) c,f",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2019-10-01-D-470-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Check reported estimate against table",
+      "note": "Decision p. 3 gives an upper confidence bound of 0.80 for progression-free survival, while Reasons p. 7 prints 0.080. Omit the disputed progression estimate. Reasons p. 8 says it did not change the judgement.",
+      "handling": "Keep the agency interpretation and the figures as documented. Leave omitted estimates blank and do not repair numbers by calculation.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Numerical inconsistency",
+      "input_sha256": "1975b6f2a019585c47fe7ad52dded7c7aac46ef7ff891e0d10c9583880b950fc"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2019-10-01-D-470-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/493/",
+      "sha256": "260bc15e4bafc5d247ce2d58197df55b98810324b02d27cdffc8c1f1e89c225b"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4236/2020-04-02_AM-RL-XII_Atezolizumab_D-470_BAnz.pdf",
+      "sha256": "9c6809000664924dc9239c32922abc48b7707d3a60d59111a89e0a1e05146a47",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6471/2020-04-02_AM-RL-XII_Atezolizumab_D-470_TrG.pdf",
+      "sha256": "1aa9785448d990193ead89d9287f5660f9c660bcd5c74606ebbd8b155773c0c2",
+      "pages": 23
+    }
+  }
+}

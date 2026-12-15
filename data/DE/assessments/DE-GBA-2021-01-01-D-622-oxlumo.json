@@ -1,0 +1,1349 @@
+{
+  "record_id": "DE-GBA-2021-01-01-D-622",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Oxlumo",
+    "indication": "Children, adolescents and adults with primary hyperoxaluria type 1",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Oxlumo",
+    "active_substance": "Lumasiran",
+    "company": "Alnylam Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Lumasiran"
+  },
+  "indication": {
+    "population": "Children, adolescents and adults with primary hyperoxaluria type 1",
+    "approved_wording_de": "Oxlumo wird zur Behandlung der primären Hyperoxalurie Typ 1 (PH1) in allen Altersgruppen angewendet.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Lumasiran (Hyperoxalurie)",
+    "disease": "Primary hyperoxaluria type 1",
+    "regimen": "Lumasiran",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-01-01-D-622",
+    "decision_date": "2021-07-01",
+    "procedure_start": "2021-01-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4910/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "01.07.2021",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/oxlumo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children, adolescents and adults with primary hyperoxaluria type 1",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 50,
+        "high": 880,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ILLUMINATE-A",
+        "ILLUMINATE-B"
+      ],
+      "lead_trial_ids": [
+        "ILLUMINATE-A",
+        "ILLUMINATE-B"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Short comparison in mostly preserved kidney function.",
+          "No systemic oxalosis and uncontrolled evidence under age six."
+        ],
+        "decision_drivers": [
+          "Urinary oxalate fell but clinical impact uncertain"
+        ],
+        "decision_rationale": "In ILLUMINATE-A, 24-hour urinary oxalate fell by 65.39% with lumasiran (26 patients) and 11.84% with placebo (13) over months 3–6 relative to baseline, adjusted difference −53.55 percentage points (95% CI −62.31 to −44.78), p < 0.001. In 18 younger children without controls the spot oxalate to creatinine ratio fell by 71.97%. Urinary oxalate guides treatment, but the reduction could not predict symptom relief or protection from kidney injury.\n\nNo deaths occurred. The six-month EQ-5D health score difference was inconclusive at 5.3 points (95% CI −2.7 to 13.3), p = 0.1849. No serious events occurred in either randomised arm. Safety and quality of life offered no basis to grade benefit.\n\nThe short comparison, largely preserved kidney function and exclusion of systemic oxalosis limited generalisability. The G-BA assigned a hint of non-quantifiable statutory orphan-drug benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "support",
+            "topic": "Oxalate reduction",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Clinical outcomes",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-01-01-D-622-01",
+      "label": "a",
+      "population_de": "Kinder, Jugendliche und Erwachsene mit primärer Hyperoxalurie Typ 1 (PH1)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Lumasiran:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf",
+          "statement_de": "Es traten keine Todesfälle auf",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede, Vorteile beim klinischen Parameter Oxalat- konzentration im Urin",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede, Vorteile beim klinischen Parameter Oxalat- konzentration im Urin",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ILLUMINATE-A",
+      "name": "ILLUMINATE-A",
+      "evidence_status": "accepted_direct",
+      "role": "Six-month controlled phase before all participants received lumasiran.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Age ≥6 years, eGFR ≥30 mL/min/1.73 m², no systemic oxalosis",
+        "data_cutoff": "2019-11-06",
+        "intervention": "Lumasiran",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 39,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Percentage change in 24-hour urinary oxalate through six months"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Percentage change in 24-hour urinary oxalate",
+          "population": "Randomised participants",
+          "timing": "Months 3–6 versus baseline",
+          "intervention": "−65.39% (n = 26)",
+          "control": "−11.84% (n = 13)",
+          "contrast": "least-squares mean difference −53.55 percentage points (95% CI −62.31 to −44.78), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-622-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Randomised participants",
+          "timing": "Six months",
+          "intervention": "0/26",
+          "control": "0/13",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-622-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EQ-5D visual analogue health score change",
+          "population": "Evaluable participants",
+          "timing": "Month 6",
+          "intervention": "+3.5 (n = 23)",
+          "control": "−1.8 (n = 11)",
+          "contrast": "difference 5.3 (95% CI −2.7 to 13.3), p = 0.1849",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-622-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33789010/",
+        "publication_title": "Lumasiran, an RNAi Therapeutic for Primary Hyperoxaluria Type 1.",
+        "registry_id": "NCT03681184",
+        "registry": "https://clinicaltrials.gov/study/NCT03681184",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ILLUMINATE-B",
+      "name": "ILLUMINATE-B",
+      "evidence_status": "descriptive",
+      "role": "Single-arm evidence in younger children.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Children under 6 without systemic oxalosis",
+        "data_cutoff": null,
+        "intervention": "Lumasiran",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": 18
+      },
+      "primary_endpoints": [
+        "Percentage change in urinary oxalate through six months"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Spot urinary oxalate to creatinine ratio",
+          "population": "18 children under six",
+          "timing": "Months 3–6 versus baseline",
+          "intervention": "−71.97% (95% CI −77.52 to −66.42), p < 0.0001",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-622-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            12
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35913563/",
+        "publication_title": "Efficacy and safety of lumasiran for infants and young children with primary hyperoxaluria type 1: 12-month analysis of the phase 3 ILLUMINATE-B trial.",
+        "registry_id": "NCT03905694",
+        "registry": "https://clinicaltrials.gov/study/NCT03905694",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-01-01-D-622-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2021-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Lumasiran",
+        "amount": null,
+        "low": 313940.76,
+        "high": 941822.28,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Lumasiran",
+            "label_de": "Lumasiran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 313940.76,
+            "high": 941822.28,
+            "value_de": "313.940,76 € - 941.822,28 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder, Jugendliche und Erwachsene mit primärer Hyperoxalurie Typ 1 (PH1)",
+      "alternative_de": "Lumasiran",
+      "label_de": "Lumasiran",
+      "subheading_de": null,
+      "row_de": "Lumasiran                                         313.940,76 € - 941.822,28 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 313940.76,
+      "high": 941822.28,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "313.940,76 € - 941.822,28 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "role_basis": "single_block_with_named_intervention",
+      "group_ids": [
+        "DE-GBA-2021-01-01-D-622-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder, Jugendliche und Erwachsene mit primärer Hyperoxalurie Typ 1 (PH1)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/        Dosis/         Verbrauch      Behan        Jahresdurchs\n Therapie           Anwendung         Patient/       nach           dlungs       chnittsverbr\n                                      Behandlungst   Wirkstärke/    tage/        auch nach\n                                      age            Behandlungst   Patien       Wirkstärke\n                                                     ag             t/\n                                                                    Jahr\n Zu bewertendes Arzneimittel\n\n Lumasiran          < 10 kg:\n                    3 mg/kg = 3 mg/kg = 1 x 94,5 mg -               12           12 x 94,5 mg\n                    22,8 mg - 22,8 mg -\n\n                    29,97 mg          29,97 mg       1 x 94,5 mg\n\n                    10 - < 20 kg: 6\n                    mg/ kg = 60 6 mg/ kg = 60 1 x 94,5 mg -         4            4 x 94,5 mg -\n                    mg -            mg -\n\n                    119,94 mg         119,94 mg      2 x 94,5 mg                 8 x 94,5 mg\n\n                    ab 20 kg:\n                    3 mg/ kg = 60 3 mg/ kg = 60 1 x 94,5 mg -       4            4 x 94,5 mg -\n                    mg -          mg -\n\n                    231 mg            231 mg         3 x 94,5 mg                 12 x 94,5 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-06-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-05-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-06-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Juni 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-05-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Mai 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-05-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Mai 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, der Zeitintervalle zwischen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Lumasiran < 10 kg: 12 1 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Lumasiran ab 10 kg: 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 3 Monate Verbrauch:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "639-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf",
+            "statement_de": "Es traten keine Todesfälle auf",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede, Vorteile beim klinischen Parameter Oxalat- konzentration im Urin",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede, Vorteile beim klinischen Parameter Oxalat- konzentration im Urin",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ILLUMINATE A: Lumasiran vs. Placebo",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "639-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D-VASd (ILLUMINATE-A)",
+          "Nierensteinereignissef (ILLUMINATE-A), Ereignisse pro 100 Personentageg, ergänzend dargestellt",
+          "Nierensteinereignissef (ILLUMINATE-B), Ereignisse pro 100 Personentagel,m, ergänzend dargestellt"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Nierensteinereignissef (ILLUMINATE-A), Ereignisse pro 100 Personentageg, ergänzend dargestellt",
+            "line": 25,
+            "page": 4
+          },
+          {
+            "text_de": "Nierensteinereignissef (ILLUMINATE-B), Ereignisse pro 100 Personentagel,m, ergänzend dargestellt",
+            "line": 15,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "639-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQL Gesamtscoren,o (ILLUMINATE-A)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "639-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "639-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Wenn zu einem Erhebungszeitpunkt (nach Baseline) mehrere Urinproben gesammelt wurden, so wurde der Median",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "639-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 17,
+        "mention_de": "EQ-5D-VASd (ILLUMINATE-A)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 25,
+        "mention_de": "Nierensteinereignissef (ILLUMINATE-A), Ereignisse pro 100 Personentageg, ergänzend dargestellt",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 15,
+        "mention_de": "Nierensteinereignissef (ILLUMINATE-B), Ereignisse pro 100 Personentagel,m, ergänzend dargestellt",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "639-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-622-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 32,
+        "mention_de": "PedsQL Gesamtscoren,o (ILLUMINATE-A)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "gba-639-cost-price_dates",
+      "category": "price_dates",
+      "issue": "The decision and reasoning each report Lauer-Taxe dates. The sets differ.",
+      "status": "documented",
+      "field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "handling": "Retain the published totals and component-specific dates. Do not infer a single date across items or reprice the assessment.",
+      "sources": [
+        {
+          "component": "decision_medicine",
+          "date": "2021-06-01",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Juni 2021)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_calculation",
+          "date": "2021-05-01",
+          "anchor_de": "Lauer-Taxe (Stand: 1. Mai 2021).",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2021-05-01",
+          "anchor_de": "Stand Lauer-Taxe: 1. Mai 2021",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Decision p. 10 gives 2021-06-01. Reasons p. 15 gives 2021-05-01. Reasons p. 17 gives 2021-05-01. Check the price date for each item.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            17
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both sources separately. Verify applicable population, medicine and service dates.",
+      "previous_field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Pricing basis",
+      "input_sha256": "c303f9d79f4cb61998b9d675cd2f65b273ae452e306616d021cf6de31c9ad18b"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "gba-639-cost-price_dates"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/639/",
+      "sha256": "7bcaf56dd76cd179be3c5cad88850fad9f30e4cadeca19b4ff478ba07a7c8069"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4910/2021-07-01_AM-RL-XII_Lumasiran_D-622_BAnz.pdf",
+      "sha256": "4194b5f1eb25bee745b93613cd7fea9c0dcc077061879b1c32eab9b1bfcce319",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7656/2021-07-01_AM-RL-XII_Lumasiran_D-622_TrG.pdf",
+      "sha256": "73e7dfb50165f5629cd546c826f070c2cc4f3ad958d1772530b08315040fea7f",
+      "pages": 19
+    }
+  }
+}

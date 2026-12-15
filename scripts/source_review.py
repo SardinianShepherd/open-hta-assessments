@@ -13,7 +13,7 @@ import re
 import subprocess
 from urllib.parse import urlparse
 
-from catalog import check, require, walk, PAGES
+from catalog import check, require, walk, PAGES, source_label
 
 VERSION = "2026.2"
 MONTHS = "Januar Februar März April Mai Juni Juli August September Oktober November Dezember".split()
@@ -50,20 +50,26 @@ def load_pages(doc, source_root):
     require(doc["record_id"] == "DE-GBA-" + proc, "mismatched procedure")
     meta = json.loads((folder / "meta.json").read_text(encoding="utf-8"))
     require(meta["procedure"]["vorgangsnummer"] == proc, "wrong source folder")
+    register = (folder / "procedure.html").read_text(encoding="utf-8")
     result = {}
     for key, data in src.items():
-        require(key in PAGES or key == "procedure", "unsupported source")
+        require(source_label(key) or key == "procedure", "unsupported source")
         require(data == meta["sources"][key], "source version mismatch")
         u = urlparse(data["url"])
         require(u.scheme == "https" and u.hostname == "www.g-ba.de", "unofficial source")
         if key in ("decision", "reasons"):
             code = proc.split("-D-")[-1]
-            require(re.search(r"D-" + re.escape(code) + r"(?!\d)", u.path),
+            # D-547 is a joint Annex IX/XII decision. Its file names omit the D code.
+            joint = (proc == "2020-07-01-D-547" and match[1] == "565"
+                     and doc["assessment"]["decision_url"] == "https://www.g-ba.de/beschluesse/4448/"
+                     and "/beschluesse/4448/" in register and u.path in register
+                     and "2020-09-03_AM-RL-IX-XII_Kombinationen-Glucocorticoide_G1S3_" in u.path)
+            require(joint or re.search(r"D-" + re.escape(code) + r"(?!\d)", u.path),
                     "check PDF procedure identifier")
         path = folder / (key + (".html" if key == "procedure" else ".pdf"))
         require(digest(path.read_bytes()) == data["sha256"], f"source changed: {path}")
         if key == "procedure":
-            require(proc in path.read_text(encoding="utf-8"), "procedure missing from register")
+            require(proc in register, "procedure missing from register")
             continue
         text = subprocess.check_output(["pdftotext", "-layout", str(path), "-"]).decode()
         pages = text.split("\f")
@@ -95,9 +101,13 @@ def price_dates(books):
             for m in re.finditer(r"Lauer[- ]?Taxe\s*(?:,?\s*\(?Stand\s*:?|vom|:)\s*"
                                  r"(\d{1,2})\.\s*(\w+)\s*(20\d\d)", clean, re.I):
                 day, month, year = m.groups()
-                if month not in MONTHS:
+                if month in MONTHS:
+                    number = MONTHS.index(month) + 1
+                elif month.isdigit() and 1 <= int(month) <= 12:
+                    number = int(month)
+                else:
                     continue
-                stamp = date(int(year), MONTHS.index(month)+1, int(day)).isoformat()
+                stamp = date(int(year), number, int(day)).isoformat()
                 mentions.append({"source": key, "page": pg, "date": stamp, "kind": "Lauer-Taxe",
                                  "anchor": m[0]})
             for m in re.finditer(r"\bEBM\s+(20\d\d/Q[1-4])", clean):
@@ -121,8 +131,40 @@ def amount_on_page(primary, value):
     """Match German currency tokens while keeping adjacent table cells separate."""
     whole, cents = f"{value:.2f}".split(".")
     groups = re.sub(r"(?<=\d)(?=(?:\d{3})+$)", "|", whole).split("|")
-    token = r"[. \u00a0\u202f]?".join(groups) + "," + cents
-    return bool(re.search(r"(?<![\d.])" + token + r"(?!\d)", primary))
+    token = r"[. \u00a0\u202f]?".join(groups)
+    decimal = token + r",[ \t]*" + cents + r"(?!\d)"
+    if re.search(r"(?<![\d.])" + decimal, primary):
+        return True
+    if cents != "00":
+        return False
+    # Some tables print whole euros or a single currency symbol after a range.
+    suffix = r"(?:[ \t]*[–-][ \t]*\d[.\d \u00a0\u202f]*)?\s*€"
+    return bool(re.search(r"(?<![\d.,])" + token + suffix, primary))
+
+
+def check_cost_lines(doc, books, totals):
+    """Check each price on its own controlling page, including partial amendments."""
+    for key in ("cost_lines", "service_rows"):
+        for i, line in enumerate(doc[key]):
+            if key == "cost_lines":
+                require(line["line_index"] == i, "cost line index")
+            for label in ("amount", "low", "high"):
+                value = line.get(label)
+                if value is not None:
+                    primary = books[line["row_source"]][line["row_page"]]
+                    require(amount_on_page(primary, value), f"{key}/{i} amount {value} off cited page")
+                    totals["cost_values"] += 1
+    for row in doc["economic_evidence"]:
+        for side in (row["intervention"], row["comparator_cost"]):
+            for option in side["options"]:
+                line = doc["cost_lines"][option["line_index"]]
+                require(row["group_id"] in line["group_ids"], "cost assigned to another group")
+                for field in ("amount", "low", "high", "unit"):
+                    require(option[field] == line[field], "cost detail differs from published line")
+            for field in ("amount", "low", "high"):
+                if side.get(field) is not None:
+                    line = doc["cost_lines"][side["headline_line_index"]]
+                    require(side[field] == line[field], "headline cost differs from line")
 
 
 def inspect(doc, books):
@@ -180,6 +222,8 @@ def inspect(doc, books):
     dates = price_dates(books)
     if len({m["date"] for m in dates if m["kind"]=="Lauer-Taxe"}) > 1 or any(m["kind"]=="EBM" for m in dates):
         flag("price_dates", "/economic_evidence", "Separate medicine and service pricing bases.")
+    if "cost_lines" in doc:
+        check_cost_lines(doc, books, totals)
     reason = " ".join(" ".join(books["reasons"]).split())
     for i, row in enumerate(doc["economic_evidence"]):
         totals["cost_rows"] += 1
@@ -189,6 +233,11 @@ def inspect(doc, books):
         if row["unit"] == "per_patient_per_year" and re.search(
                 r"rechnerisch nicht ein Jahr|kein Jahr (?:angenommen|zugrunde)|nicht auf ein Jahr", reason, re.I):
             flag("period", path+"/unit", "Reasons specify a calculation shorter than one year.")
+        if "cost_lines" in doc:
+            keys = {ref["source"] for ref in row["references"]}
+            if row.get("price_date") and row["price_date"] not in {m["date"] for m in dates if m["source"] in keys}:
+                flag("price_dates", path+"/price_date", "Price date not located in controlling table.")
+            continue
         authority = "amendment" if any(x["source"] == "amendment" for x in row["references"]) else "decision"
         primary = cited(books, row["references"], {authority})
         if row.get("price_date") not in {x["date"] for x in dates if x["source"]==authority}:

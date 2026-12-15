@@ -1,0 +1,1149 @@
+{
+  "record_id": "DE-GBA-2020-03-01-D-510",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Vyndaqel",
+    "indication": "Adults with wild-type or hereditary transthyretin amyloidosis with cardiomyopathy",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Vyndaqel",
+    "active_substance": "Tafamidis",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tafamidis"
+  },
+  "indication": {
+    "population": "Adults with wild-type or hereditary transthyretin amyloidosis with cardiomyopathy",
+    "approved_wording_de": "Vyndaqel® ist indiziert zur Behandlung der Wildtyp- oder hereditären Transthyretin- Amyloidose bei erwachsenen Patienten mit Kardiomyopathie (ATTR-CM).",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tafamidis (Neues Anwendungsgebiet: Amyloidose bei Kardiomyopathie) [aufgehoben]",
+    "disease": "Transthyretin amyloid cardiomyopathy",
+    "regimen": "Tafamidis",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-03-01-D-510",
+    "decision_date": "2020-08-20",
+    "procedure_start": "2020-03-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4421/",
+    "scope": "indication_extension",
+    "historical_only": true,
+    "related_procedures": [
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/622/",
+        "title_de": "Tafamidis (Überschreitung 50 Mio € Grenze: Amyloidose bei Kardiomyopathie) vom 01.12.2020"
+      },
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/25/",
+        "title_de": "Verfahren vom 15.12.2011 (Verfahren abgeschlossen)"
+      },
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/621/",
+        "title_de": "Verfahren vom 01.12.2020 (Verfahren abgeschlossen)"
+      },
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/622/",
+        "title_de": "Verfahren vom 01.12.2020 (Verfahren abgeschlossen)"
+      }
+    ],
+    "procedure_register_date_de": "20.08.2020",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyndaqel",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with wild-type or hereditary transthyretin amyloidosis with cardiomyopathy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 1630,
+        "high": 1730,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ATTR-ACT (B3461028)"
+      ],
+      "lead_trial_ids": [
+        "ATTR-ACT (B3461028)"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Regional differences in hospitalisation",
+          "Missing functional and questionnaire data"
+        ],
+        "decision_drivers": [
+          "Longer survival",
+          "Fewer admissions overall",
+          "Preserved function and quality of life"
+        ],
+        "decision_rationale": "Over 30 months in ATTR-ACT, 49/176 (27.8%) died with tafamidis meglumine 80 mg and 72/177 (40.7%) with placebo on standard care, hazard ratio 0.65 (95% CI 0.45–0.93), p = 0.0199. The adjusted annual rate of hospitalisation for any cause was 0.96 versus 1.16, rate ratio 0.82 (95% CI 0.71–0.95), p = 0.0089. The admission advantage was concentrated in NYHA classes I and II and was absent in class III.\n\nAt month 30 the modelled KCCQ-OSS declined by 7.34 points with tafamidis (n = 163) versus 20.82 with placebo (n = 160), adjusted mean difference 13.48 (95% CI 9.16–17.80), p < 0.0001. This clinically relevant quality-of-life benefit and better EQ-5D health ratings supported the survival result. Walking distance also favoured tafamidis at month 18, though the magnitude was uncertain.\n\nOverall harms showed no relevant difference. The gains across three domains warranted considerable added benefit for this orphan drug. Regional admission practices and diminishing, uneven response rates for walking tests and questionnaires limited confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Mortality and admissions",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Daily functioning",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Lower mortality",
+          "morbidity": "Better overall",
+          "health_related_quality_of_life": "Clinically relevant benefit",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2020-03-01-D-510-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit Wildtyp- oder hereditärer Transthyretin-Amyloidose mit Kardiomyopathie",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Tafamidis:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil in der Gesamtmortalität.",
+          "statement_de": "Vorteil in der Gesamtmortalität.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil bei der Hospitalisierung, Vorteil in der Gehfähigkeit, Vorteil im Gesundheitszustand.",
+          "statement_de": "Vorteil bei der Hospitalisierung, Vorteil in der Gehfähigkeit, Vorteil im Gesundheitszustand.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil in der Lebensqualität.",
+          "statement_de": "Vorteil in der Lebensqualität.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ATTR-ACT (B3461028)",
+      "name": "ATTR-ACT (B3461028)",
+      "evidence_status": "accepted_direct",
+      "role": "The assessment compared the 80 mg tafamidis meglumine arm with placebo, both on optimised heart failure care. The 20 mg arm did not enter that comparison.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Biopsy-confirmed disease, NYHA classes I–III",
+        "data_cutoff": null,
+        "intervention": "Tafamidis meglumine 80 mg daily",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 441,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Composite of all-cause mortality and frequency of cardiovascular hospitalisations"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "All-cause mortality",
+          "population": "Relevant randomised arms",
+          "timing": "Month 30",
+          "intervention": "49/176 (27.8%)",
+          "control": "72/177 (40.7%)",
+          "contrast": "hazard ratio 0.65 (95% CI 0.45–0.93), p = 0.0199",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-03-01-D-510-01"
+          ]
+        },
+        {
+          "endpoint": "All-cause hospitalisations",
+          "population": "Relevant randomised arms",
+          "timing": "Adjusted annual rate through month 30",
+          "intervention": "0.96",
+          "control": "1.16",
+          "contrast": "rate ratio 0.82 (95% CI 0.71–0.95), p = 0.0089",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-03-01-D-510-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Kansas City Cardiomyopathy Questionnaire overall summary score (KCCQ-OSS)",
+          "population": "Modelled analysis",
+          "timing": "Month 30 change",
+          "intervention": "−7.34 points (n = 163)",
+          "control": "−20.82 points (n = 160)",
+          "contrast": "adjusted mean difference 13.48 (95% CI 9.16–17.80), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-03-01-D-510-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30145929/",
+        "publication_title": "Tafamidis Treatment for Patients with Transthyretin Amyloid Cardiomyopathy.",
+        "registry_id": "NCT01994889",
+        "registry": "https://clinicaltrials.gov/study/NCT01994889",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-03-01-D-510-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2020-08-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tafamidis",
+        "amount": 320269.98,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tafamidis",
+            "label_de": "Tafamidis",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-08-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 320269.98,
+            "low": null,
+            "high": null,
+            "value_de": "320.269,98 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit Wildtyp- oder hereditärer Transthyretin-Amyloidose mit Kardiomyopathie",
+      "alternative_de": "Tafamidis",
+      "label_de": "Tafamidis",
+      "subheading_de": null,
+      "row_de": "Tafamidis                              320.269,98 €",
+      "row_type": "price_line",
+      "amount": 320269.98,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "320.269,98 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "role_basis": "single_block_with_named_intervention",
+      "group_ids": [
+        "DE-GBA-2020-03-01-D-510-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit Wildtyp- oder hereditärer Transthyretin-Amyloidose mit Kardiomyopathie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 47,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der      Dosieru    Dosis/          Verbrauch       Behandlungs     Jahresdurch\n Therapie             ng/        Patient/        nach            tage/           schnittsverbr\n                      Anwend     Behandlungs     Wirkstärke/     Patient/        auch nach\n                      ung        tage            Behandlungs     Jahr            Wirkstärke\n                                                 tag\n Zu bewertendes Arzneimittel\n\n Tafamidis            61 mg      61 mg           1 x 61 mg       365             365 x 61 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-08-01"
+    ],
+    "reasons_medicine_dates": [
+      "2020-08-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-08-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. August 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-08-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. August 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-08-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. August 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tafamidis kontinuierlich, 1 x 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "524-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "524-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität (ITT-Population)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt) 40 (22,7) 59 (33,3) 0,0290",
+            "line": 25,
+            "page": 3
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "524-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität (ITT-Population)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand (EQ-5D-VAS)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend (57) (126,08) (117,45)",
+            "line": 23,
+            "page": 4
+          },
+          {
+            "text_de": "(ergänzend -54,77 -130,54 Hedges` g:",
+            "line": 38,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "524-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität (ITT-Population)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "524-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen (Sicherheitspopulation)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "524-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Abkürzungen: 6MWT: 6-Minuten-Gehtest; ANCOVA: Analysis of Covariance; EQ-5D-VAS: Visuelle",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "524-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil in der Gesamtmortalität.",
+            "statement_de": "Vorteil in der Gesamtmortalität.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil bei der Hospitalisierung, Vorteil in der Gehfähigkeit, Vorteil im Gesundheitszustand.",
+            "statement_de": "Vorteil bei der Hospitalisierung, Vorteil in der Gehfähigkeit, Vorteil im Gesundheitszustand.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil in der Lebensqualität.",
+            "statement_de": "Vorteil in der Lebensqualität.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtmortalitätc",
+        "arm_columns": [
+          {
+            "N": 176,
+            "events": 49,
+            "percent": 27.8,
+            "median_cell_de": "n.e."
+          },
+          {
+            "N": 177,
+            "events": 72,
+            "percent": 40.7,
+            "median_cell_de": "n.e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.65,
+          "ci95": [
+            0.45,
+            0.93
+          ],
+          "p_value": 0.0199,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 18,
+            "last_line": 21,
+            "text_de": "       Gesamtmortalitätc           176                  n.e.     177                    n.e.                 0,65\n                                                [n.e.; n.e.]                    [n.e.; n.e.]          [0,45; 0,93]\n                                                                                                          0,0199\n                                                 49 (27,8)                         72 (40,7)"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 9,
+            "last_line": 10,
+            "text_de": "       Endpunkt                           Tafamidis                      Placebo               Tafamidis vs.\n       Studie ATTR-ACT                                                                           Placebo"
+          },
+          {
+            "page": 3,
+            "first_line": 12,
+            "last_line": 17,
+            "text_de": "                                    N         Medianes           N           Medianes                HR\n                                             Überlebena                     Überlebena           [95 %-KI]b;\n                                             in Monaten                     In Monaten             p-Wert\n                                              [95 %-KI]                      [95 %-KI]\n                                           Patienten mit                  Patienten mit\n                                           Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "524-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "mortality"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "524-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-03-01-D-510-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 53,
+        "mention_de": "Gesundheitszustand (EQ-5D-VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/524/",
+      "sha256": "2b3c6d71c661aad8ae281f2ccba63664f972c5ac75bb6c78dd0e8c9dfcb0e3d0"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4421/2020-08-20_AM-RL-XII_Tafamidis_D-510_BAnz.pdf",
+      "sha256": "4af31a721c503eb4b42b46ca3a559cfd54f34aad00ee7f1ef7aa6dc508fc65fa",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6789/2020-08-20_AM-RL-XII_Tafamidis_D-510_TrG.pdf",
+      "sha256": "1f0465d731486e9a991245b32c686d69011657e0266400cc40615918194e5bb2",
+      "pages": 16
+    }
+  }
+}

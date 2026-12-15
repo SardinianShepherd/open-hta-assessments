@@ -1,0 +1,1127 @@
+{
+  "record_id": "DE-GBA-2022-04-15-D-806",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Voraxaze",
+    "indication": "Adults, adolescents and children aged at least 28 days with delayed methotrexate elimination or risk of methotrexate toxicity",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Voraxaze",
+    "active_substance": "Glucarpidase",
+    "company": "SERB GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Glucarpidase"
+  },
+  "indication": {
+    "population": "Adults, adolescents and children aged at least 28 days with delayed methotrexate elimination or risk of methotrexate toxicity",
+    "approved_wording_de": "Glucarpidase (Voraxaze) wird angewendet zur Verringerung toxischer MTX-Plasmakonzen- trationen bei Erwachsenen und Kindern (im Alter ab 28 Tage) mit verzögerter Ausscheidung von MTX, oder wenn das Risiko einer MTX-Toxizität besteht.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Glucarpidase (Verringerung toxischer MTX-Plasmakonzentrationen; Kinder ≥ 28 Tage und Erwachsene)",
+    "disease": "Toxic methotrexate concentrations",
+    "regimen": "Glucarpidase",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-04-15-D-806",
+    "decision_date": "2022-10-06",
+    "procedure_start": "2022-04-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5647/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "06.10.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/voraxaze",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults, adolescents and children aged at least 28 days with delayed methotrexate elimination or risk of methotrexate toxicity",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 90,
+        "high": 440,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "PR001-CLN-001, -002, -003, -006 and -017"
+      ],
+      "lead_trial_ids": [
+        "PR001-CLN-001, -002, -003, -006 and -017"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unclear ascertainment beyond 30 days",
+          "No quality-of-life data"
+        ],
+        "decision_drivers": [
+          "No control arm for clinical outcomes",
+          "Supplementary biochemical response"
+        ],
+        "decision_rationale": "In five uncontrolled studies, 11/124 patients (8.9%) with documented delayed clearance who received a single label-conforming dose died within 30 days. Later mortality follow-up was unclear. In four compassionate-use studies, 28/47 (59.6%) starting above 1 µmol/L reached and maintained methotrexate concentrations at or below that threshold. The G-BA treated this laboratory response as clinically informative but supplementary.\n\nGrade 3 or higher events affected 75/123 (61.0%) and serious events 53/123 (43.1%). Observation lasted 30 days except for non-serious events in study 017, collected for seven days after the last dose. No study assessed quality of life.\n\nWithout a control group the G-BA could not quantify the statutory orphan-drug benefit and recorded a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Mortality and methotrexate clearance",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Observed harms",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2022-04-15-D-806-01",
+      "label": "a",
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 28 Tagen mit verzögerter Ausscheidung von Methotrexat (MTX) oder wenn das Risiko einer MTX-Toxizität besteht",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Glucarpidase:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Die Daten sind nicht bewertbar.",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "PR001-CLN-001, -002, -003, -006 and -017",
+      "name": "PR001-CLN-001, -002, -003, -006 and -017",
+      "evidence_status": "descriptive",
+      "role": "Four compassionate-use studies and one open pharmacokinetic study (017), pooled by the G-BA.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Pooled target population with documented delayed clearance receiving one label-conforming dose",
+        "data_cutoff": null,
+        "intervention": "Glucarpidase 50 units/kg once",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Retrospectively designated sustained methotrexate reduction by HPLC in studies 001, 002, 003 and 006"
+      ],
+      "secondary_endpoints": [
+        "Reduction by local immunoassay in the four compassionate-use studies, unsuitable due to assay interference"
+      ],
+      "results": [
+        {
+          "endpoint": "Deaths",
+          "population": "Pooled target population with documented delayed clearance receiving one label-conforming dose",
+          "timing": "Within 30 days of glucarpidase",
+          "intervention": "11/124 (8.9%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-15-D-806-01"
+          ]
+        },
+        {
+          "endpoint": "Sustained methotrexate ≤1 µmol/L by HPLC, supplementary sensitivity analysis",
+          "population": "Four compassionate-use studies, baseline >1 µmol/L",
+          "timing": "After dosing and all subsequent samples",
+          "intervention": "28/47 (59.6%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-15-D-806-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Grade ≥3 events and serious events",
+          "population": "Pooled target population with documented delayed clearance receiving one label-conforming dose, safety analysis",
+          "timing": "30 days except non-serious events in study 017 through seven days after last dose",
+          "intervention": "75/123 (61.0%) grade ≥3 and 53/123 (43.1%) serious",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-04-15-D-806-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-04-15-D-806-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-09-15",
+      "unit": "per_patient_once",
+      "intervention": {
+        "name": "Glucarpidase",
+        "amount": null,
+        "low": 31837.6,
+        "high": 127350.4,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Glucarpidase",
+            "label_de": "Glucarpidase",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 31837.6,
+            "high": 127350.4,
+            "value_de": "31 837,60 € – 127 350,40 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 28 Tagen mit verzögerter Ausscheidung von Methotrexat (MTX) oder wenn das Risiko einer MTX-Toxizität besteht",
+      "alternative_de": "Glucarpidase",
+      "label_de": "Glucarpidase",
+      "subheading_de": null,
+      "row_de": "Glucarpidase                                      31 837,60 € – 127 350,40 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 31837.6,
+      "high": 127350.4,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "31 837,60 € – 127 350,40 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-806-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 28 Tagen mit verzögerter Ausscheidung von Methotrexat (MTX) oder wenn das Risiko einer MTX-Toxizität besteht",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 51,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der          Dosierung/        Dosis/        Verbrauch nach   Behand-          Jahresdurchsc\n Therapie                 Anwendung         Patientin     Wirkstärke/      lungstage/       hnitts-\n                                            bzw.          Behandlungstag   Patientin        verbrauch\n                                            Patient/                       bzw.             nach\n                                            Behand-                        Patient/         Wirkstärke\n                                            lungstage                      Jahr\n\n Zu bewertendes Arzneimittel\n Glucarpidase             Kinder unter 1 Jahr\n                          0,38 ml =         380           1 x 1000         1                1 x 1000\n                          380               Einheiten     Einheiten                         Einheiten\n                          Einheiten\n                          Erwachsene\n                          3,85 ml =         3 850         4 x 1000         1                4 x 1000\n                          3 850             Einheiten     Einheiten                         Einheiten\n                          Einheiten\n\n\n7 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-09-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-09-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. September 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_once",
+    "assessment": "annual_heading_with_single_use_input",
+    "interpretation": "The assessed treatment is costed as a single administration. Do not repeat it as an annual input.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Erwachsene, Jugendliche und Kinder ab 28 Tagen mit verzögerter Ausscheidung von Methotrexat (MTX) oder wenn das Risiko einer MTX-Toxizität besteht",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "0,38 ml = 380 1 x 1000 1 1 x 1000",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "3,85 ml = 3 850 4 x 1000 1 4 x 1000",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "821-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "821-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Die Daten sind nicht bewertbar.",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "821-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studien PR001-CLN-001, -002, -003 und -006: multizentrische, einarmige Compassionate",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "821-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "821-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 12,
+            "page": 4
+          },
+          {
+            "text_de": "Zeit bis zum Erreichen der CIR (in Stunden)e (ergänzend dargestellt)",
+            "line": 20,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "821-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Der Endpunkt wurde in den Studien nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "821-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "821-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-806-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Getrennte Ergebnisse für Patientinnen und Patienten, die Thymidin erhielten und Patientinnen und Patienten, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2022-04-15-D-806-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 4 gives 75/123 grade ≥3 events. Decision p. 5 flags a conflicting manufacturer recalculation of 78 cases. Retain the published pooled figure, consistent with the study counts and Reasons p. 7.",
+      "handling": "Keep each decision’s own supported figures and context. Do not reconcile separate analyses by calculating a replacement.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Conflicting source counts or summaries",
+      "input_sha256": "7a5543cfc9537bb9d9fd01dad1548f41446ac9546496b911f1e6a7e480894e20"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2022-04-15-D-806-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/821/",
+      "sha256": "59e658336cc97d0a0fe455e789b72d46f3530dc21502da6802c61ee1d1b83b76"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5647/2022-10-06_AM-RL-XII_Glucarpidase_D-806_BAnz.pdf",
+      "sha256": "13c57095a87fd00463c30051ed05d060ac75eda44952a211aaf856a393926dd9",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8873/2022-10-06_AM-RL-XII_Glucarpidase_D-806_TrG.pdf",
+      "sha256": "0b2dc991e17bd62be37dde07f7838ae92006b6fd87da5c26ebaa4e703c861dd0",
+      "pages": 12
+    }
+  }
+}

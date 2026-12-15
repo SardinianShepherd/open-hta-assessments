@@ -1,0 +1,1290 @@
+{
+  "record_id": "DE-GBA-2021-09-01-D-727",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Galafold",
+    "indication": "Adolescents aged 12 to <16 years with confirmed Fabry disease (alpha-galactosidase A deficiency) and an amenable mutation",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Galafold",
+    "active_substance": "Migalastat",
+    "company": "Amicus Therapeutics GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Migalastat"
+  },
+  "indication": {
+    "population": "Adolescents aged 12 to <16 years with confirmed Fabry disease (alpha-galactosidase A deficiency) and an amenable mutation",
+    "approved_wording_de": "Galafold ist für die Dauerbehandlung von Erwachsenen und Jugendlichen ab einem Alter von 12 Jahren und älter mit gesicherter Morbus Fabry-Diagnose (α-Galaktosidase A-Mangel) indiziert, die eine auf die Behandlung ansprechende Mutation aufweisen",
+    "decision_scope_de": "Galafold ist für die Dauerbehandlung von Jugendlichen in einem Alter von 12 bis < 16 Jahre mit gesicherter Morbus Fabry-Diagnose (α-Galaktosidase A-Mangel) indiziert, die eine auf die Behandlung ansprechende Mutation aufweisen",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Migalastat (Neues Anwendungsgebiet: Morbus Fabry, 12 bis < 16 Jahre) [aufgehoben]",
+    "disease": "Fabry disease",
+    "regimen": "Migalastat",
+    "biomarker": "Amenable mutation",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-09-01-D-727",
+    "decision_date": "2022-02-17",
+    "procedure_start": "2021-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5285/",
+    "scope": "indication_extension",
+    "historical_only": true,
+    "related_procedures": [
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/987/",
+        "title_de": "Migalastat (Neubewertung Orphan > 30 Mio: Morbus Fabry, ≥ 12 Jahre) vom 15.08.2023"
+      },
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/237/",
+        "title_de": "Verfahren vom 01.06.2016 (Verfahren abgeschlossen)"
+      },
+      {
+        "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/987/",
+        "title_de": "Verfahren vom 15.08.2023 (Verfahren abgeschlossen)"
+      }
+    ],
+    "procedure_register_date_de": "17.02.2022",
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/galafold",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adolescents aged 12 to <16 years with confirmed Fabry disease (alpha-galactosidase A deficiency) and an amenable mutation",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 1,
+        "high": 19,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "AT1001-020"
+      ],
+      "lead_trial_ids": [
+        "AT1001-020"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Small age-specific subset and no comparison group"
+        ],
+        "decision_drivers": [
+          "Uncontrolled adolescent evidence"
+        ],
+        "decision_rationale": "AT1001-020 included 15 adolescents aged 12 to under 16 in its modified intention-to-treat analysis. No deaths occurred. In the separate safety set of 14, one participant had a serious adverse event (7.1%) and two had grade 3 or worse events (14.3%). The study lasted 12 months with 30 days of safety follow-up.\n\nWith no control group the G-BA could not attribute changes in reported symptoms or quality of life to migalastat, or compare mortality or harms.\n\nThe statutory orphan-drug benefit therefore remained non-quantifiable, with confidence limited to a hint.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Safety in the relevant age group",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  2,
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2021-09-01-D-727-01",
+      "label": "a",
+      "population_de": "Jugendliche in einem Alter von 12 bis < 16 Jahre mit gesicherter Morbus Fabry-Diagnose (α- Galaktosidase A-Mangel), die eine auf die Behandlung ansprechende Mutation aufweisen",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Migalastat:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "AT1001-020",
+      "name": "AT1001-020",
+      "evidence_status": "descriptive",
+      "role": "Uncontrolled phase IIIb study. 22 adolescents aged 12 to <18 years and weighing ≥45 kg enrolled.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Migalastat",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [
+        {
+          "endpoint": "Serious and grade ≥3 adverse events",
+          "population": "14 adolescents aged 12 to <16 in the modified intention-to-treat safety set",
+          "timing": "12-month study with 30-day safety follow-up",
+          "intervention": "1/14 serious (7.1%), 2/14 grade ≥3 (14.3%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-09-01-D-727-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT03500094",
+        "registry": "https://clinicaltrials.gov/study/NCT03500094",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-09-01-D-727-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2022-01-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Migalastat",
+        "amount": 244642.29,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Migalastat hydrochlorid",
+            "label_de": "Migalastat hydrochlorid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-01-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 244642.29,
+            "low": null,
+            "high": null,
+            "value_de": "244 642,29 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Migalastat hydrochlorid",
+      "label_de": "Migalastat hydrochlorid",
+      "subheading_de": null,
+      "row_de": "Migalastat hydrochlorid                                        244 642,29 €",
+      "row_type": "price_line",
+      "amount": 244642.29,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "244 642,29 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-09-01-D-727-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 48,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\n\nIst in der Fachinformation keine maximale Therapiedauer angegeben, wird als\nBehandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche\nTherapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für\ndie Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen\nBehandlungen und für die maximale Therapiedauer, sofern in der Fachinformation\nangegeben, wird die Zeiteinheit „Tage“ verwendet.\n\n Bezeichnung der     Dosierung/     Dosis/      Verbrauch nach   Behand-       Jahresdurch-\n Therapie            Anwendung      Patientin   Wirkstärke/      lungstage/    schnitts-\n                                    bzw.        Behandlungstag   Patientin     verbrauch\n                                    Patient/                     bzw.          nach\n                                    Behand-                      Patient/      Wirkstärke\n                                    lungstage                    Jahr\n\n Zu bewertendes Arzneimittel\n Migalastat\n                     123 mg         123 mg      1 x 123 mg       182,5         182,5 x 123\n hydrochlorid\n                                                                               mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-01-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-01-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-01-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Januar 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-01-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-01-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Januar 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Migalastat kontinuierlich, 182,5 1 182,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "hydrochlorid alle 2 Tage",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "729-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie AT1001-020: Nicht-kontrollierte Phase III Studie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Responderanalysen für den PGI-C",
+          "PGI-C – Diarrhö",
+          "PGI-C – Bauchschmerzen",
+          "PGI-C – Gesamtschmerzen",
+          "PGI-C – Aktivitäten des alltäglichen Lebens",
+          "Veränderungen im FPHPQ (Patientenberichtete altersentsprechende Versionen des FPHPQ)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Veränderungen im PedsQL, (Patientenberichtete altersentsprechende Version des PedsQL)",
+          "PedsQL – Gesamtscore8), Version 8 – 12 Jahre",
+          "PedsQL – Gesamtscore8), Version 13–18 Jahre",
+          "PedsQL – Physische Gesundheit8), Version 8 – 12 Jahre",
+          "PedsQL – Physische Gesundheit8), Version 13–18 Jahre",
+          "PedsQL – Psychosoziale Gesundheit8), Version 8 – 12 Jahre",
+          "PedsQL – Psychosoziale Gesundheit8), Version 13–18 Jahre"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "729-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "des FPHPQ und des PedsQL für beide Altersversionen für die Veränderung von Baseline zu Monat 6 dargestellt."
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "729-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Abkürzungen: CTCAE: Common Terminology Criteria for Adverse Events; FPHPQ: Fabry-specific Pediatric Health and Pain",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 42,
+        "mention_de": "Responderanalysen für den PGI-C",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 44,
+        "mention_de": "PGI-C – Diarrhö",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 52,
+        "mention_de": "PGI-C – Bauchschmerzen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 18,
+        "mention_de": "PGI-C – Gesamtschmerzen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 26,
+        "mention_de": "PGI-C – Aktivitäten des alltäglichen Lebens",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 39,
+        "mention_de": "Veränderungen im FPHPQ (Patientenberichtete altersentsprechende Versionen des FPHPQ)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 42,
+        "mention_de": "Veränderungen im PedsQL, (Patientenberichtete altersentsprechende Version des PedsQL)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 44,
+        "mention_de": "PedsQL – Gesamtscore8), Version 8 – 12 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 51,
+        "mention_de": "PedsQL – Gesamtscore8), Version 13–18 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "PedsQL – Physische Gesundheit8), Version 8 – 12 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 24,
+        "mention_de": "PedsQL – Physische Gesundheit8), Version 13–18 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 31,
+        "mention_de": "PedsQL – Psychosoziale Gesundheit8), Version 8 – 12 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 38,
+        "mention_de": "PedsQL – Psychosoziale Gesundheit8), Version 13–18 Jahre",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "729-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-09-01-D-727-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 61,
+        "mention_de": "des FPHPQ und des PedsQL für beide Altersversionen für die Veränderung von Baseline zu Monat 6 dargestellt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/729/",
+      "sha256": "80c2d0bf85593fcfa7690efcc05fa1264ab6aa2fdeb1e622b4900d545c5d392b"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5285/2022-02-17_AM-RL-XII_Migalastat_D-727_BAnz.pdf",
+      "sha256": "dc9e3fb3f1f12007d0c30d4af366a2690676f19b7efda3afd11c5b75b4d2b2e5",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8268/2022-02-17_AM-RL-XII_Migalastat_D-727_TrG.pdf",
+      "sha256": "2eff2383ffeaddc7ae11f0538a3c1bf4ea47c769544051649b1077f463150d28",
+      "pages": 12
+    }
+  }
+}

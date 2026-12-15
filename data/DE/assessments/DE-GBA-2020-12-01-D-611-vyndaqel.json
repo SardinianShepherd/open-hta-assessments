@@ -1,0 +1,873 @@
+{
+  "record_id": "DE-GBA-2020-12-01-D-611",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Vyndaqel",
+    "indication": "Adults with transthyretin amyloidosis and symptomatic stage 1 polyneuropathy",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Vyndaqel",
+    "active_substance": "Tafamidis",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tafamidis"
+  },
+  "indication": {
+    "population": "Adults with transthyretin amyloidosis and symptomatic stage 1 polyneuropathy",
+    "approved_wording_de": "Vyndaqel ist indiziert zur Behandlung der Transthyretin-Amyloidose bei erwachsenen Patienten mit symptomatischer Polyneuropathie im Stadium 1, um die Einschränkung der peripheren neurologischen Funktionsfähigkeit zu verzögern",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tafamidis (Überschreitung 50 Mio € Grenze: Amyloidose mit Polyneuropathie)",
+    "disease": "Transthyretin amyloidosis with polyneuropathy",
+    "regimen": "Tafamidis",
+    "biomarker": null,
+    "stage": "Symptomatic stage 1 polyneuropathy",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-12-01-D-611",
+    "decision_date": "2021-05-20",
+    "procedure_start": "2020-12-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4833/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "20.05.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyndaqel",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with transthyretin amyloidosis and symptomatic stage 1 polyneuropathy",
+      "agency_comparators": [
+        {
+          "name": "Patisiran",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 230,
+        "high": 230,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Absent direct and indirect evidence against patisiran"
+        ],
+        "decision_drivers": [
+          "No comparative data versus patisiran"
+        ],
+        "decision_rationale": "The G-BA assumed liver transplantation was not under consideration when tafamidis was started. The dossier contained no head-to-head trial or indirect comparison against patisiran.\n\nAfter reassessment, added benefit of tafamidis over patisiran remained unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Patisiran",
+        "comparative_endpoint_status": {
+          "mortality": "No usable comparative data",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "No usable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-12-01-D-611-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit Transthyretin-Amyloidose mit symptomatischer Polyneuropathie im Stadium 1",
+      "agency_comparator_de": "Patisiran",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Tafamidis gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-12-01-D-611-01",
+      "comparator": "Patisiran",
+      "currency": "EUR",
+      "price_date": "2021-05-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tafamidis",
+        "amount": 162590.95,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tafamidis",
+            "label_de": "Tafamidis",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-05-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 162590.95,
+            "low": null,
+            "high": null,
+            "value_de": "162.590,95 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Patisiran",
+        "amount": 435300.5,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Patisiran",
+            "label_de": "Patisiran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-05-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 435300.5,
+            "low": null,
+            "high": null,
+            "value_de": "435.300,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit Transthyretin-Amyloidose mit symptomatischer Polyneuropathie im Stadium 1",
+      "alternative_de": "Tafamidis",
+      "label_de": "Tafamidis",
+      "subheading_de": null,
+      "row_de": "Tafamidis                                       162.590,95 €",
+      "row_type": "price_line",
+      "amount": 162590.95,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "162.590,95 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-05-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "line": 57,
+      "row_page": 3,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-12-01-D-611-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit Transthyretin-Amyloidose mit symptomatischer Polyneuropathie im Stadium 1",
+      "alternative_de": "Patisiran",
+      "label_de": "Patisiran",
+      "subheading_de": null,
+      "row_de": "Patisiran                                   435.300,50 €",
+      "row_type": "price_line",
+      "amount": 435300.5,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "435.300,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-05-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-12-01-D-611-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit Transthyretin-Amyloidose mit symptomatischer Polyneuropathie im Stadium 1",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen        124,65 €",
+      "row_type": "additional_service",
+      "amount": 124.65,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "124,65 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 7,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/     Dosis/      Verbrauch       Behand-       Jahresdurch\n Therapie           Anwendung      Patient/    nach            lungstage/    schnitts-\n                                   Behand-     Wirkstärke/     Patient/      verbrauch\n                                   lungstag    Behandlungs-    Jahr          nach\n                                   e           tag                           Wirkstärke\n\n Zu bewertendes Arzneimittel\n Tafamidis          20 mg          20 mg       1 x 20 mg       365           365 x 20 mg\n\n Zweckmäßige Vergleichstherapie\n Patisiran          300 µg/ kg     23,1 mg     3 x 10 mg       17,4          52,2 x 10 mg\n                    = 23,1 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-05-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-05-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-05-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Mai 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-05-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Mai 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-05-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Mai 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tafamidis 1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Patisiran 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "621-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-12-01-D-611-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "621-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-12-01-D-611-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "621-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-12-01-D-611-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Es wurden keine geeigneten Daten vorgelegt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/621/",
+      "sha256": "4ecdf2dd44426b5a1b3855df1d797dec7aa4229f16a9c96d20e07506782390eb"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4833/2021-05-20_AM-RL-XII_Tafamidis-ATTR-PN_D-611_BAnz.pdf",
+      "sha256": "1a54fe1ad36fd64b2c6a154a5e1bf320698a1948b67d7c5f2cc203521cfa8064",
+      "pages": 4
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7539/2021-05-20_AM-RL-XII_Tafamidis-ATTR-PN_D-611_TrG.pdf",
+      "sha256": "f2f9bc9ef868025c13fc439fc5bc85c8f273b1d21514c409998f1cd8f63d7b9e",
+      "pages": 10
+    }
+  }
+}

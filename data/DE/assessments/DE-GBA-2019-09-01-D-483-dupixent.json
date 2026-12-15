@@ -1,0 +1,1767 @@
+{
+  "record_id": "DE-GBA-2019-09-01-D-483",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Adolescents aged 12–17 years with moderate to severe atopic dermatitis who are candidates for systemic therapy",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Dupixent",
+    "active_substance": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Dupilumab"
+  },
+  "indication": {
+    "population": "Adolescents aged 12–17 years with moderate to severe atopic dermatitis who are candidates for systemic therapy",
+    "approved_wording_de": "Dupixent wird angewendet zur Behandlung von mittelschwerer bis schwerer atopischer Dermatitis (AD) bei Jugendlichen ab 12 bis < 18 Jahren, die für eine systemische Therapie in Betracht kommen.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Dupilumab (neues Anwendungsgebiet: Atopische Dermatitis, 12 bis < 18 Jahre)",
+    "disease": "Atopic dermatitis",
+    "regimen": "Dupilumab",
+    "biomarker": null,
+    "stage": "Moderate to severe",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-09-01-D-483",
+    "decision_date": "2020-02-20",
+    "procedure_start": "2019-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4172/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "20.02.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adolescents aged 12–17 years with moderate to severe atopic dermatitis who are candidates for systemic therapy",
+      "agency_comparators": [
+        {
+          "name": "Individually optimised topical and systemic therapy according to severity and previous treatment, considering class 2–4 topical corticosteroids, topical tacrolimus and ciclosporin within their indications",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 5300,
+        "high": 10600,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CHRONOS",
+        "AD-1526"
+      ],
+      "lead_trial_ids": [
+        "CHRONOS"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Adolescent control therapy inadequate",
+          "Transfer from adult subgroup",
+          "More eye disorders"
+        ],
+        "decision_drivers": [
+          "Adult improvements in itching, sleep, lesion severity and quality of life",
+          "Consistency of adolescent results supported transfer"
+        ],
+        "decision_rationale": "The 16-week adolescent trial reserved active control medication for intolerable symptoms. The G-BA regarded this as undertreatment. Similar disease mechanisms, no important age interaction in CHRONOS and consistent adolescent findings supported transfer from adults aged 18 to under 40.\n\nAt week 52 on background topical corticosteroids, more adults receiving dupilumab achieved marked eczema improvement and relief of itching. Sleep improved and 44.2% versus 15.9% reached a Dermatology Life Quality Index of 0 or 1.\n\nEye disorders including conjunctivitis were more common with dupilumab. The G-BA considered these harms insufficient to outweigh the symptom and quality-of-life benefits.\n\nThe need to extrapolate limited certainty and prevented grading the size of the effect in adolescents. The G-BA found a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Skin symptoms and daily life",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Eye disorders",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Individually optimised topical and systemic therapy according to severity and previous treatment, considering class 2–4 topical corticosteroids, topical tacrolimus and ciclosporin within their indications",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Advantage",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-09-01-D-483-01",
+      "label": "a",
+      "population_de": "Jugendliche Patienten von 12 bis 17 Jahren mit mittelschwerer bis schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "agency_comparator_de": "Ein patientenindividuell optimiertes Therapieregime aus topischer und systemischer Therapie in Abhängigkeit der Ausprägung der Erkrankung und unter Berücksichtigung der Vortherapie, unter Berücksichtigung folgender Therapien: − topische Glukokortikoide der Klassen 2 bis 4 − Tacrolimus (topisch) − Ciclosporin Der jeweilige Zulassungsstatus der Arzneimittel ist zu berücksichtigen.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Dupilumab gegenüber der zweckmäßigen Vergleichstherapie):",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+          "statement_de": "Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+          "statement_de": "Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteile bei Augenerkrankungen.",
+          "statement_de": "Nachteile bei Augenerkrankungen.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CHRONOS",
+      "name": "CHRONOS",
+      "evidence_status": "accepted_direct",
+      "role": "Adult evidence transferred to adolescents. The relevant dose was 300 mg every two weeks.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with moderate to severe atopic dermatitis",
+        "data_cutoff": null,
+        "intervention": "Dupilumab 300 mg weekly or every two weeks with topical corticosteroids",
+        "trial_control_arms": [
+          "Placebo with topical corticosteroids"
+        ],
+        "randomised_n": 740,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "At least 90% Eczema Area and Severity Index improvement",
+          "population": "Adults aged 18 to under 40 years",
+          "timing": "Week 52",
+          "intervention": "26/52 (50.0%)",
+          "control": "54/189 (28.6%)",
+          "contrast": "risk ratio 1.63 (95% CI 1.15–2.29), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-483-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Eye disorders",
+          "population": "Adults aged 18 to under 40 years",
+          "timing": "Through week 52",
+          "intervention": "17/55 (30.9%)",
+          "control": "22/189 (11.6%)",
+          "contrast": "risk ratio 2.66 (95% CI 1.52–4.64), p = 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-483-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Peak pruritus rating improved by ≥4 points",
+          "population": "Adults aged 18 to under 40 years",
+          "timing": "Week 52",
+          "intervention": "31/50 (62.0%)",
+          "control": "59/182 (32.4%)",
+          "contrast": "risk ratio 1.90 (95% CI 1.41–2.56), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-483-01"
+          ]
+        },
+        {
+          "endpoint": "Dermatology Life Quality Index of 0 or 1",
+          "population": "Adults aged 18 to under 40 years",
+          "timing": "Week 52",
+          "intervention": "23/52 (44.2%)",
+          "control": "30/189 (15.9%)",
+          "contrast": "risk ratio 2.67 (95% CI 1.71–4.17), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-09-01-D-483-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+        "publication_title": "Long-term management of moderate-to-severe atopic dermatitis with dupilumab and concomitant topical corticosteroids (LIBERTY AD CHRONOS): a 1-year, randomised, double-blinded, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT02260986",
+        "registry": "https://clinicaltrials.gov/study/NCT02260986",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "AD-1526",
+      "name": "AD-1526",
+      "evidence_status": "supplementary",
+      "role": "Support for transfer only. The adolescent control group lacked regular active treatment over 16 weeks.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adolescents with chronic dermatitis for at least one year and inadequate response or unsuitability for topical therapy",
+        "data_cutoff": null,
+        "intervention": "Dupilumab with emollients",
+        "trial_control_arms": [
+          "Placebo with emollients and rescue medication for intolerable symptoms"
+        ],
+        "randomised_n": 251,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31693077/",
+        "publication_title": "Efficacy and Safety of Dupilumab in Adolescents With Uncontrolled Moderate to Severe Atopic Dermatitis: A Phase 3 Randomized Clinical Trial.",
+        "registry_id": "NCT03054428",
+        "registry": "https://clinicaltrials.gov/study/NCT03054428",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-09-01-D-483-01",
+      "comparator": "Individually optimised topical and systemic therapy according to severity and previous treatment, considering class 2–4 topical corticosteroids, topical tacrolimus and ciclosporin within their indications",
+      "currency": "EUR",
+      "price_date": "2020-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dupilumab",
+        "amount": 19058.35,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19058.35,
+            "low": null,
+            "high": null,
+            "value_de": "19 058,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individually optimised topical and systemic therapy according to severity and previous treatment, considering class 2–4 topical corticosteroids, topical tacrolimus and ciclosporin within their indications",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Topische Therapien",
+            "label_de": "Hydrocortisonbutyrat 2",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Topische Therapien",
+            "label_de": "Methylprednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Topische Therapien",
+            "label_de": "Clobetasol 4",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Topische Therapien",
+            "label_de": "Tacrolimus",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Systemische Therapien",
+            "label_de": "Ciclosporin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-02-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Dupilumab",
+      "label_de": "Dupilumab",
+      "subheading_de": null,
+      "row_de": "Dupilumab                                             19 058,35 €",
+      "row_type": "price_line",
+      "amount": 19058.35,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19 058,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Topische Therapien",
+      "label_de": "Hydrocortisonbutyrat 2",
+      "subheading_de": null,
+      "row_de": "Hydrocortisonbutyrat 2                                patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Topische Therapien",
+      "label_de": "Methylprednisolon",
+      "subheading_de": null,
+      "row_de": "Methylprednisolon                                     patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Topische Therapien",
+      "label_de": "Clobetasol 4",
+      "subheading_de": null,
+      "row_de": "Clobetasol 4                                          patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Topische Therapien",
+      "label_de": "Tacrolimus",
+      "subheading_de": null,
+      "row_de": "Tacrolimus                                            patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Systemische Therapien",
+      "label_de": "Ciclosporin",
+      "subheading_de": null,
+      "row_de": "Ciclosporin                                           patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-09-01-D-483-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung des Verbrauchs von gewichtsabhängig zu dosierenden Arzneimitteln legt\nder G-BA grundsätzlich nicht indikationsspezifische Durchschnittsgewichte zugrunde. Für das\nKörpergewicht (KG) wird deshalb das durchschnittliche Gewicht der deutschen Bevölkerung\naus der amtlichen Repräsentativstatistik „Mikrozensus 2017 - Körpermaße der Bevölkerung“ 3\nzugrunde gelegt. Das durchschnittliche Körpergewicht von 12-Jährigen beträgt 47,1 kg, von\n17-Jährigen 67 kg.\n\n\n\n\n3 Statistisches Bundesamt, Wiesbaden 2017: www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": " Bezeichnung der     Dosierung/     Dosis/       Verbrauch        Behand-      Jahresdurch\n Therapie            Anwendung      Patient/     nach             lungstage/   schnitts-\n                                    Behand-      Wirkstärke/      Patient/     verbrauch\n                                    lungstage    Behandlungs      Jahr         nach\n                                                 tag                           Wirkstärke\n\n Zu bewertendes Arzneimittel\n Dupilu-   < 60 kg   200 mg         200 mg       200 mg           26,1         26,1 x\n mab       KG                                                                  200 mg\n           > 60 kg   300 mg         300 mg       300 mg           26,1         26,1 x\n           KG                                                                  300 mg\n\n Zweckmäßige Vergleichstherapie\n Topische Therapie\n Hydrocortison       patientenindividuell unterschiedlich\n Methyl-\n                     patientenindividuell unterschiedlich\n prednisolon\n Clobetasol          patientenindividuell unterschiedlich\n Tacrolimus          patientenindividuell unterschiedlich\n Systemische Therapie\n Ciclosporin         2,5 –          patientenindividuell unterschiedlich\n                     5 mg/kg KG"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2020-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Auftreten der Schübe angepasst, so dass die Behandlungsdauer patientenindividuell ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "488-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "DLQI (0 oder 1) 52 23 (44,2) 189 30 (15,9)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "DLQI: Dermatology Life Quality Index; EASI: Eczema Area and Severity Index; k. A.: keine Angabe; KI:"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "ergänzend: b",
+            "line": 51,
+            "page": 3
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "patientenberichtete 20,54 −12,57 20,44 −7,09 < 0,001",
+          "EQ-5D VAS 189",
+          "ANCOVA: Kovarianzanalyse; EQ-5D: European Quality of Life – 5 Dimensions; IGA: Investigator’s Global"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Ergänzend dargestellte Studienergebnisse der Studie AD-1526:",
+            "line": 6,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "b: In der Studie AD-1526 wurde statt des DLQI der CDLQI verwendet. Dieser unterscheidet sich insbesondere",
+          "darin, dass die Frage zur Sexualität des DLQI durch eine Frage zu Schlaf ersetzt wurde. Im vorliegenden Fall",
+          "ist dies von untergeordneter Relevanz, da nur Patientinnen und Patienten mit einem CDLQI bzw. DLQI mit 0",
+          "CDLQI: Children’s Dermatology Life Quality Index; DLQI: Dermatology Life Quality Index; EASI: Eczema Area and"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt) 0,529",
+            "line": 47,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "patientenberichtete −3,17];",
+          "EQ-5D VAS -",
+          "ANCOVA: Kovarianzanalyse; EQ-5D: European Quality of Life – 5 Dimensions; KI: Konfidenzintervall; IGA:"
+        ],
+        "availability_statements_de": [
+          "g: Endpunkt nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "488-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+            "statement_de": "Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+            "statement_de": "Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteile bei Augenerkrankungen.",
+            "statement_de": "Nachteile bei Augenerkrankungen.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "488-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 44,
+        "mention_de": "DLQI (0 oder 1) 52 23 (44,2) 189 30 (15,9)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 61,
+        "mention_de": "DLQI: Dermatology Life Quality Index; EASI: Eczema Area and Severity Index; k. A.: keine Angabe; KI:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 24,
+        "mention_de": "patientenberichtete 20,54 −12,57 20,44 −7,09 < 0,001",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 37,
+        "mention_de": "EQ-5D VAS 189",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 50,
+        "mention_de": "ANCOVA: Kovarianzanalyse; EQ-5D: European Quality of Life – 5 Dimensions; IGA: Investigator’s Global",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 51,
+        "mention_de": "b: In der Studie AD-1526 wurde statt des DLQI der CDLQI verwendet. Dieser unterscheidet sich insbesondere",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 52,
+        "mention_de": "darin, dass die Frage zur Sexualität des DLQI durch eine Frage zu Schlaf ersetzt wurde. Im vorliegenden Fall",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 53,
+        "mention_de": "ist dies von untergeordneter Relevanz, da nur Patientinnen und Patienten mit einem CDLQI bzw. DLQI mit 0",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 59,
+        "mention_de": "CDLQI: Children’s Dermatology Life Quality Index; DLQI: Dermatology Life Quality Index; EASI: Eczema Area and",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 20,
+        "mention_de": "patientenberichtete −3,17];",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 35,
+        "mention_de": "EQ-5D VAS -",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "488-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-09-01-D-483-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 48,
+        "mention_de": "ANCOVA: Kovarianzanalyse; EQ-5D: European Quality of Life – 5 Dimensions; KI: Konfidenzintervall; IGA:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/488/",
+      "sha256": "0f8cf8dcb32c58b1d405bb6b238dd8e38a3887045122b123ad7be8a1a59f02f0"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4172/2020-02-20_AM-RL-XII_Dupilumab_nAWG_D-483_BAnz.pdf",
+      "sha256": "aef51b257b8c91c3c0975bf49b9cd7eb59e758ca09ea139779773fc966fb800e",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6363/2020-02-20_AM-RL-XII_Dupilumab_nAWG_D-483_TrG.pdf",
+      "sha256": "a8012477144e3650e9e80ab7a2f6658d3d726c7c04cccc83e32717d1531754ad",
+      "pages": 15
+    }
+  }
+}

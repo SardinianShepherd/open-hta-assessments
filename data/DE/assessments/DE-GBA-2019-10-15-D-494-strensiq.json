@@ -1,0 +1,2821 @@
+{
+  "record_id": "DE-GBA-2019-10-15-D-494",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Strensiq",
+    "indication": "People with hypophosphatasia beginning by age 18",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Strensiq",
+    "active_substance": "Asfotase alfa",
+    "company": "Alexion Pharma Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Asfotase alfa"
+  },
+  "indication": {
+    "population": "People with hypophosphatasia beginning by age 18",
+    "approved_wording_de": "Strensiq ist indiziert als Langzeit-Enzymersatztherapie bei Patienten, bei denen die Hypophosphatasie im Kindes- und Jugendalter aufgetreten ist, um die Knochenmanifestationen der Krankheit zu behandeln.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Asfotase alfa (Überschreitung 50 Mio. € Grenze: Hypophosphatasie)",
+    "disease": "Paediatric-onset hypophosphatasia",
+    "regimen": "Asfotase alfa",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-10-15-D-494",
+    "decision_date": "2020-04-02",
+    "procedure_start": "2019-10-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4235/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "02.04.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/strensiq",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged ≤5 years with perinatal or infantile hypophosphatasia beginning by six months",
+      "agency_comparators": [
+        {
+          "name": "Optimised individual best supportive care for symptom relief and quality of life",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 17 across both groups aged ≤5 years.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 17,
+          "high": 17,
+          "group_ids": [
+            "DE-GBA-2019-10-15-D-494-01",
+            "DE-GBA-2019-10-15-D-494-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "ENB-002-08 / ENB-003-08",
+        "ENB-010-10",
+        "ENB-011-10"
+      ],
+      "lead_trial_ids": [
+        "ENB-002-08 / ENB-003-08",
+        "ENB-010-10",
+        "ENB-011-10"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Different data collection and ages at onset",
+          "Non-comparable ventilation criteria"
+        ],
+        "decision_drivers": [
+          "Very large survival difference against historical controls"
+        ],
+        "decision_rationale": "The August 2018 analysis pooled ENB-002-08 and its extension with ENB-010-10 for children meeting ENB-011-10 criteria. Deaths occurred in 9/78 (11.5%) receiving asfotase alfa versus 35/48 (72.9%) historical controls. Median survival from birth was unreached versus 271 days, log-rank p < 0.001. The hazard ratio was uninterpretable. The G-BA judged the gap too large to attribute entirely to confounding.\n\nVentilation analyses used different populations at risk. Quality of life was unmeasured and historical records lacked safety data.\n\nThe seriousness and rarity of early disease justified considering the historical comparison. Differences in ascertainment and age at onset restricted the conclusion to a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival from birth",
+            "evidence_paths": [
+              "/additional_evidence/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+        "comparative_endpoint_status": {
+          "mortality": "Survival advantage against historical records",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "Not collected",
+          "adverse_effects": "No usable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-10-15-D-494-01",
+      "label": "a",
+      "population_de": "Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+      "agency_comparator_de": "- Best-Supportive Care Als Best-Supportive-Care (BSC) wird diejenige Therapie verstanden, die eine bestmögliche, patientenindividuell optimierte, unterstützende Behandlung zur Linderung von Symptomen und Verbesserung der Lebensqualität gewährleistet.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Asfotase alfa gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Die vorliegenden Daten sind für die Nutzenbewertung nicht bewertbar",
+          "statement_de": "Die vorliegenden Daten sind für die Nutzenbewertung nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "",
+          "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "",
+          "text_de": "Nebenwirkungen  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ]
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children aged ≤5 years with juvenile hypophosphatasia beginning from six months",
+      "agency_comparators": [
+        {
+          "name": "Optimised individual best supportive care for symptom relief and quality of life",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 17 across both groups aged ≤5 years.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 17,
+          "high": 17,
+          "group_ids": [
+            "DE-GBA-2019-10-15-D-494-01",
+            "DE-GBA-2019-10-15-D-494-02"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No data compared asfotase alfa with supportive care in young children with juvenile onset. The historical survival cohorts concerned earlier manifestation."
+        ],
+        "decision_drivers": [
+          "No data compared asfotase alfa with supportive care in young children with juvenile onset"
+        ],
+        "decision_rationale": "No data compared asfotase alfa with supportive care in young children with juvenile onset. The historical survival cohorts concerned earlier manifestation.\n\nAdded benefit for this onset group was unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Zusatznutzen nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+        "comparative_endpoint_status": {
+          "mortality": "No usable comparative data",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "No usable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-10-15-D-494-02",
+      "label": "b",
+      "population_de": "Kleinkinder (≤ 5 Jahre) mit juveniler Hypophosphatasie (Krankheitsbeginn ab 6. Lebensmonat)",
+      "agency_comparator_de": "- Best-Supportive Care Als Best-Supportive-Care (BSC) wird diejenige Therapie verstanden, die eine bestmögliche, patientenindividuell optimierte, unterstützende Behandlung zur Linderung von Symptomen und Verbesserung der Lebensqualität gewährleistet.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Asfotase alfa gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "",
+          "text_de": "Mortalität  Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "",
+          "text_de": "Morbidität  Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "",
+          "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "",
+          "text_de": "Nebenwirkungen  Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children older than five, adolescents and adults with perinatal, infantile or juvenile hypophosphatasia beginning by age 18",
+      "agency_comparators": [
+        {
+          "name": "Optimised individual best supportive care for symptom relief and quality of life",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1057,
+        "high": 1057,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ENB-009-10",
+        "ENB-006-09 / ENB-008-10",
+        "ALX-HPP-502 / ALX-HPP-502s",
+        "EmPATHY",
+        "ALX-HPP-501"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "ENB-009-10 used randomised doses below the licensed regimen and lacked a control at licensed dosing. Historical comparison of ENB-006-09 and its extension with ALX-HPP-502s addressed radiographs alone. EmPATHY lacked supportive care data. The ALX-HPP-501 registry had incomplete outcomes and greater prior symptom burden among treated patients."
+        ],
+        "decision_drivers": [
+          "ENB-009-10 used randomised doses below the licensed regimen and lacked a control at licensed dosing"
+        ],
+        "decision_rationale": "ENB-009-10 used randomised doses below the licensed regimen and lacked a control at licensed dosing. Historical comparison of ENB-006-09 and its extension with ALX-HPP-502s addressed radiographs alone. EmPATHY lacked supportive care data. The ALX-HPP-501 registry had incomplete outcomes and greater prior symptom burden among treated patients.\n\nThese sources could not establish added benefit over supportive care in older patients.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/2/agency_comparators",
+              "/patient_groups/2/agency_critique/limitations",
+              "/trials/3",
+              "/trials/4",
+              "/trials/5",
+              "/trials/6",
+              "/trials/7"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Zusatznutzen nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+        "comparative_endpoint_status": {
+          "mortality": "No usable comparative data",
+          "morbidity": "No usable comparative data",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "No usable comparative data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2019-10-15-D-494-03",
+      "label": "c",
+      "population_de": "Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler Hypophosphatasie (Krankheitsbeginn bis 18 Jahre)",
+      "agency_comparator_de": "- Best-Supportive Care Als Best-Supportive-Care (BSC) wird diejenige Therapie verstanden, die eine bestmögliche, patientenindividuell optimierte, unterstützende Behandlung zur Linderung von Symptomen und Verbesserung der Lebensqualität gewährleistet.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Asfotase alfa gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "",
+          "text_de": "Mortalität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "",
+          "text_de": "Morbidität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "",
+          "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "",
+          "text_de": "Nebenwirkungen  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ENB-002-08 / ENB-003-08",
+      "name": "ENB-002-08 / ENB-003-08",
+      "evidence_status": "accepted_indirect",
+      "role": "The initial study and extension contributed to the pooled historical comparison, using the May 2017 cut-off.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Severe disease before six months, age ≤36 months at enrolment",
+        "data_cutoff": null,
+        "intervention": "Asfotase alfa",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in Radiographic Global Impression of Change (RGC-I) at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ENB-010-10",
+      "name": "ENB-010-10",
+      "evidence_status": "accepted_indirect",
+      "role": "Second contributor to the treated pool, April 2017 cut-off.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Age ≤5 years, symptoms before six months",
+        "data_cutoff": null,
+        "intervention": "Asfotase alfa",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in Radiographic Global Impression of Change (RGC-I) at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30811537/",
+        "publication_title": "Efficacy and Safety of Asfotase Alfa in Infants and Young Children With Hypophosphatasia: A Phase 2 Open-Label Study.",
+        "registry_id": "NCT01176266",
+        "registry": "https://clinicaltrials.gov/study/NCT01176266",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ENB-011-10",
+      "name": "ENB-011-10",
+      "evidence_status": "accepted_indirect",
+      "role": "Retrospective medical records provided historical controls for mortality only.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [
+          "Historical supportive care"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT01419028",
+        "registry": "https://clinicaltrials.gov/study/NCT01419028",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ENB-009-10",
+      "name": "ENB-009-10",
+      "evidence_status": "excluded",
+      "role": "Both randomised doses were below the licensed weekly dose. Later licensed dosing lacked a control.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [
+          "No treatment"
+        ],
+        "randomised_n": 19,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30969260/",
+        "publication_title": "Ectopic Ocular Surface Calcification in Patients With Hypophosphatasia Treated With Asfotase Alfa.",
+        "registry_id": "NCT01163149",
+        "registry": "https://clinicaltrials.gov/study/NCT01163149",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ENB-006-09 / ENB-008-10",
+      "name": "ENB-006-09 / ENB-008-10",
+      "evidence_status": "excluded",
+      "role": "Dose-finding trial and extension lacked a supportive care arm. Historical comparison covered radiographs alone.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ALX-HPP-502 / ALX-HPP-502s",
+      "name": "ALX-HPP-502 / ALX-HPP-502s",
+      "evidence_status": "excluded",
+      "role": "Historical juvenile controls lacked comparative mobility and growth outcomes.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "EmPATHY",
+      "name": "EmPATHY",
+      "evidence_status": "excluded",
+      "role": "The adult longitudinal analysis lacked supportive care data.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ALX-HPP-501",
+      "name": "ALX-HPP-501",
+      "evidence_status": "excluded",
+      "role": "Incomplete registry data and greater historical symptom burden in treated patients prevented a fair comparison.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Pooled survival comparison with historical medical records.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "results": [
+      {
+        "endpoint": "Overall survival from birth",
+        "population": "Treated children meeting historical eligibility criteria and historical controls",
+        "timing": "August 2018 analysis",
+        "intervention": "9/78 deaths (11.5%), median not reached",
+        "control": "35/48 deaths (72.9%), median 271 days",
+        "contrast": "Log-rank p < 0.001, hazard ratio uninterpretable",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2019-10-15-D-494-01"
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-10-15-D-494-01",
+      "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+      "currency": "EUR",
+      "price_date": "2020-03-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Asfotase alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Asfotase alfa",
+            "label_de": "Asfotase alfa",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 176779.96,
+            "high": 569490.19,
+            "value_de": "176.779,96 € - 569.490,19 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Optimised individual best supportive care for symptom relief and quality of life",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2019-10-15-D-494-02",
+      "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+      "currency": "EUR",
+      "price_date": "2020-03-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Asfotase alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Asfotase alfa",
+            "label_de": "Asfotase alfa",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 176779.96,
+            "high": 569490.19,
+            "value_de": "176.779,96 € - 569.490,19 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Optimised individual best supportive care for symptom relief and quality of life",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 5,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2019-10-15-D-494-03",
+      "comparator": "Optimised individual best supportive care for symptom relief and quality of life",
+      "currency": "EUR",
+      "price_date": "2020-03-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Asfotase alfa",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 6,
+            "alternative_de": "Asfotase alfa",
+            "label_de": "Asfotase alfa",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 550035.96,
+            "high": 1571123.57,
+            "value_de": "550.035,96 € - 1.571.123,57 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Optimised individual best supportive care for symptom relief and quality of life",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 8,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+      "alternative_de": "Asfotase alfa",
+      "label_de": "Asfotase alfa",
+      "subheading_de": null,
+      "row_de": "Asfotase alfa                               176.779,96 € - 569.490,19 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 176779.96,
+      "high": 569490.19,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "176.779,96 € - 569.490,19 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler HPP (Krankheitsbeginn ab 6. Lebensmonat)",
+      "alternative_de": "Asfotase alfa",
+      "label_de": "Asfotase alfa",
+      "subheading_de": null,
+      "row_de": "Asfotase alfa                               176.779,96 € - 569.490,19 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 176779.96,
+      "high": 569490.19,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "176.779,96 € - 569.490,19 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler HPP (Krankheitsbeginn ab 6. Lebensmonat)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler HPP (Krankheitsbeginn ab 6. Lebensmonat)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c"
+      ],
+      "population_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler HPP (Krankheitsbeginn bis 18 Jahre)",
+      "alternative_de": "Asfotase alfa",
+      "label_de": "Asfotase alfa",
+      "subheading_de": null,
+      "row_de": "Asfotase alfa                               550.035,96 € - 1.571.123,57 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 550035.96,
+      "high": 1571123.57,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "550.035,96 € - 1.571.123,57 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-03"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c"
+      ],
+      "population_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler HPP (Krankheitsbeginn bis 18 Jahre)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-03"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c"
+      ],
+      "population_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler HPP (Krankheitsbeginn bis 18 Jahre)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-10-15-D-494-03"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler HPP (Krankheitsbeginn ab 6. Lebensmonat)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "c"
+      ],
+      "population_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler HPP (Krankheitsbeginn bis 18 Jahre)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnun     Dosierung/     Dosis/      Verbrauch     Behand-     Jahresdurchschnitts\n g der          Anwendung      Patient/    nach          lungstage   verbrauch nach\n Therapie                      Behand-     Wirkstärke/   /           Wirkstärke\n                               lungstag    Behandlungs   Patient/\n                               e           tag           Jahr\n\n Zu bewertendes Arzneimittel\n Patientenpopulation a) + b)\n Asfotase       < 1 Jahr:      15,2 mg     1 x 18 mg     156,4 -     156,4 x 18 mg\n alfa           2 mg/kg =\n                15,2 mg -\n                1 mg/kg =      7,6 mg      1 x 18 mg     312,9       312,9 x 18 mg\n                7,6 mg\n                5 Jahre:       41,6 mg     1 x 40 mg +   156,4-      156,4 x 40 mg +\n                2 mg/kg =                  1 x 18 mg -               156,4 x 18 mg\n                41,6 mg -\n                1 mg/kg =      20,8 mg     1 x 28 mg     312,9       312,9 x 28 mg\n                20,8 mg\n Best-          patientenindividuell unterschiedlich\n Supportive-\n Care\n Patientenpopulation c)\n Asfotase       6 Jahre:       47,2 mg -   1 x 40 mg +   156,4 -     156,4 x 40 mg +\n alfa           2 mg/kg =                  1 x 18 mg -               156,4 x 18 mg\n                47,2 mg -\n                1 mg/kg =      23,6 mg     1 x 28 mg     312,9       312,9 x 28 mg\n                23,6 mg\n                Erwachsene     77 mg       1 x 80 mg     312,9       312,9 x 80 mg\n                : 1 mg/kg =\n                77 mg\n Best-          patientenindividuell unterschiedlich\n Supportive-\n Care\n\n Zweckmäßige Vergleichstherapie\n Patientenpopulation a) + b) + c)\n Best-          patientenindividuell unterschiedlich\n Supportive-\n Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-03-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-03-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-03-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. März 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2020-03-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. März 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2020-03-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. März 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-03-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. März 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-03-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. März 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn bis 6. Lebensmonat)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler HPP (Krankheitsbeginn ab 6. Lebensmonat) Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler HPP (Krankheitsbeginn bis 18 Jahre)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "HPP (Krankheitsbeginn bis 18 Jahre) Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "unter einem Jahr 7,6 kg, 5 Jahre 20,8 kg, 6 Jahre 23,6 kg, Erwachsene 77,0 kg). 3 Die Therapiekosten für Best-Supportive-Care sind patientenindividuell unterschiedlich.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "von 7 Tagen Best-Supportive- patientenindividuell unterschiedlich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "5 Jahre: 41,6 mg 1 x 40 mg + 156,4- 156,4 x 40 mg + 2 mg/kg = 1 x 18 mg - 156,4 x 18 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Asfotase 6 Jahre: 47,2 mg - 1 x 40 mg + 156,4 - 156,4 x 40 mg + alfa 2 mg/kg = 1 x 18 mg - 156,4 x 18 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "505-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Kleinkinder (≤ 5 Jahre) mit perinataler oder infantiler Hypophosphatasie (Krankheitsbeginn",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "505-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "505-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "nicht erhoben nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "505-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "UEs, SUEs, –f nicht erhoben –"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "505-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Gemessen ab Geburt bis zum Ereignis bzw. bis zur Zensierung. Mit Asfotase alfa behandelte Patienten, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2019-10-15-D-494-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Die vorliegenden Daten sind für die Nutzenbewertung nicht bewertbar",
+            "statement_de": "Die vorliegenden Daten sind für die Nutzenbewertung nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "",
+            "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "",
+            "text_de": "Nebenwirkungen  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D009",
+        "group_label": "b",
+        "group_id": "DE-GBA-2019-10-15-D-494-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Kleinkinder (≤ 5 Jahre) mit juveniler Hypophosphatasie (Krankheitsbeginn ab 6.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2019-10-15-D-494-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "",
+            "text_de": "Mortalität  Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "",
+            "text_de": "Morbidität  Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "",
+            "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "",
+            "text_de": "Nebenwirkungen  Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D011",
+        "group_label": "c",
+        "group_id": "DE-GBA-2019-10-15-D-494-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "c) Kinder (> 5 Jahre), Jugendliche und Erwachsene mit perinataler, infantiler oder juveniler",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "505-D012",
+        "group_label": "c",
+        "group_id": "DE-GBA-2019-10-15-D-494-03",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "",
+            "text_de": "Mortalität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "",
+            "text_de": "Morbidität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "",
+            "text_de": "Gesundheitsbezogene Lebensqualität  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "",
+            "text_de": "Nebenwirkungen  Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "statement_de": "Es liegen keine für die Nutzenbewertung geeigneten Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/505/",
+      "sha256": "62de3693f929023466ba3696ff405e4403b44e4f4e1be665e7eb31d9c0d34c44"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4235/2020-04-02_AM-RL-XII_Asfotase-alfa_D-494_BAnz.pdf",
+      "sha256": "246db38c7dd73d41e25292cb5a4ef816c8cba6ba9670b0fbb1e50e4c73f9a461",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6470/2020-04-02_AM-RL-XII_Asfotase-alfa_D-494_TrG.pdf",
+      "sha256": "d6597b37e33f2ca32883057df54e7782ce80d3e2cc1959702bc456610b5a1cdb",
+      "pages": 18
+    }
+  }
+}

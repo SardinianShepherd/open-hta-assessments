@@ -1,0 +1,1245 @@
+{
+  "record_id": "DE-GBA-2020-08-15-D-568",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Ofev",
+    "indication": "Adults with other chronic progressive fibrosing interstitial lung diseases",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Ofev",
+    "active_substance": "Nintedanib",
+    "company": "Boehringer Ingelheim Pharma GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Nintedanib"
+  },
+  "indication": {
+    "population": "Adults with other chronic progressive fibrosing interstitial lung diseases",
+    "approved_wording_de": "Ofev wird außerdem angewendet bei Erwachsenen zur Behandlung anderer chronischer progredient fibrosierender interstitieller Lungenerkrankungen (ILDs).",
+    "decision_scope_de": "Ofev wird außerdem angewendet bei Erwachsenen zur Behandlung anderer chronischer progredient fibrosierender interstitieller Lungenerkrankungen (ILDs) [ausgenommen idiopathische Lungenfibrose (IPF) und interstitielle Lungenerkrankung mit systemischer Sklerose (SSc-ILD)].",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Nintedanib (Neues Anwendungsgebiet: Chronische progredient fibrosierende interstitielle Lungenerkrankungen)",
+    "disease": "Progressive fibrosing interstitial lung disease",
+    "regimen": "Nintedanib",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-08-15-D-568",
+    "decision_date": "2021-02-04",
+    "procedure_start": "2020-08-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/4696/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "04.02.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/ofev",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with other chronic progressive fibrosing interstitial lung diseases",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care individually optimised to relieve symptoms and improve quality of life",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4500,
+        "high": 11400,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "INBUILD"
+      ],
+      "lead_trial_ids": [
+        "INBUILD"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Forced vital capacity not validated as a mortality surrogate"
+        ],
+        "decision_drivers": [
+          "Delayed acute exacerbation or death",
+          "More treatment withdrawals and gastrointestinal toxicity"
+        ],
+        "decision_rationale": "Across INBUILD, 46/332 on nintedanib and 65/331 on placebo alongside supportive care experienced an acute exacerbation or died, hazard ratio 0.67 (95% CI 0.46–0.98), p = 0.039. Neither component alone differed significantly. The week 52 primary lung function endpoint lacked validation as a mortality surrogate.\n\nOver the whole study more participants stopped for adverse events, 73/332 (22.0%) versus 48/331 (14.5%), risk ratio 1.52 (95% CI 1.09–2.11), p = 0.013. Severe diarrhoea was more frequent, 33/332 (9.9%) versus 6/331 (1.8%), risk ratio 5.48 (95% CI 2.33–12.91), p <0.001. Serious adverse events overall showed no clear difference.\n\nAfter weighing prevention of acute deterioration or death against toxicity, the G-BA judged the gain minor. Low risk of bias in the blinded trial supported an indication.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Acute deterioration",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Withdrawal and diarrhoea",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "comparator": "Best supportive care individually optimised to relieve symptoms and improve quality of life",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-08-15-D-568-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit anderen chronischen progredient fibrosierenden interstitiellen Lungenerkrankungen (ILDs)",
+      "agency_comparator_de": "− Best-Supportive-Care Als Best-Supportive-Care wird die Therapie verstanden, die eine bestmögliche, Patienten- individuell optimierte, unterstützende Behandlung zur Linderung von Symptomen und Verbesserung der Lebensqualität gewährleistet.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Nintedanib gegenüber Best-Supportive-Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil für akute Exazerbationen oder Tod",
+          "statement_de": "Vorteil für akute Exazerbationen oder Tod",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Die vorgelegten Daten sind nicht bewertbar.",
+          "statement_de": "Die vorgelegten Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteil im Endpunkt Therapieabbrüche aufgrund UE, sowie im Detail bei den spezifischen UEs",
+          "statement_de": "Nachteil im Endpunkt Therapieabbrüche aufgrund UE, sowie im Detail bei den spezifischen UEs",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "INBUILD",
+      "name": "INBUILD",
+      "evidence_status": "accepted_direct",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Nintedanib plus supportive care",
+        "trial_control_arms": [
+          "Placebo plus supportive care"
+        ],
+        "randomised_n": 663,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Annual decline in forced vital capacity at week 52"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Time to acute exacerbation or death",
+          "population": "INBUILD randomised population",
+          "timing": "Entire study",
+          "intervention": "46/332",
+          "control": "65/331",
+          "contrast": "hazard ratio 0.67 (95% CI 0.46–0.98), p = 0.039",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-08-15-D-568-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Withdrawal due to adverse events",
+          "population": "INBUILD randomised population",
+          "timing": "Entire study",
+          "intervention": "73/332 (22.0%)",
+          "control": "48/331 (14.5%)",
+          "contrast": "risk ratio 1.52 (95% CI 1.09–2.11), p = 0.013",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-08-15-D-568-01"
+          ]
+        },
+        {
+          "endpoint": "Severe diarrhoea",
+          "population": "INBUILD randomised population",
+          "timing": "Entire study",
+          "intervention": "33/332 (9.9%)",
+          "control": "6/331 (1.8%)",
+          "contrast": "risk ratio 5.48 (95% CI 2.33–12.91), p <0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-08-15-D-568-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31566307/",
+        "publication_title": "Nintedanib in Progressive Fibrosing Interstitial Lung Diseases.",
+        "registry_id": "NCT02999178",
+        "registry": "https://clinicaltrials.gov/study/NCT02999178",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-08-15-D-568-01",
+      "comparator": "Best supportive care individually optimised to relieve symptoms and improve quality of life",
+      "currency": "EUR",
+      "price_date": "2021-01-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Nintedanib",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Nintedanib",
+            "label_de": "Nintedanib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 39690.47,
+            "low": null,
+            "high": null,
+            "value_de": "39690,47 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Best supportive care individually optimised to relieve symptoms and improve quality of life",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit anderen chronischen progredient fibrosierenden interstitiellen Lungenerkrankungen (ILDs)",
+      "alternative_de": "Nintedanib",
+      "label_de": "Nintedanib",
+      "subheading_de": null,
+      "row_de": "Nintedanib                                  39690,47 €",
+      "row_type": "price_line",
+      "amount": 39690.47,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "39690,47 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-15-D-568-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit anderen chronischen progredient fibrosierenden interstitiellen Lungenerkrankungen (ILDs)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-15-D-568-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit anderen chronischen progredient fibrosierenden interstitiellen Lungenerkrankungen (ILDs)",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                        patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-15-D-568-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit anderen chronischen progredient fibrosierenden interstitiellen Lungenerkrankungen (ILDs)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n Bezeichnung der      Dosierung/     Dosis/       Verbrauch         Behand-       Jahresdurch\n Therapie                            Patient/     nach              lungstage/    schnitts-\n                      Anwendung\n                                     Behand-      Wirkstärke/                     verbrauch\n                                                                    Patient/\n                                     lungstage    Behand-                         nach\n                                                  lungstag          Jahr          Wirkstärke\n\n Zu bewertendes Arzneimittel\n\n Nintedanib           150 mg         300 mg       2 x 150 mg        365          730 x 150 mg\n\n Best-Supportive-     patientenindividuell unterschiedlich\n Care\n\n Zweckmäßige Vergleichstherapie\n\n Best-Supportive-     patientenindividuell unterschiedlich\n Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-01-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-01-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-01-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Januar 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-01-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-01-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Januar 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Therapiedauer nicht begrenzt, bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt. Patientenindividuelle Dosisanpassungen, z.B. aufgrund von",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nintedanib kontinuierlich, 2 x 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "578-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "578-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil für akute Exazerbationen oder Tod",
+            "statement_de": "Vorteil für akute Exazerbationen oder Tod",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Die vorgelegten Daten sind nicht bewertbar.",
+            "statement_de": "Die vorgelegten Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteil im Endpunkt Therapieabbrüche aufgrund UE, sowie im Detail bei den spezifischen UEs",
+            "statement_de": "Nachteil im Endpunkt Therapieabbrüche aufgrund UE, sowie im Detail bei den spezifischen UEs",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "578-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie INBUILD (RCT; Nintedanib + BSC vs. Placebo + BSC)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "578-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität (Gesamtstudiendauer)a)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "578-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität (Gesamtstudiendauer)a)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "zustand (EQ-5D (20,0) (19,6) 5,28];"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Jährliche Abnahme der forcierten Vitalkapazität (FVC) [ml] 2 (ergänzend dargestellt)",
+            "line": 17,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "578-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität (52 Wochen)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "keine verwertbaren Datend)"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "578-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen (Gesamtstudiendauer)a)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "UEse) (ergänzend 332 326 (98,2) 331 308 (93,1) –",
+            "line": 48,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "578-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Zeitpunkt, an dem die letzte randomisierte Teilnehmerin / der letzte randomisierte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "578-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-15-D-568-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 50,
+        "mention_de": "zustand (EQ-5D (20,0) (19,6) 5,28];",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/578/",
+      "sha256": "33a5093e90e3174c2b6f156015417fd15f7a10bd0ddfe23405c18ba836973804"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4696/2021-02-04_AM-RL-XII_Nintedanib-PF-ILDs_D-568_BAnz.pdf",
+      "sha256": "dd580e3f866fc2e494073f7bbae9a5aa2ff603dbb884563fc6f3e6188efa6f01",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7287/2021-02-04_AM-RL-XII_Nintedanib-PF-ILDs_D-568_TrG.pdf",
+      "sha256": "bc21a977fb24d4d7f80b9b5ddb6c09142a24c793f76bbf62dbae7bd8ae8c27f1",
+      "pages": 15
+    }
+  }
+}

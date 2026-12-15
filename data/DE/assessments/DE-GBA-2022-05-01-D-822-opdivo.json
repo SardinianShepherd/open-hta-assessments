@@ -1,0 +1,2618 @@
+{
+  "record_id": "DE-GBA-2022-05-01-D-822",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adults receiving first-line therapy for advanced, recurrent or metastatic oesophageal squamous cell carcinoma unsuitable for curative treatment, with tumour-cell PD-L1 expression ≥1%",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "indication",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Opdivo",
+    "active_substance": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA",
+    "metadata_source": "procedure",
+    "active_substance_de": "Nivolumab"
+  },
+  "indication": {
+    "population": "Adults receiving first-line therapy for advanced, recurrent or metastatic oesophageal squamous cell carcinoma unsuitable for curative treatment, with tumour-cell PD-L1 expression ≥1%",
+    "approved_wording_de": "Opdivo ist in Kombination mit fluoropyrimidin- und platinbasierter Kombinationschemotherapie für die Erstlinienbehandlung des nicht resezierbaren fortgeschrittenen, rezidivierten oder metastasierten Plattenepithelkarzinoms des Ösophagus mit Tumorzell-PD-L1-Expression ≥ 1 % bei Erwachsenen indiziert.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Nivolumab (Neues Anwendungsgebiet: Plattenepithelkarzinom des Ösophagus, PD-L1-Expression ≥ 1, Erstlinie, Kombination mit Platin- und Fluoropyrimidin-basierter Chemotherapie)",
+    "disease": "Oesophageal squamous cell carcinoma",
+    "regimen": "Nivolumab with platinum and fluoropyrimidine chemotherapy",
+    "biomarker": "Tumour-cell PD-L1 ≥1%",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-05-01-D-822",
+    "decision_date": "2022-10-20",
+    "procedure_start": "2022-05-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5663/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "20.10.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line therapy for advanced, recurrent or metastatic oesophageal squamous cell carcinoma unsuitable for curative treatment, with tumour-cell PD-L1 expression ≥1%",
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus fluorouracil",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 920,
+        "high": 1580,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CA209-648 (CheckMate 648)"
+      ],
+      "lead_trial_ids": [
+        "CA209-648 (CheckMate 648)"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Open assessment of patient reports",
+          "Patient reports followed only through the second post-treatment visit"
+        ],
+        "decision_drivers": [
+          "Survival gain of nearly six months",
+          "More discontinuations of individual regimen components"
+        ],
+        "decision_rationale": "By 23 August 2021, adding nivolumab to cisplatin and fluorouracil prolonged median survival from randomisation to 15.05 versus 9.07 months. Deaths numbered 118/158 (74.7%) versus 130/157 (82.8%), hazard ratio 0.59 (95% CI 0.46–0.76), p < 0.001. The G-BA judged the gain substantial.\n\nAdverse events led to discontinuation of at least one component in 71/155 (45.8%) versus 31/145 (21.4%), median time 9.43 versus 14.23 months, hazard ratio 1.74 (95% CI 1.13–2.67), p = 0.011. Severe vomiting and pneumonia favoured the combination. Overall morbidity and quality of life showed no relevant differences.\n\nThe survival gain outweighed earlier discontinuations. Low risk of bias for survival sustained an indication of considerable added benefit despite limitations of the open patient-reported assessments.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Cisplatin plus fluorouracil",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2022-05-01-D-822-01",
+      "label": "a",
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "agency_comparator_de": "- Cisplatin in Kombination mit 5-Fluorouracil",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Nivolumab in Kombination mit fluoropyrimidin- und platinbasierter Chemotherapie gegenüber Cisplatin in Kombination mit 5-Fluorouracil:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteil für den Endpunkt Therapieabbrüche aufgrund von UE. Im Detail Vorteile in spezifischen UE.",
+          "statement_de": "Nachteil für den Endpunkt Therapieabbrüche aufgrund von UE. Im Detail Vorteile in spezifischen UE.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CA209-648 (CheckMate 648)",
+      "name": "CA209-648 (CheckMate 648)",
+      "evidence_status": "accepted_direct",
+      "role": "Three arms including nivolumab plus chemotherapy and nivolumab plus ipilimumab. Only the regimen under review was compared with chemotherapy alone.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open",
+        "single_arm": false,
+        "eligibility": "Advanced unresectable, recurrent or metastatic oesophageal squamous cell carcinoma. The assessment used the PD-L1 ≥1% subgroup.",
+        "data_cutoff": "2021-08-23",
+        "intervention": "Nivolumab plus cisplatin and fluorouracil",
+        "trial_control_arms": [
+          "Cisplatin plus fluorouracil"
+        ],
+        "randomised_n": 970,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival",
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Quality of life",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "Randomised PD-L1 ≥1% subgroup",
+          "timing": "Randomisation to death, 23 August 2021 cut",
+          "intervention": "118/158 deaths (74.7%), median 15.05 months",
+          "control": "130/157 deaths (82.8%), median 9.07 months",
+          "contrast": "Hazard ratio 0.59 (95% CI 0.46–0.76), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-05-01-D-822-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to discontinuing at least one component due to adverse events",
+          "population": "PD-L1 ≥1% safety analysis",
+          "timing": "23 August 2021",
+          "intervention": "71/155 (45.8%), median 9.43 months",
+          "control": "31/145 (21.4%), median 14.23 months",
+          "contrast": "Hazard ratio 1.74 (95% CI 1.13–2.67), p = 0.011",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2022-05-01-D-822-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35108470/",
+        "publication_title": "Nivolumab Combination Therapy in Advanced Esophageal Squamous-Cell Carcinoma.",
+        "registry_id": "NCT03143153",
+        "registry": "https://clinicaltrials.gov/study/NCT03143153",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-05-01-D-822-01",
+      "comparator": "Cisplatin plus fluorouracil",
+      "currency": "EUR",
+      "price_date": "2022-10-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Nivolumab with platinum and fluoropyrimidine chemotherapy",
+        "amount": null,
+        "low": 79510.73,
+        "high": 81016.14,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 75925.72,
+            "high": 76217.74,
+            "value_de": "75 925,72 € - 76 217,74 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1706.51,
+            "high": 2284.1,
+            "value_de": "1 706,51 € - 2 284,10 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+            "label_de": "5-Fluorouracil",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": "5-Fluorouracil",
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1878.5,
+            "high": 2514.3,
+            "value_de": "1 878,50 € - 2 514,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 79510.73,
+            "high": 81016.14,
+            "value_de": "79 510,73 € - 81 016,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Cisplatin plus fluorouracil",
+        "amount": null,
+        "low": 3585.01,
+        "high": 4798.4,
+        "headline_line_index": 6,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1706.51,
+            "high": 2284.1,
+            "value_de": "1 706,51 € - 2 284,10 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+            "label_de": "5-Fluorouracil",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": "5-Fluorouracil",
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1878.5,
+            "high": 2514.3,
+            "value_de": "1 878,50 € - 2 514,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-10-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 3585.01,
+            "high": 4798.4,
+            "value_de": "3 585,01 - 4 798,40 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                         75 925,72 € - 76 217,74 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 75925.72,
+      "high": 76217.74,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "75 925,72 € - 76 217,74 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                         1 706,51 € - 2 284,10 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1706.51,
+      "high": 2284.1,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 706,51 € - 2 284,10 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+      "label_de": "5-Fluorouracil",
+      "subheading_de": null,
+      "row_de": "5-Fluorouracil                                    1 878,50 € - 2 514,30 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1878.5,
+      "high": 2514.3,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 878,50 € - 2 514,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 8,
+      "row_source": "decision",
+      "stratum_or_period_de": "5-Fluorouracil",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           79 510,73 € - 81 016,14 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 79510.73,
+      "high": 81016.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "79 510,73 € - 81 016,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                         1 706,51 € - 2 284,10 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1706.51,
+      "high": 2284.1,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 706,51 € - 2 284,10 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+      "label_de": "5-Fluorouracil",
+      "subheading_de": null,
+      "row_de": "5-Fluorouracil                                    1 878,50 € - 2 514,30 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1878.5,
+      "high": 2514.3,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 878,50 € - 2 514,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 8,
+      "row_source": "decision",
+      "stratum_or_period_de": "5-Fluorouracil",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                             3 585,01 - 4 798,40 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 3585.01,
+      "high": 4798.4,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 585,01 - 4 798,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-10-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-05-01-D-822-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen              242,72 € - 416,67 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 242.72,
+      "high": 416.67,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "242,72 € - 416,67 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": "Cisplatin in Kombination mit 5-Fluorouracil",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen              242,72 € - 416,67 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 242.72,
+      "high": 416.67,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "242,72 € - 416,67 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab              Zuschlag für die    71 €            1                26,1           1 853,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab              Zuschlag für die    71 €            1                13             923,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin              Zuschlag für die    81 €        1        13 - 17,4    1 053,00 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 10,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                     1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 11,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "5-Fluorouracil         Zuschlag für die    81 €        1        65 - 87      5 265,00 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                     7 047,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin              Zuschlag für die    81 €        1        13 - 17,4    1 053,00 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                     1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 23,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "5-Fluorouracil         Zuschlag für die    81 €        5        65 - 87      5 265,00 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 27,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem fortgeschrittenen, rezidivierten oder metastasierten, nicht kurativ behandelbaren Plattenepithelkarzinom des Ösophagus mit Tumorzell-PD-L1- Expression ≥ 1 %; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                     7 047,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der Dosierung/ Dosis/                          Verbrauch           Behand-            Jahresdurch-\n Therapie        Anwendung Patientin                        nach                lungstage/         schnitts-\n                            bzw.                            Wirkstärke/                            verbrauch\n                                                                                Patientin\n                            Patient/                        Behandlungs-                           nach\n                                                                                bzw.\n                            Behand-                         tag                                    Wirkstärke\n                                                                                Patient/\n                            lungs-\n                            tage                                                Jahr\n\n Zu bewertendes Arzneimittel\n\n Nivolumab in Kombination mit Cisplatin + 5-Fluorouracil\n\n Nivolumab                 240 mg             240 mg        2 x 120 mg          26,1               52,2 x 120 mg\n\n                           oder\n\n                           480 mg             480 mg        4 x 120 mg          13                 52,0 x 120 mg\n\n Cisplatin 2               80 mg/m2           152 mg        1 x 100 mg          13 - 17,4          13 - 17,4 x\n                           = 152 mg                         +                                      100 mg\n                                                            1 x 50 mg                              +\n                                                            +                                      13 - 17,4 x\n                                                            1 x 10 mg                              50 mg\n                                                                                                   +\n                                                                                                   13 - 17,4 x\n                                                                                                   10 mg\n\n 5-Fluorouracil            1000 mg/m2 1900 mg               2 x 1 000 mg        65 - 87            130 - 174 x\n                           = 1900 mg                                                               1 000 mg\n\n Zweckmäßige Vergleichstherapie\n\n Cisplatin + 5-Fluorouracil\n\n Cisplatin2                80 mg/m2           152 mg        1 x 100 mg          13 - 17,4          13 - 17,4 x\n                           = 152 mg                         +                                      100 mg\n                                                            1 x 50 mg                              +\n                                                            +                                      13 - 17,4 x\n                                                            1 x 10 mg                              50 mg\n\n\n2 Laut Fachinformation 50 - 120 mg Cisplatin /m2 Körperoberfläche in 3 – 4-wöchigen Zyklen, exemplarisch ist hier eine\nDosierung von 80 mg / m2 Körperoberfläche dargestellt."
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": " Bezeichnung der Dosierung/ Dosis/                 Verbrauch       Behand-         Jahresdurch-\n Therapie        Anwendung Patientin               nach            lungstage/      schnitts-\n                            bzw.                   Wirkstärke/                     verbrauch\n                                                                   Patientin\n                            Patient/               Behandlungs-                    nach\n                                                                   bzw.\n                            Behand-                tag                             Wirkstärke\n                                                                   Patient/\n                            lungs-\n                            tage                                   Jahr\n\n                                                                                   +\n                                                                                   13 - 17,4 x\n                                                                                   10 mg\n\n 5-Fluorouracil            1000 mg/m2 1900 mg      2 x 1 000 mg    65 - 87         130 - 174 x\n                           = 1900 mg                                               1 000 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-10-01"
+    ],
+    "reasons_medicine_dates": [
+      "2022-10-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-10-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Oktober 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-10-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Oktober 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-10-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Oktober 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nivolumab 1 x pro 14-Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 28-Tage 13 1 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage 13 - 17,4 1 13 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "5-Fluorouracil 1 x an Tag 1-5 13 - 17,4 5 65 - 87",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage 13 - 17,4 1 13 - 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "5-Fluorouracil 1 x an Tag 1-5 13 - 17,4 5 65 - 87",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "2 Laut Fachinformation 50 - 120 mg Cisplatin /m2 Körperoberfläche in 3 – 4-wöchigen Zyklen, exemplarisch ist hier eine",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "831-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "831-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteil für den Endpunkt Therapieabbrüche aufgrund von UE. Im Detail Vorteile in spezifischen UE.",
+            "statement_de": "Nachteil für den Endpunkt Therapieabbrüche aufgrund von UE. Im Detail Vorteile in spezifischen UE.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "831-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie CheckMate 648: Nivolumab + Ipilimumab vs. Nivolumab + Cisplatin + 5-Fluorouracil",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "831-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "831-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand (EQ-5D VAS) – Zeit bis zur erstmaligen Verschlechterungd"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "FACT-E - Zeit bis zur erstmaligen Verschlechterung",
+          "FACT-Gf 153 n. e. 140 15,67 0,78"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend [12,6; n. b.] [8,5; n. b.] [0,50; 1,20]",
+            "line": 44,
+            "page": 4
+          },
+          {
+            "text_de": "(ergänzend [19,8; n. b.] [7,1; 20,5] [0,32; 0,75]",
+            "line": 19,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "831-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)g",
+            "line": 35,
+            "page": 5
+          },
+          {
+            "text_de": "immunvermittelte UE (ergänzend dargestellt)i",
+            "line": 12,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "831-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Hazard Ratio und Konfidenzintervall aus Cox-Proportional-Hazards-Modell, mit p-Wert aus Log-Rank-Test,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 158,
+            "events": 118,
+            "percent": 74.7,
+            "median_cell_de": "15,05"
+          },
+          {
+            "N": 157,
+            "events": 130,
+            "percent": 82.8,
+            "median_cell_de": "9,07"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.59,
+          "ci95": [
+            0.46,
+            0.76
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 46,
+            "last_line": 50,
+            "text_de": "   Gesamtüberleben\n                          158             15,05             157              9,07                      0,59\n                                       [11,9; 18,6]                       [7,7; 10,0]             [0,46; 0,76]\n                                        118 (74,7)                        130 (82,8)                 < 0,001\n                                                                                               AD = + 5,98 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "   Endpunkt                      Nivolumab +                 Cisplatin + 5-Fluorouracil          Intervention vs.\n                           Cisplatin + 5-Fluorouracil                                               Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 38,
+            "last_line": 45,
+            "text_de": "                           N          Mediane                 N          Mediane                  Hazard Ratio\n                                   Überlebenszeit in                  Überlebenszeit in             [95 %-KI]\n                                      Monaten                            Monaten                     p-Werta\n                                      [95 %-KI]                          [95 %-KI]                  Absolute\n                                                                                                 Differenz (AD)b\n                                   Patientinnen und                   Patientinnen und\n                                    Patienten mit                      Patienten mit\n                                    Ereignis n (%)                     Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Progressionsfreies Überleben (PFS)c",
+        "arm_columns": [
+          {
+            "N": 158,
+            "events": 143,
+            "percent": 90.5,
+            "median_cell_de": "6,83"
+          },
+          {
+            "N": 157,
+            "events": 143,
+            "percent": 91.1,
+            "median_cell_de": "4,44"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.68,
+          "ci95": [
+            0.53,
+            0.85
+          ],
+          "p_value": 0.0009,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 18,
+            "last_line": 22,
+            "text_de": "  Progressionsfreies Überleben (PFS)c\n                        158           6,83           157             4,44                   0,68\n                                  [5,65; 8,28]                   [2,96; 5,78]          [0,53; 0,85]\n                                   143 (90,5)                     143 (91,1)              0,0009\n                                                                                    AD = + 2,39 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Nivolumab +              Cisplatin + 5-Fluorouracil    Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 10,
+            "last_line": 17,
+            "text_de": "                        N      Mediane Zeit bis        N      Mediane Zeit bis        Hazard Ratio\n                               zum Ereignis in                zum Ereignis in           [95 %-KI]\n                                 Monaten                        Monaten                  p-Werta\n                                 [95 %-KI]                      [95 %-KI]               Absolute\n                                                                                     Differenz (AD)b\n                               Patientinnen und               Patientinnen und\n                                Patienten mit                  Patienten mit\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "PWB (körper- liches Wohl- befinden)f",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 86,
+            "percent": 55.5,
+            "median_cell_de": "6,97"
+          },
+          {
+            "N": 141,
+            "events": 73,
+            "percent": 51.8,
+            "median_cell_de": "4,30"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.85,
+          "ci95": [
+            0.62,
+            1.17
+          ],
+          "p_value": 0.252,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 46,
+            "last_line": 50,
+            "text_de": "        PWB          155             6,97            141            4,30                   0,85\n        (körper-                   [4,0; 7,7]                     [2,8; 5,7]           [0,62; 1,17]\n        liches Wohl-               86 (55,5)                      73 (51,8)               0,252\n        befinden)f\n                                                                                         (Fortsetzung)"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Nivolumab +              Cisplatin + 5-Fluorouracil    Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N      Mediane Zeit bis        N      Mediane Zeit bis        Hazard Ratio\n                               zum Ereignis in                zum Ereignis in          [95 %-KI]\n                                 Monaten                        Monaten                 p-Wert\n                                 [95 %-KI]                      [95 %-KI]\n                               Patientinnen und               Patientinnen und\n                                Patienten mit                  Patienten mit\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "SWB (soziales Wohl- befinden)f",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 55,
+            "percent": 35.5,
+            "median_cell_de": "16,8"
+          },
+          {
+            "N": 141,
+            "events": 47,
+            "percent": 33.3,
+            "median_cell_de": "9,63"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.67,
+          "ci95": [
+            0.44,
+            1.0
+          ],
+          "p_value": 0.19,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 9,
+            "text_de": "        SWB             155          16,8            141           9,63                 0,67\n        (soziales                 [10,7; n. b.]                 [6,7; n. b.]        [0,44; 1,00]\n        Wohl-                      55 (35,5)                     47 (33,3)             0,190\n        befinden)f"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Nivolumab +              Cisplatin + 5-Fluorouracil    Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N      Mediane Zeit bis        N      Mediane Zeit bis        Hazard Ratio\n                               zum Ereignis in                zum Ereignis in          [95 %-KI]\n                                 Monaten                        Monaten                 p-Wert\n                                 [95 %-KI]                      [95 %-KI]\n                               Patientinnen und               Patientinnen und\n                                Patienten mit                  Patienten mit\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "EWB (emotio- nales Wohl- befinden)f",
+        "arm_columns": [
+          {
+            "N": 154,
+            "events": 62,
+            "percent": 40.3,
+            "median_cell_de": "20,76"
+          },
+          {
+            "N": 141,
+            "events": 43,
+            "percent": 30.5,
+            "median_cell_de": "13,60"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.16,
+          "ci95": [
+            0.78,
+            1.72
+          ],
+          "p_value": 0.628,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 13,
+            "text_de": "        EWB         154             20,76            141          13,60                 1,16\n        (emotio-                  [7,0; n. b.]                  [9,0; n. b.]        [0,78; 1,72]\n        nales Wohl-                62 (40,3)                     43 (30,5)             0,628\n        befinden)f"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Nivolumab +              Cisplatin + 5-Fluorouracil    Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N      Mediane Zeit bis        N      Mediane Zeit bis        Hazard Ratio\n                               zum Ereignis in                zum Ereignis in          [95 %-KI]\n                                 Monaten                        Monaten                 p-Wert\n                                 [95 %-KI]                      [95 %-KI]\n                               Patientinnen und               Patientinnen und\n                                Patienten mit                  Patienten mit\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "FWB (funktio- nales Wohl- befinden)f",
+        "arm_columns": [
+          {
+            "N": 153,
+            "events": 74,
+            "percent": 48.4,
+            "median_cell_de": "7,72"
+          },
+          {
+            "N": 140,
+            "events": 60,
+            "percent": 42.9,
+            "median_cell_de": "9,53"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.82,
+          "ci95": [
+            0.58,
+            1.17
+          ],
+          "p_value": 0.548,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 14,
+            "last_line": 17,
+            "text_de": "        FWB         153              7,72            140           9,53                 0,82\n        (funktio-                 [5,6; 12,6]                   [4,2; 15,7]         [0,58; 1,17]\n        nales Wohl-                74 (48,4)                     60 (42,9)             0,548\n        befinden)f"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 29,
+            "last_line": 30,
+            "text_de": "  Endpunkt                    Nivolumab +              Cisplatin + 5-Fluorouracil    Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 32,
+            "last_line": 38,
+            "text_de": "                        N      Mediane Zeit bis        N      Mediane Zeit bis        Hazard Ratio\n                               zum Ereignis in                zum Ereignis in          [95 %-KI]\n                                 Monaten                        Monaten                 p-Wert\n                                 [95 %-KI]                      [95 %-KI]\n                               Patientinnen und               Patientinnen und\n                                Patienten mit                  Patienten mit\n                                Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)g",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 98,
+            "percent": 63.2,
+            "median_cell_de": "6,05"
+          },
+          {
+            "N": 145,
+            "events": 77,
+            "percent": 53.1,
+            "median_cell_de": "6,41"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.94,
+          "ci95": [
+            0.69,
+            1.27
+          ],
+          "p_value": 0.678,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 42,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)g\n                        155          6,05            145          6,41                  0,94\n                                   [4,3; 8,0]                   [4,4; 8,2]          [0,69; 1,27]\n                                   98 (63,2)                    77 (53,1)              0,678"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 25,
+            "text_de": "  Endpunkt                    Nivolumab +            Cisplatin + 5-Fluorouracil   Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                   Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 34,
+            "text_de": "                        N      Mediane Zeit bis      N      Mediane Zeit bis       Hazard Ratio\n                               zum Ereignis in              zum Ereignis in          [95 %-KI]\n                                 Monaten                      Monaten                 p-Werta\n                                 [95 %-KI]                    [95 %-KI]              Absolute\n                                                                                  Differenz (AD)b\n                               Patientinnen und             Patientinnen und\n                                Patienten mit                Patienten mit\n                                Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)g",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 122,
+            "percent": 78.7,
+            "median_cell_de": "2,79"
+          },
+          {
+            "N": 145,
+            "events": 108,
+            "percent": 74.5,
+            "median_cell_de": "2,99"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.92,
+          "ci95": [
+            0.71,
+            1.2
+          ],
+          "p_value": 0.534,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 43,
+            "last_line": 47,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)g\n                        155          2,79            145          2,99                  0,92\n                                   [1,9; 3,7]                   [2,0; 3,8]          [0,71; 1,20]\n                                   122 (78,7)                   108 (74,5)             0,534\n                                                                                      (Fortsetzung)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 25,
+            "text_de": "  Endpunkt                    Nivolumab +            Cisplatin + 5-Fluorouracil   Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                   Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 34,
+            "text_de": "                        N      Mediane Zeit bis      N      Mediane Zeit bis       Hazard Ratio\n                               zum Ereignis in              zum Ereignis in          [95 %-KI]\n                                 Monaten                      Monaten                 p-Werta\n                                 [95 %-KI]                    [95 %-KI]              Absolute\n                                                                                  Differenz (AD)b\n                               Patientinnen und             Patientinnen und\n                                Patienten mit                Patienten mit\n                                Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "immunvermittelte SUEi",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 20,
+            "percent": 12.9,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 145,
+            "events": 7,
+            "percent": 4.8,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.11,
+          "ci95": [
+            0.88,
+            5.07
+          ],
+          "p_value": 0.088,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 16,
+            "last_line": 19,
+            "text_de": "  immunvermittelte SUEi\n                        155            n. e.            145            n. e.                   2,11\n                                     20 (12,9)                        7 (4,8)              [0,88; 5,07]\n                                                                                              0,088"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 25,
+            "text_de": "  Endpunkt                    Nivolumab +            Cisplatin + 5-Fluorouracil   Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                   Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 34,
+            "text_de": "                        N      Mediane Zeit bis      N      Mediane Zeit bis       Hazard Ratio\n                               zum Ereignis in              zum Ereignis in          [95 %-KI]\n                                 Monaten                      Monaten                 p-Werta\n                                 [95 %-KI]                    [95 %-KI]              Absolute\n                                                                                  Differenz (AD)b\n                               Patientinnen und             Patientinnen und\n                                Patienten mit                Patienten mit\n                                Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "immunvermittelte schwere UE (CTCAE-Grad ≥ 3)i",
+        "arm_columns": [
+          {
+            "N": 155,
+            "events": 28,
+            "percent": 18.1,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 145,
+            "events": 11,
+            "percent": 7.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.92,
+          "ci95": [
+            0.94,
+            3.9
+          ],
+          "p_value": 0.067,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 20,
+            "last_line": 23,
+            "text_de": "  immunvermittelte schwere UE (CTCAE-Grad ≥ 3)i\n                        155            n. e.            145           n. e.                    1,92\n                                     28 (18,1)                       11 (7,6)              [0,94; 3,90]\n                                                                                              0,067"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 25,
+            "text_de": "  Endpunkt                    Nivolumab +            Cisplatin + 5-Fluorouracil   Intervention vs.\n                        Cisplatin + 5-Fluorouracil                                   Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 27,
+            "last_line": 34,
+            "text_de": "                        N      Mediane Zeit bis      N      Mediane Zeit bis       Hazard Ratio\n                               zum Ereignis in              zum Ereignis in          [95 %-KI]\n                                 Monaten                      Monaten                 p-Werta\n                                 [95 %-KI]                    [95 %-KI]              Absolute\n                                                                                  Differenz (AD)b\n                               Patientinnen und             Patientinnen und\n                                Patienten mit                Patienten mit\n                                Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "831-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "831-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 23,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS) – Zeit bis zur erstmaligen Verschlechterungd",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 39,
+        "mention_de": "FACT-E - Zeit bis zur erstmaligen Verschlechterung",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "831-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-05-01-D-822-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 43,
+        "mention_de": "FACT-Gf 153 n. e. 140 15,67 0,78",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/831/",
+      "sha256": "4704a927c65156761fc2e94e36ee0f7ad0f3ca2284a45b373d7bd61e5efaa2fa"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5663/2022-10-20_AM-RL-XII_Nivolumab_D-822_BAnz.pdf",
+      "sha256": "fa04ee75fdce26ed684ca73a4ca4a626859d5a280a71455ee0be3784be03721e",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8900/2022-10-20_AM-RL-XII_Nivolumab_D-822_TrG.pdf",
+      "sha256": "035764ff586df98e1129e0786603f6c9fcbb380b13de6b44821db99b692c97ce",
+      "pages": 18
+    }
+  }
+}

@@ -1,0 +1,1470 @@
+{
+  "record_id": "DE-GBA-2021-07-15-D-711",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Giapreza",
+    "indication": "Adults with septic or other distributive shock and persistent hypotension despite adequate volume replacement, catecholamines and other available vasoconstrictors",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Giapreza",
+    "active_substance": "Angiotensin-II-Acetat",
+    "company": "PAION Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Angiotensin-II-Acetat"
+  },
+  "indication": {
+    "population": "Adults with septic or other distributive shock and persistent hypotension despite adequate volume replacement, catecholamines and other available vasoconstrictors",
+    "approved_wording_de": "„GIAPREZA ist für die Behandlung der refraktären Hypotonie bei Erwachsenen mit einem septischen oder anderen distributiven Schock indiziert, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.“ 1",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Angiotensin-II-Acetat (Hypotonie)",
+    "disease": "Refractory hypotension in distributive shock",
+    "regimen": "Angiotensin II acetate",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-07-15-D-711",
+    "decision_date": "2022-01-06",
+    "procedure_start": "2021-07-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5227/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "06.01.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/giapreza",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with septic or other distributive shock and persistent hypotension despite adequate volume replacement, catecholamines and other available vasoconstrictors",
+      "agency_comparators": [
+        {
+          "name": "Optimised standard therapy including fluids, vasopressors and antibiotics",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3980,
+        "high": 37625,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ATHOS-3"
+      ],
+      "lead_trial_ids": [
+        "ATHOS-3"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Seven days insufficient for assessing cessation of ventilation or renal replacement",
+          "Quality of life not measured"
+        ],
+        "decision_drivers": [
+          "No clear mortality or intensive care discharge difference",
+          "Pressure response supplementary only"
+        ],
+        "decision_rationale": "The G-BA used the full treated ATHOS-3 population, including patients previously on catecholamines with or without another vasopressor. With angiotensin II acetate or placebo added to vasopressors, day-28 mortality was inconclusive, 75/163 (46.0%) versus 85/158 (53.8%), hazard ratio 0.78 (95% CI 0.57–1.07), p = 0.123. Median time to intensive care discharge was 16 versus 17 days, hazard ratio 0.99 (95% CI 0.71–1.39), p = 0.957.\n\nThe three-hour pressure response was supplementary. Seven days were too short to judge withdrawal of ventilation or renal replacement, and quality of life was not measured. Serious adverse events showed no significant difference, 99/163 (60.7%) versus 106/158 (67.1%), risk ratio 0.91 (95% CI 0.77–1.07), p = 0.258, and underlying shock complicated attribution.\n\nThe G-BA found no proven added benefit over optimised standard treatment for persistent hypotension in distributive shock.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival and intensive care",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Patient relevance",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Optimised standard therapy including fluids, vasopressors and antibiotics",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-07-15-D-711-01",
+      "label": "a",
+      "population_de": "Erwachsene mit einem septischen oder anderen distributiven Schock, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.",
+      "agency_comparator_de": "Eine optimierte Standardtherapie. Hinweis: Von der Standardtherapie sind insbesondere Flüssigkeitssubstitution, Vasopressoren und Antibiotika umfasst.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Angiotensin-II-Acetat gegenüber der optimierten Standardtherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ATHOS-3",
+      "name": "ATHOS-3",
+      "evidence_status": "accepted_direct",
+      "role": "Direct randomised comparison",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Angiotensin II acetate with vasopressors",
+        "trial_control_arms": [
+          "Placebo with vasopressors"
+        ],
+        "randomised_n": null,
+        "treated_n": 321
+      },
+      "primary_endpoints": [
+        "Mean arterial pressure response after three hours"
+      ],
+      "secondary_endpoints": [
+        "Mortality",
+        "Morbidity",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "All-cause mortality",
+          "population": "ATHOS-3 modified intention-to-treat population receiving study medication",
+          "timing": "Day 28",
+          "intervention": "75/163 (46.0%)",
+          "control": "85/158 (53.8%)",
+          "contrast": "hazard ratio 0.78 (95% CI 0.57–1.07), p = 0.123",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-711-01"
+          ]
+        },
+        {
+          "endpoint": "Discharge from intensive care",
+          "population": "ATHOS-3 modified intention-to-treat population receiving study medication",
+          "timing": "Time to discharge",
+          "intervention": "72/163 (44.2%), median 16 days",
+          "control": "62/158 (39.2%), median 17 days",
+          "contrast": "hazard ratio 0.99 (95% CI 0.71–1.39), p = 0.957",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-711-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "ATHOS-3 modified intention-to-treat population receiving study medication",
+          "timing": "Trial safety assessment",
+          "intervention": "99/163 (60.7%)",
+          "control": "106/158 (67.1%)",
+          "contrast": "risk ratio 0.91 (95% CI 0.77–1.07), p = 0.258",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-15-D-711-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28528561/",
+        "publication_title": "Angiotensin II for the Treatment of Vasodilatory Shock.",
+        "registry_id": "NCT02338843",
+        "registry": "https://clinicaltrials.gov/study/NCT02338843",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-07-15-D-711-01",
+      "comparator": "Optimised standard therapy including fluids, vasopressors and antibiotics",
+      "currency": "EUR",
+      "price_date": "2021-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Angiotensin II acetate",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Angiotensin-II-Acetat",
+            "label_de": "Angiotensin-II-Acetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 3570.0,
+            "high": 7140.0,
+            "value_de": "3 570 € - 7 140 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ optimierte Standardtherapie",
+            "label_de": "+ optimierte Standardtherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Optimised standard therapy including fluids, vasopressors and antibiotics",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "optimierte Standardtherapie",
+            "label_de": "optimierte Standardtherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual table includes one 48-hour course of angiotensin II acetate. Optimised standard care varies by patient. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem septischen oder anderen distributiven Schock, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.",
+      "alternative_de": "Angiotensin-II-Acetat",
+      "label_de": "Angiotensin-II-Acetat",
+      "subheading_de": null,
+      "row_de": "Angiotensin-II-Acetat                                      3 570 € - 7 140 € 4",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 3570.0,
+      "high": 7140.0,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 570 € - 7 140 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-711-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem septischen oder anderen distributiven Schock, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.",
+      "alternative_de": "+ optimierte Standardtherapie",
+      "label_de": "+ optimierte Standardtherapie",
+      "subheading_de": null,
+      "row_de": "+ optimierte Standardtherapie                              patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-711-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem septischen oder anderen distributiven Schock, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.",
+      "alternative_de": "optimierte Standardtherapie",
+      "label_de": "optimierte Standardtherapie",
+      "subheading_de": null,
+      "row_de": "optimierte Standardtherapie                                patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-15-D-711-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit einem septischen oder anderen distributiven Schock, die trotz einer angemessenen Wiederherstellung des Volumens und der Anwendung von Katecholaminen und anderen verfügbaren gefäßverengenden Therapien hypotensiv bleiben.",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 43,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen\neinzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation\nangegeben, wird die Zeiteinheit „Tage“ verwendet.\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße zugrunde gelegt (durchschnittliche Körpergröße:\n1,72 m, durchschnittliches Körpergewicht: 77 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,90 m² (Berechnung nach Du Bois 1916) 12.\n\n\n\n\n12 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": " Bezeichnung der          Dosierung/        Dosis/            Verbrauch            Behand-      Jahresdurch-\n Therapie                 Anwendung         Patientin         nach Wirk-           lungstage/   schnitts-\n                                            bzw.              stärke/              Patientin    verbrauch\n                                            Patient/          Behand-              bzw.         nach\n                                            Behand-           lungstag             Patient/     Wirkstärke\n                                            lungstage                              Jahr\n\n Zu bewertendes Arzneimittel\n\n Angiotensin-II-          1,25 ng/kg – 0,2772 mg              1 x 2,5 mg           2            2 x 2,5 mg\n Acetat                   40 ng/KG     -                      -                                 -\n                          kg/min       8,8704 mg              2 x 2,5 mg                        4 x 2,5 mg\n\n\n + optimierte             patientenindividuell unterschiedlich\n Standardtherapie\n\n Zweckmäßige Vergleichstherapie\n\n optimierte               patientenindividuell unterschiedlich\n Standardtherapie"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual table includes one 48-hour course of angiotensin II acetate. Optimised standard care varies by patient.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt. Für die Berechnung der Jahrestherapiekosten wird die Erhaltungsdosis herangezogen. Die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Angiotensin-II- 1 x 48 Stunden 1 2 2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "718-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 2",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "718-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "718-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ATHOS-3: Angiotensin-II-Acetat vs. Placebo (jeweils zusätzlich zu einer Vasopressor-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "718-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "718-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Absetzen der künstlichen keine verwertbaren Datenb",
+          "Absetzen der keine verwertbaren Datenc"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt) [2,21; 4,03];",
+            "line": 31,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "718-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Endpunkt wurde nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "718-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Arrhythmien keine verwertbaren Datene"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1,
+          2,
+          3
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "718-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. mITT-Population",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtmortalität (Tag 28)",
+        "arm_columns": [
+          {
+            "N": 163,
+            "events": 75,
+            "percent": 46.0,
+            "median_cell_de": "n. e. [19,12; n. e.]"
+          },
+          {
+            "N": 158,
+            "events": 85,
+            "percent": 53.8,
+            "median_cell_de": "15,50 [10,03; n. e.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.78,
+          "ci95": [
+            0.57,
+            1.07
+          ],
+          "p_value": 0.123,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 39,
+            "last_line": 41,
+            "text_de": "   Gesamtmortalität (Tag 28)          163     n. e. [19,12; n. e.]   158     15,50 [10,03; n. e.]        HR = 0,78\n                                                   75 (46,0)                     85 (53,8)              [0,57; 1,07];\n                                                                                                            0,123"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 28,
+            "last_line": 30,
+            "text_de": "   Endpunkt                           Angiotensin-II-Acetat +                  Placebo +               Intervention\n                                           optimierte                         optimierte                    vs.\n                                        Standardtherapie                   Standardtherapie              Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 32,
+            "last_line": 37,
+            "text_de": "                                       Na        Mediane              Na         Mediane               Effektschätzer\n                                             Überlebenszeit in               Überlebenszeit in            [95 %-KI]\n                                              Tagen [95 %-KI]                 Tagen [95 %-KI]              p-Wertg\n                                             Patientinnen und                Patientinnen und             Absolute\n                                               Patienten mit                   Patienten mit           Differenz (AD)f\n                                               Ereignis n (%)                  Ereignis n (%)"
+          }
+        ],
+        "section_id": "718-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 163,
+            "events": 99,
+            "percent": 60.7
+          },
+          {
+            "N": 158,
+            "events": 106,
+            "percent": 67.1
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.91,
+          "ci95": [
+            0.77,
+            1.07
+          ],
+          "p_value": 0.258,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 52,
+            "last_line": 55,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                              163       99 (60,7)         158        106 (67,1)         RR = 0,91\n                                                                                       [0,77; 1,07];\n                                                                                           0,258"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 41,
+            "last_line": 43,
+            "text_de": "  Endpunkt                    Angiotensin-II-Acetat +              Placebo +         Intervention vs.\n                                   optimierte                     optimierte            Kontrolle\n                                Standardtherapie               Standardtherapie"
+          },
+          {
+            "page": 4,
+            "first_line": 45,
+            "last_line": 49,
+            "text_de": "                              Na    Patientinnen und      Na      Patientinnen und   Effektschätzer\n                                     Patienten mit                 Patienten mit        [95 %-KI]\n                                      Ereignis n (%)                Ereignis n (%)       p-Wertd\n                                                                                        Absolute\n                                                                                     Differenz (AD)f"
+          }
+        ],
+        "section_id": "718-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 163,
+            "events": 23,
+            "percent": 14.1
+          },
+          {
+            "N": 158,
+            "events": 34,
+            "percent": 21.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.66,
+          "ci95": [
+            0.41,
+            1.06
+          ],
+          "p_value": 0.085,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 15,
+            "last_line": 18,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                                       163           23 (14,1)           158          34 (21,5)              RR = 0,66\n                                                                                                            [0,41; 1,06];\n                                                                                                                0,085"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 8,
+            "text_de": "  Endpunkt                              Angiotensin-II-Acetat +                   Placebo +              Intervention vs.\n                                             optimierte                          optimierte                 Kontrolle\n                                          Standardtherapie                    Standardtherapie"
+          },
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 14,
+            "text_de": "                                        Na      Patientinnen und         Na     Patientinnen und          Effektschätzer\n                                                 Patienten mit                   Patienten mit               [95 %-KI]\n                                                  Ereignis n (%)                  Ereignis n (%)              p-Wertd\n                                                                                                             Absolute\n                                                                                                          Differenz (AD)f"
+          }
+        ],
+        "section_id": "718-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Embolie- und Thrombose- ereignisse (SMQ, SUEs)",
+        "arm_columns": [
+          {
+            "N": 163,
+            "events": 9,
+            "percent": 5.5
+          },
+          {
+            "N": 158,
+            "events": 4,
+            "percent": 2.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.18,
+          "ci95": [
+            0.69,
+            6.94
+          ],
+          "p_value": 0.226,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 20,
+            "last_line": 22,
+            "text_de": "   Embolie- und Thrombose-             163             9 (5,5)           158           4 (2,5)               RR = 2,18\n   ereignisse (SMQ, SUEs)                                                                                   [0,69; 6,94];\n                                                                                                                0,226"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 6,
+            "last_line": 8,
+            "text_de": "  Endpunkt                              Angiotensin-II-Acetat +                   Placebo +              Intervention vs.\n                                             optimierte                          optimierte                 Kontrolle\n                                          Standardtherapie                    Standardtherapie"
+          },
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 14,
+            "text_de": "                                        Na      Patientinnen und         Na     Patientinnen und          Effektschätzer\n                                                 Patienten mit                   Patienten mit               [95 %-KI]\n                                                  Ereignis n (%)                  Ereignis n (%)              p-Wertd\n                                                                                                             Absolute\n                                                                                                          Differenz (AD)f"
+          }
+        ],
+        "section_id": "718-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-07-15-D-711-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/718/",
+      "sha256": "d06cc4c03f2e50e98f7d23a00db8aba4b7ffa7c8603b38c9d62e4493252650b1"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5227/2022-01-06_AM-RL-XII_Angiotensin-II_D-711_BAnz.pdf",
+      "sha256": "0511b67e41340425ee881e56f405274dd768d11d7eaa27572fb9b9bd3ace833f",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8160/2022-01-06_AM-RL-XII_Angiotensin-II_D-711_TrG.pdf",
+      "sha256": "778d31d04fca65a235943911ed4fae0cc5e71f5ef78ae0aab9d3a41f53163c3f",
+      "pages": 17
+    }
+  }
+}

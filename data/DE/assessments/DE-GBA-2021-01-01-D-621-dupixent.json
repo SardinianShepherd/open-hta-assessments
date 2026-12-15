@@ -1,0 +1,1755 @@
+{
+  "record_id": "DE-GBA-2021-01-01-D-621",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Children aged 6–11 years with severe atopic dermatitis who are candidates for systemic treatment",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Dupixent",
+    "active_substance": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Dupilumab"
+  },
+  "indication": {
+    "population": "Children aged 6–11 years with severe atopic dermatitis who are candidates for systemic treatment",
+    "approved_wording_de": "Dupixent wird angewendet zur Behandlung von schwerer atopischer Dermatitis bei Kindern von 6 bis 11 Jahre, die für eine systemische Therapie in Betracht kommen.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Dupilumab (neues Anwendungsgebiet: Atopische Dermatitis, 6–11 Jahre)",
+    "disease": "Atopic dermatitis",
+    "regimen": "Dupilumab",
+    "biomarker": null,
+    "stage": "Severe",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-01-01-D-621",
+    "decision_date": "2021-07-01",
+    "procedure_start": "2021-01-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4909/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "01.07.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 6–11 years with severe atopic dermatitis who are candidates for systemic treatment",
+      "agency_comparators": [
+        {
+          "name": "Individually optimised topical therapy considering severity, prior therapy and licensing, choosing class 2–3 glucocorticoids or topical tacrolimus",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 9700,
+        "high": 14100,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CHRONOS",
+        "AD-1652"
+      ],
+      "lead_trial_ids": [
+        "CHRONOS"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Short trial in children without tacrolimus.",
+          "Age and severity extrapolation."
+        ],
+        "decision_drivers": [
+          "Adult skin, itch and quality-of-life benefits transferred",
+          "Paediatric findings supportive only"
+        ],
+        "decision_rationale": "In CHRONOS adults aged 18 to under 40, adding dupilumab to topical steroids improved EASI by ≥75% at week 52 in 35/52 versus 89/189, risk ratio 1.37 (95% CI 1.07–1.76), p = 0.014. Peak itch improved by ≥4 points in 31/50 versus 59/182. DLQI reached 0 or 1 in 23/52 versus 30/189, risk ratio 2.64 (95% CI 1.69–4.12), p < 0.001. Eye disorders increased (17/55 versus 22/189), risk ratio 2.66 (95% CI 1.52–4.65), p < 0.001, without outweighing these gains.\n\nIn the supplementary four-weekly comparison in children under 60 kg, EASI 75 at week 16 occurred in 86/120 versus 19/59. This supported the direction of benefit, but the trial was too short for a seasonally variable chronic disease and excluded tacrolimus.\n\nSimilar disease mechanisms, no important age interaction in CHRONOS and consistent paediatric findings supported extrapolation. Its uncertainties left a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Adult evidence",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Paediatric support",
+            "evidence_paths": [
+              "/trials/1/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Individually optimised topical therapy considering severity, prior therapy and licensing, choosing class 2–3 glucocorticoids or topical tacrolimus",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Advantage",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-01-01-D-621-01",
+      "label": "a",
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "agency_comparator_de": "Ein patientenindividuell optimiertes Therapieregime in Abhängigkeit der Ausprägung der Erkrankung und unter Berücksichtigung der Vortherapie, unter Auswahl folgender Therapien: − topische Glukokortikoide der Klassen 2 bis 3 − Tacrolimus (topisch) Der jeweilige Zulassungsstatus der Arzneimittel ist zu berücksichtigen.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Dupilumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+          "statement_de": "Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↑",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+          "statement_de": "Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteil bei Augenerkrankungen, der sich jedoch in der ergänzend dargestellten Studie AD-1652 nicht zeigt.",
+          "statement_de": "Nachteil bei Augenerkrankungen, der sich jedoch in der ergänzend dargestellten Studie AD-1652 nicht zeigt.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CHRONOS",
+      "name": "CHRONOS",
+      "evidence_status": "accepted_indirect",
+      "role": "Adult age stratum used for transfer to children.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Adults with moderate to severe disease",
+        "data_cutoff": null,
+        "intervention": "Dupilumab plus topical corticosteroids",
+        "trial_control_arms": [
+          "Placebo plus topical corticosteroids"
+        ],
+        "randomised_n": 740,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "EASI improvement ≥75%",
+          "population": "CHRONOS adults aged 18 to under 40",
+          "timing": "Week 52",
+          "intervention": "35/52 (67.3%)",
+          "control": "89/189 (47.1%)",
+          "contrast": "risk ratio 1.37 (95% CI 1.07–1.76), p = 0.014",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-621-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Eye disorders",
+          "population": "CHRONOS adults aged 18 to under 40",
+          "timing": "Week 52",
+          "intervention": "17/55 (30.9%)",
+          "control": "22/189 (11.6%)",
+          "contrast": "risk ratio 2.66 (95% CI 1.52–4.65), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-621-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Peak itch improvement ≥4 NRS points",
+          "population": "CHRONOS adults aged 18 to under 40",
+          "timing": "Week 52",
+          "intervention": "31/50 (62.0%)",
+          "control": "59/182 (32.4%)",
+          "contrast": "risk ratio 1.86 (95% CI 1.37–2.53), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-621-01"
+          ]
+        },
+        {
+          "endpoint": "DLQI 0 or 1",
+          "population": "CHRONOS adults aged 18 to under 40",
+          "timing": "Week 52",
+          "intervention": "23/52 (44.2%)",
+          "control": "30/189 (15.9%)",
+          "contrast": "risk ratio 2.64 (95% CI 1.69–4.12), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-621-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28478972/",
+        "publication_title": "Long-term management of moderate-to-severe atopic dermatitis with dupilumab and concomitant topical corticosteroids (LIBERTY AD CHRONOS): a 1-year, randomised, double-blinded, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT02260986",
+        "registry": "https://clinicaltrials.gov/study/NCT02260986",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "AD-1652",
+      "name": "AD-1652",
+      "evidence_status": "supplementary",
+      "role": "Short paediatric trial with standardised topical steroids and no tacrolimus.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Children aged 6–11 years with severe atopic dermatitis who are candidates for systemic treatment",
+        "data_cutoff": null,
+        "intervention": "Dupilumab with topical steroids",
+        "trial_control_arms": [
+          "Placebo with topical steroids"
+        ],
+        "randomised_n": 367,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "EASI improvement ≥75%",
+          "population": "Children below 60 kg in four-weekly dosing comparison",
+          "timing": "Week 16",
+          "intervention": "86/120 (71.7%)",
+          "control": "19/59 (32.2%)",
+          "contrast": "risk ratio 2.19 (95% CI 1.48–3.22), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-01-01-D-621-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37300760/",
+        "publication_title": "Dupilumab Provides Clinically Meaningful Responses in Children Aged 6-11 Years with Severe Atopic Dermatitis: Post Hoc Analysis Results from a Phase III Trial.",
+        "registry_id": "NCT03345914",
+        "registry": "https://clinicaltrials.gov/study/NCT03345914",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-01-01-D-621-01",
+      "comparator": "Individually optimised topical therapy considering severity, prior therapy and licensing, choosing class 2–3 glucocorticoids or topical tacrolimus",
+      "currency": "EUR",
+      "price_date": "2021-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dupilumab",
+        "amount": null,
+        "low": 8863.47,
+        "high": 17795.11,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 8863.47,
+            "high": 17795.11,
+            "value_de": "8.863,47 € - 17.795,11 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individually optimised topical therapy considering severity, prior therapy and licensing, choosing class 2–3 glucocorticoids or topical tacrolimus",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Hydrocortisonbutyrat 2",
+            "label_de": "Hydrocortisonbutyrat 2",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Methylprednisolon 3",
+            "label_de": "Methylprednisolon 3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Tacrolimus",
+            "label_de": "Tacrolimus",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "alternative_de": "Dupilumab",
+      "label_de": "Dupilumab",
+      "subheading_de": null,
+      "row_de": "Dupilumab                                          8.863,47 € - 17.795,11 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 8863.47,
+      "high": 17795.11,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "8.863,47 € - 17.795,11 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-01-01-D-621-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "alternative_de": "Hydrocortisonbutyrat 2",
+      "label_de": "Hydrocortisonbutyrat 2",
+      "subheading_de": null,
+      "row_de": "Hydrocortisonbutyrat 2                             Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-01-01-D-621-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "alternative_de": "Methylprednisolon 3",
+      "label_de": "Methylprednisolon 3",
+      "subheading_de": null,
+      "row_de": "Methylprednisolon 3                                Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-01-01-D-621-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "alternative_de": "Tacrolimus",
+      "label_de": "Tacrolimus",
+      "subheading_de": null,
+      "row_de": "Tacrolimus                                         Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-01-01-D-621-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden die\ndurchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2017\n– Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliches Körpergewicht von\n6-Jähringen 23,6 kg und von 11-Jährigen 42,1 kg). 3\n\n\n\n    Bezeichnung der        Dosierung/ Dosis/           Verbrauch       Behand-      Jahresdurchs\n    Therapie               Anwendung Patient/          nach            lungstage/   chnitts-\n                                      Behand-          Wirkstärke/     Patient/     verbrauch\n                                      lungstag         Behandlungs-    Jahr         nach\n                                      e                tag                          Wirkstärke\n\n    Zu bewertendes Arzneimittel\n    Dupilumab              300 mg         300 mg       300 mg          13 -         13 x 300 mg\n                                                                                    -\n                           200 mg         200 mg       200 mg          26,1         26,1 x 200\n                                                                                    mg\n\n    Zweckmäßige Vergleichstherapie\n    topische Glukokortikoide der Klassen 2 bis 3\n    Hydrocortison-\n    butyrat                1 mg           Patientenindividuell unterschiedlich\n    Methyl-\n    prednisolon            1 mg           Patientenindividuell unterschiedlich\n    Tacrolimus (topisch)\n    Tacrolimus             0,31 mg        Patientenindividuell unterschiedlich"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-06-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-06-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-06-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juni 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-06-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juni 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-06-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juni 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder von 6 bis 11 Jahren mit schwerer atopischer Dermatitis, die für eine systemische Therapie in Betracht kommen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Auftreten der Schübe angepasst, so dass die Behandlungsdauer patientenindividuell ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab 1 x alle 14 oder 13 – 26,1 1 13 – 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 28 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "637-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+            "statement_de": "Vorteile für die Symptome Juckreiz und Schlafstörungen, die patientenberichtete Symptomatik und die Verbesserung des EASI Scores um 75 % und 90 % sowie die Verbesserung des SCORAD Scores um 75 %.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↑",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↑ Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+            "statement_de": "Vorteil beim Erreichen eines DLQI von 0 oder 1.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteil bei Augenerkrankungen, der sich jedoch in der ergänzend dargestellten Studie AD-1652 nicht zeigt.",
+            "statement_de": "Nachteil bei Augenerkrankungen, der sich jedoch in der ergänzend dargestellten Studie AD-1652 nicht zeigt.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Übertragung der Ergebnisse des Altersstratums ≥ 18 bis < 40 Jahre der Studie CHRONOS auf",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D VASg 52 189"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "DLQI (0 oder 1) 52 23 (44,2) 189 30 (15,9)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie Dupilumab + TCS Placebo + TCS Dupilumab + TCS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "ergänzend:",
+            "line": 35,
+            "page": 5
+          },
+          {
+            "text_de": "ergänzend dargestellte Gesamtpopulation, die dargestellten Daten stammen aus dem Medical Review der",
+            "line": 63,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen: ANCOVA: Kovarianzanalyse; CMQ: Customized MedDRA Query; DLQI:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EQ-5D VAS -i"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D012",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D013",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie Dupilumab + TCS Placebo + TCS Dupilumab + TCS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8,
+              9
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gemäß Studienprotokoll wurde die Fragebogen-Version zum Ausfüllen durch Erziehungsberechtigte",
+          "verwendet. Allerdings ist die Version des Fragebogens im Studienprotokoll nicht enthalten. Es ist",
+          "anzunehmen, dass der Fragebogen gemeinsam vom Kind und Erziehungsberechtigen ausgefüllt wurde –",
+          "In der Studie AD-1652 wurde statt des DLQI der CDLQI verwendet. Dieser unterscheidet sich insbesondere",
+          "darin, dass die Frage zur Sexualität des DLQI durch eine Frage zu Schlaf ersetzt wurde. Im vorliegenden Fall",
+          "ist dies von untergeordneter Relevanz, da nur Patientinnen und Patienten mit einem CDLQI bzw. DLQI mit"
+        ],
+        "availability_statements_de": [
+          "Endpunkt nicht erhoben"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "ergänzend:",
+            "line": 21,
+            "page": 8
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "637-D015",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen: ANCOVA: Kovarianzanalyse; CMQ: Customized MedDRA Query; DLQI:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "637-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 52,
+        "mention_de": "EQ-5D VASg 52 189",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "DLQI (0 oder 1) 52 23 (44,2) 189 30 (15,9)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 29,
+        "mention_de": "EQ-5D VAS -i",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 56,
+        "mention_de": "Gemäß Studienprotokoll wurde die Fragebogen-Version zum Ausfüllen durch Erziehungsberechtigte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 57,
+        "mention_de": "verwendet. Allerdings ist die Version des Fragebogens im Studienprotokoll nicht enthalten. Es ist",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 58,
+        "mention_de": "anzunehmen, dass der Fragebogen gemeinsam vom Kind und Erziehungsberechtigen ausgefüllt wurde –",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 64,
+        "mention_de": "In der Studie AD-1652 wurde statt des DLQI der CDLQI verwendet. Dieser unterscheidet sich insbesondere",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 65,
+        "mention_de": "darin, dass die Frage zur Sexualität des DLQI durch eine Frage zu Schlaf ersetzt wurde. Im vorliegenden Fall",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "637-D014",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-01-01-D-621-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 66,
+        "mention_de": "ist dies von untergeordneter Relevanz, da nur Patientinnen und Patienten mit einem CDLQI bzw. DLQI mit",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2021-01-01-D-621-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 6 labels the supplementary section AD-1526 but the table and Reasons p. 6 identify AD-1652. Use AD-1652 pending confirmation.",
+      "handling": "Keep the study labels and their contexts. Do not infer that different numerical identifiers refer to one study.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Study identity",
+      "input_sha256": "04453a8ca48b4d13863cfadbb146ce2276cf38eb3e30aff618f720bb9fb347fd"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2021-01-01-D-621-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/637/",
+      "sha256": "c3dc9552cca36db732e374de6acba4fb09ead6b2544adadcaacec5567bd1bbcf"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4909/2021-07-01_AM-RL-XII_Dupilumab_D-621_BAnz.pdf",
+      "sha256": "6871d5af232bcd0a0566882eae79f638bb1a5a83c1ace7503e439c48683b5125",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7655/2021-07-01_AM-RL-XII_Dupilumab_D-621_TrG.pdf",
+      "sha256": "0c266e2ef71c6b2b5167dc5687f8d7b6b6b52af60e6edfff74bdf9b12b31ecbd",
+      "pages": 17
+    }
+  }
+}

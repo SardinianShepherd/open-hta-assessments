@@ -1,0 +1,2220 @@
+{
+  "record_id": "DE-GBA-2021-03-01-D-646",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Bavencio",
+    "indication": "Adults with locally advanced or metastatic urothelial carcinoma without progression after first-line platinum-based chemotherapy",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Bavencio",
+    "active_substance": "Avelumab",
+    "company": "Merck Serono GmbH und Pfizer Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Avelumab"
+  },
+  "indication": {
+    "population": "Adults with locally advanced or metastatic urothelial carcinoma without progression after first-line platinum-based chemotherapy",
+    "approved_wording_de": "Bavencio wird als Monotherapie in der Erstlinien-Erhaltungstherapie bei erwachsenen Patienten mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom (urothelial carcinoma, UC) angewendet, die nach einer platinbasierten Chemotherapie progressionsfrei sind.",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Avelumab (Neues Anwendungsgebiet: Urothelkarzinom, Erstlinie)",
+    "disease": "Urothelial carcinoma",
+    "regimen": "Avelumab as first-line maintenance",
+    "biomarker": null,
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "No progression after platinum-based chemotherapy"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-03-01-D-646",
+    "decision_date": "2021-08-19",
+    "procedure_start": "2021-03-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4981/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "19.08.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bavencio",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with locally advanced or metastatic urothelial carcinoma without progression after first-line platinum-based chemotherapy",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4125,
+        "high": 4125,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "JAVELIN Bladder 100"
+      ],
+      "lead_trial_ids": [
+        "JAVELIN Bladder 100"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Patient reports were vulnerable to bias. Relatively few patients received subsequent checkpoint inhibition."
+        ],
+        "decision_drivers": [
+          "Survival improved substantially despite a higher burden of severe toxicity."
+        ],
+        "decision_rationale": "First-line maintenance with avelumab prolonged median survival from 14.3 to 21.4 months, a hazard ratio of 0.69 (95% CI 0.56–0.86), p = 0.001. The January 2020 safety update showed a similar survival effect.\n\nNeither bladder symptoms nor health status showed a significant advantage. Missing observations and open treatment increased uncertainty around patient reports. The bladder symptom index could not establish an effect on quality of life.\n\nGrade 3 or 4 adverse events occurred earlier and affected 51.5% versus 29.3%, a hazard ratio of 1.80 (95% CI 1.41–2.30), p < 0.001. Severe immune-mediated events also increased. The G-BA judged that these harms did not warrant reducing the extent of benefit.\n\nThe survival gain supported considerable added benefit. Missing quality-of-life information, no parallel symptom improvement and limited subsequent checkpoint inhibitor use reduced certainty to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Patient reports",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Severe toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "hint",
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-03-01-D-646-01",
+      "label": "a",
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "agency_comparator_de": "Best Supportive Care",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Avelumab gegenüber Best Supportive Care:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓↓",
+          "text_de": "Nebenwirkungen ↓↓ Nachteile bei den schweren UE und im Detail überwiegend Nachteile bei den spezifischen UE.",
+          "statement_de": "Nachteile bei den schweren UE und im Detail überwiegend Nachteile bei den spezifischen UE.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "JAVELIN Bladder 100",
+      "name": "JAVELIN Bladder 100",
+      "evidence_status": "accepted_direct",
+      "role": "Both arms received individual supportive care. The later safety update supplied supplementary survival data.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Unresectable stage IV disease and ECOG 0–1, progression-free 4–10 weeks after four to six platinum-based cycles",
+        "data_cutoff": "2019-10-21",
+        "intervention": "Avelumab plus best supportive care",
+        "trial_control_arms": [
+          "Best supportive care alone"
+        ],
+        "randomised_n": 700,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [
+        "Symptoms",
+        "Health status",
+        "Adverse events"
+      ],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "All randomised patients",
+          "timing": "At the planned interim analysis on 21 October 2019",
+          "intervention": "Median 21.4 months, 145/350 deaths",
+          "control": "Median 14.3 months, 179/350 deaths",
+          "contrast": "Hazard ratio 0.69 (95% CI 0.56–0.86), p = 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        },
+        {
+          "endpoint": "Updated overall survival, supplementary",
+          "population": "All randomised patients",
+          "timing": "19 January 2020 safety update",
+          "intervention": "Median 22.1 months, 156/350 deaths",
+          "control": "Median 14.6 months, 190/350 deaths",
+          "contrast": "Hazard ratio 0.70 (95% CI 0.56–0.86), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to a grade 3 or 4 adverse event",
+          "population": "Safety analysis",
+          "timing": "At the planned interim analysis on 21 October 2019",
+          "intervention": "Median 8.8 months, 177/344 (51.5%)",
+          "control": "Median 18.8 months, 101/345 (29.3%)",
+          "contrast": "Hazard ratio 1.80 (95% CI 1.41–2.30), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        },
+        {
+          "endpoint": "Time to severe immune-mediated adverse events",
+          "population": "Safety analysis",
+          "timing": "At the planned interim analysis on 21 October 2019",
+          "intervention": "45/344 (13.1%)",
+          "control": "16/345 (4.6%)",
+          "contrast": "Hazard ratio 2.45 (95% CI 1.38–4.35), p = 0.002",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Change in physical disease-related symptoms on the bladder symptom index (DRS-P)",
+          "population": "Evaluable patients",
+          "timing": "At the planned interim analysis on 21 October 2019",
+          "intervention": "−2.42 (n = 328)",
+          "control": "−2.89 (n = 319)",
+          "contrast": "Mean difference 0.46 (95% CI −0.47 to 1.40), p = 0.329",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        },
+        {
+          "endpoint": "Change in EQ-5D visual analogue score",
+          "population": "Evaluable patients",
+          "timing": "At the planned interim analysis on 21 October 2019",
+          "intervention": "−5.21 (n = 331)",
+          "control": "−7.60 (n = 316)",
+          "contrast": "Mean difference 2.39 (95% CI −0.81 to 5.58), p = 0.143",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-03-01-D-646-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32945632/",
+        "publication_title": "Avelumab Maintenance Therapy for Advanced or Metastatic Urothelial Carcinoma.",
+        "registry_id": "NCT02603432",
+        "registry": "https://clinicaltrials.gov/study/NCT02603432",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-03-01-D-646-01",
+      "comparator": "Best supportive care",
+      "currency": "EUR",
+      "price_date": "2021-08-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Avelumab as first-line maintenance",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Avelumab",
+            "label_de": "Avelumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-08-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 82182.64,
+            "low": null,
+            "high": null,
+            "value_de": "82 182,64 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Best Supportive Care",
+            "label_de": "Best Supportive Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-08-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Best Supportive Care",
+            "label_de": "Best Supportive Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-08-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "alternative_de": "Avelumab",
+      "label_de": "Avelumab",
+      "subheading_de": null,
+      "row_de": "Avelumab                                         82 182,64 €",
+      "row_type": "price_line",
+      "amount": 82182.64,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "82 182,64 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-03-01-D-646-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "alternative_de": "Best Supportive Care",
+      "label_de": "Best Supportive Care",
+      "subheading_de": null,
+      "row_de": "Best Supportive Care                             Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-03-01-D-646-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "alternative_de": "Best Supportive Care",
+      "label_de": "Best Supportive Care",
+      "subheading_de": null,
+      "row_de": "Best Supportive Care                             Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-03-01-D-646-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 6,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem Urothelkarzinom, die nach einer platinbasierten Chemotherapie progressionsfrei sind; Erstlinienerhaltungstherapie:",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Avelumab          Zuschlag für die Herstellung bei   71 €      1         26,1       1 853,10 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 13,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/ Dosis/          Verbrauch        Behand-       Jahresdurchs\n Therapie            Anwendung Patient/         nach             lungstage/    chnitts-\n                                Behand-         Wirkstärke/      Patient/      verbrauch\n                                lungstag        Behandlungs-     Jahr          nach\n                                e               tag                            Wirkstärke\n\n Zu bewertendes Arzneimittel\n Avelumab            800 mg        800 mg       4 x 200 mg       26,1          104,4 x\n                                                                               200 mg\n Best Supportive     Patientenindividuell unterschiedlich\n Care\n\n Zweckmäßige Vergleichstherapie\n Best Supportive     Patientenindividuell unterschiedlich\n Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-08-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-08-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-08-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. August 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-08-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. August 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-08-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. August 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Avelumab 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "658-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "658-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓↓",
+            "text_de": "Nebenwirkungen ↓↓ Nachteile bei den schweren UE und im Detail überwiegend Nachteile bei den spezifischen UE.",
+            "statement_de": "Nachteile bei den schweren UE und im Detail überwiegend Nachteile bei den spezifischen UE.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "658-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie JAVELIN Bladder 100: Avelumab + Best Supportive Care (BSC) vs. Best Supportive Care",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "658-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Ergänzend dargestellt:",
+            "line": 49,
+            "page": 3
+          }
+        ],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "658-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand (EQ-5D VAS)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "658-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine geeigneten Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Keine verwertbaren Daten.",
+          "Infusionsbedingte Keine verwertbaren Daten."
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 18,
+            "page": 5
+          },
+          {
+            "text_de": "UE (ergänzend 206 (59,9) 63 (18,3)",
+            "line": 31,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓↓",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "658-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Progressionsfreies Überleben (PFS)b",
+        "arm_columns": [
+          {
+            "N": 350,
+            "events": 225,
+            "percent": 64.3,
+            "median_cell_de": "3,7 [3,5; 5,5]"
+          },
+          {
+            "N": 350,
+            "events": 260,
+            "percent": 74.3,
+            "median_cell_de": "2,0 [1,9; 2,7]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.62,
+          "ci95": [
+            0.52,
+            0.75
+          ],
+          "p_value": 0.0001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 18,
+            "last_line": 20,
+            "text_de": "  Progressionsfreies Überleben (PFS)b\n                            350            3,7 [3,5; 5,5]    350       2,0 [1,9; 2,7]     0,62 [0,52; 0,75];\n                                            225 (64,3)                  260 (74,3)            <0,0001"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                        Avelumab + BSC                        BSC                Intervention vs.\n                                                                                              Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                            N         Mediane Zeit bis        N      Mediane Zeit bis            HR\n                                      zum Ereignis in                zum Ereignis in          [95 %-KI]\n                                        Monaten                        Monaten                 p-Wert\n                                        [95 %-KI]                      [95 %-KI]              Absolute\n                                                                                           Differenz (AD)a\n                                       Patienten mit                  Patienten mit\n                                       Ereignis n (%)                 Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 114,
+            "percent": 33.1,
+            "median_cell_de": "28,3 [20,4; n. b.]"
+          },
+          {
+            "N": 345,
+            "events": 76,
+            "percent": 22.0,
+            "median_cell_de": "n. e. [15,2; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.32,
+          "ci95": [
+            0.98,
+            1.76
+          ],
+          "p_value": 0.066,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 21,
+            "last_line": 23,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        344     28,3 [20,4; n. b.]     345    n. e. [15,2; n. b.]    1,32 [0,98; 1,76];\n                                   114 (33,1)                     76 (22,0)                0,066"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 177,
+            "percent": 51.5,
+            "median_cell_de": "8,8 [6,8; 14,8]"
+          },
+          {
+            "N": 345,
+            "events": 101,
+            "percent": 29.3,
+            "median_cell_de": "18,8 [13,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.8,
+          "ci95": [
+            1.41,
+            2.3
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 24,
+            "last_line": 26,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        344      8,8 [6,8; 14,8]       345    18,8 [13,4; n. b.]     1,80 [1,41; 2,30];\n                                   177 (51,5)                    101 (29,3)               < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Immunvermittelte SUE",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 30,
+            "percent": 8.7,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 13,
+            "percent": 3.8,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.86,
+          "ci95": [
+            0.97,
+            3.6
+          ],
+          "p_value": 0.059,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 34,
+            "text_de": "   Immunvermittelte     344          n. e.             345          n. e.            1,86 [0,97; 3,60];\n   SUE                              30 (8,7)                       13 (3,8)                0,059"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Immunvermittelte schwere UE",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 45,
+            "percent": 13.1,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 16,
+            "percent": 4.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.45,
+          "ci95": [
+            1.38,
+            4.35
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 35,
+            "last_line": 36,
+            "text_de": "   Immunvermittelte     344           n. e.            345          n. e.            2,45 [1,38; 4,35];\n   schwere UE                       45 (13,1)                      16 (4,6)                0,002"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Hypothyreose (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 40,
+            "percent": 11.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 2,
+            "percent": 0.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 19.37,
+          "ci95": [
+            4.68,
+            80.21
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 40,
+            "text_de": "   Hypothyreose (PT,    344           n. e.            345          n. e.           19,37 [4,68; 80,21];\n   UE)                              40 (11,6)                      2 (0,6)                < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Gastrointestinal- trakts (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 179,
+            "percent": 52.0,
+            "median_cell_de": "8,2 [6,7; 10,6]"
+          },
+          {
+            "N": 345,
+            "events": 102,
+            "percent": 29.6,
+            "median_cell_de": "24,9 [12,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.8,
+          "ci95": [
+            1.41,
+            2.3
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 41,
+            "last_line": 43,
+            "text_de": "   Erkrankungen des     344      8,2 [6,7; 10,6]       345    24,9 [12,4; n. b.]     1,80 [1,41; 2,30];\n   Gastrointestinal-               179 (52,0)                    102 (29,6)               < 0,001\n   trakts (SOC, UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Infektionen und parasitäre Erkrankungen (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 186,
+            "percent": 54.1,
+            "median_cell_de": "7,4 [5,6; 8,7]"
+          },
+          {
+            "N": 345,
+            "events": 105,
+            "percent": 30.4,
+            "median_cell_de": "19,1 [14,0; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.8,
+          "ci95": [
+            1.41,
+            2.28
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 44,
+            "last_line": 47,
+            "text_de": "   Infektionen und      344       7,4 [5,6; 8,7]       345    19,1 [14,0; n. b.]     1,80 [1,41; 2,28];\n   parasitäre                      186 (54,1)                    105 (30,4)               < 0,001\n   Erkrankungen (SOC,\n   UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Arthralgie (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 57,
+            "percent": 16.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 20,
+            "percent": 5.8,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.59,
+          "ci95": [
+            1.55,
+            4.32
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "      Arthralgie (PT, UE)      344           n. e.           345           n. e.            2,59 [1,55; 4,32];\n                                           57 (16,6)                      20 (5,8)               < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen der Atemwege, des Brustraums und Mediastinums (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 101,
+            "percent": 29.4,
+            "median_cell_de": "20,2 [14,8; n. b.]"
+          },
+          {
+            "N": 345,
+            "events": 36,
+            "percent": 10.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.53,
+          "ci95": [
+            1.72,
+            3.7
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 8,
+            "last_line": 12,
+            "text_de": "      Erkrankungen der         344     20,2 [14,8; n. b.]    345           n. e.            2,53 [1,72; 3,70];\n      Atemwege, des                       101 (29,4)                     36 (10,4)               < 0,001\n      Brustraums und\n      Mediastinums (SOC,\n      UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Lipase erhöht (PT, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 14,
+            "percent": 4.1,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 1,
+            "percent": 0.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 12.83,
+          "ci95": [
+            1.68,
+            97.85
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 17,
+            "last_line": 18,
+            "text_de": "      Lipase erhöht (PT,       344           n. e.           345            n. e.          12,83 [1,68; 97,85];\n      schwere UE)                           14 (4,1)                       1 (0,3)                0,002"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Amylase erhöht (PT, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 12,
+            "percent": 3.5,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 2,
+            "percent": 0.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 5.28,
+          "ci95": [
+            1.17,
+            23.73
+          ],
+          "p_value": 0.015,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "      Amylase erhöht (PT,      344           n. e.           345            n. e.          5,28 [1,17; 23,73];\n      schwere UE)                           12 (3,5)                       2 (0,6)                0,015"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stoffwechsel- und Ernährungs- störungen (SOC, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 344,
+            "events": 29,
+            "percent": 8.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 345,
+            "events": 11,
+            "percent": 3.2,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.24,
+          "ci95": [
+            1.11,
+            4.5
+          ],
+          "p_value": 0.021,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 21,
+            "last_line": 24,
+            "text_de": "      Stoffwechsel- und        344           n. e.           345           n. e.            2,24 [1,11; 4,50];\n      Ernährungs-                           29 (8,4)                      11 (3,2)                0,021\n      störungen (SOC,\n      schwere UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 8,
+            "last_line": 9,
+            "text_de": "  Endpunkt                    Avelumab + BSC                     BSC                 Intervention vs.\n                                                                                        Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 11,
+            "last_line": 17,
+            "text_de": "                         N      Mediane Zeit bis        N    Mediane Zeit bis               HR\n                                zum Ereignis in              zum Ereignis in             [95 %-KI]\n                                  Monaten                      Monaten                    p-Wert\n                                  [95 %-KI]                    [95 %-KI]                 Absolute\n                                                                                      Differenz (AD)a\n                                 Patienten mit                 Patienten mit\n                                 Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "658-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "658-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-03-01-D-646-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 39,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/658/",
+      "sha256": "2a2629108263d63ae5bd18581fcc857c1e7c4f3d14777b67d3da8a70241175ea"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4981/2021-08-19_AM-RL-XII_Avelumab_D-646_BAnz.pdf",
+      "sha256": "3306a7662bf72690ff6d599a34c1581c8e9a6a29d7ddac5765394b245e772c1a",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7779/2021-08-19_AM-RL-XII_Avelumab_D-646_TrG.pdf",
+      "sha256": "712931ab2d78d47cfca004c53d84877a4f687f3168420b2fb260e81e2379edab",
+      "pages": 16
+    }
+  }
+}

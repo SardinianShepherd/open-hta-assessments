@@ -1,0 +1,3133 @@
+{
+  "record_id": "DE-GBA-2020-10-01-D-589",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Imfinzi",
+    "indication": "Adults receiving first-line treatment for extensive-stage small-cell lung cancer",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Imfinzi",
+    "active_substance": "Durvalumab",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Durvalumab"
+  },
+  "indication": {
+    "population": "Adults receiving first-line treatment for extensive-stage small-cell lung cancer",
+    "approved_wording_de": "Imfinzi in Kombination mit Etoposid und entweder Carboplatin oder Cisplatin ist angezeigt bei Erwachsenen zur Erstlinienbehandlung des kleinzelligen Lungenkarzinoms im fortgeschrittenen Stadium (extensive-stage small cell lung cancer, ES-SCLC).",
+    "decision_scope_de": "siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Durvalumab (Neues Anwendungsgebiet: kleinzelliges Lungenkarzinom, Erstlinie, Kombination mit Etoposid und entweder Carboplatin oder Cisplatin)",
+    "disease": "Extensive-stage small-cell lung cancer",
+    "regimen": "Durvalumab plus etoposide and either cisplatin or carboplatin",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-10-01-D-589",
+    "decision_date": "2021-04-01",
+    "procedure_start": "2020-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4767/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "01.04.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/imfinzi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving first-line treatment for extensive-stage small-cell lung cancer",
+      "agency_comparators": [
+        {
+          "name": "Cisplatin plus etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Carboplatin plus etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Atezolizumab plus carboplatin and etoposide",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 3210,
+        "high": 6130,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CASPIAN"
+      ],
+      "lead_trial_ids": [
+        "CASPIAN"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Different chemotherapy cycle limits",
+          "Few participants with brain metastases and none symptomatic"
+        ],
+        "decision_drivers": [
+          "Modest increase in overall survival"
+        ],
+        "decision_rationale": "Combining the CASPIAN cohorts with overlap removed, 245/328 (74.7%) died with durvalumab plus platinum and etoposide versus 273/330 (82.7%) with chemotherapy alone. The G-BA considered the median increase from 10.6 to 13.4 months a small improvement, hazard ratio 0.74 (95% CI 0.63–0.88), p < 0.001.\n\nPatient-reported morbidity and quality of life showed no relevant overall difference. Serious events affected 110/325 versus 119/327, hazard ratio 0.78 (95% CI 0.60–1.02), p = 0.067. More hypertension and fewer severe blood and lymphatic disorders did not change the overall safety balance.\n\nUnblinded reports, sparse evidence in brain metastases and potentially greater toxicity from up to six control chemotherapy cycles versus four with durvalumab limited certainty to a hint of minor added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  17
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Other outcomes",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  13,
+                  15,
+                  16
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Etoposide with cisplatin or carboplatin",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-10-01-D-589-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "agency_comparator_de": "˗ Cisplatin in Kombination mit Etoposid oder ˗ Carboplatin in Kombination mit Etoposid oder ˗ Atezolizumab in Kombination mit Carboplatin und Etoposid",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Durvalumab gegenüber Cisplatin in Kombination mit Etoposid oder Carboplatin in Kombination mit Etoposid:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene Lebensqualität ↔ kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CASPIAN",
+      "name": "CASPIAN",
+      "evidence_status": "accepted_direct",
+      "role": "Patient-level meta-analysis of relevant arms. Global cohort enrolled 805 across three arms, with 268 versus 269 relevant. The China cohort contributed 61 versus 62 before deduplication.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Adults receiving first-line treatment for extensive-stage small-cell lung cancer eligible for platinum with no symptomatic brain metastases",
+        "data_cutoff": null,
+        "intervention": "Durvalumab plus etoposide and either cisplatin or carboplatin for four cycles followed by durvalumab",
+        "trial_control_arms": [
+          "Etoposide with cisplatin or carboplatin for four to six cycles"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "Pooled global and Chinese cohorts, counting two overlapping patients once",
+          "timing": "Global final cut on 27 January 2020 and separate Chinese analysis",
+          "intervention": "245/328 deaths (74.7%), median 13.4 months",
+          "control": "273/330 (82.7%), median 10.6 months",
+          "contrast": "hazard ratio 0.74 (95% CI 0.63–0.88), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                17
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-10-01-D-589-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Combined safety analysis",
+          "timing": "Global final cut on 27 January 2020 and separate Chinese analysis",
+          "intervention": "110/325 (33.8%)",
+          "control": "119/327 (36.4%)",
+          "contrast": "hazard ratio 0.78 (95% CI 0.60–1.02), p = 0.067",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                13
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-10-01-D-589-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            17
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31590988/",
+        "publication_title": "Durvalumab plus platinum-etoposide versus platinum-etoposide in first-line treatment of extensive-stage small-cell lung cancer (CASPIAN): a randomised, controlled, open-label, phase 3 trial.",
+        "registry_id": "NCT03043872",
+        "registry": "https://clinicaltrials.gov/study/NCT03043872",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-10-01-D-589-01",
+      "comparator": "Cisplatin plus etoposide | Carboplatin plus etoposide | Atezolizumab plus carboplatin and etoposide",
+      "currency": "EUR",
+      "price_date": "2021-03-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Durvalumab plus etoposide and either cisplatin or carboplatin",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Durvalumab",
+            "label_de": "Durvalumab",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Cisplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 27972.48,
+            "low": null,
+            "high": null,
+            "value_de": "27.972,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Cisplatin",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Cisplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 455.8,
+            "high": 520.64,
+            "value_de": "455,80 € - 520,64 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Cisplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 918.0,
+            "low": null,
+            "high": null,
+            "value_de": "918,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Cisplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 29346.28,
+            "high": 29411.12,
+            "value_de": "29.346,28 € - 29.411,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Durvalumab",
+            "label_de": "Durvalumab",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Carboplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 27972.48,
+            "low": null,
+            "high": null,
+            "value_de": "27.972,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Carboplatin",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Carboplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1576.72,
+            "high": 1887.2,
+            "value_de": "1.576,72 € - 1.887,20 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Carboplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 918.0,
+            "low": null,
+            "high": null,
+            "value_de": "918,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie mit Carboplatin",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 30467.2,
+            "high": 30777.68,
+            "value_de": "30.467,20 € - 30.777,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Durvalumab",
+            "label_de": "Durvalumab",
+            "subheading_de": null,
+            "period_de": "Erhaltungstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 69931.2,
+            "low": null,
+            "high": null,
+            "value_de": "69.931,20 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Cisplatin plus etoposide | Carboplatin plus etoposide | Atezolizumab plus carboplatin and etoposide",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 9,
+            "alternative_de": "Cisplatin + Etoposid",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1982.73,
+            "low": null,
+            "high": null,
+            "value_de": "1.982,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Cisplatin + Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3993.3,
+            "low": null,
+            "high": null,
+            "value_de": "3.993,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Cisplatin + Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 5976.03,
+            "low": null,
+            "high": null,
+            "value_de": "5.976,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Carboplatin + Etoposid",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 6858.73,
+            "low": null,
+            "high": null,
+            "value_de": "6.858,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Carboplatin + Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 3993.3,
+            "low": null,
+            "high": null,
+            "value_de": "3.993,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Carboplatin + Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 10852.03,
+            "low": null,
+            "high": null,
+            "value_de": "10.852,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 15578.6,
+            "low": null,
+            "high": null,
+            "value_de": "15.578,60 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1576.72,
+            "low": null,
+            "high": null,
+            "value_de": "1.576,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 17,
+            "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 918.0,
+            "low": null,
+            "high": null,
+            "value_de": "918,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 18,
+            "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": "Induktionstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 18073.32,
+            "low": null,
+            "high": null,
+            "value_de": "18.073,32 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 19,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": "Erhaltungstherapie",
+            "stratum_or_period_de": null,
+            "price_date": "2021-03-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 52188.31,
+            "low": null,
+            "high": null,
+            "value_de": "52.188,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  18,
+                  19
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA reports costs for the first treatment year. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Durvalumab",
+      "label_de": "Durvalumab",
+      "subheading_de": null,
+      "row_de": "Durvalumab                                 27.972,48 €",
+      "row_type": "price_line",
+      "amount": 27972.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "27.972,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Cisplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Cisplatin",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                  455,80 € - 520,64 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 455.8,
+      "high": 520.64,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "455,80 € - 520,64 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Cisplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                   918,00 €",
+      "row_type": "price_line",
+      "amount": 918.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "918,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Cisplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                         29.346,28 € - 29.411,12 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 29346.28,
+      "high": 29411.12,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "29.346,28 € - 29.411,12 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Cisplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Durvalumab",
+      "label_de": "Durvalumab",
+      "subheading_de": null,
+      "row_de": "Durvalumab                                 27.972,48 €",
+      "row_type": "price_line",
+      "amount": 27972.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "27.972,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Carboplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Carboplatin",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                1.576,72 € - 1.887,20 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1576.72,
+      "high": 1887.2,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1.576,72 € - 1.887,20 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Carboplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                   918,00 €",
+      "row_type": "price_line",
+      "amount": 918.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "918,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Carboplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                         30.467,20 € - 30.777,68 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 30467.2,
+      "high": 30777.68,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "30.467,20 € - 30.777,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Carboplatin",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Durvalumab",
+      "label_de": "Durvalumab",
+      "subheading_de": null,
+      "row_de": "Durvalumab                                 69.931,20 €",
+      "row_type": "price_line",
+      "amount": 69931.2,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "69.931,20 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Erhaltungstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Cisplatin + Etoposid",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                       1.982,73 €",
+      "row_type": "price_line",
+      "amount": 1982.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1.982,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Cisplatin + Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                        3.993,30 €",
+      "row_type": "price_line",
+      "amount": 3993.3,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3.993,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Cisplatin + Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                              5.976,03 €",
+      "row_type": "published_total",
+      "amount": 5976.03,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "5.976,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Carboplatin + Etoposid",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                     6.858,73 €",
+      "row_type": "price_line",
+      "amount": 6858.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "6.858,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Carboplatin + Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                        3.993,30 €",
+      "row_type": "price_line",
+      "amount": 3993.3,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "3.993,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 13
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Carboplatin + Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                              10.852,03 €",
+      "row_type": "published_total",
+      "amount": 10852.03,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "10.852,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 14
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                    15.578,60 €",
+      "row_type": "price_line",
+      "amount": 15578.6,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "15.578,60 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 15
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                     1.576,72 €",
+      "row_type": "price_line",
+      "amount": 1576.72,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1.576,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 16
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                        918,00 €",
+      "row_type": "price_line",
+      "amount": 918.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "918,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 17
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Atezolizumab + Carboplatin + Etoposid",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                              18.073,32 €",
+      "row_type": "published_total",
+      "amount": 18073.32,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18.073,32 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 18
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Atezolizumab",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                    52.188,31 €",
+      "row_type": "price_line",
+      "amount": 52188.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "52.188,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Erhaltungstherapie",
+      "price_date": "2021-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-10-01-D-589-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 19
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen       123,48 € - 158,09 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 123.48,
+      "high": 158.09,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "123,48 € - 158,09 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Induktionstherapie mit Cisplatin",
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 18,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": "Cisplatin + Etoposid",
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen            328,58 € - 421,62 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 328.58,
+      "high": 421.62,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "328,58 € - 421,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 19,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Durvalumab             Zuschlag für die      71 €          1          14           994 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            19
+          ]
+        }
+      ],
+      "line": 34,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 19,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin              Zuschlag für die      81 €          1          4            324 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            19
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 19,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin            Zuschlag für die      81 €          1          4            324 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            19
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 19,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid               Zuschlag für die      81 €      3         12          972 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 9,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin              Zuschlag für die      81 €      1         17,4        1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin            Zuschlag für die      81 €      1         17,4        1.409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid               Zuschlag für die      81 €      3         52,2        4.228,20 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Atezolizumab           Zuschlag für die      71 €      1         17,4        1.235,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin            Zuschlag für die      81 €      1         4           324 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES- SCLC); zur Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid               Zuschlag für die      81 €      3         12          972 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            20
+          ]
+        }
+      ],
+      "line": 51,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 20,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße zugrunde gelegt (durchschnittliche Körpergröße:\n1,72 m, durchschnittliches Körpergewicht: 77 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,90 m² (Berechnung nach Du Bois 1916) 2\n\nEs wurden die in den Fachinformationen bzw. den gekennzeichneten Publikationen\nempfohlenen (Tages)-Dosen als Berechnungsgrundlage herangezogen.\n\n Bezeichnung          Dosierung/       Dosis/            Verbrauch         Behand     Jahresdurch-\n der Therapie         Anwendung        Patient/          nach              lungsta    schnitts-\n                                       Behand-           Wirkstärke/       ge/        verbrauch nach\n                                       lungstage         Behandlungs-      Patient/   Wirkstärke\n                                                         tag               Jahr\n\n Zu bewertendes Arzneimittel\n Induktionstherapie mit Cisplatin\n Durvalumab           1.500 mg         1.500 mg          3 x 500 mg        4          12 x 500 mg\n Cisplatin\n                      75 mg/m² =       142,5 mg          1 x 100 mg +      4          4 x 100 mg +\n                      142,5 mg-\n                                                         1 x 50 mg                    4 x 50 mg\n\n                      80 mg/m² =       152 mg            1 x 100 mg +      4          4 x 100 mg +\n                      152 mg\n                                                         1 x 50 mg +                  4 x 50 mg +\n                                                         1 x 10 mg                    4 x 10 mg\n\n\n\n\n2 Statistisches Bundesamt, Wiesbaden 2018:   http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung            Dosierung/        Dosis/          Verbrauch            Behand       Jahresdurch-\n der Therapie           Anwendung         Patient/        nach                 lungsta      schnitts-\n                                          Behand-         Wirkstärke/          ge/          verbrauch nach\n                                          lungstage       Behandlungs-         Patient/     Wirkstärke\n                                                          tag                  Jahr\n Etoposid\n                        80 mg/m² =        152 mg -        1 x 200 mg           12           12 x 200 mg\n                        152 mg -\n                                          190 mg\n                        100 mg/m²\n                        = 190 mg\n Induktionstherapie mit Carboplatin\n Durvalumab             1.500 mg          1.500 mg        3 x 500 mg           4            12 x 500 mg\n Carboplatin            400 mg/m²         760 mg -        1 x 50 mg +          4            4 x 50 mg +\n                        = 760 mg                          1 x 150 mg +                      4 x 150 mg +\n                                                          1 x 600 mg                        4 x 600 mg\n\n                        500 mg/m²         950 mg          1 x 50 mg +          4            4 x 50 mg +\n                        = 950 mg                          2 x 150 mg +                      8 x 150 mg +\n                                                          1 x 600 mg                        4 x 600 mg\n Etoposid               80 mg/m² =        152 mg -        1 x 200 mg           12           12 x 200 mg\n                        152 mg -          190 mg\n\n                        100 mg/m²\n                        = 190 mg\n Erhaltungstherapie\n Durvalumab             1.500 mg          1.500 mg        3 x 500 mg           10           30 x 500 mg\n\n Zweckmäßige Vergleichstherapie\n Cisplatin + Etoposid 3\n Cisplatin              75 mg/m² =                        1 x 100 mg +         17,4         17,4 x 100 mg +\n                                          142,5 mg -\n                        142,5 mg                          1 x 50 mg                         17,4 x 50 mg\n\n Etoposid               100 mg/m²         190 mg          1 x 200 mg           52,2         52,2 x 200 mg\n                        = 190 mg\n\n Carboplatin + Etoposid 4\n Carboplatin            400 mg/m²         760 mg          1 x 50 mg +          17,4         17,4 x 50 mg +\n                        = 760 mg                          1 x 150 mg +                      17,4 x 150 mg +\n                                                          1 x 600 mg                        17,4 x 600 mg\n\n Etoposid               100 mg/m²         190 mg          1 x 200 mg           52,2         52,2 x 200 mg\n                        = 190 mg\n\n\n\n\n3 Belani CP et al., Randomized phase III trial comparing cisplatin-etoposide to carboplatin-paclitaxel in advanced\n\nor metastatic non-small cell lung cancer. Ann Oncol 2005; 16(7): 1069-1075\n4 Socinski,M et al., Phase III Study of Pemetrexed Plus Carboplatin Compared With Etoposide Plus Carboplatin in\n\nChemotherapy-Naive Patients With Extensive-Stage Small-Cell Lung Cancer. Journal of clinical oncology:official\njournal of the American Society of Clinical Oncology. 27. 4787-92. 10.1200/JCO.2009.23.1548."
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": " Bezeichnung           Dosierung/       Dosis/         Verbrauch            Behand       Jahresdurch-\n der Therapie          Anwendung        Patient/       nach                 lungsta      schnitts-\n                                        Behand-        Wirkstärke/          ge/          verbrauch nach\n                                        lungstage      Behandlungs-         Patient/     Wirkstärke\n                                                       tag                  Jahr\n Atezolizumab + Carboplatin + Etoposid 5\n\n\n Induktionstherapie\n\n Atezolizumab          1.200 mg         1.200 mg       1 x 1.200 mg         4            4 x 1.200 mg\n\n\n Carboplatin           400 mg/m²        760 mg         1 x 50 mg +          4            4 x 50 mg +\n                       = 760 mg                        1 x 150 mg +                      4 x 150 mg\n                                                       1 x 600 mg                        4 x 600 mg\n Etoposid              100 mg/m²        190 mg         1 x 200 mg           12           12 x 200 mg\n                       = 190 mg\n\n Erhaltungstherapie\n\n\n Atezolizumab          1.200 mg         1.200 mg       1 x 1.200 mg         13,4         13,4 x 1.200 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-03-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-03-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-03-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. März 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-03-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. März 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-03-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. März 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The G-BA reports costs for the first treatment year.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Durvalumab 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid an Tag 1-3 4 3 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Durvalumab 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid an Tag 1-3 4 3 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Durvalumab 1 x pro 28-Tage- 10 1 10",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid an Tag 1-3 17,4 3 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid an Tag 1-3 17,4 3 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid an Tag 1-3 4 3 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 1 x pro 21-Tage- 13,4 1 13,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          18,
+          19
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          18
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "596-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene Lebensqualität ↔ kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1 Daten aus der Dossierbewertung des IQWiG (A20-87) und dem Addendum (A21-19) sofern nicht",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "596-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "596-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 (Symptomskalen)f",
+          "EORTC QLQ-LC13 (Symptomskalen)d",
+          "Gesundheitszustand (EQ-5D VAS)",
+          "Patient’s Global Impression of Change (PGIC)"
+        ],
+        "availability_statements_de": [
+          "keine verwertbaren Daten vorhanden"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "596-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualitätj",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11,
+              12
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 (Funktionsskalen)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              13,
+              14,
+              15,
+              16,
+              17
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PRO-CTCAE",
+          "CTCAE: Common Terminology Criteria for Adverse Events; EORTC: European Organization for",
+          "Research and Treatment of Cancer; EQ-5D: Quality of Life Questionnaire 5 Dimensions; HR: Hazard",
+          "berechenbar; n. e.: nicht erreicht; PRO: Patient Reported Outcome; PT: bevorzugter Begriff; QLQ-C30:",
+          "Quality of Life Questionnaire–Cancer 30; QLQ-LC-13: Quality of Life Questionnaire–Lung Cancer 13;"
+        ],
+        "availability_statements_de": [
+          "Globale Kohorte keine verwertbaren Daten vorhanden",
+          "Kohorte in China Endpunkt nicht erhoben"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 18,
+            "page": 13
+          },
+          {
+            "text_de": "immunvermittelte unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 43,
+            "page": 14
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "596-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 18,
+        "mention_de": "EORTC QLQ-C30 (Symptomskalen)f",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 38,
+        "mention_de": "EORTC QLQ-LC13 (Symptomskalen)d",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 26,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 35,
+        "mention_de": "Patient’s Global Impression of Change (PGIC)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 19,
+        "mention_de": "EORTC QLQ-C30 (Funktionsskalen)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 39,
+        "mention_de": "PRO-CTCAE",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 43,
+        "mention_de": "CTCAE: Common Terminology Criteria for Adverse Events; EORTC: European Organization for",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 44,
+        "mention_de": "Research and Treatment of Cancer; EQ-5D: Quality of Life Questionnaire 5 Dimensions; HR: Hazard",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 48,
+        "mention_de": "berechenbar; n. e.: nicht erreicht; PRO: Patient Reported Outcome; PT: bevorzugter Begriff; QLQ-C30:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "596-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-10-01-D-589-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 49,
+        "mention_de": "Quality of Life Questionnaire–Cancer 30; QLQ-LC-13: Quality of Life Questionnaire–Lung Cancer 13;",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2020-10-01-D-589-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 14 labels severe events as CTCAE grade >3 but the operational definition on Decision p. 17 specifies ≥3. Use the footnote definition.",
+      "handling": "Retain the study-specific definition and the differing table label. Do not pool across grade definitions without checking the source.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            14,
+            17
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Event severity threshold",
+      "input_sha256": "5d1a91b7dd15e7a6dde78a995ffe39a41507dcec9ec23e03b6e781d2face9371"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2020-10-01-D-589-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/596/",
+      "sha256": "42af1b64136bbd6d2c962d8c276a4996f6b81c6dee2f6b591f6e02c524462a73"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4767/2021-04-01_AM-RL-XII_Durvalumab_nAWG_D-589_BAnz.pdf",
+      "sha256": "71012db24fb57c556c5bbd2145d6c4329819e4f9d527f3a0a803b225b198d33d",
+      "pages": 21
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7417/2021-04-01_AM-RL-XII_Durvalumab_nAWG_D-589_TrG.pdf",
+      "sha256": "bb884f2ca10e37c695e84b02988cca957959bfb838828cddc687bcb24bce0bb6",
+      "pages": 21
+    }
+  }
+}

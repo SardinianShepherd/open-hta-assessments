@@ -2,12 +2,22 @@
 
 Independent, source-linked summaries of European health technology assessments (HTA), organised by medicine **and indication**. The project gives researchers, patients and analysts a way to explore the evidence behind a decision using plain JSON and the original public documents.
 
-**German pilot · 10 indications · 8 medicines · 1 agency**
-The German Federal Joint Committee (G-BA) made these decisions on 19 November and 3 December 2026. This pilot covers a selected sample.
+**351 German G-BA assessments · 543 patient groups**
 
-**Approved for publication on 15 December 2026.** The project maintainer reviewed all ten AI-assisted summaries and approved them for publication. Independent verification of each claim against the original documents remains pending.
+[Browse by year and medicine](docs/assessments.md) · [Download the repository](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](data/index.json) · [Source notes](docs/source-inconsistencies.md) · [Field guide](docs/data-dictionary.md) · [Methods](docs/workflow.md)
 
-[JSON index](data/index.json) · [All ten records](data/DE/assessments) · [Workflow and agent roles](docs/workflow.md) · [Data dictionary](docs/data-dictionary.md) · [Source inconsistencies](docs/source-inconsistencies.md)
+| Decision year | Published procedures | Patient groups | Historical procedures | Procedures with level 3 warnings |
+| --- | ---: | ---: | ---: | ---: |
+| [2022](docs/assessments.md#year-2022) | 120 | 196 | 13 | 29 |
+| [2021](docs/assessments.md#year-2021) | 137 | 214 | 16 | 32 |
+| [2020](docs/assessments.md#year-2020) | 84 | 123 | 11 | 28 |
+| [2026 pilot](docs/assessments.md#year-2026) | 10 | 10 | — | — |
+
+**Publication status, 15 December 2026.** The maintainer approved these AI-assisted summaries for publication. Independent verification of every claim against the original sources remains pending. Use the linked G-BA decisions for authoritative findings.
+
+The 2020–2022 collection includes 341 of 356 procedures in the project inventory. Fifteen procedures remain private for review. The 40 historical procedures retain the decisions made at the time. Check later decisions before using them for a current assessment. The 2026 pilot is a separate sample of ten procedures. The public collection has gaps in coverage, including 2023–2025.
+
+**Reading the warnings.** The [source register](docs/source-inconsistencies.md) preserves the reported G-BA figures and explains differences between sources. For 2020–2022 it includes 27 audit notes, 4 applied amendments and 119 warnings. The warnings affect 89 procedures. One procedure can carry several notes. The [handling policy](docs/inconsistency-handling.md) explains what each level means. The ten pilot records predate this policy.
 
 ## Why the indication matters
 
@@ -15,7 +25,7 @@ For Blincyto, the G-BA found an **indication of major added benefit** in childre
 
 [Follow the adult survival result from the JSON to the G-BA tables](docs/workflow.md#worked-example)
 
-## Explore the pilot
+## Explore the 2026 pilot
 
 Each medicine links to its JSON. The last column opens the official decision page. The table abbreviates eligibility criteria. Use the full population in each record for analysis.
 
@@ -57,12 +67,12 @@ for entry in index:
     record = json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
     for group in record["patient_groups"]:
         result = group["hta_conclusion"]
-        counts[result["extent"]] += 1
+        counts[result["extent"] or "extent_not_assessed"] += 1
         print(entry["product"], group["population"], result["rating_de"])
 print(counts)
 ```
 
-The pilot contains six unproven findings, two non-quantifiable findings, one major finding and one considerable finding. Each currently has one assessed group. These proportions describe only this sample.
+This counts findings at the patient-group level. Use the decision date to assign a year. The date inside a procedure ID is the start date. Use `historical_only` and `warning_ids` in the [index](data/index.json) to identify records needing closer attention. These fields have limited coverage in the 2026 pilot.
 
 For direct access, open the [index](data/index.json) and select **Raw**. Each `path` is relative to the repository root. To cite a reproducible snapshot, use the commit-specific link for the file, its `record_id` and the G-BA decision date.
 
@@ -75,7 +85,7 @@ For direct access, open the [index](data/index.json) and select **Raw**. Each `p
 3. Reconcile the findings, write an endpoint-specific rationale and check the finished text against the original pages. Review each calculation period and price component.
 4. Validate the review files, return unsupported claims for correction and hold unresolved cases. The revised process calls for human source verification followed by separate publication approval.
 
-The ten public records predate this revision. The [field guide](docs/data-dictionary.md#missing-values-and-costs) explains the adult Blincyto cost period and other pilot caveats. The [source register](docs/source-inconsistencies.md) records differences within official materials.
+The ten 2026 pilot records predate this revision. The [publication history](docs/workflow.md#publication-history) describes the checks completed for 2020–2022. The [field guide](docs/data-dictionary.md#missing-values-and-costs) explains the adult Blincyto cost period and other pilot caveats. The [source register](docs/source-inconsistencies.md) records differences within official materials.
 
 ## Coverage and contributions
 

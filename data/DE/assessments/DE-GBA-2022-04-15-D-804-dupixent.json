@@ -1,0 +1,1711 @@
+{
+  "record_id": "DE-GBA-2022-04-15-D-804",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Children aged 6–11 with severe asthma and type 2 inflammation evidenced by raised blood eosinophils and/or exhaled nitric oxide, uncontrolled despite medium- to high-dose inhaled corticosteroids and a further controller",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Dupixent",
+    "active_substance": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Dupilumab"
+  },
+  "indication": {
+    "population": "Children aged 6–11 with severe asthma and type 2 inflammation evidenced by raised blood eosinophils and/or exhaled nitric oxide, uncontrolled despite medium- to high-dose inhaled corticosteroids and a further controller",
+    "approved_wording_de": "Dupixent ist angezeigt als Add-on-Erhaltungstherapie bei Kindern von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), siehe Abschnitt 5.1, das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Dupilumab (Neues Anwendungsgebiet: Asthma bronchiale, 6 bis 11 Jahre)",
+    "disease": "Severe asthma",
+    "regimen": "Dupilumab as add-on maintenance treatment",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-04-15-D-804",
+    "decision_date": "2022-10-06",
+    "procedure_start": "2022-04-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5645/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "06.10.2022",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 6–11 with severe asthma and type 2 inflammation evidenced by raised blood eosinophils and/or exhaled nitric oxide, uncontrolled despite medium- to high-dose inhaled corticosteroids and a further controller",
+      "agency_comparators": [
+        {
+          "name": "Individualised escalation based on prior treatment to high-dose inhaled corticosteroid plus a long-acting beta agonist, optionally with a long-acting muscarinic antagonist",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "The same escalation with omalizumab when eligible",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 150,
+        "high": 860,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "VOYAGE"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Eligibility for additional controllers or dose escalation was unclear"
+        ],
+        "decision_drivers": [
+          "No active escalation of maintenance therapy"
+        ],
+        "decision_rationale": "VOYAGE compared add-on dupilumab with placebo over 52 weeks. The control arm continued inadequate maintenance therapy. Escalation was barred at baseline and possible only in limited circumstances after at least two severe exacerbations. No child received it. Although clinicians argued that few might benefit from intensification, the G-BA could not determine how many could have tried higher steroid doses, a long-acting muscarinic antagonist or omalizumab.\n\nVOYAGE therefore could not establish added benefit over individualised escalation.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised escalation based on prior treatment to high-dose inhaled corticosteroid plus a long-acting beta agonist, optionally with a long-acting muscarinic antagonist | The same escalation with omalizumab when eligible",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2022-04-15-D-804-01",
+      "label": "a",
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "agency_comparator_de": "eine patientenindividuelle Therapieeskalation unter Berücksichtigung der Vortherapie unter Auswahl von: • hochdosiertes ICS und LABA und ggf. LAMA oder • hochdosiertes ICS und LABA und ggf. LAMA und Omalizumab, sofern die für die Anwendung von Omalizumab notwendigen Kriterien erfüllt sind",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Dupilumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "VOYAGE",
+      "name": "VOYAGE",
+      "evidence_status": "excluded",
+      "role": "Control treatment did not implement the required escalation strategy.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Children aged 6–11 with uncontrolled moderate to severe asthma",
+        "data_cutoff": null,
+        "intervention": "Dupilumab plus background therapy",
+        "trial_control_arms": [
+          "Placebo plus background therapy"
+        ],
+        "randomised_n": 408,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Annual rate of severe exacerbations"
+      ],
+      "secondary_endpoints": [
+        "Morbidity",
+        "Health-related quality of life",
+        "Adverse effects"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34879449/",
+        "publication_title": "Dupilumab in Children with Uncontrolled Moderate-to-Severe Asthma.",
+        "registry_id": "NCT02948959",
+        "registry": "https://clinicaltrials.gov/study/NCT02948959",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-04-15-D-804-01",
+      "comparator": "Individualised escalation based on prior treatment to high-dose inhaled corticosteroid plus a long-acting beta agonist, optionally with a long-acting muscarinic antagonist | The same escalation with omalizumab when eligible",
+      "currency": "EUR",
+      "price_date": "2022-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dupilumab as add-on maintenance treatment",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 8863.99,
+            "high": 17796.15,
+            "value_de": "8 863,99 € - 17 796,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Inhalative Corticosteroide (ICS, mitteldosiert)",
+            "label_de": "Budesonid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75.08,
+            "low": null,
+            "high": null,
+            "value_de": "75,08 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Inhalative Corticosteroide (ICS, hochdosiert)",
+            "label_de": "Budesonid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 140.89,
+            "low": null,
+            "high": null,
+            "value_de": "140,89 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Langwirksame Beta-2-Sympathomimetika (LABA)",
+            "label_de": "Formoterol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 310.05,
+            "low": null,
+            "high": null,
+            "value_de": "310,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Langwirksame Anticholinergika (LAMA)",
+            "label_de": "Tiotropium",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 753.24,
+            "low": null,
+            "high": null,
+            "value_de": "753,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised escalation based on prior treatment to high-dose inhaled corticosteroid plus a long-acting beta agonist, optionally with a long-acting muscarinic antagonist | The same escalation with omalizumab when eligible",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "hochdosiertes ICS und LABA und ggf. LAMA oder hochdosiertes ICS und LABA und ggf. LAMA und Omalizumab Inhalative Corticosteroide (ICS, hochdosiert)",
+            "label_de": "Budesonid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 140.89,
+            "low": null,
+            "high": null,
+            "value_de": "140,89 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Langwirksame Beta-2-Sympathomimetika (LABA)",
+            "label_de": "Formoterol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 310.05,
+            "low": null,
+            "high": null,
+            "value_de": "310,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Langwirksame Anticholinergika (LAMA)",
+            "label_de": "Tiotropium",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 753.24,
+            "low": null,
+            "high": null,
+            "value_de": "753,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Anti-IgE-Antikörper",
+            "label_de": "Omalizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2022-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 3442.53,
+            "high": 50938.22,
+            "value_de": "3 442,53 € - 50 938,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The annual calculation generally excludes initial induction regimens. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12,
+            13,
+            14
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Dupilumab",
+      "label_de": "Dupilumab",
+      "subheading_de": null,
+      "row_de": "Dupilumab                                         8 863,99 € - 17 796,15 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 8863.99,
+      "high": 17796.15,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "8 863,99 € - 17 796,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Inhalative Corticosteroide (ICS, mitteldosiert)",
+      "label_de": "Budesonid",
+      "subheading_de": null,
+      "row_de": "Budesonid                                         75,08 €",
+      "row_type": "price_line",
+      "amount": 75.08,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75,08 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Inhalative Corticosteroide (ICS, hochdosiert)",
+      "label_de": "Budesonid",
+      "subheading_de": null,
+      "row_de": "Budesonid                                         140,89 €",
+      "row_type": "price_line",
+      "amount": 140.89,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "140,89 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Langwirksame Beta-2-Sympathomimetika (LABA)",
+      "label_de": "Formoterol",
+      "subheading_de": null,
+      "row_de": "Formoterol                                        310,05 €",
+      "row_type": "price_line",
+      "amount": 310.05,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "310,05 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Langwirksame Anticholinergika (LAMA)",
+      "label_de": "Tiotropium",
+      "subheading_de": null,
+      "row_de": "Tiotropium                                        753,24 €",
+      "row_type": "price_line",
+      "amount": 753.24,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "753,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "hochdosiertes ICS und LABA und ggf. LAMA oder hochdosiertes ICS und LABA und ggf. LAMA und Omalizumab Inhalative Corticosteroide (ICS, hochdosiert)",
+      "label_de": "Budesonid",
+      "subheading_de": null,
+      "row_de": "Budesonid                                         140,89 €",
+      "row_type": "price_line",
+      "amount": 140.89,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "140,89 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Langwirksame Beta-2-Sympathomimetika (LABA)",
+      "label_de": "Formoterol",
+      "subheading_de": null,
+      "row_de": "Formoterol                                        310,05 €",
+      "row_type": "price_line",
+      "amount": 310.05,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "310,05 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Langwirksame Anticholinergika (LAMA)",
+      "label_de": "Tiotropium",
+      "subheading_de": null,
+      "row_de": "Tiotropium                                        753,24 €",
+      "row_type": "price_line",
+      "amount": 753.24,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "753,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": "Anti-IgE-Antikörper",
+      "label_de": "Omalizumab",
+      "subheading_de": null,
+      "row_de": "Omalizumab                                        3 442,53 € - 50 938,22 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 3442.53,
+      "high": 50938.22,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 442,53 € - 50 938,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2022-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-04-15-D-804-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte Stickstoffmonoxid-Fraktion (FeNO), das trotz mittel- bis hochdosierter inhalativer Kortikosteroide (ICS) plus einem weiteren zur Erhaltungstherapie angewendeten Arzneimittel unzureichend kontrolliert ist",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nEs wurden die in den Fachinformationen empfohlenen (Tages-)Dosen als Berechnungs-\ngrundlage herangezogen.\n\nFür die inhalativen Corticosteroide wurde für den täglichen Verbrauch die laut\nFachinformation höchste regelhaft anzuwendende Dosierung berücksichtigt. Für den\nWirkstoff Budesonid kann für Kinder von 6 bis 11 Jahren in schweren Fällen von Asthma\n\n3 Entsprechend der Fachinformation sollte Omalizumab nur bei Patienten in Betracht gezogen werden, bei denen von einem\n  IgE-(ImmunglobulinE-)vermittelten Asthma ausgegangen werden kann."
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "bronchiale eine Dosierung bis zu 800 µg pro Tag angezeigt sein. Der Kostenberechnung wurde\neine Dosierung von 800µg Budesonid für hochdosiertes ICS und eine Dosierung von 400 µg\nBudesonid für mitteldosiertes ICS zugrunde gelegt.\nFür das langwirksame Beta-2-Sympathomimetikum Formoterol wird bei Asthma bronchiale\nfür Kinder ab 6 Jahren zweimal täglich eine Dosis von 12 µg empfohlen.\nDa die Omalizumab-Gabe in Abhängigkeit des IgE-Basiswertes und des Körpergewichts erfolgt,\nergibt sich eine Spanne von 75 mg alle 4 Wochen bis 600 mg alle 2 Wochen.\n Bezeichnung der      Dosierung/ Dosis/            Verbrauch      Behand-      Jahresdurchs\n Therapie             Anwendung Patientin          nach           lungstage/   chnitts-\n                                 bzw.              Wirkstärke/    Patientin    verbrauch\n                                 Patient/          Behandlungs-   bzw.         nach\n                                 Behand-           tag            Patient/     Wirkstärke\n                                 lungstag                         Jahr\n                                 e\n\n Zu bewertendes Arzneimittel\n Dupilumab\n                                                                               26,1 x 200\n 200 mg               200 mg         200 mg        200 mg         26,1\n                                                                               mg\n\n Dupilumab\n 300 mg               300 mg         300 mg        300 mg         13           13 x 300 mg\n\n Inhalative Corticosteroide (ICS, mitteldosiert)\n Budesonid            200 µg         400 µg        2 x 200 µg     365          730 x 200 µg\n 200 µg\n Inhalative Corticosteroide (ICS, hochdosiert)\n Budesonid            400 µg         800 µg        2 x 400 µg     365          730 x 400 µg\n 400 µg\n Langwirksame Beta-2-Sympathomimetika (LABA)\n Formoterol           12 µg          24 µg         2 x 12 µg      365          730 x 12 µg\n 12 µg\n Langwirksame Anticholinergika (LAMA)\n Tiotropium           5 µg           5 µg          2x 2,5 μg      365          730 x 2,5 μg\n 2,5 µg\n\n Zweckmäßige Vergleichstherapie\n hochdosiertes ICS und LABA und ggf. LAMA oder hochdosiertes ICS und LABA und ggf.\n LAMA und Omalizumab\n Inhalative Corticosteroide (ICS, hochdosiert)\n Budesonid            400 µg         800 µg        2 x 400 µg     365          730 x 400 µg\n 400 µg\n Langwirksame Beta-2-Sympathomimetika (LABA)"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung der       Dosierung/ Dosis/           Verbrauch            Behand-      Jahresdurchs\n Therapie              Anwendung Patientin         nach                 lungstage/   chnitts-\n                                  bzw.             Wirkstärke/          Patientin    verbrauch\n                                  Patient/         Behandlungs-         bzw.         nach\n                                  Behand-          tag                  Patient/     Wirkstärke\n                                  lungstag                              Jahr\n                                  e\n Formoterol            12 µg         24 µg         2 x 12 µg            365          730 x 12 µg\n 12 µg\n Langwirksame Anticholinergika (LAMA)\n Tiotropium            5 µg          5 µg          2x 2,5 μg            365          730 x 2,5 μg\n 2,5 µg\n Anti-IgE-Antikörper\n Omalizumab            75 mg –       75 mg –       1x 75 mg             13 – 26,1    13 x 75 mg –\n 75 und 150 mg         600 mg        600 mg        4x 150 mg                         104,4 x 150\n                                                                                     mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2022-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2022-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2022-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2022-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2022).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2022-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2022",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The annual calculation generally excludes initial induction regimens.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder von 6 bis 11 Jahre mit schwerem Asthma mit Typ-2-Inflammation, gekennzeichnet durch eine erhöhte Anzahl der Eosinophilen im Blut und/oder eine erhöhte exhalierte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "6 bis 11 Jahre mit Asthma Dosierungen in Abhängigkeit des Körpergewichts empfohlen. Für die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "bis unter 7 Jahre) bzw. 42,1 kg (für Patienten im Alter von 11 bis unter 12 Jahre) berücksichtigt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "der Dosierung 100 mg alle 2 Wochen oder 300 mg alle 4 Wochen und bei einem Körpergewicht zwischen 30 kg bis < 60 kg in der Dosierung 200 mg alle 2 Wochen oder 300 mg alle 4 Wochen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen 30 kg bis < 60 kg in der Dosierung 200 mg alle 2 Wochen oder 300 mg alle 4 Wochen empfohlen. Da Dupilumab derzeit nicht in der Wirkstärke 100 mg verfügbar ist, werden Kinder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "die zugelassene Dosierung 300 mg alle 4 Wochen erfasst.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab 1 x 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab 1 x alle 28 Tage 13 1 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Budesonid 2x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Budesonid 2x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Formoterol 2x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tiotropium 1x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Budesonid 2x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Formoterol 2x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tiotropium 1x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Omalizumab 3 1x 13 – 26,1 1 13 – 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 14 - 28 Tage Verbrauch:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Wirkstoff Budesonid kann für Kinder von 6 bis 11 Jahren in schweren Fällen von Asthma 3 Entsprechend der Fachinformation sollte Omalizumab nur bei Patienten in Betracht gezogen werden, bei denen von einem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "für Kinder ab 6 Jahren zweimal täglich eine Dosis von 12 µg empfohlen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "ergibt sich eine Spanne von 75 mg alle 4 Wochen bis 600 mg alle 2 Wochen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13,
+          14
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "820-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-04-15-D-804-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "gba-820-cost-price_dates",
+      "category": "price_dates",
+      "issue": "The decision and reasoning each report Lauer-Taxe dates. The sets differ.",
+      "status": "documented",
+      "field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "handling": "Retain the published totals and component-specific dates. Do not infer a single date across items or reprice the assessment.",
+      "sources": [
+        {
+          "component": "decision_medicine",
+          "date": "2022-09-15",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2022)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_calculation",
+          "date": "2022-09-01",
+          "anchor_de": "Lauer-Taxe (Stand: 1. September 2022).",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2022-09-01",
+          "anchor_de": "Stand Lauer-Taxe: 1. September 2022",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "Decision p. 4 gives 2022-09-15. Reasons p. 12 gives 2022-09-01. Reasons p. 17 gives 2022-09-01. Check the price date for each item.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            17
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both sources separately. Verify applicable population, medicine and service dates.",
+      "previous_field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Pricing basis",
+      "input_sha256": "0f7c70eadbe299dee0255e107dce9655a7421e732185563792cc72711dbf83ee"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "gba-820-cost-price_dates"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/820/",
+      "sha256": "1308f77de13037f136719b11ec18e0297695b6acfdc10fab7e91ade1f19d682b"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5645/2022-10-06_AM-RL-XII_Dupilumab_D-804_BAnz.pdf",
+      "sha256": "51c8a3fbe232ad672613c68f90175aef6ba34dd808b185537f0702f8a26a1536",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8871/2022-10-06_AM-RL-XII_Dupilumab_D-804_TrG.pdf",
+      "sha256": "52a50d365f32d44a93ab6e6aa96308a861f1192e9556d796e7befb3ca613a640",
+      "pages": 19
+    }
+  }
+}

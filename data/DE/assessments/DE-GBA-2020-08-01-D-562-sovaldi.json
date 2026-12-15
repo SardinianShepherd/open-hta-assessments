@@ -1,0 +1,1817 @@
+{
+  "record_id": "DE-GBA-2020-08-01-D-562",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Sovaldi",
+    "indication": "Children aged 3 to <12 years with chronic hepatitis C genotype 2 or 3",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Sovaldi",
+    "active_substance": "Sofosbuvir",
+    "company": "Gilead Sciences Ireland UC",
+    "metadata_source": "procedure",
+    "active_substance_de": "Sofosbuvir"
+  },
+  "indication": {
+    "population": "Children aged 3 to <12 years with chronic hepatitis C genotype 2 or 3",
+    "approved_wording_de": "Sovaldi wird in Kombination mit anderen Arzneimitteln zur Behandlung der chronischen Hepatitis C (CHC) bei Erwachsenen und bei Kindern und Jugendlichen ab einem Alter von 3 Jahren angewendet.",
+    "decision_scope_de": "Sovaldi wird in Kombination mit anderen Arzneimitteln zur Behandlung der chronischen Hepatitis C (CHC) bei Kindern von 3 bis < 12 Jahren angewendet.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Sofosbuvir (Neues Anwendungsgebiet: Chronische Hepatitis C, 3 bis <12 Jahre)",
+    "disease": "Chronic hepatitis C",
+    "regimen": "Sofosbuvir plus ribavirin",
+    "biomarker": "HCV genotype 2 or 3",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2020-08-01-D-562",
+    "decision_date": "2021-01-21",
+    "procedure_start": "2020-08-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4664/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "21.01.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/sovaldi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 3 to <12 years with chronic hepatitis C genotype 2 or 3",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 30,
+        "high": 50,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "1112"
+      ],
+      "lead_trial_ids": [
+        "1112"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Single arm",
+          "Possible underdosing in children ≥35 kg"
+        ],
+        "decision_drivers": [
+          "Sustained response very unlikely with watchful waiting"
+        ],
+        "decision_rationale": "Study 1112 gave sofosbuvir with ribavirin for 12 weeks in genotype 2 and 24 weeks in genotype 3. At both 12 and 24 weeks after therapy, 17/18 (94.4%) and 36/36 (100%) respectively had sustained virologic response. The G-BA considered this highly unlikely during watchful waiting.\n\nNo deaths occurred. One child with genotype 2 stopped because of an adverse event and one with genotype 3 had a serious event. Neither these findings nor possible underdosing at higher body weights overturned the clinical advantage.\n\nWithout a concurrent control the G-BA could not quantify the advantage and rated the evidence a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Viral clearance",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Safety",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Watchful waiting",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2020-08-01-D-562-01",
+      "label": "a",
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "agency_comparator_de": "Beobachtendes Abwarten",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Sofosbuvir in Kombination mit Ribavirin gegenüber beobachtendem Abwarten:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine vergleichenden Daten vor; es traten keine Todesfälle auf.",
+          "statement_de": "Es liegen keine vergleichenden Daten vor; es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile im dauerhaften virologischen Ansprechen.",
+          "statement_de": "Vorteile im dauerhaften virologischen Ansprechen.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine vergleichenden Daten vor.",
+          "statement_de": "Es liegen keine vergleichenden Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine vergleichenden Daten vor; kein Anhaltspunkt für relevante Nachteile.",
+          "statement_de": "Es liegen keine vergleichenden Daten vor; kein Anhaltspunkt für relevante Nachteile.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "1112",
+      "name": "1112",
+      "evidence_status": "descriptive",
+      "role": "Single-arm age subgroup with 12 weeks of treatment for genotype 2 or 24 weeks for genotype 3.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Sofosbuvir plus ribavirin",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Sustained virologic response",
+          "population": "Genotypes 2 and 3 respectively",
+          "timing": "12 and 24 weeks after treatment",
+          "intervention": "17/18 (94.4%) and 36/36 (100%) at both times",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-08-01-D-562-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious events and withdrawals",
+          "population": "Children aged 3 to <12 years",
+          "timing": "Study 1112",
+          "intervention": "One withdrawal in genotype 2 and one serious event in genotype 3",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2020-08-01-D-562-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/28543053/",
+        "publication_title": "Sofosbuvir and ribavirin in adolescents 12-17 years old with hepatitis C virus genotype 2 or 3 infection.",
+        "registry_id": "NCT02175758",
+        "registry": "https://clinicaltrials.gov/study/NCT02175758",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2020-08-01-D-562-01",
+      "comparator": "Watchful waiting",
+      "currency": "EUR",
+      "price_date": "2021-01-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Sofosbuvir plus ribavirin",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+            "label_de": "Sofosbuvir 200 mg – 400 mg FTA",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 43041.81,
+            "low": null,
+            "high": null,
+            "value_de": "43.041,81 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+            "label_de": "Ribavirin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 627.78,
+            "high": 1674.09,
+            "value_de": "627,78 € - 1.674,09 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 43669.59,
+            "high": 44715.9,
+            "value_de": "43.669,59 € - 44.715,90 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+            "label_de": "Sofosbuvir 200 mg – 400 mg FTA",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 86083.62,
+            "low": null,
+            "high": null,
+            "value_de": "86.083,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+            "label_de": "Ribavirin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1255.56,
+            "high": 3348.17,
+            "value_de": "1.255,56 € - 3.348,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 87339.18,
+            "high": 89431.79,
+            "value_de": "87.339,18 € - 89.431,79 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Sofosbuvir 150 mg Granulat",
+            "label_de": "Sofosbuvir 150 mg Granulat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Sofosbuvir plus Ribavirin",
+            "label_de": "Bestimmung der HCV-RNA",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 89.5,
+            "high": 268.5,
+            "value_de": "89,50 € - 268,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 7,
+        "options": [
+          {
+            "line_index": 7,
+            "alternative_de": "Beobachtendes Abwarten",
+            "label_de": "Beobachtendes Abwarten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-01-01",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": null,
+      "basis": "The table includes 12- and 24-week treatment courses. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+      "label_de": "Sofosbuvir 200 mg – 400 mg FTA",
+      "subheading_de": null,
+      "row_de": "Sofosbuvir 200 mg – 400 mg FTA                                                                   43.041,81 €",
+      "row_type": "price_line",
+      "amount": 43041.81,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "43.041,81 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+      "label_de": "Ribavirin",
+      "subheading_de": null,
+      "row_de": "Ribavirin                                                                            627,78 € - 1.674,09 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 627.78,
+      "high": 1674.09,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "627,78 € - 1.674,09 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 12 Wochen",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                                         43.669,59 € - 44.715,90 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 43669.59,
+      "high": 44715.9,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "43.669,59 € - 44.715,90 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+      "label_de": "Sofosbuvir 200 mg – 400 mg FTA",
+      "subheading_de": null,
+      "row_de": "Sofosbuvir 200 mg – 400 mg FTA                                                                   86.083,62 €",
+      "row_type": "price_line",
+      "amount": 86083.62,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "86.083,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+      "label_de": "Ribavirin",
+      "subheading_de": null,
+      "row_de": "Ribavirin                                                                          1.255,56 € - 3.348,17 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1255.56,
+      "high": 3348.17,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1.255,56 € - 3.348,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin 24 Wochen",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                                         87.339,18 € - 89.431,79 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 87339.18,
+      "high": 89431.79,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "87.339,18 € - 89.431,79 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir 150 mg Granulat",
+      "label_de": "Sofosbuvir 150 mg Granulat",
+      "subheading_de": null,
+      "row_de": "Sofosbuvir 150 mg Granulat                                                                  nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Beobachtendes Abwarten",
+      "label_de": "Beobachtendes Abwarten",
+      "subheading_de": null,
+      "row_de": "Beobachtendes Abwarten                                                                      nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3",
+      "alternative_de": "Sofosbuvir plus Ribavirin",
+      "label_de": "Bestimmung der HCV-RNA",
+      "subheading_de": null,
+      "row_de": "Bestimmung der HCV-RNA                                                                   89,50 € - 268,50 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 89.5,
+      "high": 268.5,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "89,50 € - 268,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2020-08-01-D-562-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nFür die Kostenberechnung werden Standardpatienten mit einem durchschnittlichen\nKörpergewicht von 16,2 kg (für Patienten im Alter von 3 Jahren) bzw. 42,1 kg (für Patienten im\nAlter von 11 bis unter 12 Jahren) zugrunde gelegt.\n\nFür Patienten, die < 17 kg wiegen, wird laut Fachinformation (Sovaldi) die Darreichungsform\nGranulat in der Wirkstärke 150 mg empfohlen. Sofosbuvir 150 mg oder 200 mg Granulat ist\nderzeit nicht auf dem deutschen Markt verfügbar (stand Lauer-Taxe 01.01.2021).\n\n Bezeichnung der     Dosierung/     Dosis/       Verbrauch        Behand-       Jahresdurch\n Therapie            Anwendung      Patient/     nach             lungstage/    schnitts-\n                                    Behand-      Wirkstärke/      Patient/      verbrauch\n                                    lungstag     Behandlungs-     Jahr          nach\n                                                 tag                            Wirkstärke\n Zu bewertendes Arzneimittel\n Sofosbuvir plus Ribavirin 12 Wochen\n Sofosbuvir          <17kg:         150 mg       1 x 150 mg -     84            84 x 150 mg\n                     150 mg\n                     17 - <35kg:    200 mg       1 x 200 mg       84            84 x 200 mg\n                     200 mg\n                     ≥35 kg:        400 mg       1 x 400 mg       84            84 x 400 mg\n                     400 mg\n Ribavirin           7,5 mg/kg =    15 mg/       2 x 120 mg -     84            84 x 240 mg\n                     120 mg -       kg = 240                                    -\n                                    mg -\n                     7,5 mg/kg =    15 mg/kg     2 x 320 mg                     84 x 640 mg\n                     320 mg         =640 mg"
+      },
+      {
+        "pdf_page": 9,
+        "table_layout_de": " Bezeichnung der    Dosierung/     Dosis/       Verbrauch          Behand-        Jahresdurch\n Therapie           Anwendung      Patient/     nach               lungstage/     schnitts-\n                                   Behand-      Wirkstärke/        Patient/       verbrauch\n                                   lungstag     Behandlungs-       Jahr           nach\n                                                tag                               Wirkstärke\n Sofosbuvir plus Ribavirin 24 Wochen\n Sofosbuvir         <17kg:          150 mg      1 x 150 mg         168            168 x 150\n                    150 mg                                                        mg\n                    17 - <35kg:    200 mg       1 x 200 mg         168            168 x 200\n                    200 mg                                                        mg\n                    ≥35 kg:        400 mg       1 x 400 mg         168            168 x 400\n                    400 mg                                                        mg\n Ribavirin          7,5 mg/kg      15 mg/       2 x 120 mg -       168            168 x 240\n                    = 120 mg -     kg = 240                                       mg -\n                                   mg -\n                    7,5 mg/kg      15 mg/kg     2 x 320 mg                        168 x 640\n                    = 320 mg       =640 mg                                        mg\n Zweckmäßige Vergleichstherapie\n Beobachtendes      nicht bezifferbar\n Abwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-01-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-01-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-01-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Januar 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-01-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Januar 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-01-01",
+        "anchor_de": "derzeit nicht auf dem deutschen Markt verfügbar (stand Lauer-Taxe 01.01.2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-01-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Januar 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The table includes 12- and 24-week treatment courses.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patienten mit chronischer Hepatitis C im Alter von 3 bis < 12 Jahren, Genotypen 2 oder 3 Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 12 Wochen Sofosbuvir 200 mg – 400 mg FTA 43.041,81 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 24 Wochen Sofosbuvir 200 mg – 400 mg FTA 86.083,62 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus 12 Wochen Patienten mit CHC vom Genotyp 2.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus 24 Wochen Patienten mit CHC vom Genotyp 3 oder ggf.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 12 Wochen Sofosbuvir 1 x täglich für 12 84 1 84",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Sofosbuvir 1 x täglich für 12 84 1 84",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ribavirin 2 x täglich für 12 84 1 84",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 24 Wochen Sofosbuvir 1 x täglich für 24 168 1 168",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Sofosbuvir 1 x täglich für 24 168 1 168",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ribavirin 2 x täglich für 24 168 1 168",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Körpergewicht von 16,2 kg (für Patienten im Alter von 3 Jahren) bzw. 42,1 kg (für Patienten im Alter von 11 bis unter 12 Jahren) zugrunde gelegt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Alter von 11 bis unter 12 Jahren) zugrunde gelegt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 12 Wochen Sofosbuvir <17kg: 150 mg 1 x 150 mg - 84 84 x 150 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sofosbuvir plus Ribavirin 24 Wochen Sofosbuvir <17kg: 150 mg 1 x 150 mg 168 168 x 150",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "573-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "573-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine vergleichenden Daten vor; es traten keine Todesfälle auf.",
+            "statement_de": "Es liegen keine vergleichenden Daten vor; es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile im dauerhaften virologischen Ansprechen.",
+            "statement_de": "Vorteile im dauerhaften virologischen Ansprechen.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine vergleichenden Daten vor.",
+            "statement_de": "Es liegen keine vergleichenden Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine vergleichenden Daten vor; kein Anhaltspunkt für relevante Nachteile.",
+            "statement_de": "Es liegen keine vergleichenden Daten vor; kein Anhaltspunkt für relevante Nachteile.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "573-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie 1112: 1-armig.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "573-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "573-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQL 4.0 SF15 Gesamtscore a)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Höhere (zunehmende) Werte bedeuten bessere Lebensqualität. Der Fragebogen wurde bei",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "573-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "573-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQL 4.0 SF15 Gesamtscore a)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D012",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "573-D013",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Höhere (zunehmende) Werte bedeuten bessere Lebensqualität. Der Fragebogen wurde bei",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "573-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 29,
+        "mention_de": "PedsQL 4.0 SF15 Gesamtscore a)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "573-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2020-08-01-D-562-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 17,
+        "mention_de": "PedsQL 4.0 SF15 Gesamtscore a)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/573/",
+      "sha256": "b7afbf665fd47e7466a9cd2cdc1d0a292bd91ee981acc09a44dd92f7f2e4f49e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4664/2021-01-21_AM-RL-XII_Sofosbuvir_D-562_BAnz.pdf",
+      "sha256": "43a10ff547e0f578803e2809d399bd83bc5cef9576f60af6989691aa73366f7c",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7237/2021-01-21_AM-RL-XII_Sofosbuvir_D-562_TrG.pdf",
+      "sha256": "03e5a768a110dd5cf51e990aa7237a84d4f25496799218d0a30ac0aff6ce3f6d",
+      "pages": 12
+    }
+  }
+}

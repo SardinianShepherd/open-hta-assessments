@@ -4,9 +4,9 @@
 
 ## Units and identifiers
 
-Each JSON file represents one assessed indication in a specific procedure. The German pilot uses format version `0.3-gba-pilot`. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
+Each JSON file represents one assessed indication in a specific procedure. The 2020–2022 summaries use `0.4-gba-evidence`. The ten original 2026 pilot records use `0.3-gba-pilot`. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
 
-- Use `record_id` to identify a procedure in the pilot. Keep later reassessments separately.
+- Use `record_id` to identify a procedure. Keep later reassessments separately.
 - Use `group_id` to join a patient group to its economic evidence in the same record.
 - Resolve `trial_ids` and `lead_trial_ids` within the record. A lead study is selected for its role in the agency’s assessment. Its phase alone is insufficient.
 - Use a record’s `checked_on` for the extraction snapshot and `assessment.decision_date` for the agency decision. The date in a German procedure identifier marks procedure initiation.
@@ -26,26 +26,39 @@ Each JSON file represents one assessed indication in a specific procedure. The G
 | `patient_groups[].hta_conclusion` | Exact German rating, magnitude, certainty, comparator and findings by outcome category. |
 | `trials[]` | Role, design, trial control arms, endpoints, results, safety, patient-reported outcomes and bibliographic links. The trial control can differ from the G-BA comparator. |
 | `economic_evidence[]` | Costs by group and alternative, with currency, time unit, price date and assumptions. Individual rows may contain age ranges, subsequent years or additional treatments. |
-| `reimbursement` | Separate funding or coverage decision. The pilot did not check these decisions. |
+| `reimbursement` | Separate funding or coverage decision. These decisions were outside the review scope. |
 | `source_inconsistencies[]` | Differences across documents, editorial handling, affected fields and source pages. |
 | `publication_check` | Open questions, maintainer approval date (`publication_approved_on`) and independent human review of source documents (`human_source_verification`). The index exposes both fields. |
 | `sources` | Official procedure URL, final decision, reasons, SHA-256 hashes and PDF lengths. The index separately gives a hash of each JSON file. |
 
-The pilot is public. The `released` flag is reserved for inclusion in a release that has undergone independent human source verification. It remains `false` for these ten approved pilot records. The approval date is separate from the extraction date and the G-BA decision date.
+The `released` flag is reserved for inclusion in a release that has undergone independent human source verification. It remains `false` for all current public records. The approval date is separate from the extraction date and the G-BA decision date.
+
+## Reading the 2020–2022 records
+
+The year in the [directory](assessments.md) is the G-BA decision year. `assessment.historical_only` identifies a historical decision. Read `related_procedures` and `amendment_summary` where provided. The index uses `null` if the older pilot schema did not capture historical status.
+
+* Start with `patient_groups` and the group's `hta_conclusion`. A summary of `see_patient_groups` means the conclusions are recorded individually.
+* Look up study evidence in `trials` and `additional_evidence`. The German `decision_results` tables provide context, including supplementary estimates. Presence in the tables does not establish that a result drove the decision.
+* For costs, use the entry in `economic_evidence` matching the group. The intervention and comparator each have an `options` list. Its zero-based `line_index` points into `cost_lines`. A single headline value may be absent when the G-BA presents several options. Check `row_source`, `row_page`, `unit`, `period_de` and the population. Keep `service_rows` and `reported_consumption` separate. `superseded_rows` preserve the earlier amounts for audit.
+* For every warning ID, read the matching entry in `source_inconsistencies` before using the affected figure. Source links and corrections accompany the data. The `extraction_errors` log records corrections made by the project.
 
 ## Benefit and evidence
 
-| Value in the pilot | Interpretation |
+| Value | Interpretation |
 |---|---|
+| `minor` | Gering |
+| `less` | Lower benefit than the comparator |
+| `extent: null` | In the current data, benefit is established by law and its extent was not assessed. Check `statutory_finding`. |
+| `certainty_grade: proof` | Beleg |
 | `major` | Erheblich |
 | `considerable` | Beträchtlich |
-| `non_quantifiable` | Nicht quantifizierbar. The orphan-drug pathway applies to these two examples. |
+| `non_quantifiable` | Nicht quantifizierbar. The G-BA could not quantify the extent of benefit. |
 | `added_benefit_not_proven` | Zusatznutzen nicht belegt |
 | `certainty_grade: indication` | Hinweis. Here “indication” describes confidence, distinct from the treatment indication. |
 | `certainty_grade: hint` | Anhaltspunkt |
 | `certainty_grade: null` | No separate positive certainty grade recorded. |
 
-A trial’s `evidence_status` records whether it was accepted for direct comparison, accepted for an indirect comparison limited to mortality, used only descriptively or excluded. A valid comparator at study level does not guarantee that every endpoint was usable. Check the role of each result and the group’s endpoint status.
+A trial’s `evidence_status` records whether it was accepted for direct comparison, accepted for an indirect comparison, descriptive, supplementary or excluded. A valid comparator at study level does not guarantee that every endpoint was usable. Check the role of each result and the group’s endpoint status.
 
 Where available, `effect` supplies the measure, estimate, confidence interval, p-value and comparison operator. Some results remain text. Check denominators, cut-offs, control arms and observation windows before comparing estimates. A patient-reported symptom score and a quality-of-life score measure different outcomes.
 
@@ -63,7 +76,16 @@ Where available, `effect` supplies the measure, estimate, confidence interval, p
 
 The `rationale_evidence` list uses a one-based paragraph number. The `evidence_paths` and source-note `field_paths` are JSON Pointers with zero-based array indices. For example, `/trials/0/results/0` points to the first result in the first trial. Match each reference’s `source` to the same key under `sources` and open the indicated PDF pages. Page numbering includes the cover.
 
-Source-note status is independent of the clinical finding.
+Source-note status is independent of the clinical finding. The 2020–2022 records use [inconsistency policy 1.0](inconsistency-handling.md) alongside the original pilot fields.
+
+| Field | Use |
+| --- | --- |
+| `inconsistency_policy` | Version of the handling rules used for a draft. |
+| `source_inconsistencies[].origin`, `level`, `action`, `scope` | Agency discrepancy, numerical level, required action and specific claim. Original note text, earlier status, handling and paths remain available. |
+| `publication_check.warning_ids` | Level 3 source notes to display with the record. |
+| `publication_check.review_flags` | Open source notes only. Each is level 4 in new drafts. |
+| `publication_check.held_fields` | ID, JSON Pointer and precise claim for each hold or open extraction error. Exclude that claim from analysis pending review. |
+| `extraction_errors[]`, `publication_check.open_error_ids` | Our own errors and unresolved IDs. Keep before and after values for corrections. Count separately from source notes. |
 
 | Status | Interpretation |
 |---|---|

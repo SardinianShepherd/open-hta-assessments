@@ -1,0 +1,1663 @@
+{
+  "record_id": "DE-GBA-2019-12-01-D-505",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Dupixent",
+    "indication": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both",
+    "patient_groups": 1,
+    "added_benefit": "considerable",
+    "certainty": "indication",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Dupixent",
+    "active_substance": "Dupilumab",
+    "company": "Sanofi-Aventis Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Dupilumab"
+  },
+  "indication": {
+    "population": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both",
+    "approved_wording_de": "Dupixent ist angezeigt als Add-on-Therapie mit intranasalen Kortikosteroiden zur Behandlung von Erwachsenen mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann.",
+    "decision_scope_de": null,
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Dupilumab (neues Anwendungsgebiet: Chronische Rhinosinusitis mit Nasenpolypen)",
+    "disease": "Severe chronic rhinosinusitis with nasal polyps",
+    "regimen": "Dupilumab added to intranasal corticosteroids",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2019-12-01-D-505",
+    "decision_date": "2020-05-14",
+    "procedure_start": "2019-12-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4283/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "14.05.2020",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/dupixent",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with severe chronic rhinosinusitis with nasal polyps inadequately controlled by systemic corticosteroids, surgery or both",
+      "agency_comparators": [
+        {
+          "name": "Intranasal budesonide or mometasone furoate",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10500,
+        "high": 12600,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SINUS-24",
+        "SINUS-52"
+      ],
+      "lead_trial_ids": [
+        "SINUS-24",
+        "SINUS-52"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Uncertain care for NSAID-exacerbated respiratory disease",
+          "Sparse safety events"
+        ],
+        "decision_drivers": [
+          "Large sustained symptom relief",
+          "Improved self-rated health"
+        ],
+        "decision_rationale": "At week 24 with background mometasone, SNOT-22 improved by ≥8.9 points in 116/143 (81.1%) on dupilumab versus 71/133 (53.4%) on placebo in SINUS-24 and 233/295 (79.0%) versus 82/153 (53.6%) in SINUS-52. The pooled analysis gave a risk ratio 1.50 (95% CI 1.33–1.69), p < 0.001. The G-BA counted this as morbidity and had no usable separate quality-of-life data.\n\nAt week 52 in SINUS-52 the same threshold was reached by 128/150 (85.3%) continuing fortnightly dupilumab versus 83/153 (54.2%) on placebo, risk ratio 1.51 (95% CI 1.28–1.78), p < 0.001. Benefits for congestion, nasal discharge and EQ-5D health status also persisted.\n\nFew serious events or withdrawals occurred and no overall safety disadvantage emerged. Consistent gains supported considerable added benefit. Uncertain management of concomitant NSAID-exacerbated respiratory disease limited certainty to an indication.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Symptom relief",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/1/patient_reported_outcomes/0",
+              "/additional_evidence/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Durability",
+            "evidence_paths": [
+              "/trials/1/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Intranasal mometasone furoate",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Improved symptoms and health status",
+          "health_related_quality_of_life": "No usable comparative data",
+          "adverse_effects": "No overall disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2019-12-01-D-505-01",
+      "label": "a",
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "agency_comparator_de": "- eine Therapie mit intranasalen Kortikosteroiden (Budesonid oder Mometasonfuroat)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Dupilumab als Add-on- Therapie mit intranasalen Kortikosteroiden gegenüber Mometasonfuroat:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑↑",
+          "text_de": "Morbidität ↑↑ Verbesserung der Symptomatik, Vorteil bezüglich des Verlusts des Geruchssinns, Vorteil bei Rhinosinusitis, Vorteil bei nasaler Kongestion / Obstruktion, Vorteil bei Rhinorrhö (anterior / posterior) sowie Vorteil bezüglich des Gesundheitszustands.",
+          "statement_de": "Verbesserung der Symptomatik, Vorteil bezüglich des Verlusts des Geruchssinns, Vorteil bei Rhinosinusitis, Vorteil bei nasaler Kongestion / Obstruktion, Vorteil bei Rhinorrhö (anterior / posterior) sowie Vorteil bezüglich des Gesundheitszustands.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt liegt kein Nachteil für Dupilumab vor.",
+          "statement_de": "Insgesamt liegt kein Nachteil für Dupilumab vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SINUS-24",
+      "name": "SINUS-24",
+      "evidence_status": "accepted_direct",
+      "role": "24-week comparison and contribution to pooled analysis.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with bilateral nasal polyps and persistent symptoms",
+        "data_cutoff": null,
+        "intervention": "Dupilumab plus intranasal mometasone furoate",
+        "trial_control_arms": [
+          "Placebo plus intranasal mometasone furoate"
+        ],
+        "randomised_n": 276,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in nasal congestion or obstruction at week 24",
+        "Change in nasal polyp score at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "SNOT-22 total score improvement ≥8.9 points",
+          "population": "Randomised population",
+          "timing": "Week 24",
+          "intervention": "116/143 (81.1%)",
+          "control": "71/133 (53.4%)",
+          "contrast": "risk ratio 1.53 (95% CI 1.28–1.82), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-505-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31543428/",
+        "publication_title": "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52): results from two multicentre, randomised, double-blind, placebo-controlled, parallel-group phase 3 trials.",
+        "registry_id": "NCT02912468",
+        "registry": "https://clinicaltrials.gov/study/NCT02912468",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SINUS-52",
+      "name": "SINUS-52",
+      "evidence_status": "accepted_direct",
+      "role": "Both dupilumab arms entered the week 24 comparison. Only continued fortnightly dosing entered the week 52 comparison.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with bilateral nasal polyps and persistent symptoms",
+        "data_cutoff": null,
+        "intervention": "Dupilumab plus intranasal mometasone furoate",
+        "trial_control_arms": [
+          "Placebo plus intranasal mometasone furoate"
+        ],
+        "randomised_n": 448,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in nasal congestion or obstruction at week 24",
+        "Change in nasal polyp score at week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "SNOT-22 total score improvement ≥8.9 points",
+          "population": "Both active arms versus placebo",
+          "timing": "Week 24",
+          "intervention": "233/295 (79.0%)",
+          "control": "82/153 (53.6%)",
+          "contrast": "risk ratio 1.48 (95% CI 1.26–1.73), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-505-01"
+          ]
+        },
+        {
+          "endpoint": "SNOT-22 total score improvement ≥8.9 points",
+          "population": "Continuous fortnightly regimen versus placebo",
+          "timing": "Week 52",
+          "intervention": "128/150 (85.3%)",
+          "control": "83/153 (54.2%)",
+          "contrast": "risk ratio 1.51 (95% CI 1.28–1.78), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2019-12-01-D-505-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31543428/",
+        "publication_title": "Efficacy and safety of dupilumab in patients with severe chronic rhinosinusitis with nasal polyps (LIBERTY NP SINUS-24 and LIBERTY NP SINUS-52): results from two multicentre, randomised, double-blind, placebo-controlled, parallel-group phase 3 trials.",
+        "registry_id": "NCT02898454",
+        "registry": "https://clinicaltrials.gov/study/NCT02898454",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Week 24 pooled SNOT-22 improvement ≥8.9 points, risk ratio 1.50 (95% CI 1.33–1.69), p < 0.001.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          3
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      }
+    ],
+    "patient_reported_outcomes": [
+      {
+        "endpoint": "SNOT-22 total score improvement ≥8.9 points",
+        "population": "Pooled SINUS trials",
+        "timing": "Week 24",
+        "intervention": "116/143 and 233/295",
+        "control": "71/133 and 82/153",
+        "contrast": "risk ratio 1.50 (95% CI 1.33–1.69), p < 0.001",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2019-12-01-D-505-01"
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2019-12-01-D-505-01",
+      "comparator": "Intranasal budesonide or mometasone furoate",
+      "currency": "EUR",
+      "price_date": "2020-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dupilumab added to intranasal corticosteroids",
+        "amount": null,
+        "low": 19118.58,
+        "high": 19299.25,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Dupilumab",
+            "label_de": "Dupilumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19058.35,
+            "low": null,
+            "high": null,
+            "value_de": "19.058,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "intranasale Kortikosteroide",
+            "label_de": "intranasale Kortikosteroide",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 60.23,
+            "high": 240.9,
+            "value_de": "60,23 € - 240,90 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 19118.58,
+            "high": 19299.25,
+            "value_de": "19.118,58 € - 19.299,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Intranasal budesonide or mometasone furoate",
+        "amount": null,
+        "low": 60.23,
+        "high": 240.9,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "intranasale Kortikosteroide",
+            "label_de": "intranasale Kortikosteroide",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2020-04-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 60.23,
+            "high": 240.9,
+            "value_de": "60,23 € - 240,90 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "alternative_de": "Dupilumab",
+      "label_de": "Dupilumab",
+      "subheading_de": null,
+      "row_de": "Dupilumab                                    19.058,35 €",
+      "row_type": "price_line",
+      "amount": 19058.35,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19.058,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-505-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "alternative_de": "intranasale Kortikosteroide",
+      "label_de": "intranasale Kortikosteroide",
+      "subheading_de": null,
+      "row_de": "intranasale Kortikosteroide                  60,23 € - 240,90 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 60.23,
+      "high": 240.9,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "60,23 € - 240,90 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-505-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                      19.118,58 € - 19.299,25 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 19118.58,
+      "high": 19299.25,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "19.118,58 € - 19.299,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-505-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "alternative_de": "intranasale Kortikosteroide",
+      "label_de": "intranasale Kortikosteroide",
+      "subheading_de": null,
+      "row_de": "intranasale Kortikosteroide                  60,23 € - 240,90 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 60.23,
+      "high": 240.9,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "60,23 € - 240,90 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2020-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2019-12-01-D-505-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patienten mit schwerer chronischer Rhinosinusitis mit nasaler Polyposis (CRSwNP), die mit systemischen Kortikosteroiden und/oder chirurgischem Eingriff nicht ausreichend kontrolliert werden kann",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 48,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnun     Dosierung/     Dosis/      Verbrauch        Behand-      Jahresdurchschnitts\n g der          Anwendun       Patient/    nach             lungstage    verbrauch nach\n Therapie       g              Behand-     Wirkstärke/      /            Wirkstärke\n                               lungstag    Behandlungst     Patient/\n                               e           ag               Jahr\n\n Zu bewertendes Arzneimittel\n\n Dupilumab      300 mg         300 mg      1 x 300 mg       26,1         26,1 x 300 mg"
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": " Bezeichnun     Dosierung/     Dosis/     Verbrauch       Behand-     Jahresdurchschnitts\n g der          Anwendun       Patient/   nach            lungstage   verbrauch nach\n Therapie       g              Behand-    Wirkstärke/     /           Wirkstärke\n                               lungstag   Behandlungst    Patient/\n                               e          ag              Jahr\n\n intranasale Kortikosteroide\n Budesonid      0,1 mg -       0,2 mg -   4 x 0,05 mg -   365         1460 Hübe\n                                                                      à 0,05 mg -\n                0,2 mg         0,4 mg     8 x 0,05 mg                 2920 Hübe\n                                                                      à 0,05 mg\n Mometason      0,1 mg -       0,1 mg -   2 x 0,05 mg -   365         730 Hübe\n                                                                      à 0,05 mg -\n                0,4 mg         0,4 mg     8 x 0,05 mg                 2920 Hübe\n                                                                       à 0,05 mg\n\n Zweckmäßige Vergleichstherapie\n intranasale Kortikosteroide\n Budesonid      0,1 mg -       0,2 mg -   4 x 0,05 mg -   365         1460 Hübe\n                                                                      à 0,05 mg -\n                0,2 mg         0,4 mg     8 x 0,05 mg                 2920 Hübe\n                                                                      à 0,05 mg\n Mometason      0,1 mg -       0,1 mg -   2 x 0,05 mg -   365         730 Hübe\n                                                                      à 0,05 mg -\n                0,4 mg         0,4 mg     8 x 0,05 mg                 2920 Hübe\n                                                                      à 0,05 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2020-04-15"
+    ],
+    "reasons_medicine_dates": [
+      "2020-04-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2020-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2020)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2020-04-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. April 2020).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2020-04-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. April 2020",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dupilumab 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Budesonid 2 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Mometason 1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Budesonid 2 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Mometason 1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "507-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "507-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "SNOT-22-Gesamtscore (Verbesserung ≥ 8,9 Punkte)c",
+          "Gesundheitszustand (EQ-5D VAS)g"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "507-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "507-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "SINUS-24 nicht verwertbarh",
+          "SINUS-52 nicht verwertbarh"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "UEs (ergänzend dargestellt)",
+            "line": 48,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "507-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Für die Analyse der Studie SINUS-52 zu Woche 24 wurden die Behandlungsgruppen mit Dupilumab +",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie SINUS-52: RCT Dupilumab+Mometasonfuroat vs. Placebo+Mometasonfuroat",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "507-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "SNOT-22- 150 128 (85,3) 153 83 (54,2) 1,51 [1,28; 1,78];",
+          "(EQ-5D VAS)f < 0,001"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "507-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "507-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "SUEs nicht verwertbarg",
+          "Abbruch wegen nicht verwertbarg"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "UEs (ergänzend 149 125 (83,9) 150 138 (92,0) ---",
+            "line": 33,
+            "page": 8
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "507-D012",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. RR, 95 %-KI sowie p-Wert aus einem generalisierten linearen Modell mit Behandlungsarm, Asthma / NSAID-ERD-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D013",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑↑",
+            "text_de": "Morbidität ↑↑ Verbesserung der Symptomatik, Vorteil bezüglich des Verlusts des Geruchssinns, Vorteil bei Rhinosinusitis, Vorteil bei nasaler Kongestion / Obstruktion, Vorteil bei Rhinorrhö (anterior / posterior) sowie Vorteil bezüglich des Gesundheitszustands.",
+            "statement_de": "Verbesserung der Symptomatik, Vorteil bezüglich des Verlusts des Geruchssinns, Vorteil bei Rhinosinusitis, Vorteil bei nasaler Kongestion / Obstruktion, Vorteil bei Rhinorrhö (anterior / posterior) sowie Vorteil bezüglich des Gesundheitszustands.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "statement_de": "Es liegen keine für die Nutzenbewertung verwertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt liegt kein Nachteil für Dupilumab vor.",
+            "statement_de": "Insgesamt liegt kein Nachteil für Dupilumab vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "SNOT-22- Gesamtscore",
+        "arm_columns": [
+          {
+            "N": 150,
+            "events": 128,
+            "percent": 85.3
+          },
+          {
+            "N": 153,
+            "events": 83,
+            "percent": 54.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.51,
+          "ci95": [
+            1.28,
+            1.78
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 16,
+            "last_line": 17,
+            "text_de": "SNOT-22-                 150        128 (85,3)       153      83 (54,2)          1,51 [1,28; 1,78];\nGesamtscore                                                                               < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 7,
+            "first_line": 9,
+            "last_line": 14,
+            "text_de": "Endpunkt                                                                             vs.\n                                                                                  Placebo +\n                                                                                 Mometason\n                          N        Patienten mit     N      Patienten mit        RR [95 %-KI];\n                                     Ereignis                 Ereignis             p-Werta\n                                       n (%)                    n (%)"
+          }
+        ],
+        "section_id": "507-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "507-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 28,
+        "mention_de": "SNOT-22-Gesamtscore (Verbesserung ≥ 8,9 Punkte)c",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 23,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)g",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 16,
+        "mention_de": "SNOT-22- 150 128 (85,3) 153 83 (54,2) 1,51 [1,28; 1,78];",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "507-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2019-12-01-D-505-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 18,
+        "mention_de": "(EQ-5D VAS)f < 0,001",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/507/",
+      "sha256": "853ff354f524565d50bdc02d7c22ca41e2d1de743547b9ee59a9cba5c1fca790"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4283/2020-05-14_AM-RL-XII_Dupilumab_D-505_BAnz.pdf",
+      "sha256": "30dee56d318d77c6f34fc07492b2e5bf1ae2b7fccf22690662577eb5f8aa2792",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-6559/2020-05-14_AM-RL-XII_Dupilumab_D-505_TrG.pdf",
+      "sha256": "39e70bd1d441574a3ca4e1d8023fa6618c1273d7589b97b26d9bdceeb86ad06b",
+      "pages": 16
+    }
+  }
+}

@@ -1,0 +1,3356 @@
+{
+  "record_id": "DE-GBA-2021-02-01-D-631",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Phesgo",
+    "indication": "Adults receiving neoadjuvant treatment for HER2-positive locally advanced, inflammatory or early breast cancer at high risk of recurrence",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Phesgo",
+    "active_substance": "Pertuzumab/Trastuzumab",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pertuzumab/Trastuzumab"
+  },
+  "indication": {
+    "population": "Adults receiving neoadjuvant treatment for HER2-positive locally advanced, inflammatory or early breast cancer at high risk of recurrence",
+    "approved_wording_de": "Phesgo ist zur Anwendung in Kombination mit Chemotherapie indiziert zur neoadjuvanten Behandlung von erwachsenen Patienten mit HER2-positivem lokal fortgeschrittenem, entzündlichem oder frühem Brustkrebs mit hohem Rezidivrisiko.",
+    "decision_scope_de": "siehe Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pertuzumab/Trastuzumab (Mammakarzinom, HER2+, lokal fortgeschritten oder entzündlichem oder früh mit hohem Rezidivrisiko, neoadjuvante Therapie, Kombination mit Chemotherapie)",
+    "disease": "HER2-positive breast cancer",
+    "regimen": "Subcutaneous fixed-dose pertuzumab/trastuzumab with neoadjuvant chemotherapy",
+    "biomarker": "HER2-positive",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-02-01-D-631",
+    "decision_date": "2021-07-15",
+    "procedure_start": "2021-02-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/4930/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "15.07.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/phesgo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults receiving neoadjuvant treatment for HER2-positive locally advanced, inflammatory or early breast cancer at high risk of recurrence",
+      "agency_comparators": [
+        {
+          "name": "Trastuzumab plus paclitaxel or docetaxel, optionally with doxorubicin or epirubicin",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2690,
+        "high": 3450,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NeoSphere",
+        "PEONY",
+        "FeDeriCa"
+      ],
+      "lead_trial_ids": [
+        "NeoSphere"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Mortality was incompletely captured.",
+          "Concomitant adjuvant trastuzumab and anthracycline complicate attribution."
+        ],
+        "decision_drivers": [
+          "No clear reduction in recurrence or death",
+          "Uncertain attribution of treatment withdrawals"
+        ],
+        "decision_rationale": "The G-BA used NeoSphere’s separate antibodies to assess the fixed combination. Pathological complete response was an insufficiently validated surrogate. After surgery recurrence occurred in 14/101 (13.9%) versus 18/103 (17.5%) with and without pertuzumab, risk ratio 0.79 (95% CI 0.42–1.51), p = 0.532. Deaths (8/107 versus 6/107) were captured through safety reporting with incomplete later follow-up. Neither result established benefit.\n\nAdverse events led to stopping treatment in 6/107 (5.6%) versus 0/107, p = 0.014. One patient could continue pertuzumab after docetaxel intolerance. Few events, potentially cardiotoxic postoperative combinations and similar serious event frequencies (22/107 versus 21/107) prevented firm attribution.\n\nWith no quality-of-life data or reliable patient-relevant advantage, the G-BA found no proven added benefit in neoadjuvant use.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Recurrence and mortality",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Withdrawals",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Trastuzumab plus paclitaxel or docetaxel, optionally with doxorubicin or epirubicin",
+        "comparative_endpoint_status": {
+          "mortality": "Inconclusive",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "Not measured",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-02-01-D-631-01",
+      "label": "a",
+      "population_de": "Erwachsene mit HER2-positivem lokal fortgeschrittenem, entzündlichem oder frühem Brustkrebs mit hohem Rezidivrisiko zur neoadjuvanten Behandlung",
+      "agency_comparator_de": "ein Therapieschema; Trastuzumab, ein Taxan (Paclitaxel oder Docetaxel) und ggf. ein Anthrazyklin (Doxorubicin oder Epirubicin) enthaltend",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pertuzumab/Trastuzumab in Kombination mit Chemotherapie gegenüber Trastuzumab in Kombination mit Docetaxel:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NeoSphere",
+      "name": "NeoSphere",
+      "evidence_status": "accepted_direct",
+      "role": "Arms A and B of four, each with 107 assigned. Four preoperative cycles followed by surgery and adjuvant trastuzumab and chemotherapy.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "HER2-positive invasive disease, tumour >2 cm, ECOG ≤1",
+        "data_cutoff": null,
+        "intervention": "Separate pertuzumab and trastuzumab with docetaxel",
+        "trial_control_arms": [
+          "Trastuzumab and docetaxel"
+        ],
+        "randomised_n": 417,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Pathological complete response"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Recurrence",
+          "population": "Operated participants",
+          "timing": "Postoperative follow-up",
+          "intervention": "14/101 (13.9%)",
+          "control": "18/103 (17.5%)",
+          "contrast": "risk ratio 0.79 (95% CI 0.42–1.51), p = 0.532",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-01-D-631-01"
+          ]
+        },
+        {
+          "endpoint": "Death",
+          "population": "Relevant randomised arms",
+          "timing": "Safety follow-up with incomplete ascertainment after progression, recurrence or discontinuation",
+          "intervention": "8/107 (7.5%)",
+          "control": "6/107 (5.6%)",
+          "contrast": "risk ratio 1.33 (95% CI 0.48–3.71), p = 0.682",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-01-D-631-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Therapy discontinuation due to adverse events",
+          "population": "Arms A and B",
+          "timing": "Across treatment phases",
+          "intervention": "6/107 (5.6%)",
+          "control": "0/107 (0%)",
+          "contrast": "p = 0.014, risk ratio imprecise",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-01-D-631-01"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Arms A and B",
+          "timing": "Study observation",
+          "intervention": "22/107 (20.6%)",
+          "control": "21/107 (19.6%)",
+          "contrast": "risk ratio 1.05 (95% CI 0.61–1.79), p = 0.922",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-02-01-D-631-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/22153890/",
+        "publication_title": "Efficacy and safety of neoadjuvant pertuzumab and trastuzumab in women with locally advanced, inflammatory, or early HER2-positive breast cancer (NeoSphere): a randomised multicentre, open-label, phase 2 trial.",
+        "registry_id": "NCT00545688",
+        "registry": "https://clinicaltrials.gov/study/NCT00545688",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "PEONY",
+      "name": "PEONY",
+      "evidence_status": "excluded",
+      "role": "Different postoperative regimens precluded isolation of the preoperative effect and the available cut lacked relevant data.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31647503/",
+        "publication_title": "Efficacy, Safety, and Tolerability of Pertuzumab, Trastuzumab, and Docetaxel for Patients With Early or Locally Advanced ERBB2-Positive Breast Cancer in Asia: The PEONY Phase 3 Randomized Clinical Trial.",
+        "registry_id": "NCT02586025",
+        "registry": "https://clinicaltrials.gov/study/NCT02586025",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "FeDeriCa",
+      "name": "FeDeriCa",
+      "evidence_status": "supplementary",
+      "role": "Formulation comparison in early HER2-positive breast cancer.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Subcutaneous fixed-dose pertuzumab/trastuzumab plus chemotherapy",
+        "trial_control_arms": [
+          "Separate intravenous pertuzumab and trastuzumab plus chemotherapy"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33357420/",
+        "publication_title": "Fixed-dose combination of pertuzumab and trastuzumab for subcutaneous injection plus chemotherapy in HER2-positive early breast cancer (FeDeriCa): a randomised, open-label, multicentre, non-inferiority, phase 3 study.",
+        "registry_id": "NCT03493854",
+        "registry": "https://clinicaltrials.gov/study/NCT03493854",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-02-01-D-631-01",
+      "comparator": "Trastuzumab plus paclitaxel or docetaxel, optionally with doxorubicin or epirubicin",
+      "currency": "EUR",
+      "price_date": "2021-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Subcutaneous fixed-dose pertuzumab/trastuzumab with neoadjuvant chemotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pertuzumab / Trastuzumab",
+            "label_de": "Pertuzumab / Trastuzumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 17805.63,
+            "high": 33044.88,
+            "value_de": "17 805,63 € - 33 044,88 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Docetaxel",
+            "label_de": "Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 3270.36,
+            "high": 8005.77,
+            "value_de": "3 270,36 € - 8 005,77 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Paclitaxel",
+            "label_de": "Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2829.84,
+            "high": 5659.68,
+            "value_de": "2 829,84 € - 5 659,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Doxorubicin",
+            "label_de": "Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 522.39,
+            "high": 1918.38,
+            "value_de": "522,39 € - 1.918,38 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Epirubicin",
+            "label_de": "Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 963.54,
+            "high": 2806.5,
+            "value_de": "963,54 € - 2 806,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel",
+            "label_de": "Pertuzumab/Trastuzumab + Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 21075.99,
+            "high": 41050.65,
+            "value_de": "21 075,99 € - 41 050,65 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel",
+            "label_de": "Pertuzumab/Trastuzumab + Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 20635.47,
+            "high": 38704.56,
+            "value_de": "20 635,47 € - 38 704,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel + Doxorubicin",
+            "label_de": "Pertuzumab/Trastuzumab + Docetaxel + Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 21598.38,
+            "high": 42969.03,
+            "value_de": "21 598,38 €- 42 969,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel + Doxorubicin",
+            "label_de": "Pertuzumab/Trastuzumab + Paclitaxel + Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 21157.86,
+            "high": 40622.94,
+            "value_de": "21 157,86 €- 40 622,94 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel + Epirubicin",
+            "label_de": "Pertuzumab/Trastuzumab + Paclitaxel + Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 21599.01,
+            "high": 41511.06,
+            "value_de": "21 599,01 € - 41 511,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel + Epirubicin",
+            "label_de": "Pertuzumab/Trastuzumab + Docetaxel + Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 22039.53,
+            "high": 43857.15,
+            "value_de": "22 039,53 € - 43 857,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Trastuzumab plus paclitaxel or docetaxel, optionally with doxorubicin or epirubicin",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 11,
+            "alternative_de": "Trastuzumab 3-wöchentlich",
+            "label_de": "Trastuzumab 3-wöchentlich",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 6865.37,
+            "high": 12988.67,
+            "value_de": "6 865,37 € - 12 988,67 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Trastuzumab wöchentlich",
+            "label_de": "Trastuzumab wöchentlich",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 7420.7,
+            "high": 14099.33,
+            "value_de": "7.420,70 € - 14.099,33 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Docetaxel",
+            "label_de": "Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 3270.36,
+            "high": 8005.77,
+            "value_de": "3 270,36 € - 8 005,77 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Paclitaxel",
+            "label_de": "Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2829.84,
+            "high": 5659.68,
+            "value_de": "2 829,84 € - 5 659,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Doxorubicin",
+            "label_de": "Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 522.39,
+            "high": 1918.38,
+            "value_de": "522,39 € - 1.918,38 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Epirubicin",
+            "label_de": "Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 963.54,
+            "high": 2806.5,
+            "value_de": "963,54 € - 2 806,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 17,
+            "alternative_de": "Trastuzumab + Docetaxel",
+            "label_de": "Trastuzumab + Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 10135.73,
+            "high": 20994.44,
+            "value_de": "10 135,73 € - 20 994,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 18,
+            "alternative_de": "Trastuzumab + Paclitaxel",
+            "label_de": "Trastuzumab + Paclitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 10250.54,
+            "high": 19759.01,
+            "value_de": "10 250,54 € - 19 759,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 19,
+            "alternative_de": "Trastuzumab + Docetaxel + Doxorubicin",
+            "label_de": "Trastuzumab + Docetaxel + Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 10658.12,
+            "high": 22912.82,
+            "value_de": "10 658,12 € - 22 912,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 20,
+            "alternative_de": "Trastuzumab + Paclitaxel + Doxorubicin",
+            "label_de": "Trastuzumab + Paclitaxel + Doxorubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 10772.93,
+            "high": 21677.39,
+            "value_de": "10 772,93 € - 21 677,39 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 21,
+            "alternative_de": "Trastuzumab + Paclitaxel + Epirubicin",
+            "label_de": "Trastuzumab + Paclitaxel + Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 11214.08,
+            "high": 22565.51,
+            "value_de": "11 214,08 € - 22 565,51 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 22,
+            "alternative_de": "Trastuzumab + Docetaxel + Epirubicin",
+            "label_de": "Trastuzumab + Docetaxel + Epirubicin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-06-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 11099.27,
+            "high": 23800.94,
+            "value_de": "11 099,27 € - 23 800,94 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab / Trastuzumab",
+      "label_de": "Pertuzumab / Trastuzumab",
+      "subheading_de": null,
+      "row_de": "Pertuzumab / Trastuzumab                                                  17 805,63 € - 33 044,88 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 17805.63,
+      "high": 33044.88,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "17 805,63 € - 33 044,88 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 59,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Docetaxel",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                                                 3 270,36 € - 8 005,77 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 3270.36,
+      "high": 8005.77,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 270,36 € - 8 005,77 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 60,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Paclitaxel",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                                                                2 829,84 € - 5 659,68 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2829.84,
+      "high": 5659.68,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 829,84 € - 5 659,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 61,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Doxorubicin",
+      "label_de": "Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Doxorubicin                                                          522,39 € - 1.918,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 522.39,
+      "high": 1918.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "522,39 € - 1.918,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Epirubicin",
+      "label_de": "Epirubicin",
+      "subheading_de": null,
+      "row_de": "Epirubicin                                                           963,54 € - 2 806,50 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 963.54,
+      "high": 2806.5,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "963,54 € - 2 806,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel",
+      "label_de": "Pertuzumab/Trastuzumab + Docetaxel",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Docetaxel                                   21 075,99 € - 41 050,65 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 21075.99,
+      "high": 41050.65,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "21 075,99 € - 41 050,65 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel",
+      "label_de": "Pertuzumab/Trastuzumab + Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Paclitaxel                                  20 635,47 € - 38 704,56 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 20635.47,
+      "high": 38704.56,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "20 635,47 € - 38 704,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel + Doxorubicin",
+      "label_de": "Pertuzumab/Trastuzumab + Docetaxel + Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Docetaxel + Doxorubicin                     21 598,38 €- 42 969,03 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 21598.38,
+      "high": 42969.03,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "21 598,38 €- 42 969,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel + Doxorubicin",
+      "label_de": "Pertuzumab/Trastuzumab + Paclitaxel + Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Paclitaxel + Doxorubicin                    21 157,86 €- 40 622,94 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 21157.86,
+      "high": 40622.94,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "21 157,86 €- 40 622,94 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Paclitaxel + Epirubicin",
+      "label_de": "Pertuzumab/Trastuzumab + Paclitaxel + Epirubicin",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Paclitaxel + Epirubicin                     21 599,01 € - 41 511,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 21599.01,
+      "high": 41511.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "21 599,01 € - 41 511,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Pertuzumab/Trastuzumab + Docetaxel + Epirubicin",
+      "label_de": "Pertuzumab/Trastuzumab + Docetaxel + Epirubicin",
+      "subheading_de": null,
+      "row_de": "Pertuzumab/Trastuzumab + Docetaxel + Epirubicin                      22 039,53 € - 43 857,15 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 22039.53,
+      "high": 43857.15,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "22 039,53 € - 43 857,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab 3-wöchentlich",
+      "label_de": "Trastuzumab 3-wöchentlich",
+      "subheading_de": null,
+      "row_de": "Trastuzumab 3-wöchentlich                                            6 865,37 € - 12 988,67 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 6865.37,
+      "high": 12988.67,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "6 865,37 € - 12 988,67 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab wöchentlich",
+      "label_de": "Trastuzumab wöchentlich",
+      "subheading_de": null,
+      "row_de": "Trastuzumab wöchentlich                                              7.420,70 € - 14.099,33 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 7420.7,
+      "high": 14099.33,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "7.420,70 € - 14.099,33 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Docetaxel",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                                            3 270,36 € - 8 005,77 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 3270.36,
+      "high": 8005.77,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 270,36 € - 8 005,77 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 13
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Paclitaxel",
+      "label_de": "Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Paclitaxel                                                           2 829,84 € - 5 659,68 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2829.84,
+      "high": 5659.68,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 829,84 € - 5 659,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 14
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Doxorubicin",
+      "label_de": "Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Doxorubicin                                                          522,39 € - 1.918,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 522.39,
+      "high": 1918.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "522,39 € - 1.918,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 15
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Epirubicin",
+      "label_de": "Epirubicin",
+      "subheading_de": null,
+      "row_de": "Epirubicin                                                           963,54 € - 2 806,50 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 963.54,
+      "high": 2806.5,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "963,54 € - 2 806,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 16
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Docetaxel",
+      "label_de": "Trastuzumab + Docetaxel",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Docetaxel                                              10 135,73 € - 20 994,44 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 10135.73,
+      "high": 20994.44,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "10 135,73 € - 20 994,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 17
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Paclitaxel",
+      "label_de": "Trastuzumab + Paclitaxel",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Paclitaxel                                             10 250,54 € - 19 759,01 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 10250.54,
+      "high": 19759.01,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "10 250,54 € - 19 759,01 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 18
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Docetaxel + Doxorubicin",
+      "label_de": "Trastuzumab + Docetaxel + Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Docetaxel + Doxorubicin                                10 658,12 € - 22 912,82 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 10658.12,
+      "high": 22912.82,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "10 658,12 € - 22 912,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 19
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Paclitaxel + Doxorubicin",
+      "label_de": "Trastuzumab + Paclitaxel + Doxorubicin",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Paclitaxel + Doxorubicin                               10 772,93 € - 21 677,39 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 10772.93,
+      "high": 21677.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "10 772,93 € - 21 677,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 20
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Paclitaxel + Epirubicin",
+      "label_de": "Trastuzumab + Paclitaxel + Epirubicin",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Paclitaxel + Epirubicin                                11 214,08 € - 22 565,51 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 11214.08,
+      "high": 22565.51,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "11 214,08 € - 22 565,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 21
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Trastuzumab + Docetaxel + Epirubicin",
+      "label_de": "Trastuzumab + Docetaxel + Epirubicin",
+      "subheading_de": null,
+      "row_de": "Trastuzumab + Docetaxel + Epirubicin                                 11 099,27 € - 23 800,94 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 11099.27,
+      "high": 23800.94,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "11 099,27 € - 23 800,94 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-02-01-D-631-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 22
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen                                 80,01 € - 136,39 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 80.01,
+      "high": 136.39,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "80,01 € - 136,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Docetaxel                 b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 13,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Paclitaxel                b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin               b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 15,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin                b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "intervention",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Trastuzumab               a                     71 €        1          3 - 18      213 € - 1 278 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Docetaxel                 b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Paclitaxel                b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 20,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Doxorubicin               b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Epirubicin                b                     81 €        1          3-6         243 € - 486 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7,
+      "original_role": "comparator",
+      "role_basis": "consult_source_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n    Bezeichnung    Dosierung/        Dosis/         Verbrauch       Behand-    Jahresdurchschnitts-\n    der Therapie   Anwendung         Patient/       nach            lungstage/ verbrauch nach\n                                     Behand-        Wirkstärke/     Patient/   Wirkstärke\n                                     lungstage      Behandlungs-    Jahr\n                                                    tag\n    Zu bewertendes Arzneimittel\n    Pertuzumab/    Zyklus 1: 1200    1200           1 x 1200        3–         1 x 1200 mg/600 mg\n    Trastuzumab    mg/600 mg         mg/600 mg      mg/600 mg                  +\n                                                                               2 x 600 mg/600 mg -\n                   ab Zyklus 2:      600 mg/600     1 x 600                    1 x 1200 mg/600 mg\n                   600 mg/600        mg             mg/600 mg       6          +\n                   mg                                                          5 x 600 mg/600 mg\n    Docetaxel      Zyklus 1: 75      132 mg -       1 x 140 mg -   3–          3 x 140 mg -\n                   mg/m2 -\n                   ab Zyklus 2:      132 mg -       1 x 140 mg -   6           1 x 140 mg +\n                   75 mg/m2 -        176 mg         1 x 160 mg +               5 x 160 mg +\n                   100 mg/m2                        1 x 20 mg                  5 x 20 mg\n    Paclitaxel     175 mg/m²         308 mg         1 x 300 mg +   3–          3 x 300 mg +\n                                                    1 x 30 mg -                3 x 30 mg -\n                   175 mg/m²         308 mg         1 x 300 mg +   6           6 x 300 mg +\n                                                    1 x 30 mg                  6 x 30 mg\n    Doxorubicin    30 mg/m2 -        52,8 mg -      1 x 50 mg +    3–          3 x 50 mg +\n                                                    1 x 10 mg -                3 x 10 mg -\n                   60 mg/m2          105,6 mg       1 x 100 mg +   6           6 x 100 mg +\n                                                    1 x 10 mg                  6 x 10 mg\n    Epirubicin     60 mg/m2 -        105,6 mg -     1 x 100 mg +   3–          3 x 100 mg +\n                                                    1 x 10 mg -                3 x 10 mg -\n\n\n7\n Wöchentliche Anwendung und Dosierung von Trastuzumab in Kombinationen mit Docetaxel gemäß Fachin-\nformationen von Trastuzumab (Stand: März 2021)."
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": " Bezeichnung    Dosierung/        Dosis/       Verbrauch      Behand-    Jahresdurchschnitts-\n der Therapie   Anwendung         Patient/     nach           lungstage/ verbrauch nach\n                                  Behand-      Wirkstärke/    Patient/   Wirkstärke\n                                  lungstage    Behandlungs-   Jahr\n                                               tag\n                90 mg/m2          158,4 mg     1 x 100 mg +   6          6 x 100 mg +\n                                               1x 50 mg +                6 x 50 mg +\n                                               1 x 10 mg                 6 x 10 mg\n Zweckmäßige Vergleichstherapie\n Trastuzumab    3-wöchentliche Anwendung\n                Zyklus1:          549,6 mg     1 x 420 mg +   3–         3 x 420 mg +\n                8 mg/kg                        1 x 150 mg –              1 x 150 mg -\n                ab Zyklus 2:      412,2 mg     1 x 420 mg +   6          6 x 420 mg +\n                6 mg/kg                        1 x 150 mg                1 x 150 mg\n                wöchentliche Anwendung7\n                Zyklus1:          274,8 mg     2 x 150 mg -   9-         10 x 150 mg -\n                4 mg/kg\n                ab Zyklus 2:      137,4 mg     1 x 150 mg     18         19 x 150 mg\n                2 mg/kg\n Docetaxel      Zyklus 1:         132 mg -     1 x 140 mg -   3–         3 x 140 mg -\n                75 mg/m2 -\n                ab Zyklus 2:      132 mg -     1 x 140 mg -   6          1 x 140 mg +\n                75 mg/m2 -        176 mg       1 x 160 mg +              5 x 160 mg +\n                100 mg/m2                      1 x 20 mg                 5 x 20 mg\n Paclitaxel     175 mg/m2         308 mg       1 x 300 mg +   3–         3 x 300 mg +\n                                               1 x 30 mg -               3 x 30 mg -\n                175 mg/m2         308 mg       1 x 300 mg +   6          6 x 300 mg +\n                                               1 x 30 mg                 6 x 30 mg\n Doxorubicin    30 mg/m2 -        52,8 mg -    1 x 50 mg +    3–         3 x 50 mg +\n                                               1 x 10 mg -               3 x 10 mg -\n                60 mg/m2          105,6 mg     1 x 100 mg +   6          6 x 100 mg +\n                                               1 x 10 mg                 6 x 10 mg\n Epirubicin     60 mg/m2 -        105,6 mg -   1 x 100 mg +   3–         3 x 100 mg +\n                                               1 x 10 mg -               3 x 10 mg -\n                90 mg/m2          158,4 mg     1 x 100 mg +   6          6 x 100 mg +\n                                               1x 50 mg +                6 x 50 mg +\n                                               1 x 10 mg                 6 x 10 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-06-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-06-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-06-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juni 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-06-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juni 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-06-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juni 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pertuzumab/Trastuzumab wird eine Behandlung über 3 bis 6 Zyklen, jeweils im Abstand von 3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Wochen (21 Tagen), für die Darstellung des Verbrauchs und der Therapiekosten angenommen. Die gegebenenfalls anschließende adjuvante Therapie wird nicht betrachtet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pertuzumab/ 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 7 Tage 9 - 18 1 9 - 18",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Paclitaxel 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Doxorubicin 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Epirubicin 1 x alle 21 Tage 3-6 1 3-6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pertuzumab/ Zyklus 1: 1200 1200 1 x 1200 3– 1 x 1200 mg/600 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          5,
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "644-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "644-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "644-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie NeoSphere: Pertuzumab + Trastuzumab + Docetaxel vs. Trastuzumab + Docetaxel",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "644-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "644-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "644-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "644-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 37,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1,
+          2
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "644-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen: CTCAE: Common Terminology Criteria for Adverse Events; HR: Hazard Ratio; KI:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberlebena",
+        "arm_columns": [
+          {
+            "N": 107,
+            "events": 8,
+            "percent": 7.5
+          },
+          {
+            "N": 107,
+            "events": 6,
+            "percent": 5.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.33,
+          "ci95": [
+            0.48,
+            3.71
+          ],
+          "p_value": 0.682,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 38,
+            "last_line": 41,
+            "text_de": "  Gesamtüberlebena\n                           107           8 (7,5)          107             6 (5,6)                  1,33\n                                                                                               [0,48; 3,71]\n                                                                                                  0,682b"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 32,
+            "last_line": 33,
+            "text_de": "  Endpunkt                     Pertuzumab +                Trastuzumab + Docetaxel           Intervention vs.\n                          Trastuzumab + Docetaxel                                               Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 35,
+            "last_line": 37,
+            "text_de": "                            N         Patienten mit         N         Patienten mit                 RR\n                                      Ereignis n (%)                  Ereignis n (%)             [95 %-KI]\n                                                                                                  p-Wert"
+          }
+        ],
+        "section_id": "644-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 107,
+            "events": 22,
+            "percent": 20.6
+          },
+          {
+            "N": 107,
+            "events": 21,
+            "percent": 19.6
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.05,
+          "ci95": [
+            0.61,
+            1.79
+          ],
+          "p_value": 0.922,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 39,
+            "last_line": 42,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        107        22 (20,6)         107      21 (19,6)            1,05\n                                                                               [0,61; 1,79]\n                                                                                  0,922b"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 31,
+            "last_line": 32,
+            "text_de": "  Endpunkt              Pertuzumab + Trastuzumab Trastuzumab + Docetaxel     Intervention vs.\n                               + Docetaxel                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "                         N      Patienten mit         N     Patienten mit          RR\n                                Ereignis n (%)              Ereignis n (%)      [95 %-KI]\n                                                                                 p-Wert"
+          }
+        ],
+        "section_id": "644-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 107,
+            "events": 78,
+            "percent": 72.9
+          },
+          {
+            "N": 107,
+            "events": 87,
+            "percent": 81.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.9,
+          "ci95": [
+            0.77,
+            1.04
+          ],
+          "p_value": 0.151,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 43,
+            "last_line": 46,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        107        78 (72,9)         107      87 (81,3)            0,90\n                                                                               [0,77; 1,04]\n                                                                                  0,151b"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 31,
+            "last_line": 32,
+            "text_de": "  Endpunkt              Pertuzumab + Trastuzumab Trastuzumab + Docetaxel     Intervention vs.\n                               + Docetaxel                                      Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "                         N      Patienten mit         N     Patienten mit          RR\n                                Ereignis n (%)              Ereignis n (%)      [95 %-KI]\n                                                                                 p-Wert"
+          }
+        ],
+        "section_id": "644-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2021-02-01-D-631-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/644/",
+      "sha256": "29791c5d89e97285e3af7a244ffdb050b852f8e30755c7aff5e3521d8fa09b6f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-4930/2021-07-15_AM-RL-XII_Pertuzumab-Trastuzumab_D-631_BAnz.pdf",
+      "sha256": "04bf2daece603cc8fd5541474df61576f6c326ddfb74b88b78ded9cf6e997d73",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7682/2021-07-15_AM-RL-XII_Pertuzumab-Trastuzumab_D-631_TrG.pdf",
+      "sha256": "d2efdc0d04d99e4c07e3205dc9836ee8190b476e0f52a2c4588ffe47d58fa57b",
+      "pages": 17
+    }
+  }
+}

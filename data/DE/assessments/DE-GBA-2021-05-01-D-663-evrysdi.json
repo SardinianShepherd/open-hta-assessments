@@ -1,0 +1,4668 @@
+{
+  "record_id": "DE-GBA-2021-05-01-D-663",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Evrysdi",
+    "indication": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 1, 2 or 3 or presymptomatic disease with up to four SMN2 copies",
+    "patient_groups": 6,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Evrysdi",
+    "active_substance": "Risdiplam",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Risdiplam"
+  },
+  "indication": {
+    "population": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 1, 2 or 3 or presymptomatic disease with up to four SMN2 copies",
+    "approved_wording_de": "Evrysdi wird angewendet zur Behandlung der 5q-assoziierten spinalen Muskelatrophie (SMA) bei Patienten ab einem Alter von 2 Monaten, mit einer klinisch diagnostizierten Typ-1-, Typ- 2- oder Typ-3-SMA oder mit einer bis vier Kopien des SMN2-Gens.",
+    "decision_scope_de": "Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Risdiplam (Spinale Muskelatrophie, ≥ 2 Monate)",
+    "disease": "5q-associated spinal muscular atrophy",
+    "regimen": "Risdiplam",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-05-01-D-663",
+    "decision_date": "2021-10-21",
+    "procedure_start": "2021-05-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5065/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "21.10.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/evrysdi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 1",
+      "agency_comparators": [
+        {
+          "name": "Nusinersen",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 110,
+        "high": 300,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "FIREFISH",
+        "ENDEAR and SHINE extension",
+        "EMBRACE",
+        "CS3A",
+        "JEWELFISH"
+      ],
+      "lead_trial_ids": [
+        "FIREFISH",
+        "ENDEAR and SHINE extension"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unadjusted cross-study comparison",
+          "Greater baseline respiratory risk with nusinersen"
+        ],
+        "decision_drivers": [
+          "Expected advantage of oral treatment if efficacy is preserved"
+        ],
+        "decision_rationale": "The G-BA rejected insufficiently justified matching and examined unadjusted FIREFISH data two years after final enrolment against SHINE-ENDEAR on 27 August 2019. Death or permanent ventilation occurred in 9/58 (15.5%) versus 40/81 (49.4%), hazard ratio 0.24 (95% CI 0.09–0.44). Permanent ventilation meant tracheostomy or ≥16 hours daily for over 21 consecutive days without an acute reversible cause. It affected 4/58 (6.9%) versus 24/81 (29.6%), hazard ratio 0.18 (95% CI 0.04–0.40).\n\nENDEAR patients likely had a worse respiratory prognosis, so confounding could explain these differences. The G-BA assumed at least similar efficacy and valued avoiding intrathecal injection and possible sedation, particularly in young children. Given disease severity and limited evidence it found a hint of non-quantifiable added benefit over nusinersen.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "support",
+            "topic": "Death or ventilation",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Nusinersen",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Advantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-01",
+      "label": "a",
+      "population_de": "Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-assoziierter spinaler Muskelatrophie (5q-SMA) Typ 1",
+      "agency_comparator_de": "Nusinersen",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber Nusinersen:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine relevanten Unterschiede",
+          "statement_de": "Keine relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Nicht-Unterlegenheit unter Berücksichtigung von Daten aus einem Vergleich einzelner Arme aus verschiedenen Studien",
+          "statement_de": "Nicht-Unterlegenheit unter Berücksichtigung von Daten aus einem Vergleich einzelner Arme aus verschiedenen Studien",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ erwarteter Vorteil der oralen Gabe gegenüber einer intrathekalen Injektion",
+          "statement_de": "erwarteter Vorteil der oralen Gabe gegenüber einer intrathekalen Injektion",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 2",
+      "agency_comparators": [
+        {
+          "name": "Nusinersen",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 880–1,840 for types 2 and 3 including both type 3 groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 880,
+          "high": 1840,
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-02",
+            "DE-GBA-2021-05-01-D-663-03",
+            "DE-GBA-2021-05-01-D-663-04"
+          ]
+        }
+      },
+      "trial_ids": [
+        "SUNFISH",
+        "EMBRACE",
+        "CHERISH"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Differences in age and disease duration"
+        ],
+        "decision_drivers": [
+          "Incompatible study populations"
+        ],
+        "decision_rationale": "SUNFISH compared risdiplam with placebo on supportive care. CHERISH and EMBRACE compared nusinersen with a sham procedure. Differences in screening age and disease duration precluded an adjusted indirect comparison.\n\nThe G-BA considered risdiplam a possible option but found added benefit over nusinersen unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/2",
+              "/trials/3",
+              "/trials/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Nusinersen",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-02",
+      "label": "b",
+      "population_de": "Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 2",
+      "agency_comparator_de": "Nusinersen",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 3 suitable for intrathecal nusinersen",
+      "agency_comparators": [
+        {
+          "name": "Physician’s choice of nusinersen or best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 880–1,840 for types 2 and 3 including both type 3 groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 880,
+          "high": 1840,
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-02",
+            "DE-GBA-2021-05-01-D-663-03",
+            "DE-GBA-2021-05-01-D-663-04"
+          ]
+        }
+      },
+      "trial_ids": [
+        "SUNFISH"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Supportive care only"
+        ],
+        "decision_drivers": [
+          "Control strategy omitted nusinersen"
+        ],
+        "decision_rationale": "In SUNFISH all controls received supportive care although nusinersen would have been appropriate for a relevant proportion of participants. The trial therefore did not test individual selection between the two options.\n\nFor patients able to receive intrathecal therapy, added benefit remained unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/2/agency_comparators",
+              "/patient_groups/2/agency_critique/limitations",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician’s choice of nusinersen or best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-03",
+      "label": "c1",
+      "population_de": "Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 3, für die die intrathekale Applikation von Nusinersen infrage kommt",
+      "agency_comparator_de": "Therapie nach ärztlicher Maßgabe unter Auswahl von Nusinersen oder BSC",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b",
+          "text_de": "Mortalität n.b Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b",
+          "text_de": "Morbidität n.b Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b",
+          "text_de": "Nebenwirkungen n.b Es liegen keine bewertbaren Daten vor",
+          "statement_de": "Es liegen keine bewertbaren Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Patients aged at least two months with 5q-associated spinal muscular atrophy type 3 unsuitable for intrathecal nusinersen",
+      "agency_comparators": [
+        {
+          "name": "Best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16,
+                17,
+                18,
+                22
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 880–1,840 for types 2 and 3 including both type 3 groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 880,
+          "high": 1840,
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-02",
+            "DE-GBA-2021-05-01-D-663-03",
+            "DE-GBA-2021-05-01-D-663-04"
+          ]
+        }
+      },
+      "trial_ids": [
+        "SUNFISH"
+      ],
+      "lead_trial_ids": [
+        "SUNFISH"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Extrapolation from the full type 3 subgroup",
+          "Serious events included disease manifestations"
+        ],
+        "decision_drivers": [
+          "Clinically relevant upper-limb improvement"
+        ],
+        "decision_rationale": "Among nonambulant type 3 participants in SUNFISH, adding risdiplam to supportive care improved upper-limb function at 12 months. Mean RULM changes were +1.7 (34 participants) versus −0.5 (15), difference 2.19 points (95% CI 0.71–3.67). The G-BA considered this clinically relevant. Broader motor scales and EQ-5D health ratings showed no significant advantage.\n\nSkin disorders affected 8/36 (22.2%) versus 0/16 by month 12 (p = 0.044). No participant discontinued for toxicity. Serious events included disease manifestations and quality of life was unmeasured. The G-BA found no net safety difference.\n\nExtrapolating from all type 3 participants to the small subgroup unable or unwilling to undergo intrathecal administration left a hint of non-quantifiable added benefit over supportive care.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Upper-limb function",
+            "evidence_paths": [
+              "/trials/2/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  17,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Skin disorders",
+            "evidence_paths": [
+              "/trials/2/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/3/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  18,
+                  22
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16,
+              17,
+              18,
+              22
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": "Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-04",
+      "label": "c2",
+      "population_de": "Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 3, für die die intrathekale Applikation von Nusinersen nicht infrage kommt",
+      "agency_comparator_de": "Best Supportive Care (BSC)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber BSC:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine relevanten Unterschiede",
+          "statement_de": "Keine relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil bei der motorischen Funktion der oberen Extremitäten unter Berücksichtigung von Ergebnissen für die Gesamtpopulation der Patientinnen und Patienten mit 5q-SMA Typ 3",
+          "statement_de": "Vorteil bei der motorischen Funktion der oberen Extremitäten unter Berücksichtigung von Ergebnissen für die Gesamtpopulation der Patientinnen und Patienten mit 5q-SMA Typ 3",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt keine relevanten Unterschiede",
+          "statement_de": "Insgesamt keine relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        8,
+        9,
+        10
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Presymptomatic patients aged ≥2 months with 5q-associated spinal muscular atrophy and up to three SMN2 copies",
+      "agency_comparators": [
+        {
+          "name": "Nusinersen",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                19,
+                22
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The G-BA could not estimate the presymptomatic population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No comparative data before symptom onset"
+        ],
+        "decision_drivers": [
+          "No presymptomatic comparison against nusinersen"
+        ],
+        "decision_rationale": "No data compared risdiplam with nusinersen before symptom onset in children or adults with up to three SMN2 copies. Disease severity and clinical opinion supported a possible treatment role.\n\nThey could not establish added benefit over nusinersen.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/4/agency_comparators",
+              "/patient_groups/4/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  19,
+                  22
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/4/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  19,
+                  22
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              22
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Nusinersen",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-05",
+      "label": "d1",
+      "population_de": "präsymptomatische Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q- SMA und bis zu drei Kopien des SMN2-Gens",
+      "agency_comparator_de": "Nusinersen",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Presymptomatic patients aged ≥2 months with 5q-associated spinal muscular atrophy and four SMN2 copies",
+      "agency_comparators": [
+        {
+          "name": "Physician’s choice of nusinersen or best supportive care",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                19,
+                22
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The G-BA could not estimate the presymptomatic population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No data for the four-copy population"
+        ],
+        "decision_drivers": [
+          "Missing comparison against physician-selected therapy"
+        ],
+        "decision_rationale": "For four SMN2 copies before symptoms developed, the G-BA allowed a choice of nusinersen or supportive care. Neither strategy had been assessed against risdiplam in this population.\n\nThe absence of relevant evidence left added benefit unproven.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/5/agency_comparators",
+              "/patient_groups/5/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  19,
+                  22
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/5/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  19,
+                  22
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19,
+              22
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician’s choice of nusinersen or best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2021-05-01-D-663-06",
+      "label": "d2",
+      "population_de": "präsymptomatische Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q- SMA und vier Kopien des SMN2-Gens",
+      "agency_comparator_de": "Therapie nach ärztlicher Maßgabe unter Auswahl von Nusinersen oder BSC",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Risdiplam gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "FIREFISH",
+      "name": "FIREFISH",
+      "evidence_status": "accepted_indirect",
+      "role": "The G-BA used the unadjusted sensitivity comparison cautiously because the matching-adjusted analysis lacked adequate covariate justification.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Symptomatic infants with two SMN2 copies",
+        "data_cutoff": null,
+        "intervention": "Oral risdiplam plus supportive care",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Proportion able to sit unsupported after 12 months"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Time to death or permanent ventilation",
+          "population": "Unadjusted FIREFISH part 1 cohort 2 and part 2 versus SHINE-ENDEAR",
+          "timing": "Two years after last enrolment versus 27 August 2019",
+          "intervention": "9/58 (15.5%)",
+          "control": "40/81 (49.4%)",
+          "contrast": "Hazard ratio 0.24 (95% CI 0.09–0.44)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-01"
+          ]
+        },
+        {
+          "endpoint": "Time to permanent ventilation",
+          "population": "Unadjusted FIREFISH part 1 cohort 2 and part 2 versus SHINE-ENDEAR",
+          "timing": "Two years after last enrolment versus 27 August 2019",
+          "intervention": "4/58 (6.9%)",
+          "control": "24/81 (29.6%)",
+          "contrast": "Hazard ratio 0.18 (95% CI 0.04–0.40)",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33626251/",
+        "publication_title": "Risdiplam in Type 1 Spinal Muscular Atrophy.",
+        "registry_id": "NCT02913482",
+        "registry": "https://clinicaltrials.gov/study/NCT02913482",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ENDEAR and SHINE extension",
+      "name": "ENDEAR and SHINE extension",
+      "evidence_status": "accepted_indirect",
+      "role": "Only the original nusinersen arm contributed to the cross-study comparison.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind in ENDEAR",
+        "single_arm": false,
+        "eligibility": "Symptomatic infants aged ≤7 months with two SMN2 copies",
+        "data_cutoff": "2019-08-27",
+        "intervention": "Intrathecal nusinersen plus supportive care",
+        "trial_control_arms": [
+          "Sham plus supportive care in ENDEAR"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10,
+            12
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SUNFISH",
+      "name": "SUNFISH",
+      "evidence_status": "accepted_direct",
+      "role": "Risdiplam versus supportive care informatively addressed only type 3 when intrathecal treatment was unsuitable.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Nonambulant patients aged 2–25 with type 2 or 3 disease",
+        "data_cutoff": null,
+        "intervention": "Risdiplam plus supportive care",
+        "trial_control_arms": [
+          "Placebo plus supportive care"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change in MFM-32 total score at month 12"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Revised Upper Limb Module (RULM) change",
+          "population": "SUNFISH part 2, all nonambulant patients with type 3",
+          "timing": "Month 12",
+          "intervention": "+1.7 (n = 34)",
+          "control": "−0.5 (n = 15)",
+          "contrast": "Mean difference 2.19 (95% CI 0.71–3.67), Hedges’ g 0.91 (95% CI 0.28–1.53)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                17
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-04"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Skin and subcutaneous tissue disorders",
+          "population": "SUNFISH part 2, all nonambulant patients with type 3",
+          "timing": "Month 12",
+          "intervention": "8/36 (22.2%)",
+          "control": "0/16 (0%)",
+          "contrast": "p = 0.044",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                18
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-05-01-D-663-04"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14,
+            15,
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36735057/",
+        "publication_title": "Two-year efficacy and safety of risdiplam in patients with type 2 or non-ambulant type 3 spinal muscular atrophy (SMA).",
+        "registry_id": "NCT02908685",
+        "registry": "https://clinicaltrials.gov/study/NCT02908685",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "EMBRACE",
+      "name": "EMBRACE",
+      "evidence_status": "excluded",
+      "role": "Unmatched populations for arm comparison and unsuitable age and disease duration for type 2 linkage.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Nusinersen",
+        "trial_control_arms": [
+          "Sham"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33501671/",
+        "publication_title": "Safety and efficacy of nusinersen in spinal muscular atrophy: The EMBRACE study.",
+        "registry_id": "NCT02462759",
+        "registry": "https://clinicaltrials.gov/study/NCT02462759",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CHERISH",
+      "name": "CHERISH",
+      "evidence_status": "excluded",
+      "role": "Age and disease duration differed from SUNFISH.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Nusinersen",
+        "trial_control_arms": [
+          "Sham"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/29443664/",
+        "publication_title": "Nusinersen versus Sham Control in Later-Onset Spinal Muscular Atrophy.",
+        "registry_id": "NCT02292537",
+        "registry": "https://clinicaltrials.gov/study/NCT02292537",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CS3A",
+      "name": "CS3A",
+      "evidence_status": "excluded",
+      "role": "Rejected in the additional study screen for population or dose incompatibility.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Nusinersen",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/27939059/",
+        "publication_title": "Treatment of infantile-onset spinal muscular atrophy with nusinersen: a phase 2, open-label, dose-escalation study.",
+        "registry_id": "NCT01839656",
+        "registry": "https://clinicaltrials.gov/study/NCT01839656",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "JEWELFISH",
+      "name": "JEWELFISH",
+      "evidence_status": "excluded",
+      "role": "Previously treated participants.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Risdiplam",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            14
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT03032172",
+        "registry": "https://clinicaltrials.gov/study/NCT03032172",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-01",
+      "comparator": "Nusinersen",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": 94166.44,
+        "high": 313888.14,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Nusinersen",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Nusinersen 1. Jahr",
+            "label_de": "Nusinersen 1. Jahr",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 566745.01,
+            "low": null,
+            "high": null,
+            "value_de": "566 745,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Nusinersen Folgejahre",
+            "label_de": "Nusinersen Folgejahre",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 261574.62,
+            "low": null,
+            "high": null,
+            "value_de": "261 574,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-02",
+      "comparator": "Nusinersen",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": 94166.44,
+        "high": 313888.14,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Nusinersen",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Nusinersen 1. Jahr",
+            "label_de": "Nusinersen 1. Jahr",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 566745.01,
+            "low": null,
+            "high": null,
+            "value_de": "566 745,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Nusinersen Folgejahre",
+            "label_de": "Nusinersen Folgejahre",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 261574.62,
+            "low": null,
+            "high": null,
+            "value_de": "261 574,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-03",
+      "comparator": "Physician’s choice of nusinersen or best supportive care",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician’s choice of nusinersen or best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Nusinersen 1. Jahr",
+            "label_de": "Nusinersen 1. Jahr",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 566745.01,
+            "low": null,
+            "high": null,
+            "value_de": "566 745,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Nusinersen Folgejahre",
+            "label_de": "Nusinersen Folgejahre",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 261574.62,
+            "low": null,
+            "high": null,
+            "value_de": "261 574,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-04",
+      "comparator": "Best supportive care",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 10,
+        "options": [
+          {
+            "line_index": 10,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-05",
+      "comparator": "Nusinersen",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": 94166.44,
+        "high": 313888.14,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Nusinersen",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Nusinersen 1. Jahr",
+            "label_de": "Nusinersen 1. Jahr",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 566745.01,
+            "low": null,
+            "high": null,
+            "value_de": "566 745,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Nusinersen Folgejahre",
+            "label_de": "Nusinersen Folgejahre",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 261574.62,
+            "low": null,
+            "high": null,
+            "value_de": "261 574,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-05-01-D-663-06",
+      "comparator": "Physician’s choice of nusinersen or best supportive care",
+      "currency": "EUR",
+      "price_date": "2021-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Risdiplam",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Risdiplam",
+            "label_de": "Risdiplam",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 94166.44,
+            "high": 313888.14,
+            "value_de": "94 166,44 € - 313 888,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician’s choice of nusinersen or best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Nusinersen 1. Jahr",
+            "label_de": "Nusinersen 1. Jahr",
+            "subheading_de": null,
+            "period_de": "1. Jahr",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 566745.01,
+            "low": null,
+            "high": null,
+            "value_de": "566 745,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Nusinersen Folgejahre",
+            "label_de": "Nusinersen Folgejahre",
+            "subheading_de": null,
+            "period_de": "Folgejahre",
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 261574.62,
+            "low": null,
+            "high": null,
+            "value_de": "261 574,62 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-09-15",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            24,
+            25,
+            26,
+            28
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b",
+        "d1"
+      ],
+      "population_de": "Patientengruppe a, b und d1",
+      "alternative_de": "Risdiplam",
+      "label_de": "Risdiplam",
+      "subheading_de": null,
+      "row_de": "Risdiplam                                        94 166,44 € - 313 888,14 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 94166.44,
+      "high": 313888.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "94 166,44 € - 313 888,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-01",
+        "DE-GBA-2021-05-01-D-663-02",
+        "DE-GBA-2021-05-01-D-663-05"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b",
+        "d1"
+      ],
+      "population_de": "Patientengruppe a, b und d1",
+      "alternative_de": "Nusinersen 1. Jahr",
+      "label_de": "Nusinersen 1. Jahr",
+      "subheading_de": null,
+      "row_de": "Nusinersen 1. Jahr                               566 745,01 €",
+      "row_type": "price_line",
+      "amount": 566745.01,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "566 745,01 €",
+      "unit": "per_patient_per_year",
+      "period_de": "1. Jahr",
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-01",
+        "DE-GBA-2021-05-01-D-663-02",
+        "DE-GBA-2021-05-01-D-663-05"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b",
+        "d1"
+      ],
+      "population_de": "Patientengruppe a, b und d1",
+      "alternative_de": "Nusinersen Folgejahre",
+      "label_de": "Nusinersen Folgejahre",
+      "subheading_de": null,
+      "row_de": "Nusinersen Folgejahre                            261 574,62 €",
+      "row_type": "price_line",
+      "amount": 261574.62,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "261 574,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Folgejahre",
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-01",
+        "DE-GBA-2021-05-01-D-663-02",
+        "DE-GBA-2021-05-01-D-663-05"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": "Risdiplam",
+      "label_de": "Risdiplam",
+      "subheading_de": null,
+      "row_de": "Risdiplam                                        94 166,44 € - 313 888,14 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 94166.44,
+      "high": 313888.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "94 166,44 € - 313 888,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-03",
+        "DE-GBA-2021-05-01-D-663-06"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-03",
+        "DE-GBA-2021-05-01-D-663-06"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": "Nusinersen 1. Jahr",
+      "label_de": "Nusinersen 1. Jahr",
+      "subheading_de": null,
+      "row_de": "Nusinersen 1. Jahr                               566 745,01 €",
+      "row_type": "price_line",
+      "amount": 566745.01,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "566 745,01 €",
+      "unit": "per_patient_per_year",
+      "period_de": "1. Jahr",
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-03",
+        "DE-GBA-2021-05-01-D-663-06"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": "Nusinersen Folgejahre",
+      "label_de": "Nusinersen Folgejahre",
+      "subheading_de": null,
+      "row_de": "Nusinersen Folgejahre                            261 574,62 €",
+      "row_type": "price_line",
+      "amount": 261574.62,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "261 574,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Folgejahre",
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-03",
+        "DE-GBA-2021-05-01-D-663-06"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-03",
+        "DE-GBA-2021-05-01-D-663-06"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c2"
+      ],
+      "population_de": "Patientengruppe c2",
+      "alternative_de": "Risdiplam",
+      "label_de": "Risdiplam",
+      "subheading_de": null,
+      "row_de": "Risdiplam                                        94 166,44 € - 313 888,14 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 94166.44,
+      "high": 313888.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "94 166,44 € - 313 888,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-04"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "c2"
+      ],
+      "population_de": "Patientengruppe c2",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-04"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c2"
+      ],
+      "population_de": "Patientengruppe c2",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care                             patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-05-01-D-663-04"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 10
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b",
+        "d1"
+      ],
+      "population_de": "Patientengruppe a, b und d1",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:            nicht quantifizierbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht quantifizierbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b",
+        "d1"
+      ],
+      "population_de": "Patientengruppe a, b und d1",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:            nicht quantifizierbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht quantifizierbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:            nicht quantifizierbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht quantifizierbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "c1",
+        "d2"
+      ],
+      "population_de": "Patientengruppe c1 und d2",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:            nicht quantifizierbar",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht quantifizierbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 25,
+        "table_layout_de": "Verbrauch:"
+      },
+      {
+        "pdf_page": 26,
+        "table_layout_de": " Bezeichnung der      Dosierung/ Dosis/         Verbrauch      Behand-      Jahresdurchs\n Therapie             Anwendung Patient/        nach           lungstage/   chnitts-\n                                 Behand-        Wirkstärke/    Patient/     verbrauch\n                                 lungstag       Behandlungs-   Jahr         nach\n                                 e              tag                         Wirkstärke\n\n Zu bewertendes Arzneimittel\n Risdiplam            0,2 mg/kg = 1,5 mg -      1 x 1,5 mg -   365          547,5 mg -\n                      1,52 mg -\n\n                      5 mg          5 mg        1 x 5 mg                    1 825 mg\n\n Patientengruppe c1, 2 und d2\n Best-Supportive-     patientenindividuell unterschiedlich\n Care\n\n Zweckmäßige Vergleichstherapie\n Patientengruppe a, b und d1\n\n Nusinersen           12 mg         12 mg       1 x 12 mg      6,5          6,5 x 12 mg\n 1. Jahr\n\n Nusinersen           12 mg         12 mg       1 x 12 mg      3            3 x 12 mg\n Folgejahre\n Patientengruppe c1 und d2\n\n Nusinersen           12 mg         12 mg       1 x 12 mg      6,5          6,5 x 12 mg\n 1. Jahr\n\n Nusinersen           12 mg         12 mg       1 x 12 mg      3            3 x 12 mg\n Folgejahre\n\n Best-Supportive-     patientenindividuell unterschiedlich\n Care\n\n Patientengruppe c2\n\n Best-Supportive-     patientenindividuell unterschiedlich\n Care"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2021-09-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2021-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-09-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. September 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              27
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading_with_multiple_periods",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Nusinersen Folgejahre 261 574,62 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Nusinersen Folgejahre 261 574,62 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Risdiplam 1 x täglich 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nusinersen Tag 0, 14, 28, 63, ab 6,5 1 6,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nusinersen alle 4 Monate 3 1 3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre Patientengruppe c1 und d2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nusinersen Tag 0, 14, 28, 63, ab 6,5 1 6,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nusinersen alle 4 Monate 3 1 3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre Best-Supportive- patientenindividuell unterschiedlich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              25
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre Patientengruppe c1 und d2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre Best-Supportive- patientenindividuell unterschiedlich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              26
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Art der Leistung Kosten pro Behandlung Anzahl/Patient pro Kosten/Patient pro Lumbalpunktion Jahr Jahr",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              28
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "subsequent_year"
+        ],
+        "anchor_de": "Folgejahre Nicht quantifizierbar 3 Nicht quantifizierbar",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              28
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          24,
+          25,
+          26,
+          28
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": true,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "680-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-05-01-D-663-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-05-01-D-663-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine relevanten Unterschiede",
+            "statement_de": "Keine relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Nicht-Unterlegenheit unter Berücksichtigung von Daten aus einem Vergleich einzelner Arme aus verschiedenen Studien",
+            "statement_de": "Nicht-Unterlegenheit unter Berücksichtigung von Daten aus einem Vergleich einzelner Arme aus verschiedenen Studien",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ erwarteter Vorteil der oralen Gabe gegenüber einer intrathekalen Injektion",
+            "statement_de": "erwarteter Vorteil der oralen Gabe gegenüber einer intrathekalen Injektion",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-05-01-D-663-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 2",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-05-01-D-663-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D006",
+        "group_label": "c1",
+        "group_id": "DE-GBA-2021-05-01-D-663-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "c1) Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 3, für die die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D007",
+        "group_label": "c1",
+        "group_id": "DE-GBA-2021-05-01-D-663-03",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b",
+            "text_de": "Mortalität n.b Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b",
+            "text_de": "Morbidität n.b Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b",
+            "text_de": "Nebenwirkungen n.b Es liegen keine bewertbaren Daten vor",
+            "statement_de": "Es liegen keine bewertbaren Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D008",
+        "group_label": "c2",
+        "group_id": "DE-GBA-2021-05-01-D-663-04",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "c2) Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-SMA Typ 3, für die die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D009",
+        "group_label": "c2",
+        "group_id": "DE-GBA-2021-05-01-D-663-04",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine relevanten Unterschiede",
+            "statement_de": "Keine relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil bei der motorischen Funktion der oberen Extremitäten unter Berücksichtigung von Ergebnissen für die Gesamtpopulation der Patientinnen und Patienten mit 5q-SMA Typ 3",
+            "statement_de": "Vorteil bei der motorischen Funktion der oberen Extremitäten unter Berücksichtigung von Ergebnissen für die Gesamtpopulation der Patientinnen und Patienten mit 5q-SMA Typ 3",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt keine relevanten Unterschiede",
+            "statement_de": "Insgesamt keine relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D010",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "RCT-Studie SUNFISH (Datenschnitt 06.09.2019 2): Risdiplam + BSC vs. Placebo + BSC",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ]
+      },
+      {
+        "section_id": "680-D011",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "680-D012",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "mortalitäta",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "680-D013",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ],
+        "instrument_mentions": [
+          "and (EQ-5D 21 4,3 (2,8) 8 2,1 (4,3)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "680-D014",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Die gesundheitsbezogene Lebensqualität wurde in der Studie nicht erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "680-D015",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "SUEs keine verwertbaren Datenj"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "UEs (ergänzend 36 33 (91,7) 16 15 (93,8) –",
+            "line": 16,
+            "page": 7
+          }
+        ],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "680-D016",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. operationalisiert über die in der Studie aufgetretenen UEs Grad 5 (UEs, die zum Tode führen)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "c2"
+        ]
+      },
+      {
+        "section_id": "680-D017",
+        "group_label": "d1",
+        "group_id": "DE-GBA-2021-05-01-D-663-05",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "d1) präsymptomatische Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D018",
+        "group_label": "d1",
+        "group_id": "DE-GBA-2021-05-01-D-663-05",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D019",
+        "group_label": "d2",
+        "group_id": "DE-GBA-2021-05-01-D-663-06",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "d2) präsymptomatische Patientinnen und Patienten ab einem Alter von 2 Monaten mit 5q-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "680-D020",
+        "group_label": "d2",
+        "group_id": "DE-GBA-2021-05-01-D-663-06",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "680-D013",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 51,
+        "mention_de": "and (EQ-5D 21 4,3 (2,8) 8 2,1 (4,3)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/680/",
+      "sha256": "9121ad0680773572542fa91742b7ccfbf8c974929fbf80626d9d3397d049055e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5065/2021-10-21_AM-RL-XII_Risdiplam_D-663_BAnz.pdf",
+      "sha256": "0398abc1f128e56df94ab71dfccce51978fc47b9bd6a8e14fa25b6a24daf6630",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-7949/2021-10-21_AM-RL-XII_Risdiplam_D-663_TrG.pdf",
+      "sha256": "7bd941392eb3c9f01b8c0c7aeb5c70a5bd69a9e3f03df3bb582ee5cf2b08f5d9",
+      "pages": 29
+    }
+  }
+}

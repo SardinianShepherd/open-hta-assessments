@@ -1,0 +1,2938 @@
+{
+  "record_id": "DE-GBA-2021-07-01-D-707",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adults with untreated unresectable malignant pleural mesothelioma",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Opdivo",
+    "active_substance": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA",
+    "metadata_source": "procedure",
+    "active_substance_de": "Nivolumab"
+  },
+  "indication": {
+    "population": "Adults with untreated unresectable malignant pleural mesothelioma",
+    "approved_wording_de": "Opdivo ist in Kombination mit Ipilimumab für die Erstlinientherapie des nicht-resezierbaren malignen Pleuramesothelioms bei Erwachsenen indiziert.",
+    "decision_scope_de": "• Siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Nivolumab (Neues Anwendungsgebiet: Malignes Pleuramesotheliom, Erstlinie, Kombination mit Ipilimumab)",
+    "disease": "Malignant pleural mesothelioma",
+    "regimen": "Nivolumab plus ipilimumab",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2021-07-01-D-707",
+    "decision_date": "2021-12-16",
+    "procedure_start": "2021-07-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5175/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "16.12.2021",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with untreated unresectable malignant pleural mesothelioma of epithelioid histology",
+      "agency_comparators": [
+        {
+          "name": "Treatment at physician discretion",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 160 patients across both histologies.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 160,
+          "high": 160,
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-01",
+            "DE-GBA-2021-07-01-D-707-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "CA209-743"
+      ],
+      "lead_trial_ids": [
+        "CA209-743"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Shorter safety observation on chemotherapy",
+          "No direct quality of life measure"
+        ],
+        "decision_drivers": [
+          "Symptom advantage offset by serious toxicity",
+          "No clear survival benefit"
+        ],
+        "decision_rationale": "Survival differed by histology (interaction p = 0.003). At the April 2020 cut for epithelioid disease, deaths on nivolumab plus ipilimumab were 157/236 (66.5%), median 18.73 months versus 164/235 (69.8%), median 16.23 months on pemetrexed with platinum, hazard ratio 0.85 (95% CI 0.68–1.06), p = 0.151.\n\nAcross both histologies, sustained 15-point deterioration in the LCSS-Meso symptom index was delayed, hazard ratio 0.58 (95% CI 0.39–0.86), p = 0.006. Health status showed no significant advantage in epithelioid disease. Quality of life was not measured.\n\nSerious events affected 131/233 (56.2%) versus 53/219 (24.2%), hazard ratio 1.98 (95% CI 1.42–2.76), p < 0.001. Shorter chemotherapy observation limits the time comparison to roughly eight months after randomisation.\n\nThe symptom advantage did not outweigh excess serious events without a clear survival gain. The G-BA found added benefit unproven.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Histology-specific survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Clinical observations",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Treatment at physician discretion",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-07-01-D-707-01",
+      "label": "a",
+      "population_de": "Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "agency_comparator_de": "• Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Nivolumab in Kombination mit Ipilimumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil bezüglich Symptomatik",
+          "statement_de": "Vorteil bezüglich Symptomatik",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓↓",
+          "text_de": "Nebenwirkungen ↓↓ Nachteil im Endpunkt SUE; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+          "statement_de": "Nachteil im Endpunkt SUE; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with untreated unresectable malignant pleural mesothelioma of non-epithelioid histology",
+      "agency_comparators": [
+        {
+          "name": "Treatment at physician discretion",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Approximately 160 patients across both histologies.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 160,
+          "high": 160,
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-01",
+            "DE-GBA-2021-07-01-D-707-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "CA209-743"
+      ],
+      "lead_trial_ids": [
+        "CA209-743"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Shorter safety observation on chemotherapy",
+          "No direct quality of life measure"
+        ],
+        "decision_drivers": [
+          "Substantial survival advantage",
+          "Delayed deterioration in symptoms and health"
+        ],
+        "decision_rationale": "Survival differed by histology (interaction p = 0.003). At the April 2020 cut for non-epithelioid disease, deaths on nivolumab plus ipilimumab were 43/67 (64.2%), median 16.89 months versus 55/67 (82.1%), median 8.80 months on pemetrexed with platinum, hazard ratio 0.46 (95% CI 0.31–0.70), p < 0.001.\n\nAcross both histologies, sustained 15-point deterioration in the LCSS-Meso symptom index was delayed, hazard ratio 0.58 (95% CI 0.39–0.86), p = 0.006. In non-epithelioid disease, sustained seven-point EQ-5D VAS deterioration also occurred later, median 21.52 versus 8.02 months, hazard ratio 0.37 (95% CI 0.22–0.62), p < 0.001.\n\nSerious events affected 32/67 (47.8%) versus 24/65 (36.9%), hazard ratio 1.13 (95% CI 0.65–1.97), p = 0.665. Shorter chemotherapy observation limits the time comparison to roughly eight months after randomisation.\n\nLow bias for survival and supportive morbidity results yielded an indication of considerable added benefit without a net safety disadvantage.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Histology-specific survival",
+            "evidence_paths": [
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Clinical observations",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen.",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Treatment at physician discretion",
+        "comparative_endpoint_status": {
+          "mortality": "Advantage",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2021-07-01-D-707-02",
+      "label": "b",
+      "population_de": "Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie",
+      "agency_comparator_de": "• Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Nivolumab in Kombination mit Ipilimumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+          "statement_de": "Vorteil im Gesamtüberleben",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile bezüglich Symptomatik und im Endpunkt Gesundheitszustand",
+          "statement_de": "Vorteile bezüglich Symptomatik und im Endpunkt Gesundheitszustand",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+          "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CA209-743",
+      "name": "CA209-743",
+      "evidence_status": "accepted_direct",
+      "role": "Survival and serious events differed by histology. The symptom estimate was shared.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open",
+        "single_arm": false,
+        "eligibility": "Adults with untreated unresectable malignant pleural mesothelioma, ECOG 0–1",
+        "data_cutoff": "2020-04-03",
+        "intervention": "Nivolumab plus ipilimumab",
+        "trial_control_arms": [
+          "Pemetrexed with cisplatin or carboplatin"
+        ],
+        "randomised_n": 605,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "epithelioid",
+          "timing": "3 April 2020",
+          "intervention": "157/236 (66.5%), median 18.73 months",
+          "control": "164/235 (69.8%), median 16.23 months",
+          "contrast": "Hazard ratio 0.85 (95% CI 0.68–1.06), p = 0.151",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-01"
+          ]
+        },
+        {
+          "endpoint": "Overall survival",
+          "population": "non-epithelioid",
+          "timing": "3 April 2020",
+          "intervention": "43/67 (64.2%), median 16.89 months",
+          "control": "55/67 (82.1%), median 8.80 months",
+          "contrast": "Hazard ratio 0.46 (95% CI 0.31–0.70), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to serious adverse event excluding progression",
+          "population": "epithelioid safety set",
+          "timing": "Approximately the first eight months after randomisation",
+          "intervention": "131/233 (56.2%)",
+          "control": "53/219 (24.2%)",
+          "contrast": "Hazard ratio 1.98 (95% CI 1.42–2.76), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-01"
+          ]
+        },
+        {
+          "endpoint": "Time to serious adverse event excluding progression",
+          "population": "non-epithelioid safety set",
+          "timing": "Approximately the first eight months after randomisation",
+          "intervention": "32/67 (47.8%)",
+          "control": "24/65 (36.9%)",
+          "contrast": "Hazard ratio 1.13 (95% CI 0.65–1.97), p = 0.665",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Sustained deterioration of at least 15 points on the LCSS-Meso five-item symptom index",
+          "population": "Both histologies combined",
+          "timing": "Through progression on chemotherapy or treatment end on immunotherapy, with visits planned at 30 and 120 days after last dose",
+          "intervention": "64/303 (21.1%)",
+          "control": "59/302 (19.5%)",
+          "contrast": "Hazard ratio 0.58 (95% CI 0.39–0.86), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-01",
+            "DE-GBA-2021-07-01-D-707-02"
+          ],
+          "population_scope": "shared_evidence_see_analysis_population"
+        },
+        {
+          "endpoint": "Sustained EQ-5D VAS deterioration by ≥7 points",
+          "population": "non-epithelioid",
+          "timing": "3 April 2020",
+          "intervention": "24/67 (35.8%), median 21.52 months",
+          "control": "38/67 (56.7%), median 8.02 months",
+          "contrast": "Hazard ratio 0.37 (95% CI 0.22–0.62), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2021-07-01-D-707-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33485464/",
+        "publication_title": "First-line nivolumab plus ipilimumab in unresectable malignant pleural mesothelioma (CheckMate 743): a multicentre, randomised, open-label, phase 3 trial.",
+        "registry_id": "NCT02899299",
+        "registry": "https://clinicaltrials.gov/study/NCT02899299",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2021-07-01-D-707-01",
+      "comparator": "Treatment at physician discretion",
+      "currency": "EUR",
+      "price_date": "2021-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Nivolumab plus ipilimumab",
+        "amount": 143030.78,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Nivolumab",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 79855.56,
+            "low": null,
+            "high": null,
+            "value_de": "79 855,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ Ipilimumab",
+            "label_de": "+ Ipilimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 63175.22,
+            "low": null,
+            "high": null,
+            "value_de": "63 175,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 143030.78,
+            "low": null,
+            "high": null,
+            "value_de": "143 030,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Treatment at physician discretion",
+        "amount": 11220.74,
+        "low": null,
+        "high": null,
+        "headline_line_index": 5,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2007.44,
+            "low": null,
+            "high": null,
+            "value_de": "2 007,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 9213.3,
+            "low": null,
+            "high": null,
+            "value_de": "9 213,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11220.74,
+            "low": null,
+            "high": null,
+            "value_de": "11 220,74 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16,
+            19
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2021-07-01-D-707-02",
+      "comparator": "Treatment at physician discretion",
+      "currency": "EUR",
+      "price_date": "2021-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Nivolumab plus ipilimumab",
+        "amount": 143030.78,
+        "low": null,
+        "high": null,
+        "headline_line_index": 8,
+        "options": [
+          {
+            "line_index": 6,
+            "alternative_de": "Nivolumab",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 79855.56,
+            "low": null,
+            "high": null,
+            "value_de": "79 855,56 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "+ Ipilimumab",
+            "label_de": "+ Ipilimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 63175.22,
+            "low": null,
+            "high": null,
+            "value_de": "63 175,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 143030.78,
+            "low": null,
+            "high": null,
+            "value_de": "143 030,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Treatment at physician discretion",
+        "amount": 11220.74,
+        "low": null,
+        "high": null,
+        "headline_line_index": 11,
+        "options": [
+          {
+            "line_index": 9,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2007.44,
+            "low": null,
+            "high": null,
+            "value_de": "2 007,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 9213.3,
+            "low": null,
+            "high": null,
+            "value_de": "9 213,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "price_date": "2021-12-01",
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11220.74,
+            "low": null,
+            "high": null,
+            "value_de": "11 220,74 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16,
+            19
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "Nivolumab",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                               79 855,56 €",
+      "row_type": "price_line",
+      "amount": 79855.56,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "79 855,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "+ Ipilimumab",
+      "label_de": "+ Ipilimumab",
+      "subheading_de": null,
+      "row_de": "+ Ipilimumab                                            63 175,22 €",
+      "row_type": "price_line",
+      "amount": 63175.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "63 175,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                                  143 030,78 €",
+      "row_type": "published_total",
+      "amount": 143030.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "143 030,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                               2 007,44 €",
+      "row_type": "price_line",
+      "amount": 2007.44,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2 007,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                              9 213,30 €",
+      "row_type": "price_line",
+      "amount": 9213.3,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "9 213,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                                  11 220,74 €",
+      "row_type": "published_total",
+      "amount": 11220.74,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 220,74 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "Nivolumab",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                        79 855,56 €",
+      "row_type": "price_line",
+      "amount": 79855.56,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "79 855,56 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "+ Ipilimumab",
+      "label_de": "+ Ipilimumab",
+      "subheading_de": null,
+      "row_de": "+ Ipilimumab                                     63 175,22 €",
+      "row_type": "price_line",
+      "amount": 63175.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "63 175,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           143 030,78 €",
+      "row_type": "published_total",
+      "amount": 143030.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "143 030,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                        2 007,44 €",
+      "row_type": "price_line",
+      "amount": 2007.44,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2 007,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                       9 213,30 €",
+      "row_type": "price_line",
+      "amount": 9213.3,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "9 213,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           11 220,74 €",
+      "row_type": "published_total",
+      "amount": 11220.74,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 220,74 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2021-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2021-07-01-D-707-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 11
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed 2",
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen                    455,34 € - 595,97 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 455.34,
+      "high": 595.97,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "455,34 € - 595,97 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab          Herstellung bei parenteralen          71 €         1           17,4                 1 235,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 27,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ipilimumab         Herstellung bei parenteralen          71 €         1           8,7                  617,70 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10,
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin          Zuschlag für die Herstellung          81 €         1           17,4                 1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 34,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider Tumorhistologie; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pemetrexed         Zuschlag für die Herstellung          81 €         1           17,4                 1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 37,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10,
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe: - Cisplatin in Kombination mit Pemetrexed2",
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen             455,34 € - 595,97 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 455.34,
+      "high": 595.97,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "455,34 € - 595,97 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab        Herstellung bei parenteralen     71 €        1         17,4                1 235,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ipilimumab       Herstellung bei parenteralen     71 €        1         8,7                 617,70 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "intervention",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin        Zuschlag für die Herstellung     81 €        1         17,4                1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht epitheloider Tumorhistologie; Erstlinientherapie 2 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in Kombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für die vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab sind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pemetrexed       Zuschlag für die Herstellung     81 €        1         17,4                1 409,40 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "original_role": "comparator",
+      "role_basis": "named_ingredient_in_one_cost_arm"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2017 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,90 m² (Berechnung nach Du Bois 1916). 6\n\n Bezeichnung der           Dosierung/ Dosis/                 Verbrauch             Behand-        Jahresdurchsc\n Therapie                  Anwendung Patient/                nach                  lungstag       hnitts-\n                                      Behand-                Wirkstärke/           e/             verbrauch\n                                      lungstag               Behandlungs-          Patient/       nach\n                                      e                      tag                   Jahr           Wirkstärke\n\n Zu bewertendes Arzneimittel\n Nivolumab                 360 mg             360 mg         2 x 100 mg            17,4           34,8 x 100 mg\n                                                             +                                    +\n                                                             4 x 40 mg                            69,6 x 40 mg\n + Ipilimumab              1 mg/kg KG         77 mg          2 x 50 mg             8,7            17,4 x 50 mg\n                           = 77 mg\n\n Zweckmäßige Vergleichstherapie\n Patientenpopulation a) und b)\n Therapie nach ärztlicher Maßgabe:\n    - Cisplatin in Kombination mit Pemetrexed5\n\n\n5 Es werden nur für Cisplatin in Kombination mit Pemetrexed Kosten dargestellt. Daneben stellen auch Carboplatin in\nKombination mit Pemetrexed und Cisplatin in Kombination mit Pemetrexed und Bevacizumab geeignete Komparatoren für\ndie vorliegende Nutzenbewertung im Rahmen einer Therapie nach ärztlicher Maßgabe dar. Carboplatin und Bevacizumab\nsind jedoch im vorliegenden Anwendungsgebiet nicht zugelassen, weshalb keine Kosten für diese Regime dargestellt werden.\n6 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": " Bezeichnung der          Dosierung/ Dosis/           Verbrauch         Behand-     Jahresdurchsc\n Therapie                 Anwendung Patient/          nach              lungstag    hnitts-\n                                     Behand-          Wirkstärke/       e/          verbrauch\n                                     lungstag         Behandlungs-      Patient/    nach\n                                     e                tag               Jahr        Wirkstärke\n Cisplatin                75 mg/m²          142,5 mg 1 x 100 mg         17,4        17,4 x 100 mg\n                          = 142,5 mg                 +                              +\n                                                     1 x 50 mg                      17,4 x 50 mg\n Pemetrexed               500 mg/m²         950 mg    2 x 500 mg        17,4        34,8 x 500 mg\n                          = 950 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2021-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2021-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2021-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2021-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2021)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2021-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2021).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2021-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2021",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kombinationstherapie mit Ipilimumab 360 mg alle 21 Tage, die Dosierung von Ipilimumab 1 mg/kg alle 42 Tage.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "mg/kg alle 42 Tage.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "mg/m² Körperoberfläche (KOF) alle 21 Tage, die Dosierung von Cisplatin 75 mg/m² KOF ebenfalls alle 21 Tage.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "ebenfalls alle 21 Tage.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nivolumab 1 x pro 21-Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Ipilimumab 1 x pro 42-Tage 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 1 x pro 21-Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed 1 x pro 21-Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "3 Zyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          19
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "712-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-07-01-D-707-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-07-01-D-707-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil bezüglich Symptomatik",
+            "statement_de": "Vorteil bezüglich Symptomatik",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓↓",
+            "text_de": "Nebenwirkungen ↓↓ Nachteil im Endpunkt SUE; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+            "statement_de": "Nachteil im Endpunkt SUE; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-07-01-D-707-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-07-01-D-707-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben",
+            "statement_de": "Vorteil im Gesamtüberleben",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile bezüglich Symptomatik und im Endpunkt Gesundheitszustand",
+            "statement_de": "Vorteile bezüglich Symptomatik und im Endpunkt Gesundheitszustand",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+            "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede; im Detail Vor- und Nachteile in einzelnen spezifischen UE",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D006",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-07-01-D-707-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1 Daten aus der Dossierbewertung des IQWiG (21-89) und dem Addendum (A21-141) sofern nicht anders indiziert.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2021-07-01-D-707-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und epitheloider",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D008",
+        "group_label": "b",
+        "group_id": "DE-GBA-2021-07-01-D-707-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit nicht-resezierbarem malignem Pleuramesotheliom und nicht",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "712-D009",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "b"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "712-D010",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "b"
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand (EQ-5D VAS) c"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "712-D011",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "b"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Nicht erhoben"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "712-D012",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen d",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "b"
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt) e",
+            "line": 18,
+            "page": 6
+          },
+          {
+            "text_de": "(ergänzend dargestellt) [1,22; 1,87]",
+            "line": 48,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": null,
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "712-D013",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "preceding_summary_labels": [
+          "a",
+          "b"
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "712-D010",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 22,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS) c",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/712/",
+      "sha256": "09e895258155a8cdaad8f5f79b9ec12d293b1423dde0ebddac0c33ad6f20ee35"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5175/2021-12-16_AM-RL-XII_Nivolumab_D-707_BAnz.pdf",
+      "sha256": "852721e9a6806bf300189d08c101f52b06a2cf21b1f8b618d0c44740cff5fc86",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-8108/2021-12-16_AM-RL-XII_Nivolumab_D-707_TrG.pdf",
+      "sha256": "88523b46a251061be8be8873643b390e0d02430679c9779dd9dff549f901d53b",
+      "pages": 21
+    }
+  }
+}
