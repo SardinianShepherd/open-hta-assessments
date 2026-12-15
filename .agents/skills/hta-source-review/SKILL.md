@@ -44,3 +44,15 @@ node scripts/source_review.cjs /work/draft.json /work/handoff.json /work/pdfs
 For an initial scan without a review file, run `node scripts/source_review.cjs --screen data/DE/assessments/*.json`. The scan returns exit code 1 if a known pattern needs attention. The original public pilot includes such examples. A scan that finds nothing leaves every claim subject to source review.
 
 The full handoff check reports `incomplete`, `revise`, `hold` or `awaiting_human_review`. Only the last exits successfully. Software checks the reported pass IDs, matching bytes, group coverage, page bounds and presence of anchors. It cannot prove reviewer independence, read the German passages or approve a release.
+
+## PDF checks for edited summaries
+
+Use [the offline PDF scanner](../../../scripts/source_review.py) with Python 3.10 or later and Poppler's `pdftotext`. This scanner checks the paired cost rows and linked outcomes of the edited German summaries. It does not accept raw source extracts with unpaired price lines.
+
+```sh
+python scripts/source_review.py --sources /work/sources --output /work/screens data/DE/assessments/*.json
+```
+
+Organise the source directory by the final number of the G-BA **procedure URL**. For example, the adult Blincyto procedure uses folder `1354` and code `D-1328`. Inside each folder keep `procedure.html`, `decision.pdf`, `reasons.pdf`, any applicable `amendment.pdf` and `amendment_reasons.pdf`, and `meta.json`. The metadata must contain the saved procedure number under `procedure.vorgangsnummer` and the original `sources` object. Acquire and hash the files before extraction. Preserve the original versions, as the live procedure page can change.
+
+The scanner compares the stored hashes with the original bytes, re-extracts PDF pages, checks group scope and looks for German ratings and printed cost amounts on cited pages. An amount can appear in the wrong column. Review the row, currency and period manually. Each output lists review prompts and pricing mentions. A successful run means all packets could be checked. Every packet still requires review. The scanner's canonical JSON fingerprint helps compare record content. The separate handoff checker above requires the SHA-256 of the exact draft file bytes.

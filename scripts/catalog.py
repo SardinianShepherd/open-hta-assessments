@@ -11,7 +11,8 @@ import re
 from check_rationales import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = {"decision": "Decision", "reasons": "Reasons"}
+PAGES = {"decision": "Decision", "reasons": "Reasons",
+         "amendment": "Amendment", "amendment_reasons": "Amendment reasons"}
 
 
 def require(ok, message):
