@@ -1,0 +1,1436 @@
+{
+  "record_id": "DE-GBA-2024-09-15-D-1098",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Yselty",
+    "indication": "Adult women of reproductive age with moderate to severe symptoms of uterine fibroids",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Yselty",
+    "active_substance": "Linzagolix",
+    "company": "Theramex Ireland Limited",
+    "metadata_source": "procedure",
+    "active_substance_de": "Linzagolix"
+  },
+  "indication": {
+    "population": "Adult women of reproductive age with moderate to severe symptoms of uterine fibroids",
+    "approved_wording_de": "Yselty wird angewendet bei erwachsenen Frauen im gebärfähigen Alter zur Behandlung mäßiger bis starker Symptome von Uterusmyomen.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Linzagolix (Uterusmyom)",
+    "disease": "Symptomatic uterine fibroids",
+    "regimen": "Linzagolix",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-09-15-D-1098",
+    "decision_date": "2025-03-06",
+    "procedure_start": "2024-09-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7100/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yselty",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adult women of reproductive age with moderate to severe symptoms of uterine fibroids",
+      "agency_comparators": [
+        {
+          "name": "Individualised choice according to symptom type, severity and burden among relugolix/estradiol/norethisterone acetate, authorised progestogens if symptom control of heavy or prolonged menstruation suffices, and invasive treatment options",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 20160,
+        "high": 100840,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "PRIMROSE 1",
+        "PRIMROSE 2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No suitable direct or indirect comparison"
+        ],
+        "decision_drivers": [
+          "Placebo control without access to any required treatment"
+        ],
+        "decision_rationale": "PRIMROSE 1 and PRIMROSE 2 randomised women to linzagolix or placebo. Both trials prohibited all treatments in the individualised comparator throughout follow-up. Women could receive neither the specified hormonal treatments nor an invasive procedure according to symptom burden. The search also found no suitable indirect comparison.\n\nRemoving ulipristal acetate from the comparator after withdrawal of its EU authorisation did not change the evidence gap. The G-BA found no proven added benefit of linzagolix.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised choice according to symptom type, severity and burden among relugolix/estradiol/norethisterone acetate, authorised progestogens if symptom control of heavy or prolonged menstruation suffices, and invasive treatment options",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable comparison",
+          "morbidity": "No assessable comparison",
+          "health_related_quality_of_life": "No assessable comparison",
+          "adverse_effects": "No assessable comparison"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-09-15-D-1098-01",
+      "label": "a",
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "agency_comparator_de": "− Individualisierte Therapie unter Auswahl von: – einer symptomorientierten Behandlung: – Relugolix/Estradiol/Norethisteronacetat – Gestagene unter Beachtung des jeweiligen Zulassungsstatus (Für Patientinnen, für die eine symptomatische Behandlung der verlängerten und/oder starken Regelblutung (Menorrhagie, Hypermenorrhö) ausreichend ist.) – invasiven Behandlungsoptionen",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Linzagolix gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "PRIMROSE 1",
+      "name": "PRIMROSE 1",
+      "evidence_status": "excluded",
+      "role": "The placebo-controlled trial prohibited all options in the required individualised treatment strategy.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Linzagolix",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36116480/",
+        "publication_title": "Linzagolix with and without hormonal add-back therapy for the treatment of symptomatic uterine fibroids: two randomised, placebo-controlled, phase 3 trials.",
+        "registry_id": "NCT03070899",
+        "registry": "https://clinicaltrials.gov/study/NCT03070899",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "PRIMROSE 2",
+      "name": "PRIMROSE 2",
+      "evidence_status": "excluded",
+      "role": "The placebo-controlled trial prohibited all options in the required individualised treatment strategy.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Linzagolix",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36116480/",
+        "publication_title": "Linzagolix with and without hormonal add-back therapy for the treatment of symptomatic uterine fibroids: two randomised, placebo-controlled, phase 3 trials.",
+        "registry_id": "NCT03070951",
+        "registry": "https://clinicaltrials.gov/study/NCT03070951",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-09-15-D-1098-01",
+      "comparator": "Individualised choice according to symptom type, severity and burden among relugolix/estradiol/norethisterone acetate, authorised progestogens if symptom control of heavy or prolonged menstruation suffices, and invasive treatment options",
+      "currency": "EUR",
+      "price_date": "2025-02-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Linzagolix",
+        "amount": null,
+        "low": 1324.39,
+        "high": 1470.3,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Linzagolix",
+            "label_de": "Linzagolix",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1324.39,
+            "low": null,
+            "high": null,
+            "value_de": "1 324,39 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Estradiol/Norethisteronacetat",
+            "label_de": "Estradiol/Norethisteronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 145.91,
+            "low": null,
+            "high": null,
+            "value_de": "145,91 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 1324.39,
+            "high": 1470.3,
+            "value_de": "1 324,39 € – 1 470,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised choice according to symptom type, severity and burden among relugolix/estradiol/norethisterone acetate, authorised progestogens if symptom control of heavy or prolonged menstruation suffices, and invasive treatment options",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "symptomorientierten Behandlung",
+            "label_de": "Relugolix/Estradiol/Norethisteronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1140.28,
+            "low": null,
+            "high": null,
+            "value_de": "1 140,28 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "symptomorientierten Behandlung",
+            "label_de": "Chlormadinon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 47.81,
+            "high": 95.03,
+            "value_de": "47,81 € – 95,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "symptomorientierten Behandlung",
+            "label_de": "Levonorgestrel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 115.05,
+            "low": null,
+            "high": null,
+            "value_de": "115,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "symptomorientierten Behandlung",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 122.73,
+            "low": null,
+            "high": null,
+            "value_de": "122,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "invasive Behandlungsoptionen",
+            "label_de": "Hysterektomie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 4301.33,
+            "high": 5740.0,
+            "value_de": "4 301,33 € – 5 740,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "invasive Behandlungsoptionen",
+            "label_de": "Myomektomie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 3686.63,
+            "high": 5217.72,
+            "value_de": "3 686,63 € – 5 217,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "invasive Behandlungsoptionen",
+            "label_de": "Perkutan-transluminale Gefäßintervention",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 5479.73,
+            "low": null,
+            "high": null,
+            "value_de": "5 479,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "Linzagolix",
+      "label_de": "Linzagolix",
+      "subheading_de": null,
+      "row_de": "Linzagolix                                                                         1 324,39 €",
+      "row_type": "price_line",
+      "amount": 1324.39,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 324,39 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "Estradiol/Norethisteronacetat",
+      "label_de": "Estradiol/Norethisteronacetat",
+      "subheading_de": null,
+      "row_de": "Estradiol/Norethisteronacetat                                                        145,91 €",
+      "row_type": "price_line",
+      "amount": 145.91,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "145,91 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": null,
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                               1 324,39 € – 1 470,30 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 1324.39,
+      "high": 1470.3,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 324,39 € – 1 470,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "symptomorientierten Behandlung",
+      "label_de": "Relugolix/Estradiol/Norethisteronacetat",
+      "subheading_de": null,
+      "row_de": "Relugolix/Estradiol/Norethisteronacetat                                          1 140,28 €",
+      "row_type": "price_line",
+      "amount": 1140.28,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 140,28 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "symptomorientierten Behandlung",
+      "label_de": "Chlormadinon",
+      "subheading_de": null,
+      "row_de": "Chlormadinon                                                              47,81 € – 95,03 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 47.81,
+      "high": 95.03,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "47,81 € – 95,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "symptomorientierten Behandlung",
+      "label_de": "Levonorgestrel",
+      "subheading_de": null,
+      "row_de": "Levonorgestrel                                                                     115,05 €",
+      "row_type": "price_line",
+      "amount": 115.05,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "115,05 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "symptomorientierten Behandlung",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                                           122,73 €",
+      "row_type": "published_total",
+      "amount": 122.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "122,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "invasive Behandlungsoptionen",
+      "label_de": "Hysterektomie",
+      "subheading_de": null,
+      "row_de": "Hysterektomie                                                       4 301,33 € – 5 740,00 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 4301.33,
+      "high": 5740.0,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "4 301,33 € – 5 740,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "invasive Behandlungsoptionen",
+      "label_de": "Myomektomie",
+      "subheading_de": null,
+      "row_de": "Myomektomie                                                         3 686,63 € – 5 217,72 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 3686.63,
+      "high": 5217.72,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 686,63 € – 5 217,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "invasive Behandlungsoptionen",
+      "label_de": "Perkutan-transluminale Gefäßintervention",
+      "subheading_de": null,
+      "row_de": "Perkutan-transluminale Gefäßintervention                                         5 479,73 €",
+      "row_type": "price_line",
+      "amount": 5479.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "5 479,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-09-15-D-1098-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Frauen im gebärfähigen Alter mit mäßigen bis starken Symptomen von Uterusmyomen",
+      "alternative_de": "symptomorientierten Behandlung",
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                               7,68 €",
+      "row_type": "additional_service",
+      "amount": 7.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "7,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n    Bezeichnung der    Dosierung/       Dosis/          Verbrauch          Behand-       Jahresdurch-\n    Therapie           Anwendung        Patientin       nach               lungstage/    schnitts-\n                                        bzw. Patient/   Wirkstärke/        Patientin     verbrauch\n                                        Behand-         Behandlungs-       bzw.          nach\n                                        lungstage       tag                Patient/      Wirkstärke\n                                                                           Jahr\n\n    Zu bewertendes Arzneimittel\n                           100 mg          100 mg         1 x 100 mg                      365 x 100 mg\n    Linzagolix                               –                 –              365,0             –\n                           200 mg          200 mg         1 x 200 mg                      365 x 200 mg3\n                                                             1x                              365 x\n    E2/NETA            1 mg/0,5 mg       1 mg/0,5 mg                          365,0\n                                                         1 mg/0,5 mg                      1 mg/0,5 mg\n\n    Zweckmäßige Vergleichstherapie\n    symptomorientierten Behandlung\n    Relugolix/E2/         40 mg/           40 mg/         1 x 40 mg/                      365 x 40 mg/\n                                                                              365,0\n    NETA               1 mg/0,5 mg       1 mg/0,5 mg     1 mg/0,5 mg                      1 mg/0,5 mg\n                           2 mg             2 mg           1 x 2 mg                        130 x 2 mg\n    Chlormadinon             –                –                –              130,0            –\n                           4 mg             4 mg           2 x 2 mg                        260 x 2 mg\n                                                                                          1 Intrauterin-\n    Levonorgestrel         20 µg            20 µg           20 µg              1,0\n                                                                                              pessar\n    invasive Behandlungsoptionen\n    Hysterektomie      –\n    Myomektomie        –\n\n\n\n\n2\n Behandlung kann ggf. wiederholt werden.\n3\n Die Gabe von 200 mg Linzagolix ohne Add-back Therapie (ABT) ist gemäß Fachinformation auf unter 6 Monate\nbeschränkt."
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": "    Bezeichnung der      Dosierung/   Dosis/           Verbrauch       Behand-         Jahresdurch-\n    Therapie             Anwendung    Patientin        nach            lungstage/      schnitts-\n                                      bzw. Patient/    Wirkstärke/     Patientin       verbrauch\n                                      Behand-          Behandlungs-    bzw.            nach\n                                      lungstage        tag             Patient/        Wirkstärke\n                                                                       Jahr\n    Perkutan-trans-\n    luminale Gefäß-      –\n    intervention"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-02-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-02-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-02-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Februar 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-02-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Februar 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-02-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Februar 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "lungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche The- rapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Stand Jul 2024) in der Indikation Hypermenorrhö für bis zu 5 Jahre im Körper verbleiben.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "mg ohne Add Back Therapie ist auf einen Zeitraum von 6 Monaten begrenzt. Ein Absetzen der Therapie nach diesem Zeitraum von 6 Monaten wird nicht als Regelfall erachtet und wird",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapie nach diesem Zeitraum von 6 Monaten wird nicht als Regelfall erachtet und wird daher in der Berechnung der Kosten nicht berücksichtigt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die Gabe von 200 mg Linzagolix ohne Add-back Therapie (ABT) ist gemäß Fachinformation auf unter 6 Monate beschränkt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Jahren im Körper verbleiben kann, werden als zusätzliche Kosten für das erste Jahr nur die Kosten für das Einlegen berücksichtigt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9,
+          10,
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1124-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-15-D-1098-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1124-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-15-D-1098-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1124/",
+      "sha256": "fae1fea8c28ad9326a1d7851289c2487aebbe0e6d1d546de2c88957cf2c7b977"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7100/2025-03-06_AM-RL-XII_Linzagolix_D-1098_BAnz.pdf",
+      "sha256": "521c8d6012d162bcd91389e5243a99d9931ba9c42e4633712b220ef9d846fa0b",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11274/2025-03-06_AM-RL-XII_Linzagolix_D-1098_TrG.pdf",
+      "sha256": "c8b8332f3e08454412e365cb5296ede9ee75943ce986cf32ca9e5d110f0ef175",
+      "pages": 18
+    }
+  }
+}

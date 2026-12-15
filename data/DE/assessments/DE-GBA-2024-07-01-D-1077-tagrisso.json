@@ -1,0 +1,3537 @@
+{
+  "record_id": "DE-GBA-2024-07-01-D-1077",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tagrisso",
+    "indication": "Adults with completely resected stage IB–IIIA non-small cell lung cancer harbouring an EGFR exon 19 deletion or exon 21 L858R substitution",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tagrisso",
+    "active_substance": "Osimertinib",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Osimertinib"
+  },
+  "indication": {
+    "population": "Adults with completely resected stage IB–IIIA non-small cell lung cancer harbouring an EGFR exon 19 deletion or exon 21 L858R substitution",
+    "approved_wording_de": "Tagrisso ist als Monotherapie angezeigt zur adjuvanten Behandlung nach vollständiger Tumorresektion bei erwachsenen Patienten mit nicht-kleinzelligem Lungenkarzinom (NSCLC) im Stadium IB-IIIA, deren Tumoren Mutationen des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Osimertinib (Neubewertung nach Fristablauf: Nicht-kleinzelliges Lungenkarzinom, EGFR Mutationen, adjuvante Therapie)",
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Adjuvant osimertinib monotherapy",
+    "biomarker": "EGFR exon 19 deletion or exon 21 L858R substitution",
+    "stage": "Completely resected stage IB–IIIA",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-07-01-D-1077",
+    "decision_date": "2024-12-19",
+    "procedure_start": "2024-07-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6962/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tagrisso",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with completely resected stage IB–IIIA non-small cell lung cancer harbouring an EGFR exon 19 deletion or exon 21 L858R substitution who are candidates for adjuvant platinum chemotherapy",
+      "agency_comparators": [
+        {
+          "name": "Individual choice according to tumour stage and general condition of watchful waiting for stage IB only, cisplatin with vinorelbine or cisplatin with pemetrexed",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 640–930 patients across both adjuvant groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 640,
+          "high": 930,
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-01",
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        }
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No evidence against individualised postoperative therapy."
+        ],
+        "decision_drivers": [
+          "No evidence against individualised postoperative therapy."
+        ],
+        "decision_rationale": "The manufacturer supplied no data for patients suitable for postoperative platinum therapy against a stage- and fitness-based choice of cisplatin with vinorelbine or pemetrexed, or watchful waiting in stage IB. Possible inclusion of chemotherapy-eligible patients in ADAURA did not identify a separate evaluable comparison for this group.\n\nThe G-BA found no proven added benefit for osimertinib in patients eligible for adjuvant chemotherapy.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  16
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              16
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individual choice according to tumour stage and general condition of watchful waiting for stage IB only, cisplatin with vinorelbine or cisplatin with pemetrexed",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-07-01-D-1077-01",
+      "label": "a",
+      "population_de": "Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "agency_comparator_de": "Patientenindividuelle Therapie unter Auswahl von − beobachtendes Abwarten (nur für Patientinnen und Patienten im Stadium IB) und − postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin und o Cisplatin in Kombination mit Pemetrexed unter Berücksichtigung des Tumorstadiums und des Allgemeinzustands.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Osimertinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with completely resected stage IB–IIIA non-small cell lung cancer harbouring an EGFR exon 19 deletion or exon 21 L858R substitution after adjuvant platinum chemotherapy or unsuitable for it",
+      "agency_comparators": [
+        {
+          "name": "Watchful waiting",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 640–930 patients across both adjuvant groups.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 640,
+          "high": 930,
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-01",
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "ADAURA"
+      ],
+      "lead_trial_ids": [
+        "ADAURA"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Eligibility for prior chemotherapy unclear for untreated participants",
+          "Inadequate subsequent EGFR inhibition in some controls",
+          "High risk of bias for quality of life"
+        ],
+        "decision_drivers": [
+          "Very large reduction in recurrences",
+          "Better survival despite uncertainty over its size",
+          "Toxicity did not outweigh benefits in a curative setting"
+        ],
+        "decision_rationale": "In ADAURA, placebo surveillance adequately represented watchful waiting. By 11 April 2022, local, regional or distant recurrence or death affected 94/339 (27.7%) versus 211/343 (61.5%) (risk ratio 0.45, 95% CI 0.37–0.54, p < 0.001). Median disease-free survival from randomisation was 65.8 versus 28.1 months (hazard ratio 0.27, 95% CI 0.21–0.34, p < 0.001). The G-BA judged this a very large improvement with high certainty.\n\nBy 27 January 2023, 42/339 (12.4%) versus 82/343 (23.9%) had died (hazard ratio 0.49, 95% CI 0.34–0.70, p < 0.001). Neither median was reached. Inadequate treatment with EGFR tyrosine kinase inhibitors after relapse in some controls left the size of the survival gain uncertain, although the G-BA accepted its direction.\n\nAt the April 2022 cut, time to first SF-36v2 deterioration by 15% of the scale range showed no significant difference. Physical scores fell by at least 9.423 points in 57/339 (16.8%) versus 53/343 (15.5%) and mental scores by at least 9.618 points in 98/339 (28.9%) versus 89/343 (25.9%). No confirmation was required and risk of bias was high.\n\nAt the same cut, severe events affected 79/337 (23.4%) versus 48/343 (14.0%) (hazard ratio 1.55, 95% CI 1.09–2.19, p = 0.014). Adverse events led to stopping treatment in 43/337 (12.8%) versus 9/343 (2.6%) (hazard ratio 3.44, 95% CI 1.99–5.93, p < 0.001). Skin and gastrointestinal disorders increased. Serious events showed no significant difference.\n\nThe G-BA used the full trial population, but 40% had no prior adjuvant therapy. The criteria for withholding chemotherapy were unclear despite good performance status. Some controls might therefore have been eligible for platinum chemotherapy and undertreated.\n\nIn a potentially curative setting the G-BA judged the recurrence and survival benefits sufficient for major added benefit despite toxicity. Uncertainty about assigning the whole trial to this group limited confidence to a hint.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Recurrence prevention",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  13,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "tradeoff",
+            "topic": "Toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3",
+              "/trials/0/safety/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "limitation",
+            "topic": "Chemotherapy eligibility",
+            "evidence_paths": [
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 6,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13,
+              14,
+              15
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen erheblichen Zusatznutzen.",
+        "extent": "major",
+        "certainty_grade": "hint",
+        "comparator": "Watchful waiting",
+        "comparative_endpoint_status": {
+          "mortality": "Better survival",
+          "morbidity": "Very large gain in recurrence prevention",
+          "health_related_quality_of_life": "No significant or relevant difference",
+          "adverse_effects": "More severe events and toxicity-related withdrawals"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2024-07-01-D-1077-02",
+      "label": "b",
+      "population_de": "Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion nach vorheriger adjuvanter platinbasierter Chemotherapie oder die für diese nicht geeignet sind",
+      "agency_comparator_de": "Beobachtendes Abwarten",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Osimertinib gegenüber beobachtendem Abwarten:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑",
+          "text_de": "Mortalität ↑ Vorteile beim Gesamtüberleben.",
+          "statement_de": "Vorteile beim Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑↑",
+          "text_de": "Morbidität ↑↑ Vorteile in den Endpunkten Rezidivraten und krankheitsfreies Überleben.",
+          "statement_de": "Vorteile in den Endpunkten Rezidivraten und krankheitsfreies Überleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓↓",
+          "text_de": "Nebenwirkungen ↓↓ Nachteile in den Endpunkten schwere UE (CTCAE-Grad≥ 3), Therapieabbrüche aufgrund von UE sowie im Detail bei spezifischen UE.",
+          "statement_de": "Nachteile in den Endpunkten schwere UE (CTCAE-Grad≥ 3), Therapieabbrüche aufgrund von UE sowie im Detail bei spezifischen UE.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "economic_row_indices": [
+        8,
+        9
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ADAURA",
+      "name": "ADAURA",
+      "evidence_status": "accepted_direct",
+      "role": "Placebo surveillance represented watchful waiting. The G-BA used the full cohort only in the group after or unsuitable for adjuvant platinum therapy.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double blind",
+        "single_arm": false,
+        "eligibility": "Adults with completely resected stage IB–IIIA non-small cell lung cancer harbouring an EGFR exon 19 deletion or exon 21 L858R substitution with WHO performance status 0–1, UICC 7 staging",
+        "data_cutoff": "11 April 2022 for disease-free survival, quality of life and harms, 27 January 2023 for overall survival",
+        "intervention": "Osimertinib for up to three years (339 assigned)",
+        "trial_control_arms": [
+          "Placebo (343 assigned)"
+        ],
+        "randomised_n": 682,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Disease-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Survival from randomisation to death",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "27 January 2023",
+          "intervention": "42/339 (12.4%), median not reached",
+          "control": "82/343 (23.9%), median not reached",
+          "contrast": "hazard ratio 0.49 (95% CI 0.34–0.70), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Local, regional or distant recurrence or death",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "94/339 (27.7%)",
+          "control": "211/343 (61.5%)",
+          "contrast": "risk ratio 0.45 (95% CI 0.37–0.54), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Time from randomisation to first recurrence or death",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "Median 65.8 months",
+          "control": "Median 28.1 months",
+          "contrast": "hazard ratio 0.27 (95% CI 0.21–0.34), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious events",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "68/337 (20.2%)",
+          "control": "47/343 (13.7%)",
+          "contrast": "hazard ratio 1.28 (95% CI 0.88–1.84), p = 0.193",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Severe adverse events, CTCAE grade ≥3 per footnote i",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "79/337 (23.4%)",
+          "control": "48/343 (14.0%)",
+          "contrast": "hazard ratio 1.55 (95% CI 1.09–2.19), p = 0.014",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "43/337 (12.8%)",
+          "control": "9/343 (2.6%)",
+          "contrast": "hazard ratio 3.44 (95% CI 1.99–5.93), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Skin and subcutaneous tissue disorders",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "249/337 (73.9%)",
+          "control": "130/343 (37.9%)",
+          "contrast": "hazard ratio 2.71 (95% CI 2.21–3.33), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "Gastrointestinal disorders",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "243/337 (72.1%)",
+          "control": "157/343 (45.8%)",
+          "contrast": "hazard ratio 2.23 (95% CI 1.82–2.72), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                14
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "SF-36v2 first physical summary decline ≥9.423 points",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "57/339 (16.8%)",
+          "control": "53/343 (15.5%)",
+          "contrast": "hazard ratio 0.99 (95% CI 0.68–1.44), p = 0.944",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        },
+        {
+          "endpoint": "SF-36v2 first mental summary decline ≥9.618 points",
+          "population": "Full ADAURA cohort assessed for group b",
+          "timing": "11 April 2022",
+          "intervention": "98/339 (28.9%)",
+          "control": "89/343 (25.9%)",
+          "contrast": "hazard ratio 1.01 (95% CI 0.76–1.35), p = 0.928",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-01-D-1077-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37272535/",
+        "publication_title": "Overall Survival with Osimertinib in Resected EGFR-Mutated NSCLC.",
+        "registry_id": "NCT02511106",
+        "registry": "https://clinicaltrials.gov/study/NCT02511106",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-07-01-D-1077-01",
+      "comparator": "Individual choice according to tumour stage and general condition of watchful waiting for stage IB only, cisplatin with vinorelbine or cisplatin with pemetrexed",
+      "currency": "EUR",
+      "price_date": "2024-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Adjuvant osimertinib monotherapy",
+        "amount": 66095.17,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Osimertinib",
+            "label_de": "Osimertinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 66095.17,
+            "low": null,
+            "high": null,
+            "value_de": "66 095,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individual choice according to tumour stage and general condition of watchful waiting for stage IB only, cisplatin with vinorelbine or cisplatin with pemetrexed",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Patientenindividuelle Therapie unter Auswahl von - beobachtendes Abwarten (nur für Patientinnen und Patienten im Stadium IB)",
+            "label_de": "Beobachtendes Abwarten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2274.18,
+            "low": null,
+            "high": null,
+            "value_de": "2 274,18 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+            "label_de": "Vinorelbin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 5008.76,
+            "high": 6247.29,
+            "value_de": "5 008,76 € - 6 247,29 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 7282.94,
+            "high": 8521.47,
+            "value_de": "7 282,94 € - 8 521,47 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2009.18,
+            "low": null,
+            "high": null,
+            "value_de": "2 009,18 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18764.86,
+            "low": null,
+            "high": null,
+            "value_de": "18 764,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 20774.04,
+            "low": null,
+            "high": null,
+            "value_de": "20 774,04 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-07-01-D-1077-02",
+      "comparator": "Watchful waiting",
+      "currency": "EUR",
+      "price_date": "2024-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Adjuvant osimertinib monotherapy",
+        "amount": 66095.17,
+        "low": null,
+        "high": null,
+        "headline_line_index": 8,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Osimertinib",
+            "label_de": "Osimertinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 66095.17,
+            "low": null,
+            "high": null,
+            "value_de": "66 095,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Watchful waiting",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 9,
+        "options": [
+          {
+            "line_index": 9,
+            "alternative_de": "Beobachtendes Abwarten",
+            "label_de": "Beobachtendes Abwarten",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            18,
+            19
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "Osimertinib",
+      "label_de": "Osimertinib",
+      "subheading_de": null,
+      "row_de": "Osimertinib                                       66 095,17 €",
+      "row_type": "price_line",
+      "amount": 66095.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66 095,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "Patientenindividuelle Therapie unter Auswahl von - beobachtendes Abwarten (nur für Patientinnen und Patienten im Stadium IB)",
+      "label_de": "Beobachtendes Abwarten",
+      "subheading_de": null,
+      "row_de": "Beobachtendes Abwarten                            nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                         2 274,18 €",
+      "row_type": "price_line",
+      "amount": 2274.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2 274,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+      "label_de": "Vinorelbin",
+      "subheading_de": null,
+      "row_de": "Vinorelbin                                        5 008,76 € - 6 247,29 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 5008.76,
+      "high": 6247.29,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "5 008,76 € - 6 247,29 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                           7 282,94 € - 8 521,47 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 7282.94,
+      "high": 8521.47,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "7 282,94 € - 8 521,47 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                         2 009,18 €",
+      "row_type": "price_line",
+      "amount": 2009.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2 009,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                        18 764,86 €",
+      "row_type": "price_line",
+      "amount": 18764.86,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 764,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und o Cisplatin in Kombination mit Pemetrexed",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                           20 774,04 €",
+      "row_type": "published_total",
+      "amount": 20774.04,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "20 774,04 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion nach vorheriger adjuvanter platinbasierter Chemotherapie oder die für diese nicht geeignet sind",
+      "alternative_de": "Osimertinib",
+      "label_de": "Osimertinib",
+      "subheading_de": null,
+      "row_de": "Osimertinib                                      66 095,17 €",
+      "row_type": "price_line",
+      "amount": 66095.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66 095,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion nach vorheriger adjuvanter platinbasierter Chemotherapie oder die für diese nicht geeignet sind",
+      "alternative_de": "Beobachtendes Abwarten",
+      "label_de": "Beobachtendes Abwarten",
+      "subheading_de": null,
+      "row_de": "Beobachtendes Abwarten                           nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-01-D-1077-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 9
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": "und - postoperativer (adjuvanter) systemischer Chemotherapie unter Auswahl von o Cisplatin in Kombination mit Vinorelbin",
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:             271,70 € - 341,48 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 271.7,
+      "high": 341.48,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "271,70 € - 341,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin         zytostatikahaltigen 100 €              1                  17,4            1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Vinorelbin                              100 €            2                  34,8            3 480 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 50,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cisplatin         zytostatikahaltigen 100 €              1               17,4               1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine adjuvante platinbasierte Chemotherapie geeignet sind",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pemetrexed        zytostatikahaltigen 100 €              1               17,4               1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor, EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion nach vorheriger adjuvanter platinbasierter Chemotherapie oder die für diese nicht geeignet sind",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 10
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 20,
+        "table_layout_de": "Verbrauch:\n\na) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution\n   (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor,\n   EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion, die für eine\n   adjuvante platinbasierte Chemotherapie geeignet sind\n\n Bezeichnung der     Dosierung/      Dosis/Patient    Verbrauch       Behand-      Jahresdurchsc\n Therapie            Anwendung       in bzw.          nach            lungstage/   hnitts-\n                                     Patient/         Wirkstärke/Be   Patientin    verbrauch\n                                     Behand-          handlungstag    bzw.         nach\n                                     lungstage                        Patient/     Wirkstärke\n                                                                      Jahr\n\n Zu bewertendes Arzneimittel\n Osimertinib         80 mg           80 mg            1 x 80 mg          365,0      365 x 80 mg\n\n Zweckmäßige Vergleichstherapie\n Patientenindividuelle Therapie unter Auswahl von\n - beobachtendes Abwarten (nur für Patientinnen und Patienten im Stadium IB)\n Beobachtendes\n                     nicht bezifferbar\n Abwarten\n Und\n - postoperative (adjuvanter) systemischer Chemotherapie unter Auswahl von\n o Cisplatin in Kombination mit Vinorelbin\n                     80 mg/m2\n                                                      1 x 10 mg +                  17,4 x 10 mg +\n                     KOF\n Cisplatin                           152,8 mg         1 x 50 mg +        17,4      17,4 x 50 mg +\n                     = 152,8 mg\n                                                      1 x 100 mg                   17,4 x 100 mg\n\n                     25 mg/m2\n Vinorelbin          KOF             47,8 mg -        1 x 50 mg -        34,8      34,8 x 50 mg -\n                     = 47,8 mg -\n                     30 mg/m2\n                                                      1 x 10 mg +                  34,8 x 10 mg +\n                     KOF\n                                     57,3 mg          1 x 50 mg                    34,8 x 50 mg\n                     = 57,3 mg"
+      },
+      {
+        "pdf_page": 21,
+        "table_layout_de": "   Und\n o Cisplatin in Kombination mit Pemetrexed10\n                    75 mg/m2                                                   17,4 x 50 mg\n                                                   1 x 50 mg +\n Cisplatin          KOF = 143,3     143,3 mg                         17,4      +\n                                                   1 x 100 mg\n                    mg                                                         17,4 x 100 mg\n                    500 mg/m2\n Pemetrexed         KOF =           955 mg         2 x 500 mg        17,4      34,8 x 500 mg\n                    955 mg\n\n\n\n\nb) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution\n   (L858R) des epidermalen Wachstumsfaktor-Rezeptors (Epidermal Growth Factor Receptor,\n   EGFR) zur adjuvanten Behandlung nach vollständiger Tumorresektion nach vorheriger\n   adjuvanter platinbasierter Chemotherapie oder die für diese nicht geeignet sind\n\n Bezeichnung der    Dosierung/      Dosis/         Verbrauch      Behand-      Jahresdurch-\n Therapie           Anwendung       Patientin      nach           lungstage/   schnitts-\n                                    bzw.Patient/   Wirkstärke/    Patientin    verbrauch\n                                    Behand-        Behandlungs-   bzw.         nach\n                                    lungstage      tag            Patient/     Wirkstärke\n                                                                  Jahr\n\n Zu bewertendes Arzneimittel\n Osimertinib            80 mg              80 mg     1 x 80 mg       365,0      365 x 80 mg\n\n Zweckmäßige Vergleichstherapie\n Beobachtendes Abwarten\n Beobachtendes\n                       nicht bezifferbar\n Abwarten"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          20,
+          21
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2024-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2024-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "vorliegenden Anwendungsgebiet. Für die Kostendarstellung wird auf die Studie von Kenmotsu et al 10 abgestellt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "15 Jahren), www.gbe-bund.de 8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Osimertinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Vinorelbin 17,4 2 34,8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 21- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Osimertinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "17,4 Zyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              23
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8,
+          9,
+          10
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          18,
+          19
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1096-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2024-07-01-D-1077-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21 Substitution",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2024-07-01-D-1077-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2024-07-01-D-1077-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit NSCLC im Stadium IB-IIIA mit Exon 19 Deletion oder Exon 21",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D006",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑",
+            "text_de": "Mortalität ↑ Vorteile beim Gesamtüberleben.",
+            "statement_de": "Vorteile beim Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑↑",
+            "text_de": "Morbidität ↑↑ Vorteile in den Endpunkten Rezidivraten und krankheitsfreies Überleben.",
+            "statement_de": "Vorteile in den Endpunkten Rezidivraten und krankheitsfreies Überleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓↓",
+            "text_de": "Nebenwirkungen ↓↓ Nachteile in den Endpunkten schwere UE (CTCAE-Grad≥ 3), Therapieabbrüche aufgrund von UE sowie im Detail bei spezifischen UE.",
+            "statement_de": "Nachteile in den Endpunkten schwere UE (CTCAE-Grad≥ 3), Therapieabbrüche aufgrund von UE sowie im Detail bei spezifischen UE.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D007",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ADAURA",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1096-D008",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1096-D009",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1096-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "SF-36v2 – Zeit bis zur 1. Verschlechterung (2. Datenschnitt vom 11.04.2022)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 24,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↓↓",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1096-D012",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 339,
+            "events": 42,
+            "percent": 12.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 82,
+            "percent": 23.9,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.49,
+          "ci95": [
+            0.34,
+            0.7
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Gesamtüberleben       339         n. e.         343           n. e.            0,49 [0,34; 0,70]\n                                  42 (12,4)                   82 (23,9)              < 0,001b"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                    Osimertinib                  Placebo               Intervention vs.\n                                                                                    Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 10,
+            "last_line": 17,
+            "text_de": "                        N     Mediane Zeit bis     N      Mediane Zeit bis        Hazard Ratio\n                              zum Ereignis in             zum Ereignis in           [95 %-KI]\n                                Monaten                     Monaten                  p-Wert\n                                [95 %-KI]                   [95 %-KI]               Absolute\n                                                                                 Differenz (AD)a\n                              Patientinnen und            Patientinnen und\n                               Patienten mit               Patienten mit\n                               Ereignis n (%)              Ereignis n (%)"
+          }
+        ],
+        "section_id": "1096-D008",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 68,
+            "percent": 20.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 47,
+            "percent": 13.7,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.28,
+          "ci95": [
+            0.88,
+            1.84
+          ],
+          "p_value": 0.193,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 28,
+            "last_line": 31,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        337           n. e.            343           n. e.                  1,28\n                                    68 (20,2)                      47 (13,7)            [0,88; 1,84]\n                                                                                           0,193g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)i",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 79,
+            "percent": 23.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 48,
+            "percent": 14.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.55,
+          "ci95": [
+            1.09,
+            2.19
+          ],
+          "p_value": 0.014,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 32,
+            "last_line": 35,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)i\n                        337           n. e.            343           n. e.                  1,55\n                                    79 (23,4)                      48 (14,0)            [1,09; 2,19]\n                                                                                           0,014g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 43,
+            "percent": 12.8,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 9,
+            "percent": 2.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.44,
+          "ci95": [
+            1.99,
+            5.93
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 39,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        337           n. e.            343           n. e.                  3,44\n                                    43 (12,8)                       9 (2,6)             [1,99; 5,93]\n                                                                                          < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Gastrointestinaltra kts (SOC, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 243,
+            "percent": 72.1,
+            "median_cell_de": "1,9"
+          },
+          {
+            "N": 343,
+            "events": 157,
+            "percent": 45.8,
+            "median_cell_de": "25,0"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.23,
+          "ci95": [
+            1.82,
+            2.72
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 8,
+            "text_de": "  Erkrankungen des        337           1,9              343            25,0                      2,23\n  Gastrointestinaltra                [1,1; 2,5]                      [19,2; n. b.]            [1,82; 2,72]\n  kts (SOC, UEs)                     243 (72,1)                       157 (45,8)                < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Diarrhö (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 159,
+            "percent": 47.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 70,
+            "percent": 20.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.64,
+          "ci95": [
+            2.04,
+            3.43
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 11,
+            "last_line": 13,
+            "text_de": "      Diarrhö (PT, UEs)   337          n. e.             343             n. e.                    2,64\n                                     159 (47,2)                        70 (20,4)              [2,04; 3,43]\n                                                                                                < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Mundulzeration (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 39,
+            "percent": 11.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 10,
+            "percent": 2.9,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.35,
+          "ci95": [
+            1.91,
+            5.87
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 14,
+            "last_line": 16,
+            "text_de": "      Mundulzeration      337           n. e.            343            n. e.                     3,35\n      (PT, UEs)                       39 (11,6)                        10 (2,9)               [1,91; 5,87]\n                                                                                                < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stomatitis (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 59,
+            "percent": 17.5,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 15,
+            "percent": 4.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.55,
+          "ci95": [
+            2.25,
+            5.6
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 17,
+            "last_line": 19,
+            "text_de": "      Stomatitis (PT,     337           n. e.            343            n. e.                     3,55\n      UEs)                            59 (17,5)                        15 (4,4)               [2,25; 5,60]\n                                                                                                < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Paronychie (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 92,
+            "percent": 27.3,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 5,
+            "percent": 1.5,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 6.84,
+          "ci95": [
+            4.59,
+            10.19
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 20,
+            "last_line": 22,
+            "text_de": "      Paronychie (PT,     337           n. e.            343             n. e.                    6,84\n      UEs)                            92 (27,3)                         5 (1,5)               [4,59; 10,19]\n                                                                                                < 0,001g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Appetit vermindert (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 48,
+            "percent": 14.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 13,
+            "percent": 3.8,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 3.26,
+          "ci95": [
+            1.97,
+            5.39
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "      Appetit             337           n. e.            343            n. e.                     3,26\n      vermindert (PT,                 48 (14,2)                        13 (3,8)               [1,97; 5,39]\n      UEs)                                                                                     < 0,001 g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Gastrointestinal trakts (SOC, schwere UEsi)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 21,
+            "percent": 6.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 3,
+            "percent": 0.9,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 4.27,
+          "ci95": [
+            1.91,
+            9.54
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 26,
+            "last_line": 29,
+            "text_de": "      Erkrankungen des 337              n. e.            343             n. e.                    4,27\n      Gastrointestinal                 21 (6,2)                         3 (0,9)               [1,91; 9,54]\n      trakts (SOC,                                                                              < 0,001g\n      schwere UEsi)"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Untersuchungen (SOC, schwere UEsi)",
+        "arm_columns": [
+          {
+            "N": 337,
+            "events": 14,
+            "percent": 4.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 343,
+            "events": 4,
+            "percent": 1.2,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.62,
+          "ci95": [
+            1.03,
+            6.64
+          ],
+          "p_value": 0.042,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 30,
+            "last_line": 32,
+            "text_de": "      Untersuchungen      337           n. e.            343             n. e.                    2,62\n      (SOC, schwere                    14 (4,2)                         4 (1,2)               [1,03; 6,64]\n      UEsi)                                                                                      0,042g"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 11,
+            "last_line": 12,
+            "text_de": "  Endpunkt                     Osimertinib                      Placebo               Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 21,
+            "text_de": "                        N     Mediane Zeit bis zum     N     Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Wert\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)a\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1096-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-07-01-D-1077-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1096-D010",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 45,
+        "mention_de": "SF-36v2 – Zeit bis zur 1. Verschlechterung (2. Datenschnitt vom 11.04.2022)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-07-01-D-1077-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 6 labels severe events grade 3 or 4. Decision pp. 4–7 and Reasons pp. 13–14 define them as grade 3 or higher. Retain the counts using the operational definition in footnote i.",
+      "handling": "Retain the G-BA table and its study-specific definition. Preserve the competing wording and check the event grades before pooling.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13,
+            14
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severity threshold",
+      "input_sha256": "d84b18bcf3b6cb8105caf425cf103c97ac1f956acd450c59f3d90a78fdbfd864"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2024-07-01-D-1077-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1096/",
+      "sha256": "f7200342f0a9b7a4bc13541e1769f2b62d88cb30e13c5845c84649a7899cc477"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6962/2024-12-19_AM-RL-XII_Osimertinib_D-1077_BAnz.pdf",
+      "sha256": "38d022699e207ab0f635d0a9d31514fd544985d30cf71479264050c87ef5daa3",
+      "pages": 11
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11057/2024-12-19_AM-RL-XII_Osimertinib_D-1077_TrG.pdf",
+      "sha256": "e9bcd837222ae121843f986877b8230142a313c8114b5ff8a7192c7e1329c594",
+      "pages": 29
+    }
+  }
+}

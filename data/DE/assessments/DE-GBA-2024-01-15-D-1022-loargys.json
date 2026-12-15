@@ -1,0 +1,1456 @@
+{
+  "record_id": "DE-GBA-2024-01-15-D-1022",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Loargys",
+    "indication": "Adults and children aged 2 years or older with arginase 1 deficiency (hyperargininaemia)",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Loargys",
+    "active_substance": "Pegzilarginase",
+    "company": "Immedica Pharma Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pegzilarginase"
+  },
+  "indication": {
+    "population": "Adults and children aged 2 years or older with arginase 1 deficiency (hyperargininaemia)",
+    "approved_wording_de": "Loargys wird angewendet zur Behandlung von Arginase-1-Mangel (ARG1-D), auch bekannt als Hyperargininämie, bei Erwachsenen, Jugendlichen und Kindern im Alter ab 2 Jahren.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pegzilarginase (Hyperargininämie (ARG1-D), ≥ 2 Jahren)",
+    "disease": "Arginase 1 deficiency (hyperargininaemia)",
+    "regimen": "Pegzilarginase",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-01-15-D-1022",
+    "decision_date": "2024-07-04",
+    "procedure_start": "2024-01-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6701/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/loargys",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults and children aged 2 years or older with arginase 1 deficiency (hyperargininaemia)",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 50,
+        "high": 50,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "PEACE (CAEB1102-300A)"
+      ],
+      "lead_trial_ids": [
+        "PEACE (CAEB1102-300A)"
+      ],
+      "lead_trial_basis": "Only the controlled period of PEACE supplied comparative evidence.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Small study",
+          "Baseline disease burden and management imbalances favouring pegzilarginase",
+          "No usable quality-of-life analysis"
+        ],
+        "decision_drivers": [
+          "Laboratory improvement of uncertain symptomatic significance",
+          "No convincing motor benefit"
+        ],
+        "decision_rationale": "PEACE compared pegzilarginase with placebo alongside individual disease management. By week 24, plasma arginine fell from 354.0 to 86.4 µM in 21 patients versus 464.7 to 426.5 µM in 11 (geometric least-squares mean comparison 0.23, 95% CI 0.17–0.33, p < 0.0001). Arginine guides treatment, but the effect of a given reduction on individual symptoms was unknown. The G-BA treated this primary endpoint as supplementary.\n\nAt week 24, two-minute walk distance increased by 7.4 versus 1.9 metres in 19 versus 10 patients (adjusted difference 5.5 metres, 95% CI −15.6 to 26.7, p = 0.60). Neither the caregiver-rated Gillette walking scale nor the Gross Motor Function Measure for walking, running and jumping showed significant differences. Only two of five analyses of standing favoured pegzilarginase significantly. Results depended on how one missing baseline score was handled and the standardised effects failed to establish clinical relevance.\n\nFrom the first dose through week 24, serious events affected 4/21 (19.0%) versus 4/11 (36.4%) patients (risk ratio 0.52, 95% CI 0.16–1.70, p = 0.40). One patient on pegzilarginase and none on placebo experienced severe events. There were no deaths or toxicity-related discontinuations. Low parent response rates and uncertain validity of self-reports precluded interpretation of PedsQL.\n\nControls were older, appeared more severely affected and exceeded dietary limits more often. A smaller proportion received nitrogen scavengers. These differences could favour pegzilarginase in this small trial. Added benefit was established under orphan legislation, but the patient-relevant findings did not establish its size. The G-BA found a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "support",
+            "topic": "Plasma arginine",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Functional outcomes",
+            "evidence_paths": [
+              "/trials/0/results/2",
+              "/trials/0/results/3",
+              "/trials/0/results/4",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Deaths, toxicity and quality of life",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No deaths",
+          "morbidity": "Arginine fell without established symptomatic benefit",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No significant or clinically relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2024-01-15-D-1022-01",
+      "label": "a",
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 2 Jahren mit Arginase-1-Mangel (Hyperargininämie)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Pegzilarginase:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede, Vorteil beim klinisch relevanten Labor-Parameter Veränderung der Arginin- Konzentration",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede, Vorteil beim klinisch relevanten Labor-Parameter Veränderung der Arginin- Konzentration",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Die Daten sind nicht bewertbar. Lebensqualität",
+          "statement_de": "Die Daten sind nicht bewertbar.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "PEACE (CAEB1102-300A)",
+      "name": "PEACE (CAEB1102-300A)",
+      "evidence_status": "accepted_direct",
+      "role": "The G-BA used the randomised 24-week period and excluded the subsequent uncontrolled extension.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Patients aged 2 or older with arginase 1 deficiency and plasma arginine ≥250 µM",
+        "data_cutoff": null,
+        "intervention": "Pegzilarginase plus individual disease management",
+        "trial_control_arms": [
+          "Placebo plus individual disease management"
+        ],
+        "randomised_n": 32,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Plasma arginine change from baseline to week 24"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "All-cause mortality",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "0/21",
+          "control": "0/11",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Plasma arginine, supplementary laboratory endpoint",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "354.0 to 86.4 µM (21 participants)",
+          "control": "464.7 to 426.5 µM (11 participants)",
+          "contrast": "geometric least-squares mean comparison 0.23 (95% CI 0.17–0.33), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Change in two-minute walk distance",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "7.4 m (19 participants)",
+          "control": "1.9 m (10 participants)",
+          "contrast": "least-squares mean difference 5.5 m (95% CI −15.6 to 26.7), p = 0.60",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Gross Motor Function Measure standing domain D, prespecified change using zero for one missing baseline score",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "2.7 points (20 participants)",
+          "control": "1.3 points (11 participants)",
+          "contrast": "least-squares mean difference 1.4 (95% CI −1.4 to 4.2), p = 0.3037",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Gross Motor Function Measure domain E, change in walking, running and jumping",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "4.2 points (20 participants)",
+          "control": "−0.4 points (11 participants)",
+          "contrast": "least-squares mean difference 4.6 (95% CI −1.1 to 10.2), p = 0.11",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "First dose to week 24",
+          "intervention": "4/21 (19.0%)",
+          "control": "4/11 (36.4%)",
+          "contrast": "risk ratio 0.52 (95% CI 0.16–1.70), p = 0.40",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Severe events by study criteria",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "First dose to week 24",
+          "intervention": "1/21 (4.8%)",
+          "control": "0/11",
+          "contrast": "risk ratio 1.64 (95% CI 0.07–37.15), p = 1.00",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "First dose to week 24",
+          "intervention": "0/21",
+          "control": "0/11",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Gillette Functional Assessment Questionnaire walking scale, caregiver-reported change",
+          "population": "PEACE participants aged 2–29 years with plasma arginine ≥250 µM",
+          "timing": "Week 24",
+          "intervention": "0.1 points (20 participants)",
+          "control": "−0.3 points (11 participants)",
+          "contrast": "least-squares mean difference 0.4 (95% CI −0.3 to 1.0), p = 0.23",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        },
+        {
+          "endpoint": "PedsQL",
+          "population": "Participants aged 2–18 years",
+          "timing": "24-week controlled period",
+          "intervention": null,
+          "control": null,
+          "contrast": "Parent responses were sparse and self-assessment ability insufficiently documented.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1022-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38292042/",
+        "publication_title": "Efficacy and safety of pegzilarginase in arginase 1 deficiency (PEACE): a phase 3, randomized, double-blind, placebo-controlled, multi-centre trial.",
+        "registry_id": "NCT03921541",
+        "registry": "https://clinicaltrials.gov/study/NCT03921541",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-01-15-D-1022-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2024-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pegzilarginase",
+        "amount": null,
+        "low": 330091.53,
+        "high": 2640732.26,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pegzilarginase",
+            "label_de": "Pegzilarginase",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 330091.53,
+            "high": 2640732.26,
+            "value_de": "330 091,53 - 2 640 732,26 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 2 Jahren mit Arginase-1-Mangel (Hyperargininämie)",
+      "alternative_de": "Pegzilarginase",
+      "label_de": "Pegzilarginase",
+      "subheading_de": null,
+      "row_de": "Pegzilarginase                                    330 091,53 - 2 640 732,26 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 330091.53,
+      "high": 2640732.26,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "330 091,53 - 2 640 732,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-01-15-D-1022-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab 2 Jahren mit Arginase-1-Mangel (Hyperargininämie)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 7
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\nIn der Fachinformation wird eine Anfangsdosis von 0,1 mg/kg Körpergewicht (KG) pro Woche\nempfohlen, die anschließend schrittweise angepasst werden soll. Für die vorliegende\nKostenberechnung wird von einer Erhaltungsdosis zwischen 0,05 und 0,2 mg pro kg KG\nentsprechend des untersuchten Dosisbereichs in der Zulassungsstudie ausgegangen2.\nFür die Berechnung der Dosierung in Abhängigkeit des Körpergewichts wurden die\ndurchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2017\nund 2021 – Körpermaße der Bevölkerung“ zugrunde gelegt. Das durchschnittliche\nKörpergewicht von 2 bis unter 3-Jährigen beträgt 14,1 kg3 und von Erwachsenen 77,7 kg4.\nAls untere Spanne wird somit eine Dosierung von 0,05 mg/kg KG für die Kinder von 2 und <3\nJahren und als oberen Wert eine Dosierung von 0,2 mg/kg KG für Erwachsene angegeben.\n\n    Bezeichnung der     Dosierung/       Dosis/        Verbrauch            Behand-       Jahresdurchsc\n    Therapie            Anwendung        Patientin     nach                 lungstage/    hnitts-\n                                         bzw.          Wirkstärke/          Patientin     verbrauch\n                                         Patient/      Behandlungs-         bzw.          nach\n                                         Behand-       tag                  Patient/      Wirkstärke\n                                         lungstage                          Jahr\n\n    Zu bewertendes Arzneimittel\n    Pegzilarginase      0,05 mg/kg KG        0,7 mg          1 x 2 mg                       52,1 x 2mg\n                                                                                  52,1\n                              -                 -                -                               -\n\n2\n  Fachinformation: Loargys 5 mg/ml Injektions-/Infusionslösung; Immedica pharma. Stand 15. Dezember 2023\n3\n  Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2017, beide\nGeschlechter, ab 1 Jahr), www.gbe-bund.de\n4\n  Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\nGeschlechter, ab 15 Jahren), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": " Bezeichnung der            Dosierung/       Dosis/      Verbrauch          Behand-          Jahresdurchsc\n Therapie                   Anwendung        Patientin   nach               lungstage/       hnitts-\n                                             bzw.        Wirkstärke/        Patientin        verbrauch\n                                             Patient/    Behandlungs-       bzw.             nach\n                                             Behand-     tag                Patient/         Wirkstärke\n                                             lungstage                      Jahr\n                             0,2 mg/kg KG     15,5 mg        8 x 2 mg                         416,8 x 2mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-06-15"
+    ],
+    "reasons_medicine_dates": [
+      "2024-06-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-06-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juni 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-06-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juni 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-06-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juni 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Erwachsene, Jugendliche und Kinder ab 2 Jahren mit Arginase-1-Mangel (Hyperargininämie) Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pegzilarginase 1 x alle 7 Tage 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Erwachsene, Jugendliche und Kinder ab 2 Jahren mit Arginase-1-Mangel (Hyperargininämie) Bezeichnung der Therapie Packungsg Kosten Rabatt Rabatt Kosten nach",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1052-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1052-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede, Vorteil beim klinisch relevanten Labor-Parameter Veränderung der Arginin- Konzentration",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede, Vorteil beim klinisch relevanten Labor-Parameter Veränderung der Arginin- Konzentration",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Die Daten sind nicht bewertbar. Lebensqualität",
+            "statement_de": "Die Daten sind nicht bewertbar.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1052-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie PEACE: RCT-Phase über 24 Wochen; Pegzilarginase vs. Placebo jeweils in Kombination",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1052-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1052-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Argininkonzentration (primärer Endpunkt; ergänzend dargestellt)",
+            "line": 18,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1052-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine bewertbaren Daten zur gesundheitsbezogenen Lebensqualität vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1052-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestelltm)",
+            "line": 50,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0,
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1052-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Der 2MWT sollte erst ab 3 Jahren durchgeführt werden. Es gibt im Pegzilarginasearm mindestens 1 Person, die zu",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)n",
+        "arm_columns": [
+          {
+            "N": 21,
+            "events": 4,
+            "percent": 19.0
+          },
+          {
+            "N": 11,
+            "events": 4,
+            "percent": 36.4
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.52,
+          "ci95": [
+            0.16,
+            1.7
+          ],
+          "p_value": 0.4,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 51,
+            "last_line": 52,
+            "text_de": "  Schwerwiegende unerwünschte                    21        4 (19,0)       11      4 (36,4)     0,52 [0,16; 1,70];\n  Ereignisse (SUE)n                                                                                   0,40"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 48,
+            "text_de": "  Endpunkt                                       Pegzilarginase +\n                                                                           Placebo + IDM       Pegzilarginase vs.\n  MedDRA-Systemorganklassen/                           IDM\n                                                                               n = 11              Placebo\n  Preferred Terms/UE von besonderem                   n = 21\n  Interesse\n                                                 N    Patientinnen N Patientinnen                 RR [95%-KI];\n                                                      und Patienten  und Patienten                  p-Wert\n                                                      mit Ereignis n mit Ereignis n\n                                                           (%)            (%)"
+          }
+        ],
+        "section_id": "1052-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse n,o",
+        "arm_columns": [
+          {
+            "N": 21,
+            "events": 1,
+            "percent": 4.8
+          },
+          {
+            "N": 11,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.64,
+          "ci95": [
+            0.07,
+            37.15
+          ],
+          "p_value": 1.0,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 53,
+            "last_line": 54,
+            "text_de": "  Schwere unerwünschte Ereignisse n,o            21         1 (4,8)       11        0 (0)      1,64 [0,07; 37,15];\n                                                                                                      1,00"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 48,
+            "text_de": "  Endpunkt                                       Pegzilarginase +\n                                                                           Placebo + IDM       Pegzilarginase vs.\n  MedDRA-Systemorganklassen/                           IDM\n                                                                               n = 11              Placebo\n  Preferred Terms/UE von besonderem                   n = 21\n  Interesse\n                                                 N    Patientinnen N Patientinnen                 RR [95%-KI];\n                                                      und Patienten  und Patienten                  p-Wert\n                                                      mit Ereignis n mit Ereignis n\n                                                           (%)            (%)"
+          }
+        ],
+        "section_id": "1052-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1022-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1052/",
+      "sha256": "c5c0658856d88e54cd1be79543d39abfb00c378408aed8f3a0158c648ee38136"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6701/2024-07-04_AM-RL-XII_Pegzilarginase_D-1022_BAnz.pdf",
+      "sha256": "dd66bd919b7e880ffec0e6629a9dbf6235999f702b75c4abe216fe36263ddaae",
+      "pages": 8
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10616/2024-07-04_AM-RL-XII_Pegzilarginase_D-1022_TrG.pdf",
+      "sha256": "3634d5ef2488fc7ffdb8e1a80fd973306f36f034051dd601edcf3f5a3c455b8b",
+      "pages": 17
+    }
+  }
+}

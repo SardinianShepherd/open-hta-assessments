@@ -1,0 +1,1459 @@
+{
+  "record_id": "DE-GBA-2025-01-15-D-1145",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Casgevy",
+    "indication": "Patients aged 12 years or older with transfusion-dependent beta-thalassaemia who are eligible for haematopoietic stem cell transplantation and lack an HLA-compatible related donor",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "indication",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Casgevy",
+    "active_substance": "Exagamglogen autotemcel",
+    "company": "Vertex Pharmaceuticals (Germany) GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Exagamglogen autotemcel"
+  },
+  "indication": {
+    "population": "Patients aged 12 years or older with transfusion-dependent beta-thalassaemia who are eligible for haematopoietic stem cell transplantation and lack an HLA-compatible related donor",
+    "approved_wording_de": "Casgevy wird angewendet zur Behandlung von transfusionsabhängiger Beta-Thalassämie (TDT) bei Patienten ab 12 Jahren, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die kein humaner Leukozyten-Antigen (HLA)- kompatibler, verwandter HSZ-Spender zur Verfügung steht.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Exagamglogen autotemcel (β-Thalassämie, transfusionsabhängig, ≥ 12 Jahre, keine HLA-kompatible verwandte Stammzellspende verfügbar)",
+    "disease": "Transfusion-dependent beta-thalassaemia",
+    "regimen": "Exagamglogene autotemcel",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-15-D-1145",
+    "decision_date": "2025-07-03",
+    "procedure_start": "2025-01-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7305/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/casgevy",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged 12 years or older with transfusion-dependent beta-thalassaemia who are eligible for haematopoietic stem cell transplantation and lack an HLA-compatible related donor",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 20,
+        "high": 150,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CLIMB-TDT-111",
+        "CLIMB-CTX001-131",
+        "WebTHAL",
+        "BELIEVE"
+      ],
+      "lead_trial_ids": [
+        "CLIMB-TDT-111"
+      ],
+      "lead_trial_basis": "The pivotal cohort supplied the treated side of the WebTHAL comparison, with follow-up from the extension.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Sufficient observation for the efficacy and safety assessment and a large transfusion effect."
+        ],
+        "limitations": [
+          "External controls differed in selection, baseline features and time origin.",
+          "The effect on complications of prior transfusions and need for iron chelation was uncertain."
+        ],
+        "decision_drivers": [
+          "Dramatic transfusion independence against expected natural history",
+          "Unadjusted external comparison accepted only for this outcome",
+          "No comparative assessment of long-term complications or harms"
+        ],
+        "decision_rationale": "CLIMB-TDT-111 and its extension contributed data through 2 January 2025. The G-BA counted all 59 enrolled patients because mobilisation was part of treatment. Only 56 received the infusion and 54 entered the submitted primary efficacy set. The proposed BELIEVE comparison with luspatercept used different transfusion-free periods and eligibility criteria.\n\nTransfusion independence required at least 12 consecutive months without red-cell transfusion while maintaining weighted mean haemoglobin of at least 9 g/dL. Assessment began 60 days after the last transfusion. The unadjusted comparison with WebTHAL patients on regular transfusions yielded 53/59 (89.8%, 95% CI 79.2–96.2%) versus 0/54 (0%), risk ratio 98.1 (95% CI 6.20–1550.6), p < 0.0001. Spontaneous independence was implausible, so the G-BA accepted this dramatic effect despite differences in patient selection, baseline characteristics and start of observation.\n\nNo deaths occurred. At month 24, 7/20 adolescents (35.0%) improved by at least 15% on the PedsQL Teen total score. From enrolment to month 24, 26/59 (44.1%) had serious events and 52/59 (88.1%) had grade 3 or 4 events. None stopped because of adverse events. Without comparable control data the G-BA could not weigh these outcomes against transfusion independence or establish long-term safety.\n\nMarketing authorisation established added benefit under the orphan-drug provision. Follow-up and the size of the transfusion effect supported an indication of non-quantifiable added benefit. It remained unclear whether complications from previous transfusions would be prevented or iron chelation would still be required.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Analysis population",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/trials/1",
+              "/trials/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Transfusion independence",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Other outcomes",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "indication",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No evaluable data",
+          "morbidity": "Advantage in transfusion independence",
+          "health_related_quality_of_life": "No evaluable data",
+          "adverse_effects": "No evaluable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2025-01-15-D-1145-01",
+      "label": "a",
+      "population_de": "Patientinnen und Patienten ab 12 Jahren mit transfusionsabhängiger Beta-Thalassämie, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die kein HLA-kompatibler, verwandter Stammzellspender zur Verfügung steht",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Exagamglogen autotemcel:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑↑",
+          "text_de": "Morbidität ↑↑ Vorteil im Endpunkt Transfusionsfreiheit",
+          "statement_de": "Vorteil im Endpunkt Transfusionsfreiheit",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CLIMB-TDT-111",
+      "name": "CLIMB-TDT-111",
+      "evidence_status": "accepted_indirect",
+      "role": "Single-arm treatment cohort for comparison with WebTHAL on transfusion independence only. All other results were descriptive.",
+      "design": {
+        "phases": [
+          1,
+          2,
+          3
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "59 enrolled, aged 12–35 with transfusion-dependent beta-thalassaemia eligible for transplant and without an available matched related donor.",
+        "data_cutoff": "2 January 2025, fifth cut-off",
+        "intervention": "Exagamglogene autotemcel after myeloablative conditioning",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": 56
+      },
+      "primary_endpoints": [
+        "Transfusion avoidance for at least 12 or 6 consecutive months"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Transfusion independence with weighted mean haemoglobin ≥ 9 g/dL",
+          "population": "All 59 enrolled in CLIMB-TDT-111 and 54 external controls from WebTHAL",
+          "timing": "At least 12 consecutive months after infusion, assessment beginning 60 days after the last red-cell transfusion",
+          "intervention": "53/59 (89.8%, 95% CI 79.2–96.2%)",
+          "control": "0/54 (0%)",
+          "contrast": "risk ratio 98.1 (95% CI 6.20–1550.6), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        },
+        {
+          "endpoint": "Deaths",
+          "population": "Enrolled cohort",
+          "timing": "2 January 2025, fifth cut-off",
+          "intervention": "0/59",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Enrolled safety population",
+          "timing": "Enrolment through month 24",
+          "intervention": "26/59 (44.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade 3 or 4 adverse events",
+          "population": "Enrolled safety population",
+          "timing": "Enrolment through month 24",
+          "intervention": "52/59 (88.1%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation for adverse events",
+          "population": "Enrolled safety population",
+          "timing": "Enrolment through month 24",
+          "intervention": "0/59",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "PedsQL Teen total score improvement ≥ 15%",
+          "population": "Adolescents",
+          "timing": "Month 24",
+          "intervention": "7/20 (35.0%)",
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-15-D-1145-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38657265/",
+        "publication_title": "Exagamglogene Autotemcel for Transfusion-Dependent β-Thalassemia.",
+        "registry_id": "NCT03655678",
+        "registry": "https://clinicaltrials.gov/study/NCT03655678",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CLIMB-CTX001-131",
+      "name": "CLIMB-CTX001-131",
+      "evidence_status": "descriptive",
+      "role": "Optional long-term extension after the 24-month CLIMB-TDT-111 follow-up. These are continuing participants.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": null,
+        "data_cutoff": "2 January 2025, fifth cut-off",
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT04208529",
+        "registry": "https://clinicaltrials.gov/study/NCT04208529",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "WebTHAL",
+      "name": "WebTHAL",
+      "evidence_status": "accepted_indirect",
+      "role": "External standard-care cohort used only for the unadjusted comparison of transfusion independence.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": "54 selected from an observational database of 831 people with transfusion-dependent disease.",
+        "data_cutoff": "2016–2019 data",
+        "intervention": "Regular red-cell transfusions without luspatercept",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "BELIEVE",
+      "name": "BELIEVE",
+      "evidence_status": "excluded",
+      "role": "Transfusion-free intervals differed (three months versus six in the proposed comparison) and eligibility criteria, including age, differed systematically.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Luspatercept",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32212518/",
+        "publication_title": "A Phase 3 Trial of Luspatercept in Patients with Transfusion-Dependent β-Thalassemia.",
+        "registry_id": "NCT02604433",
+        "registry": "https://clinicaltrials.gov/study/NCT02604433",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-01-15-D-1145-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Exagamglogene autotemcel",
+        "amount": 2200000.0,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Exagamglogen autotemcel",
+            "label_de": "Exagamglogen autotemcel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 2200000.0,
+            "low": null,
+            "high": null,
+            "value_de": "2 200 000 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table with a single-use input. Do not project that input as a recurring cost. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 12 Jahren mit transfusionsabhängiger Beta-Thalassämie, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die kein HLA-kompatibler, verwandter Stammzellspender zur Verfügung steht",
+      "alternative_de": "Exagamglogen autotemcel",
+      "label_de": "Exagamglogen autotemcel",
+      "subheading_de": null,
+      "row_de": "Exagamglogen autotemcel                        2 200 000 €",
+      "row_type": "price_line",
+      "amount": 2200000.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "2 200 000 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-15-D-1145-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 12 Jahren mit transfusionsabhängiger Beta-Thalassämie, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die kein HLA-kompatibler, verwandter Stammzellspender zur Verfügung steht",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen           2 448,92 – 3 661,58 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 2448.92,
+      "high": 3661.58,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 448,92 – 3 661,58 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 12 Jahren mit transfusionsabhängiger Beta-Thalassämie, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die kein HLA-kompatibler, verwandter Stammzellspender zur Verfügung steht",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Busulfan         Zuschlag für die    100 €            4                4                400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 27,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n    Bezeichnung       Dosierung/       Dosis/            Verbrauch        Behand-              Jahresdurchs\n    der Therapie      Anwendung        Patientin         nach             lungstage/           chnitts-\n                                       bzw. Patient/     Wirkstärke/      Patientin            verbrauch\n                                       Behand-           Behandlungs      bzw. Patient/        nach\n                                       lungstage         tag              Jahr                 Wirkstärke\n\n    Zu bewertendes Arzneimittel\n    Exagamglogen      3 x 106 CD34+-   3 x 106 CD34+-    1 Einzel-        1                    1 Einzel-\n    autotemcel        Zellen/kg KG     Zellen/kg KG      Infusions-                            Infusions-\n                                                         beutel                                beutel"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-06-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-06-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-06-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juni 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-06-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juni 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading_with_single_use_input",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Therapiekosten/ Patientin bzw. Patient 2",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patientinnen und Patienten ab 12 Jahren mit transfusionsabhängiger Beta-Thalassämie, die für eine Transplantation von hämatopoetischen Stammzellen (HSZ) geeignet sind und für die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "single_administration"
+        ],
+        "anchor_de": "einmalige intravenöse Infusion verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Exagamglogen Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1166-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑↑",
+            "text_de": "Morbidität ↑↑ Vorteil im Endpunkt Transfusionsfreiheit",
+            "statement_de": "Vorteil im Endpunkt Transfusionsfreiheit",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "CLIMB-TDT-111: einarmige, offene, multizentrische Phase-I/II/III-Studie und",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1166-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Gesundheitszustand mittels EQ-5D-VAS (≥ 18 bis ≤ 35 Jahre)",
+          "Gesundheitszustand mittels EQ-5D-VAS (≥ 12 bis < 18 Jahre)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1166-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Pediatric Quality of Life Inventory (PedsQL) „Teen-Version”",
+          "Functional Assessment of Cancer Therapy – Bone Marrow Transplantation (FACT-BMT)",
+          "- FACT-BMT Gesamtscore 39 9 (23,1)",
+          "- FACT-G Gesamtscore 39 8 (20,5)"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 51,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1166-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 22,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1166-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-01-15-D-1145-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Entspricht der ITT- (Enrolled Set) und der Sicherheitspopulation.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1166-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 31,
+        "mention_de": "Gesundheitszustand mittels EQ-5D-VAS (≥ 18 bis ≤ 35 Jahre)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 33,
+        "mention_de": "Gesundheitszustand mittels EQ-5D-VAS (≥ 12 bis < 18 Jahre)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 43,
+        "mention_de": "Pediatric Quality of Life Inventory (PedsQL) „Teen-Version”",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 50,
+        "mention_de": "Functional Assessment of Cancer Therapy – Bone Marrow Transplantation (FACT-BMT)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 6,
+        "mention_de": "- FACT-BMT Gesamtscore 39 9 (23,1)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1166-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 8,
+        "mention_de": "- FACT-G Gesamtscore 39 8 (20,5)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-01-15-D-1145-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 5 labels the safety row grade 3 or 4. Reasons p. 8 uses grade 3 or higher. The decision row and its counts are retained.",
+      "handling": "Retain the G-BA table and its study-specific definition. Preserve the competing wording and check the event grades before pooling.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severity threshold",
+      "input_sha256": "e76dfbc847759319347357159f05e48a9dc1e07120a664b100291dc2c3bb355c"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-01-15-D-1145-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1166/",
+      "sha256": "9083d5fed0a44c9d359a3197dc89bde96bcb50de889a8304daf3b462aa42ba57"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7305/2025-07-03_AM-RL-XII_Exagamglogen-autotemcel_D-1145_BAnz.pdf",
+      "sha256": "5232626d007ac507ff8b7585f953a46a312e3cba9715b04571b61776c7aaca23",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11642/2025-07-03_AM-RL-XII_Exagamglogen-autotemcel_D-1145_TrG.pdf",
+      "sha256": "8885d37da0f2130b1cd5805b7be118aab56ae82583afa6c45d7aca916eb11e5d",
+      "pages": 20
+    }
+  }
+}

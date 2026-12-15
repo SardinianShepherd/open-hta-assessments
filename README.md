@@ -2,22 +2,25 @@
 
 Independent, source-linked summaries of European health technology assessments (HTA), organised by medicine **and indication**. The project gives researchers, patients and analysts a way to explore the evidence behind a decision using plain JSON and the original public documents.
 
-**351 German G-BA assessments · 543 patient groups**
+**683 German G-BA assessments · 1,033 patient groups**
 
 [Browse by year and medicine](docs/assessments.md) · [Download the repository](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](data/index.json) · [Source notes](docs/source-inconsistencies.md) · [Field guide](docs/data-dictionary.md) · [Methods](docs/workflow.md)
 
 | Decision year | Published procedures | Patient groups | Historical procedures | Procedures with level 3 warnings |
 | --- | ---: | ---: | ---: | ---: |
+| [2026 pilot](docs/assessments.md#year-2026) | 10 | 10 | — | — |
+| [2025](docs/assessments.md#year-2025) | 126 | 198 | 5 | 37 |
+| [2024](docs/assessments.md#year-2024) | 97 | 135 | 6 | 38 |
+| [2023](docs/assessments.md#year-2023) | 109 | 157 | 7 | 41 |
 | [2022](docs/assessments.md#year-2022) | 120 | 196 | 13 | 29 |
 | [2021](docs/assessments.md#year-2021) | 137 | 214 | 16 | 32 |
 | [2020](docs/assessments.md#year-2020) | 84 | 123 | 11 | 28 |
-| [2026 pilot](docs/assessments.md#year-2026) | 10 | 10 | — | — |
 
 **Publication status, 15 December 2026.** The maintainer approved these AI-assisted summaries for publication. Independent verification of every claim against the original sources remains pending. Use the linked G-BA decisions for authoritative findings.
 
-The 2020–2022 collection includes 341 of 356 procedures in the project inventory. Fifteen procedures remain private for review. The 40 historical procedures retain the decisions made at the time. Check later decisions before using them for a current assessment. The 2026 pilot is a separate sample of ten procedures. The public collection has gaps in coverage, including 2023–2025.
+The 2020–2025 collection includes 673 of the 722 procedures in the project inventory. We held 49 procedures for manual review. The 58 historical procedures preserve earlier decisions. Check later decisions before using them in a current assessment. The 2026 pilot is a separate sample of ten procedures.
 
-**Reading the warnings.** The [source register](docs/source-inconsistencies.md) preserves the reported G-BA figures and explains differences between sources. For 2020–2022 it includes 27 audit notes, 4 applied amendments and 119 warnings. The warnings affect 89 procedures. One procedure can carry several notes. The [handling policy](docs/inconsistency-handling.md) explains what each level means. The ten pilot records predate this policy.
+**Reading the warnings.** The [source register](docs/source-inconsistencies.md) records 40 audit notes, 5 official corrections and 322 warnings for 2020–2025. The warnings affect 205 procedures. One procedure can have several notes. The [handling policy](docs/inconsistency-handling.md) explains how we preserve the G-BA's reported figures and conclusions. The ten pilot records predate this policy.
 
 ## Why the indication matters
 
@@ -85,7 +88,7 @@ For direct access, open the [index](data/index.json) and select **Raw**. Each `p
 3. Reconcile the findings, write an endpoint-specific rationale and check the finished text against the original pages. Review each calculation period and price component.
 4. Validate the review files, return unsupported claims for correction and hold unresolved cases. The revised process calls for human source verification followed by separate publication approval.
 
-The ten 2026 pilot records predate this revision. The [publication history](docs/workflow.md#publication-history) describes the checks completed for 2020–2022. The [field guide](docs/data-dictionary.md#missing-values-and-costs) explains the adult Blincyto cost period and other pilot caveats. The [source register](docs/source-inconsistencies.md) records differences within official materials.
+The ten 2026 pilot records predate this revision. The [publication history](docs/workflow.md#publication-history) describes the checks completed for 2020–2025. The [field guide](docs/data-dictionary.md#missing-values-and-costs) explains the adult Blincyto cost period and other pilot caveats. The [source register](docs/source-inconsistencies.md) records differences within official materials.
 
 ## Coverage and contributions
 

@@ -1,0 +1,1487 @@
+{
+  "record_id": "DE-GBA-2025-03-15-D-1170",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Lyvdelzi",
+    "indication": "Adults with primary biliary cholangitis and inadequate response or intolerance to ursodeoxycholic acid",
+    "patient_groups": 1,
+    "added_benefit": "minor",
+    "certainty": "indication",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Lyvdelzi",
+    "active_substance": "Seladelpar",
+    "company": "Gilead Sciences GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Seladelpar"
+  },
+  "indication": {
+    "population": "Adults with primary biliary cholangitis and inadequate response or intolerance to ursodeoxycholic acid",
+    "approved_wording_de": "Lyvdelzi wird angewendet für die Behandlung der primär biliären Cholangitis (PBC) in Kombination mit Ursodeoxycholsäure (UDCA) bei Erwachsenen, die nicht ausreichend auf UDCA alleine ansprechen, oder als Monotherapie bei Patienten, die UDCA nicht vertragen.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Seladelpar (primär biliäre Cholangitis (Kombination mit Ursodeoxycholsäure))",
+    "disease": "Primary biliary cholangitis",
+    "regimen": "Seladelpar with ursodeoxycholic acid after insufficient response or alone if intolerant",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-03-15-D-1170",
+    "decision_date": "2025-09-04",
+    "procedure_start": "2025-03-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7422/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lyvdelzi",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with primary biliary cholangitis and inadequate response or intolerance to ursodeoxycholic acid",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 6000,
+        "high": 13000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CB8025-32048"
+      ],
+      "lead_trial_ids": [
+        "CB8025-32048"
+      ],
+      "lead_trial_basis": "The selected studies form the main evidence discussed by the G-BA for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Severely advanced disease absent",
+          "Only eight participants received seladelpar alone because of intolerance",
+          "Fibrates prohibited",
+          "Missing data and assessment timing for 5-D Itch"
+        ],
+        "decision_drivers": [
+          "Consistent clinically relevant itch relief",
+          "Low trial-level risk of bias"
+        ],
+        "decision_rationale": "In RESPONSE, patients rated their worst itch in the preceding 24 hours from 0 to 10. At month 6, mean changes with seladelpar and placebo were −1.33 (n = 127) versus −0.42 (n = 64) (adjusted difference −0.90 (95% CI −1.35 to −0.45), p = 0.0001, Hedges g −0.58 (95% CI −0.89 to −0.28)). The G-BA considered this clinically relevant and at low risk of bias. Poor diary return and permitted recording deviations precluded use of the later numeric ratings.\n\nAt month 12 the 5-D Itch total score changed by −2.26 (n = 127) versus 0.05 (n = 64) (adjusted difference −2.31 (95% CI −3.40 to −1.23), p < 0.0001, Hedges g −0.62 (95% CI −0.93 to −0.31)). The G-BA found clinically relevant improvements in the total and disability domain. Uncertain alignment of assessments and handling of missing values raised the risk of bias. No adequate 15% responder analysis covered the full randomised population.\n\nThe biochemical response combined a ≥15% fall in alkaline phosphatase to below 1.67 times the upper limit of normal with normal total bilirubin. It was supplementary because its relationship to symptoms, death or liver damage was unclear. No deaths occurred and hospitalisation showed no significant difference. Neither the PBC-40 quality-of-life domains nor serious events, grade 3–4 events or discontinuations differed significantly. The G-BA counted itch relief only once.\n\nRESPONSE excluded severely advanced disease and prohibited fibrates, including bezafibrate recommended for itch. Only eight participants received seladelpar monotherapy due to intolerance of ursodeoxycholic acid.\n\nConsistent itch relief and the low risk of bias overall supported an indication of minor added benefit under the orphan pathway. The G-BA limited the decision to 1 March 2031 pending longer-term AFFIRM results.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Worst itch",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Itch burden",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/1",
+              "/trials/0/patient_reported_outcomes/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Clinical outcomes and quality of life",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes/3",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "limitation",
+            "topic": "Applicability",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "Advantage",
+          "health_related_quality_of_life": "No relevant difference",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2025-03-15-D-1170-01",
+      "label": "a",
+      "population_de": "Erwachsene mit primär biliärer Cholangitis (PBC) und unzureichendem Ansprechen oder Unverträglichkeit auf Ursodeoxycholsäure (UDCA)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Seladelpar:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑↑",
+          "text_de": "Morbidität ↑↑ Vorteile im Endpunkt Juckreiz",
+          "statement_de": "Vorteile im Endpunkt Juckreiz",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene ↔ Keine für die Nutzenbewertung relevanten Lebensqualität Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CB8025-32048",
+      "name": "RESPONSE",
+      "evidence_status": "accepted_direct",
+      "role": "12-month comparison with placebo.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults aged 18–75 with confirmed primary biliary cholangitis after ≥12 months of ursodeoxycholic acid or intolerance to it",
+        "data_cutoff": null,
+        "intervention": "Seladelpar",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 193,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Biochemical response at month 12 (supplementary)",
+        "Adverse events"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Deaths",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "0/128",
+          "control": "0/65",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "Hospitalisation adjudicated positive",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "1/128 (0.8%)",
+          "control": "0/65 (0%)",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "9/128 (7.0%)",
+          "control": "4/65 (6.2%)",
+          "contrast": "risk ratio 1.14 (95% CI 0.37–3.57), p = 0.82",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "Grade 3 or 4 events",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "14/128 (10.9%)",
+          "control": "5/65 (7.7%)",
+          "contrast": "risk ratio 1.42 (95% CI 0.54–3.78), p = 0.48",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuations due to adverse events",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "4/128 (3.1%)",
+          "control": "3/65 (4.6%)",
+          "contrast": "risk ratio 0.68 (95% CI 0.16–2.94), p = 0.60",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "Worst itch in previous 24 hours, change on 0–10 numeric scale",
+          "population": "RESPONSE",
+          "timing": "Month 6",
+          "intervention": "−1.33 (n = 127)",
+          "control": "−0.42 (n = 64)",
+          "contrast": "adjusted difference −0.90 (95% CI −1.35 to −0.45), p = 0.0001, Hedges g −0.58 (95% CI −0.89 to −0.28)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "5-D Itch total score change on 5–25 scale",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "−2.26 (n = 127)",
+          "control": "0.05 (n = 64)",
+          "contrast": "adjusted difference −2.31 (95% CI −3.40 to −1.23), p < 0.0001, Hedges g −0.62 (95% CI −0.93 to −0.31)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "5-D Itch disability domain change",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "−0.55 (n = 127)",
+          "control": "0.05 (n = 64)",
+          "contrast": "adjusted difference −0.60 (95% CI −0.91 to −0.29), p = 0.0002, Hedges g −0.57 (95% CI −0.87 to −0.26)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        },
+        {
+          "endpoint": "PBC-40 itch domain change",
+          "population": "RESPONSE",
+          "timing": "Month 12",
+          "intervention": "−1.31 (n = 126)",
+          "control": "−0.48 (n = 63)",
+          "contrast": "adjusted difference −0.83 (95% CI −1.68 to 0.02), p = 0.054",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-03-15-D-1170-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38381664/",
+        "publication_title": "A Phase 3 Trial of Seladelpar in Primary Biliary Cholangitis.",
+        "registry_id": "NCT04620733",
+        "registry": "https://clinicaltrials.gov/study/NCT04620733",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-03-15-D-1170-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Seladelpar with ursodeoxycholic acid after insufficient response or alone if intolerant",
+        "amount": 64316.57,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Seladelpar",
+            "label_de": "Seladelpar",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 63796.08,
+            "low": null,
+            "high": null,
+            "value_de": "63 796,08 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "+ Ursodeoxycholsäure (UDCA)",
+            "label_de": "+ Ursodeoxycholsäure (UDCA)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 520.49,
+            "low": null,
+            "high": null,
+            "value_de": "520,49 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": null,
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 64316.57,
+            "low": null,
+            "high": null,
+            "value_de": "64 316,57 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit primär biliärer Cholangitis (PBC) und unzureichendem Ansprechen oder Unverträglichkeit auf Ursodeoxycholsäure (UDCA)",
+      "alternative_de": "Seladelpar",
+      "label_de": "Seladelpar",
+      "subheading_de": null,
+      "row_de": "Seladelpar                                       63 796,08 €",
+      "row_type": "price_line",
+      "amount": 63796.08,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "63 796,08 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-03-15-D-1170-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit primär biliärer Cholangitis (PBC) und unzureichendem Ansprechen oder Unverträglichkeit auf Ursodeoxycholsäure (UDCA)",
+      "alternative_de": "+ Ursodeoxycholsäure (UDCA)",
+      "label_de": "+ Ursodeoxycholsäure (UDCA)",
+      "subheading_de": null,
+      "row_de": "+ Ursodeoxycholsäure (UDCA)                      520,49 €",
+      "row_type": "price_line",
+      "amount": 520.49,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "520,49 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-03-15-D-1170-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit primär biliärer Cholangitis (PBC) und unzureichendem Ansprechen oder Unverträglichkeit auf Ursodeoxycholsäure (UDCA)",
+      "alternative_de": null,
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          64 316,57 €",
+      "row_type": "published_total",
+      "amount": 64316.57,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "64 316,57 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-03-15-D-1170-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit primär biliärer Cholangitis (PBC) und unzureichendem Ansprechen oder Unverträglichkeit auf Ursodeoxycholsäure (UDCA)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 50,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n    Bezeichnung der       Dosierung/     Dosis/      Verbrauch        Behand-       Jahresdurchsc\n    Therapie              Anwendung      Patientin   nach             lungstage/    hnitts-\n                                         bzw.        Wirkstärke/      Patientin     verbrauch\n                                         Patient/    Behandlungs-     bzw.          nach\n                                         Behand-     tag              Patient/      Wirkstärke\n                                         lungstage                    Jahr\n\n    Zu bewertendes Arzneimittel\n    Seladelpar            10 mg          10 mg       1 x 10 mg        365           365 x 10 mg\n    Ursodeoxycholsäure    1000 mg        1000mg      4 x 250 mg       365           1460 x 250 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Seladelpar 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ursodeoxycholsäure 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 10",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1192-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1192-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑↑",
+            "text_de": "Morbidität ↑↑ Vorteile im Endpunkt Juckreiz",
+            "statement_de": "Vorteile im Endpunkt Juckreiz",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene ↔ Keine für die Nutzenbewertung relevanten Lebensqualität Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1192-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie RESPONSE (CB8025-32048): doppelblinde, randomisierte, kontrollierte Phase-III-",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1192-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1192-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Biochemisches Ansprechena) (ergänzend dargestellt)",
+            "line": 12,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1192-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Domänen Fragebogen PBC-40i) zu Monat 12"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1192-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 52,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1192-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-03-15-D-1170-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Primärer Endpunkt der Studie Response. Eine Person wurde als Responder eingestuft, wenn",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1192-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 28,
+        "mention_de": "Domänen Fragebogen PBC-40i) zu Monat 12",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-03-15-D-1170-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 4 counts one adjudicated hospitalisation with seladelpar and none with placebo. Reasons p. 5 describe admissions in both arms without separating adjudicated events.",
+      "handling": "Preserve the finding selected by the G-BA and the distinctions between analyses. Keep supplementary and omitted figures out of decision drivers.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Agency interpretation and analysis choice",
+      "input_sha256": "626e0cbf1a46e4d6decd285ea5051d006c6adbde5d41d7738e1af17c99d89614"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-03-15-D-1170-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1192/",
+      "sha256": "79edf05b188a289afe7bb292d67b6c7b91c6dccc929fe76eb873095d1dea65a0"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7422/2025-09-04_AM-RL-XII_Seladelpar_D-1170_BAnz.pdf",
+      "sha256": "db55a3bdd93e9e5d272f3160d35a525101403bb2dc188a56acb900d276f25316",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11861/2025-09-04_AM-RL-XII_Seladelpar_D-1170_TrG.pdf",
+      "sha256": "e130d685074e981eaadea146a1f2d9a32fa4918ef6a92730fbf1e323c2edf000",
+      "pages": 16
+    }
+  }
+}

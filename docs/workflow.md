@@ -92,6 +92,17 @@ Record each candidate, inclusion decision, exclusion reason and held item. Compa
 
 ## Publication history
 
+On 15 December 2026 the maintainer authorised publication of the 2023–2025 summaries under the same rule. Each procedure with an open level 4 claim remains private, including any other groups in that procedure.
+
+| Decision year | Inventory | Published | Held | Published patient groups |
+| --- | ---: | ---: | ---: | ---: |
+| 2025 | 132 | 126 | 6 | 198 |
+| 2024 | 115 | 97 | 18 | 135 |
+| 2023 | 119 | 109 | 10 | 157 |
+| **Total** | **366** | **332** | **34** | **490** |
+
+These 38 batches had 302 source notes. The 332 public summaries contain 13 audit notes, one applied amendment and 203 warnings. For [Mounjaro group d1](../data/DE/assessments/DE-GBA-2023-11-15-D-987-mounjaro.json), the [G-BA amendment on page 5](https://www.g-ba.de/downloads/39-261-6794/2024-09-10_AM-RL-XII_Tirzepatid_D-987_BAnz.pdf#page=5) corrected the intervention heading to tirzepatide plus insulin glargine. Both versions are retained. Three separate corrections to page links appear in the extraction logs. The 39 unresolved source notes affect 34 procedures and remain in private review.
+
 The 2020–2022 publication covers 341 procedures and 533 patient groups. The maintainer approved the summaries on 15 December 2026. This collection includes procedures with no discrepancies and those with levels 1–3. The 15 procedures containing a level 4 hold remain outside the public dataset, including any lower-level notes in those procedures.
 
 The project used archived G-BA documents, separate clinical and cost extraction, bibliographic checks, a second reading of the benefit findings and targeted review. The publication checks compared the approved drafts with the exported clinical and cost fields, checked source file digests and page references and matched ratings and amounts to cited pages. These checks cannot establish that every reported number belongs to the correct arm, endpoint or time point. The full independent handoff and human verification of each claim remain pending.

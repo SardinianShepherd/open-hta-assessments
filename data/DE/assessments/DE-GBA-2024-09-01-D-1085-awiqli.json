@@ -1,0 +1,5179 @@
+{
+  "record_id": "DE-GBA-2024-09-01-D-1085",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Awiqli",
+    "indication": "Adults with type 1 diabetes",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Awiqli",
+    "active_substance": "Insulin icodec",
+    "company": "Novo Nordisk Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Insulin icodec"
+  },
+  "indication": {
+    "population": "Adults with type 1 diabetes",
+    "approved_wording_de": "Behandlung des Diabetes mellitus bei Erwachsenen.",
+    "decision_scope_de": "Behandlung des Diabetes mellitus Typ 1 bei Erwachsenen.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Insulin icodec (Diabetes mellitus Typ 1)",
+    "disease": "Type 1 diabetes",
+    "regimen": "Insulin icodec",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-09-01-D-1085",
+    "decision_date": "2025-02-20",
+    "procedure_start": "2024-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7071/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/awiqli",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with type 1 diabetes",
+      "agency_comparators": [
+        {
+          "name": "Human insulin",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Insulin analogues including detemir, glargine, degludec, aspart, glulisine or lispro",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 161750,
+        "high": 161750,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ONWARDS 6"
+      ],
+      "lead_trial_ids": [
+        "ONWARDS 6"
+      ],
+      "lead_trial_basis": "Direct randomised comparison used by the G-BA.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No quality-of-life measurement",
+          "Titration restrictions differed from product instructions"
+        ],
+        "decision_drivers": [
+          "No relevant glycaemic benefit",
+          "More hypoglycaemia classified as serious"
+        ],
+        "decision_rationale": "In ONWARDS 6, both arms used mealtime aspart. At week 52 HbA1c fell 0.37 percentage points with icodec and 0.54 with degludec. The mean difference of 0.17 points (95% CI 0.02–0.31, p = 0.021) favoured degludec. The G-BA was uncertain that this small difference was clinically important. Mortality did not differ significantly and quality of life was not collected.\n\nHypoglycaemia recorded as a serious adverse event occurred in 8/290 (2.8%) versus 1/292 (0.3%), risk ratio 8.06 (95% CI 1.01–64.00, p = 0.018). The G-BA considered this potentially fatal event particularly relevant. The separate severe hypoglycaemia endpoint, 11/290 versus 6/292, showed no statistically significant difference. Neither overall serious events nor discontinuations differed significantly.\n\nWith no relevant mortality or morbidity advantage, the G-BA found added benefit unproven. It considered the hypoglycaemia signal insufficient to establish lesser overall benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "support",
+            "topic": "Glycaemic control",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "tradeoff",
+            "topic": "Serious versus severe hypoglycaemia",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Insulin degludec plus insulin aspart",
+        "comparative_endpoint_status": {
+          "mortality": "No relevant difference",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "Not collected",
+          "adverse_effects": "More serious hypoglycaemia"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-09-01-D-1085-01",
+      "label": "a",
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "agency_comparator_de": "– Humaninsulin oder Insulinanaloga (Insulin detemir, Insulin glargin, Insulin degludec, Insulin aspart, Insulin glulisin, Insulin lispro)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Insulin icodec in Kombination mit Insulin aspart gegenüber Insulin degludec in Kombination mit Insulin aspart:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓",
+          "text_de": "Nebenwirkungen ↓ Nachteil im Detail beim spezifischen UE schwerwiegende Hypoglykämien.",
+          "statement_de": "Nachteil im Detail beim spezifischen UE schwerwiegende Hypoglykämien.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ONWARDS 6",
+      "name": "ONWARDS 6",
+      "evidence_status": "accepted_direct",
+      "role": "Randomised basal insulin comparison with common mealtime insulin.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Type 1 diabetes and multiple daily injections for at least one year, HbA1c below 10%",
+        "data_cutoff": null,
+        "intervention": "Insulin icodec plus insulin aspart",
+        "trial_control_arms": [
+          "Insulin degludec plus insulin aspart"
+        ],
+        "randomised_n": 582,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Change in HbA1c",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "Week 52",
+          "intervention": "−0.37 percentage points (270 analysed)",
+          "control": "−0.54 percentage points (278 analysed)",
+          "contrast": "Mean difference 0.17 percentage points (95% CI 0.02–0.31), p = 0.021",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        },
+        {
+          "endpoint": "All-cause mortality",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "Study",
+          "intervention": "1/290 (0.3%)",
+          "control": "0/292 (0%)",
+          "contrast": "Risk ratio 3.02 (95% CI 0.12–73.84), p = 0.370",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Hypoglycaemia recorded as a serious adverse event",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "ONWARDS 6",
+          "intervention": "8/290 (2.8%)",
+          "control": "1/292 (0.3%)",
+          "contrast": "Risk ratio 8.06 (95% CI 1.01–64.00), p = 0.018",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        },
+        {
+          "endpoint": "Severe hypoglycaemia",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "ONWARDS 6",
+          "intervention": "11/290 (3.8%)",
+          "control": "6/292 (2.1%)",
+          "contrast": "Risk ratio 1.85 (95% CI 0.69–4.93), p = 0.248",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "ONWARDS 6",
+          "intervention": "24/290 (8.3%)",
+          "control": "21/292 (7.2%)",
+          "contrast": "Risk ratio 1.15 (95% CI 0.66–2.02), p = 0.683",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "Participants already receiving multiple daily injections",
+          "timing": "ONWARDS 6",
+          "intervention": "2/290 (0.7%)",
+          "control": "1/292 (0.3%)",
+          "contrast": "Risk ratio 2.01 (95% CI 0.18–22.09), p = 0.602",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-09-01-D-1085-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "duration": "52 weeks",
+      "quality_of_life": "Not collected.",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37863084/",
+        "publication_title": "Once-weekly insulin icodec versus once-daily insulin degludec as part of a basal-bolus regimen in individuals with type 1 diabetes (ONWARDS 6): a phase 3a, randomised, open-label, treat-to-target trial.",
+        "registry_id": "NCT04848480",
+        "registry": "https://clinicaltrials.gov/study/NCT04848480",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-09-01-D-1085-01",
+      "comparator": "Human insulin | Insulin analogues including detemir, glargine, degludec, aspart, glulisine or lispro",
+      "currency": "EUR",
+      "price_date": "2025-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Insulin icodec",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Insulin icodec",
+            "label_de": "Insulin icodec",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 343.77,
+            "high": 992.69,
+            "value_de": "343,77 € - 992,69 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+            "label_de": "Insulin icodec",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 343.77,
+            "high": 992.69,
+            "value_de": "343,77 € - 992,69 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+            "label_de": "Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+            "label_de": "Insulin icodec + Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 576.3,
+            "high": 1302.73,
+            "value_de": "576,30 € - 1 302,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              },
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Human insulin | Insulin analogues including detemir, glargine, degludec, aspart, glulisine or lispro",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+            "label_de": "Humaninsulin (NPH-Insulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+            "label_de": "Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+            "label_de": "Humaninsulin (NPH-Insulin) + Humaninsulin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 387.55,
+            "high": 775.1,
+            "value_de": "387,55 € - 775,10 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+            "label_de": "Insulin degludec",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 183.38,
+            "high": 550.14,
+            "value_de": "183,38 € - 550,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+            "label_de": "Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+            "label_de": "Insulin degludec + Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 415.91,
+            "high": 860.18,
+            "value_de": "415,91 € - 860,18 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+            "label_de": "Insulin detemir",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 311.78,
+            "high": 935.33,
+            "value_de": "311,78 € - 935,33 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+            "label_de": "Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+            "label_de": "Insulin detemir + Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 544.31,
+            "high": 1245.37,
+            "value_de": "544,31 € - 1 245,37 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+            "label_de": "Insulin glargin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 158.55,
+            "high": 475.66,
+            "value_de": "158,55 € - 475,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+            "label_de": "Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+            "label_de": "Insulin glargin + Humaninsulin (Bolusinsulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 391.08,
+            "high": 785.7,
+            "value_de": "391,08 € - 785,70 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+            "label_de": "Humaninsulin (NPH-Insulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 17,
+            "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+            "label_de": "Insulin aspart",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 158.55,
+            "high": 475.66,
+            "value_de": "158,55 € - 475,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 18,
+            "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+            "label_de": "Humaninsulin (NPH-Insulin) + Insulin aspart",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 391.08,
+            "high": 785.7,
+            "value_de": "391,08 € - 785,70 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 19,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+            "label_de": "Humaninsulin (NPH-Insulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 20,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+            "label_de": "Insulin glulisin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 219.91,
+            "high": 659.72,
+            "value_de": "219,91 € - 659,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 21,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+            "label_de": "Humaninsulin (NPH-Insulin) + Insulin glulisin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 452.44,
+            "high": 969.76,
+            "value_de": "452,44 € - 969,76 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 22,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+            "label_de": "Humaninsulin (NPH-Insulin)",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 155.02,
+            "high": 465.06,
+            "value_de": "155,02 € - 465,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 23,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+            "label_de": "Insulin lispro",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 189.6,
+            "high": 568.8,
+            "value_de": "189,60 € - 568,80 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 24,
+            "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+            "label_de": "Humaninsulin (NPH-Insulin) + Insulin lispro",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 422.13,
+            "high": 878.84,
+            "value_de": "422,13 € - 878,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Replacement prices come from the linked amendment.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Insulin icodec",
+      "label_de": "Insulin icodec",
+      "subheading_de": null,
+      "row_de": "Insulin icodec                                  343,77 € - 992,69 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 343.77,
+      "high": 992.69,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "343,77 € - 992,69 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 1,
+      "row_source": "amendment1",
+      "version_status": "replacement_line",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+      "label_de": "Insulin icodec",
+      "subheading_de": null,
+      "row_de": "Insulin icodec                                  343,77 € - 992,69 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 343.77,
+      "high": 992.69,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "343,77 € - 992,69 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 1,
+      "row_source": "amendment1",
+      "version_status": "replacement_line",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+      "label_de": "Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (Bolusinsulin)                              155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+      "label_de": "Insulin icodec + Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Insulin icodec + Humaninsulin (Bolusinsulin)            576,30 € - 1 302,73 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 576.3,
+      "high": 1302.73,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "576,30 € - 1 302,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_line",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+      "label_de": "Humaninsulin (NPH-Insulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)                               155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+      "label_de": "Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (Bolusinsulin)                              155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Humaninsulin",
+      "label_de": "Humaninsulin (NPH-Insulin) + Humaninsulin",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin) + Humaninsulin                387,55 € - 775,10 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 387.55,
+      "high": 775.1,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "387,55 € - 775,10 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+      "label_de": "Insulin degludec",
+      "subheading_de": null,
+      "row_de": "Insulin degludec                                         183,38 € - 550,14 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 183.38,
+      "high": 550.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "183,38 € - 550,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+      "label_de": "Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (Bolusinsulin)                              155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "(Bolusinsulin) Langwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin degludec",
+      "label_de": "Insulin degludec + Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Insulin degludec + Humaninsulin (Bolusinsulin)           415,91 € - 860,18 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 415.91,
+      "high": 860.18,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "415,91 € - 860,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+      "label_de": "Insulin detemir",
+      "subheading_de": null,
+      "row_de": "Insulin detemir                                          311,78 € - 935,33 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 311.78,
+      "high": 935.33,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "311,78 € - 935,33 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+      "label_de": "Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (Bolusinsulin)                              155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin detemir",
+      "label_de": "Insulin detemir + Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Insulin detemir + Humaninsulin (Bolusinsulin)            544,31 € - 1 245,37 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 544.31,
+      "high": 1245.37,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "544,31 € - 1 245,37 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+      "label_de": "Insulin glargin",
+      "subheading_de": null,
+      "row_de": "Insulin glargin                                            158,55 € - 475,66 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 158.55,
+      "high": 475.66,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "158,55 € - 475,66 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 13
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+      "label_de": "Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (Bolusinsulin)                                155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 14
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin glargin Aufklärungsmaterial für Angehörige von Gesundheitsberufen und für Patientinnen und Patienten, die das Arzneimittel Awiqli gegen Diabetes anwenden: https://www.ema.europa.eu/de/documents/medication- error/awiqli-measures-intended-reduce-risk-confusion-dosing-requirements_de.pdf [abgerufen am 11. Februar 2025].",
+      "label_de": "Insulin glargin + Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Insulin glargin + Humaninsulin (Bolusinsulin)              391,08 € - 785,70 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 391.08,
+      "high": 785.7,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "391,08 € - 785,70 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 15
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+      "label_de": "Humaninsulin (NPH-Insulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)                                 155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 16
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+      "label_de": "Insulin aspart",
+      "subheading_de": null,
+      "row_de": "Insulin aspart                                             158,55 € - 475,66 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 158.55,
+      "high": 475.66,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "158,55 € - 475,66 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 17
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kurzwirksame Insulinanaloga Intensivierte Insulintherapie (ICT) + Insulin aspart",
+      "label_de": "Humaninsulin (NPH-Insulin) + Insulin aspart",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin) + Insulin aspart                391,08 € - 785,70 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 391.08,
+      "high": 785.7,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "391,08 € - 785,70 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 18
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+      "label_de": "Humaninsulin (NPH-Insulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)                                 155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 19
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+      "label_de": "Insulin glulisin",
+      "subheading_de": null,
+      "row_de": "Insulin glulisin                                           219,91 € - 659,72 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 219.91,
+      "high": 659.72,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "219,91 € - 659,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 20
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin gluisin",
+      "label_de": "Humaninsulin (NPH-Insulin) + Insulin glulisin",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin) + Insulin glulisin              452,44 € - 969,76 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 452.44,
+      "high": 969.76,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "452,44 € - 969,76 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 21
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+      "label_de": "Humaninsulin (NPH-Insulin)",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)                                 155,02 € - 465,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 155.02,
+      "high": 465.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "155,02 € - 465,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 22
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+      "label_de": "Insulin lispro",
+      "subheading_de": null,
+      "row_de": "Insulin lispro                                             189,60 € - 568,80 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 189.6,
+      "high": 568.8,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "189,60 € - 568,80 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 23
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Intensivierte Insulintherapie (ICT) + Insulin lispro",
+      "label_de": "Humaninsulin (NPH-Insulin) + Insulin lispro",
+      "subheading_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin) + Insulin lispro                422,13 € - 878,84 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 422.13,
+      "high": 878.84,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "422,13 € - 878,84 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2024-09-01-D-1085-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 24
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin icodec                      Blutzuckerteststreifen           18,70 € - 131,04 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Lanzetten                        1,09 € - 7,67 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 37,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin                        Blutzuckerteststreifen           393,11 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "(Bolusinsulin)                      Lanzetten                        23,00 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                     142,35 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin icodec                      Blutzuckerteststreifen           411,81 € - 524,14 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)       Lanzetten                        24,09 € - 30,66 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 43,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                     142,35 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 44,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)          Blutzuckerteststreifen           524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)       Lanzetten                        30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 47,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                     189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 48,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin degludec                    Blutzuckerteststreifen           524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "row_page": 2,
+      "row_source": "amendment1",
+      "line": 49,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 8,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 9,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin detemir                  Blutzuckerteststreifen       524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 10,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)    Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 11,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin glargin                  Blutzuckerteststreifen       524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 13,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)    Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 15,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)       Blutzuckerteststreifen       524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin aspart                 Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 17,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)       Blutzuckerteststreifen       524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin glulisin               Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 20,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)       Blutzuckerteststreifen       524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin lispro                 Lanzetten                    30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 23,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                 189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "currency": "EUR",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ],
+      "row_page": 3,
+      "row_source": "amendment1",
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_service_table"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung       Dosierung/       Dosis/       Verbrauch         Behand-      Jahresdurchs\n der Therapie      Anwendung        Patientin    nach              lungstage/   chnitts-\n                                    bzw.         Wirkstärke/       Patientin    verbrauch\n                                    Patient/     Behandlungs-      bzw.         nach\n                                    Behand-      tag               Patient/     Wirkstärke\n                                    lungstage                      Jahr\n\n Zu bewertendes Arzneimittel\n Insulin icodec    1,4 E.           108,78 E.    1 x 108,78 E. -   52,1         5 667,44 E.\n                   -                -            1 x 326,34 E.                  -\n                   4,2 E./kg KG     326,34 E.                      52,1         17 002,31 E.\n\n Kombinationspartner des zu bewertenden Arzneimittels\n Humaninsulin      0,2 I.E.         15,54 I.E.   1 x 15,54 I.E.    365,0        5 672,10 I.E.\n (Bolusinsulin)    -                -            -                              -\n                   0,6 I.E./kg KG   46,62 I.E.   1 x 46,62 I.E.    365,0        17 016,3 I.E.\n\n Zweckmäßige Vergleichstherapie\n Intensivierte\n Insulintherapie\n (ICT)\n\n Humaninsulin      0,2 I.E.         15,54 I.E.   1 x 15,54 I.E.    365,0        5 672,10 I.E.\n (NPH-Insulin) +   -                -            -                              -\n                   0,6 I.E./kg KG   46,62 I.E.   1 x 46,62 I.E.                 17 016,3 I.E.\n\n Humaninsulin      0,2 I.E.         15,54 I.E.   1 x 15,54 I.E.    365,0        5 672,10 I.E.\n (Bolusinsulin)    -                -            -                              -\n                   0,6 I.E./kg KG   46,62 I.E.   1 x 46,62 I.E.                 17 016,3 I.E.\n\n Langwirksame Insulinanaloga\n Insulin           0,2 E.           15,54 E.     1 x 15,54 E.      365,0        5 672,10 E.\n degludec          -                -            -                              -\n                   0,6 E./kg KG     46,62 E.     1 x 46,62 E.                   17 016,3 E.\n\n + Humaninsulin    0,2 E.           15,54 E.     1 x 15,54 E.      365,0        5 672,10 E.\n (Bolusinsulin)    -                -            -                              -\n                   0,6 E./kg KG     46,62 E.     1 x 46,62 E.                   17 016,3 E.\n Insulin detemir   0,2 E.           15,54 E.     1 x 15,54 E.      365,0        5 672,10 E.\n                   -                -            -                              -\n                   0,6 E./kg KG     46,62 E.     1 x 46,62 E.                   17 016,3 E.\n\n + Humaninsulin    0,2 E.           15,54 E.     1 x 15,54 E.      365,0        5 672,10 E.\n (Bolusinsulin)    -                -            -                              -\n                   0,6 E./kg KG     46,62 E.     1 x 46,62 E.                   17 016,3 E.\n Insulin glargin   0,2 E.           15,54 E.     1 x 15,54 E.      365,0        5 672,10 E.\n                   -                -            -                              -"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": " Bezeichnung        Dosierung/     Dosis/       Verbrauch       Behand-      Jahresdurchs\n der Therapie       Anwendung      Patientin    nach            lungstage/   chnitts-\n                                   bzw.         Wirkstärke/     Patientin    verbrauch\n                                   Patient/     Behandlungs-    bzw.         nach\n                                   Behand-      tag             Patient/     Wirkstärke\n                                   lungstage                    Jahr\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n\n + Humaninsulin     0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n (Bolusinsulin)     -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n Kurzwirksame Insulinanaloga\n Humaninsulin       0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n (NPH-Insulin)      -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n\n + Insulin aspart   0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n                    -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n Humaninsulin       0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n (NPH-Insulin)      -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n\n + Insulin          0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n glulisin           -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n Humaninsulin       0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n (NPH-Insulin)      -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E.\n\n + Insulin lispro   0,2 E.         15,54 E.     1 x 15,54 E.    365,0        5 672,10 E.\n                    -              -            -                            -\n                    0,6 E./kg KG   46,62 E.     1 x 46,62 E.                 17 016,3 E."
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-02-01"
+    ],
+    "service_pack_dates": [
+      "2025-02-01"
+    ],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "service_pack",
+        "date": "2025-02-01",
+        "anchor_de": "Einmalnadeln/Packung = 100 St.; Darstellung der jeweils preisgünstigsten Packung gemäß Lauer-Taxe, Stand: 1. Februar 2025.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten/ Patientin bzw.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten/ Patientin bzw.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Hinsichtlich des Verbrauchs wurde der Jahresdurchschnittsverbrauch unter Angabe der Anzahl an Einzeldosen ermittelt. Es wurden die in den Fachinformationen empfohlenen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die Angaben zur Behandlungsdauer und zur Dosierung wurden den entsprechenden Fachinformationen entnommen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "gewährleisten, sind für die Darstellung der Behandlungsdauer und Dosierung vereinfachte Annahmen getroffen worden. In der Tabelle „Behandlungsdauer“ ist der Behandlungsmodus",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Annahmen getroffen worden. In der Tabelle „Behandlungsdauer“ ist der Behandlungsmodus für die Insulinanaloga sowie Humaninsulin (NPH-Insulin) als „1 - 2 x täglich“ dargestellt, auch",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Insulin icodec kontinuierlich, 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 7 Tage Kombinationspartner des zu bewertenden Arzneimittels",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Insulin degludec kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Insulin detemir kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Insulin glargin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Insulin aspart kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Insulin glulisin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Humaninsulin kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "+ Insulin lispro kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Insulin icodec Blutzucker- 17,95 € 1 - 3 x alle 7 Tage 52,1 - 156,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Lanzetten 4,20 € 1 - 3 x alle 7 Tage 52,1 - 156,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1122-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1122-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓",
+            "text_de": "Nebenwirkungen ↓ Nachteil im Detail beim spezifischen UE schwerwiegende Hypoglykämien.",
+            "statement_de": "Nachteil im Detail beim spezifischen UE schwerwiegende Hypoglykämien.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1122-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ONWARDS 6: Insulin icodec + Insulin aspart vs. Insulin degludec + Insulin aspart",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1122-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1122-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "erkrankung im keine geeigneten Datenf",
+          "keine geeigneten Dateng"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "[kg] (ergänzend (17,62) (0,27) (16,78) (0,29) [−1,20; 0,37];",
+            "line": 41,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1122-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "PG < 54 mg/dl keine geeigneten Datenm",
+          "PG < 70 mg/dl keine geeigneten Datenm"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 16,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↓",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1122-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Berechnung des IQWiG: unbedingter exakter Test, CSZ-Methode nach Andrés et al, 1994.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtmortalitätb",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 1,
+            "percent": 0.3
+          },
+          {
+            "N": 292,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 3.02,
+          "ci95": [
+            0.12,
+            73.84
+          ],
+          "p_value": 0.37,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 41,
+            "last_line": 43,
+            "text_de": "     Gesamtmortalitätb\n                           290             1 (0,3)          292             0 (0)             3,02 [0,12; 73,84];\n                                                                                                     0,370"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 32,
+            "last_line": 36,
+            "text_de": "     Endpunkt                     Insulin icodec                  Insulin degludec              Insulin icodec +\n                                 + Insulin aspart                  + Insulin aspart              Insulin aspart\n                                                                                                       vs.\n                                                                                              Insulin degludec +\n                                                                                                 Insulin aspart"
+          },
+          {
+            "page": 3,
+            "first_line": 38,
+            "last_line": 40,
+            "text_de": "                            N         Patientinnen und       N       Patientinnen und                 RR\n                                       Patienten mit                  Patienten mit                [95 %-KI];\n                                        Ereignis n (%)                 Ereignis n (%)               p-Werta"
+          }
+        ],
+        "section_id": "1122-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 24,
+            "percent": 8.3
+          },
+          {
+            "N": 292,
+            "events": 21,
+            "percent": 7.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.15,
+          "ci95": [
+            0.66,
+            2.02
+          ],
+          "p_value": 0.683,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 18,
+            "last_line": 21,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        290          24 (8,3)          292          21 (7,2)                  1,15\n                                                                                          [0,66; 2,02];\n                                                                                             0,683"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                     Insulin icodec                Insulin degludec            Insulin icodec +\n                              + Insulin aspart                + Insulin aspart            Insulin aspart\n                                                                                                vs.\n                                                                                       Insulin degludec +\n                                                                                          Insulin aspart"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "                        N       Patientinnen und        N      Patientinnen und                RR\n                              Patienten mit Ereignis            Patienten mit               [95 %-KI]\n                                      n (%)                      Ereignis n (%)              p-Werta"
+          }
+        ],
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 2,
+            "percent": 0.7
+          },
+          {
+            "N": 292,
+            "events": 1,
+            "percent": 0.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 2.01,
+          "ci95": [
+            0.18,
+            22.09
+          ],
+          "p_value": 0.602,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 25,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        290           2 (0,7)          292           1 (0,3)                 2,01\n                                                                                         [0,18; 22,09];\n                                                                                             0,602"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                     Insulin icodec                Insulin degludec            Insulin icodec +\n                              + Insulin aspart                + Insulin aspart            Insulin aspart\n                                                                                                vs.\n                                                                                       Insulin degludec +\n                                                                                          Insulin aspart"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "                        N       Patientinnen und        N      Patientinnen und                RR\n                              Patienten mit Ereignis            Patienten mit               [95 %-KI]\n                                      n (%)                      Ereignis n (%)              p-Werta"
+          }
+        ],
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "schwere Hypoglykämienk",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 11,
+            "percent": 3.8
+          },
+          {
+            "N": 292,
+            "events": 6,
+            "percent": 2.1
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.85,
+          "ci95": [
+            0.69,
+            4.93
+          ],
+          "p_value": 0.248,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 31,
+            "last_line": 33,
+            "text_de": "  schwere               290          11 (3,8)          292           6 (2,1)                  1,85\n  Hypoglykämienk                                                                          [0,69; 4,93];\n                                                                                             0,248"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                     Insulin icodec                Insulin degludec            Insulin icodec +\n                              + Insulin aspart                + Insulin aspart            Insulin aspart\n                                                                                                vs.\n                                                                                       Insulin degludec +\n                                                                                          Insulin aspart"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "                        N       Patientinnen und        N      Patientinnen und                RR\n                              Patienten mit Ereignis            Patienten mit               [95 %-KI]\n                                      n (%)                      Ereignis n (%)              p-Werta"
+          }
+        ],
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "schwerwiegende Hypoglykämien (PT, SUE)",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 8,
+            "percent": 2.8
+          },
+          {
+            "N": 292,
+            "events": 1,
+            "percent": 0.3
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 8.06,
+          "ci95": [
+            1.01,
+            64.0
+          ],
+          "p_value": 0.018,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 34,
+            "last_line": 36,
+            "text_de": "  schwerwiegende        290           8 (2,8)          292           1 (0,3)                 8,06\n  Hypoglykämien                                                                          [1,01; 64,00];\n  (PT, SUE)                                                                                  0,018"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                     Insulin icodec                Insulin degludec            Insulin icodec +\n                              + Insulin aspart                + Insulin aspart            Insulin aspart\n                                                                                                vs.\n                                                                                       Insulin degludec +\n                                                                                          Insulin aspart"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "                        N       Patientinnen und        N      Patientinnen und                RR\n                              Patienten mit Ereignis            Patienten mit               [95 %-KI]\n                                      n (%)                      Ereignis n (%)              p-Werta"
+          }
+        ],
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "diabetische Ketoacidosen (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 290,
+            "events": 1,
+            "percent": 0.3
+          },
+          {
+            "N": 292,
+            "events": 0,
+            "percent": 0.0
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 3.02,
+          "ci95": [
+            0.12,
+            73.84
+          ],
+          "p_value": 0.37,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 37,
+            "last_line": 39,
+            "text_de": "  diabetische           290           1 (0,3)          292            0 (0)                   3,02\n  Ketoacidosen                                                                           [0,12; 73,84]l;\n  (PT, UE)                                                                                   0,370"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                     Insulin icodec                Insulin degludec            Insulin icodec +\n                              + Insulin aspart                + Insulin aspart            Insulin aspart\n                                                                                                vs.\n                                                                                       Insulin degludec +\n                                                                                          Insulin aspart"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "                        N       Patientinnen und        N      Patientinnen und                RR\n                              Patienten mit Ereignis            Patienten mit               [95 %-KI]\n                                      n (%)                      Ereignis n (%)              p-Werta"
+          }
+        ],
+        "section_id": "1122-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-09-01-D-1085-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": true,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_line",
+      "old_de": "Insulin icodec 330,90 € - 992,69 €",
+      "new_de": "Insulin icodec 343,77 € - 992,69 €",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_line",
+      "old_de": "Insulin icodec 330,90 € - 992,69 €",
+      "new_de": "Insulin icodec 343,77 € - 992,69 €",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_line",
+      "old_de": "Insulin icodec + Humaninsulin (Bolusinsulin) 563,43 € - 1 302,73 €",
+      "new_de": "Insulin icodec + Humaninsulin (Bolusinsulin) 576,30 € - 1 302,73 €",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_service_rows",
+      "old_count": 26,
+      "new_count": 29,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "superseded_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Insulin icodec",
+      "label_de": "Insulin icodec",
+      "subheading_de": null,
+      "row_de": "Insulin icodec                                           330,90 € - 992,69 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 330.9,
+      "high": 992.69,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "330,90 € - 992,69 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+      "label_de": "Insulin icodec",
+      "subheading_de": null,
+      "row_de": "Insulin icodec                                           330,90 € - 992,69 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 330.9,
+      "high": 992.69,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "330,90 € - 992,69 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": "Kombinationspartner des zu bewertenden Arzneimittels: Intensivierte Insulintherapie (ICT) + Insulin Icodec",
+      "label_de": "Insulin icodec + Humaninsulin (Bolusinsulin)",
+      "subheading_de": null,
+      "row_de": "Insulin icodec + Humaninsulin (Bolusinsulin)             563,43 € - 1 302,73 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 563.43,
+      "high": 1302.73,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "563,43 € - 1 302,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin icodec                       Blutzuckerteststreifen              18,70 € - 56,11 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Lanzetten                           1,09 € - 3,28 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin                         Blutzuckerteststreifen              393,11 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 43,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "(Bolusinsulin)                       Lanzetten                           23,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 44,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                        142,35 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)           Blutzuckerteststreifen              524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 47,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)        Lanzetten                           30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 48,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                        189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 49,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin degludec                     Blutzuckerteststreifen              524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 50,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)        Lanzetten                           30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 51,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                        189,80 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "line": 52,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin detemir                 Blutzuckerteststreifen        524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 8,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)   Lanzetten                     30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 9,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                  189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 10,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Insulin glargin                 Blutzuckerteststreifen        524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 11,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Humaninsulin (Bolusinsulin)   Lanzetten                     30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                  189,80 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 13,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)      Blutzuckerteststreifen        524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin aspart                Lanzetten                     30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 15,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                  189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 16,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)      Blutzuckerteststreifen        524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 17,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin glulisin              Lanzetten                     30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                  189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Humaninsulin (NPH-Insulin)      Blutzuckerteststreifen        524,14 € - 786,21 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 20,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "+ Insulin lispro                Lanzetten                     30,66 € - 45,99 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Diabetes mellitus Typ 1",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Einmalnadeln                  189,80 € - 237,25 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    }
+  ],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1122/",
+      "sha256": "e8e4736c09e96cc7c8b8d914ee26b6bd448ab339ab74c8df3eb766390e5f2604"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7071/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_BAnz.pdf",
+      "sha256": "8e2346840ece0b352886c0be900e11298c0c9ef0f084391e80875b7efa99398f",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11215/2025-02-20_AM-RL-XII_Insulin-icodec_D-1085_TrG.pdf",
+      "sha256": "8b540e9ca4a9a209ab540286625f9c1dd8eb4c34e6d3ec1648dbdd57c9e98416",
+      "pages": 22
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-7184/2025-04-23_AM-RL-XII_Insulin-icodec_D-1085_Therapiekosten_BAnz.pdf",
+      "sha256": "3a73b6f7e782f74e00b946be0f42ceeb93a2441a72e86f47cbf4a86f2f47ecb9",
+      "pages": 3
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11445/2025-04-23_AM-RL-XII_Insulin-icodec_D-1085_Therapiekosten_TrG.pdf",
+      "sha256": "4b41fcd56736803960eec36efee9c001c70cbedc7439c40e9a3be27f8e480293",
+      "pages": 5
+    }
+  }
+}

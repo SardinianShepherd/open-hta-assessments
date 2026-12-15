@@ -1,0 +1,2572 @@
+{
+  "record_id": "DE-GBA-2024-10-01-D-1112",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tecentriq",
+    "indication": "Adults with advanced non-small cell lung cancer unsuitable for platinum chemotherapy, receiving first-line treatment",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tecentriq",
+    "active_substance": "Atezolizumab",
+    "company": "Roche Pharma AG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Atezolizumab"
+  },
+  "indication": {
+    "population": "Adults with advanced non-small cell lung cancer unsuitable for platinum chemotherapy, receiving first-line treatment",
+    "approved_wording_de": "Tecentriq als Monotherapie wird angewendet bei erwachsenen Patienten zur Erstlinienbehandlung des fortgeschrittenen NSCLC, die für eine platinbasierte Therapie ungeeignet sind.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Atezolizumab (Neues Anwendungsgebiet: Nicht-kleinzelliges Lungenkarzinom, Erstlinie)",
+    "disease": "Non-small cell lung cancer",
+    "regimen": "First-line atezolizumab monotherapy",
+    "biomarker": "Tumour-cell PD-L1 threshold 50%",
+    "stage": "Advanced",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-10-01-D-1112",
+    "decision_date": "2025-03-20",
+    "procedure_start": "2024-10-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7117/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tecentriq",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with advanced non-small cell lung cancer unsuitable for platinum chemotherapy, receiving first-line treatment with PD-L1 expression on ≥50% of tumour cells",
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab monotherapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Cemiplimab monotherapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 550,
+        "high": 2190,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The dossier omitted this group"
+        ],
+        "decision_drivers": [
+          "No data for high PD-L1 expression"
+        ],
+        "decision_rationale": "The dossier did not address patients with PD-L1 expression on at least 50% of tumour cells. The G-BA required pembrolizumab or cemiplimab monotherapy in this setting. The chemotherapy comparison in the lower-expression group could not answer that question.\n\nThe G-BA found no proven added benefit of atezolizumab for this group.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab monotherapy | Cemiplimab monotherapy",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-10-01-D-1112-01",
+      "label": "a",
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "agency_comparator_de": "− Pembrolizumab als Monotherapie oder − Cemiplimab als Monotherapie",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Atezolizumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with advanced non-small cell lung cancer unsuitable for platinum chemotherapy, receiving first-line treatment with PD-L1 expression on <50% of tumour cells",
+      "agency_comparators": [
+        {
+          "name": "Gemcitabine monotherapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Vinorelbine monotherapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 1350,
+        "high": 5380,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "IPSOS"
+      ],
+      "lead_trial_ids": [
+        "IPSOS"
+      ],
+      "lead_trial_basis": "Randomised phase III trial against pooled single-agent chemotherapy",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low risk of bias for survival and severe and serious adverse events"
+        ],
+        "limitations": [
+          "Patient reports unusable",
+          "No comprehensive analysis of serious or severe immune-mediated events",
+          "Open-label assessment of discontinuation"
+        ],
+        "decision_drivers": [
+          "Modest survival gain",
+          "Lower hazard of severe toxicity"
+        ],
+        "decision_rationale": "The G-BA used the prespecified 30 April 2022 IPSOS analysis including patients with unknown PD-L1 status and excluded an unplanned October 2023 update. It accepted the pooled gemcitabine or vinorelbine arm despite schedule deviations because continuous weekly treatment was generally unsuitable for these patients.\n\nMedian survival from randomisation was 10.2 months on atezolizumab and 8.0 months on chemotherapy. Deaths occurred in 197/229 (86.0%) versus 102/115 (88.7%), hazard ratio 0.76 (95% CI 0.59–0.97), p = 0.025. The G-BA considered the 2.2-month gain clinically relevant but minor.\n\nGrade 3 or higher events occurred in 135/228 (59.2%) versus 70/113 (61.9%), hazard ratio 0.66 (95% CI 0.49–0.89), p = 0.006. The advantage concerned time to an event. Severe neutropenia and gastrointestinal disorders also favoured atezolizumab. Serious events and discontinuation showed no significant overall differences. The G-BA used the overall discontinuation result because the sex interaction occurred only for this endpoint.\n\nMedian time to investigator-assessed progression or death was 4.2 months in each arm. The G-BA disagreed internally about the relevance of imaging-based progression. Falling and unequal response rates and different assessment times within cycles made EORTC QLQ-C30, QLQ-LC13 and EQ-5D visual analogue scale results uninterpretable. No comprehensive serious or severe immune-mediated event analysis was available.\n\nThe G-BA judged the risk of bias low for survival and severe events, although open treatment could bias subjective harms. The survival and safety gains supported an indication of minor added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Analysis set",
+            "evidence_paths": [
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Severe toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3",
+              "/trials/0/safety/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "limitation",
+            "topic": "Symptoms and function",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes",
+              "/patient_groups/1/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "indication",
+        "comparator": "Gemcitabine monotherapy | Vinorelbine monotherapy",
+        "comparative_endpoint_status": {
+          "mortality": "Longer survival",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Lower hazard of severe events"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-10-01-D-1112-02",
+      "label": "b",
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "agency_comparator_de": "− Gemcitabin als Monotherapie oder − Vinorelbin als Monotherapie",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Atezolizumab gegenüber der Monotherapie mit Gemcitabin oder Vinorelbin:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑↑",
+          "text_de": "Nebenwirkungen ↑↑ Vorteile in den Endpunkten schwere UE (Im Detail Vorteile in spezifischen UE)",
+          "statement_de": "Vorteile in den Endpunkten schwere UE (Im Detail Vorteile in spezifischen UE)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0
+      ],
+      "economic_row_indices": [
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "IPSOS",
+      "name": "IPSOS",
+      "evidence_status": "accepted_direct",
+      "role": "The G-BA accepted the pooled chemotherapy control despite frequent departures from licensed schedules. Weekly dosing without a break was generally unsuitable.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Previously untreated stage IIIB–IV NSCLC without EGFR mutations or ALK translocations, unsuitable for platinum",
+        "data_cutoff": "30 April 2022 (prespecified final overall survival analysis)",
+        "intervention": "Atezolizumab",
+        "trial_control_arms": [
+          "Gemcitabine or vinorelbine monotherapy"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown",
+          "timing": "30 April 2022",
+          "intervention": "197/229 (86.0%)",
+          "control": "102/115 (88.7%)",
+          "contrast": "hazard ratio 0.76 (95% CI 0.59–0.97), p = 0.025",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        },
+        {
+          "endpoint": "Investigator-assessed RECIST 1.1 progression or death from randomisation",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown",
+          "timing": "30 April 2022",
+          "intervention": "216/229 (94.3%)",
+          "control": "104/115 (90.4%)",
+          "contrast": "hazard ratio 0.86 (95% CI 0.68–1.10), p = 0.2223",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to a grade ≥3 event",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown safety set",
+          "timing": "30 April 2022",
+          "intervention": "135/228 (59.2%)",
+          "control": "70/113 (61.9%)",
+          "contrast": "hazard ratio 0.66 (95% CI 0.49–0.89), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown safety set",
+          "timing": "30 April 2022",
+          "intervention": "119/228 (52.2%)",
+          "control": "44/113 (38.9%)",
+          "contrast": "hazard ratio 1.11 (95% CI 0.78–1.58), p = 0.560",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown safety set",
+          "timing": "30 April 2022",
+          "intervention": "34/228 (14.9%)",
+          "control": "17/113 (15.0%)",
+          "contrast": "hazard ratio 0.59 (95% CI 0.32–1.09), p = 0.089",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        },
+        {
+          "endpoint": "Severe neutropenia",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown safety set",
+          "timing": "30 April 2022",
+          "intervention": "2/228 (0.9%)",
+          "control": "12/113 (10.6%)",
+          "contrast": "hazard ratio 0.05 (95% CI 0.01–0.23), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        },
+        {
+          "endpoint": "Gastrointestinal disorders",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown safety set",
+          "timing": "30 April 2022",
+          "intervention": "99/228 (43.4%)",
+          "control": "61/113 (54.0%)",
+          "contrast": "hazard ratio 0.51 (95% CI 0.37–0.71), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30 symptoms and quality of life, QLQ-LC13 symptoms and EQ-5D visual analogue scale",
+          "population": "Platinum-ineligible patients with tumour-cell PD-L1 <50% or unknown",
+          "timing": "Different times within cycles",
+          "intervention": null,
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "reason": "Unusable because completion declined substantially and unequally and assessment times differed.",
+          "group_ids": [
+            "DE-GBA-2024-10-01-D-1112-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37423228/",
+        "publication_title": "First-line atezolizumab monotherapy versus single-agent chemotherapy in patients with non-small-cell lung cancer ineligible for treatment with a platinum-containing regimen (IPSOS): a phase 3, global, multicentre, open-label, randomised controlled study.",
+        "registry_id": "NCT03191786",
+        "registry": "https://clinicaltrials.gov/study/NCT03191786",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1112-01",
+      "comparator": "Pembrolizumab monotherapy | Cemiplimab monotherapy",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "First-line atezolizumab monotherapy",
+        "amount": 67771.78,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 67771.78,
+            "low": null,
+            "high": null,
+            "value_de": "67 771,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab monotherapy | Cemiplimab monotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Pembrolizumab als Monotherapie",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 90059.96,
+            "low": null,
+            "high": null,
+            "value_de": "90 059,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Cemiplimab als Monotherapie",
+            "label_de": "Cemiplimab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 71009.05,
+            "low": null,
+            "high": null,
+            "value_de": "71 009,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-10-01-D-1112-02",
+      "comparator": "Gemcitabine monotherapy | Vinorelbine monotherapy",
+      "currency": "EUR",
+      "price_date": "2025-03-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "First-line atezolizumab monotherapy",
+        "amount": 67771.78,
+        "low": null,
+        "high": null,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 67771.78,
+            "low": null,
+            "high": null,
+            "value_de": "67 771,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Gemcitabine monotherapy | Vinorelbine monotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Monotherapie mit Gemcitabin",
+            "label_de": "Gemcitabin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 7016.88,
+            "low": null,
+            "high": null,
+            "value_de": "7 016,88 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Monotherapie mit Vinorelbin",
+            "label_de": "Vinorelbin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 7510.74,
+            "high": 9376.96,
+            "value_de": "7 510,74 € - 9 376,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Atezolizumab",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                     67 771,78 €",
+      "row_type": "price_line",
+      "amount": 67771.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "67 771,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Pembrolizumab als Monotherapie",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                    90 059,96 €",
+      "row_type": "price_line",
+      "amount": 90059.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "90 059,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Cemiplimab als Monotherapie",
+      "label_de": "Cemiplimab",
+      "subheading_de": null,
+      "row_de": "Cemiplimab                                       71 009,05 €",
+      "row_type": "price_line",
+      "amount": 71009.05,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "71 009,05 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 7,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Atezolizumab",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                     67 771,78 €",
+      "row_type": "price_line",
+      "amount": 67771.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "67 771,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Monotherapie mit Gemcitabin",
+      "label_de": "Gemcitabin",
+      "subheading_de": null,
+      "row_de": "Gemcitabin                                       7 016,88 €",
+      "row_type": "price_line",
+      "amount": 7016.88,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "7 016,88 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": "Monotherapie mit Vinorelbin",
+      "label_de": "Vinorelbin",
+      "subheading_de": null,
+      "row_de": "Vinorelbin                                       7 510,74 € - 9 376,96 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 7510.74,
+      "high": 9376.96,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "7 510,74 € - 9 376,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-03-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-10-01-D-1112-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab          Zuschlag für die        100 €            1           8,7 - 17,4    870 € - 1 740",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 34,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer                                                  €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cemiplimab             Zuschlag für die        100 €            1             17,4        1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "line": 41,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Gemcitabin             Zuschlag für die        100 €            1              39,0        3 900 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als Platin-ungeeignet angesehen werden; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Vinorelbin             Zuschlag für die        100 €            1              52,1        5 210 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\na) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die als\n   Platin-ungeeignet angesehen werden; Erstlinientherapie"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": " Bezeichnung der    Dosierung/    Dosis/          Verbrauch       Behand-      Jahresdurchsc\n Therapie           Anwendung     Patientin       nach            lungstage/   hnitts-\n                                  bzw. Patient/   Wirkstärke/     Patientin    verbrauch\n                                  Behand-         Behandlungs-    bzw.         nach\n                                  lungstage       tag             Patient/     Wirkstärke\n                                                                  Jahr\n\n Zu bewertendes Arzneimittel\n\n Atezolizumab                                                                  17,4 x 1 875\n                    1 875 mg      1 875 mg        1 x 1 875 mg       17,4\n                                                                               mg\n\n Zweckmäßige Vergleichstherapie\n Pembrolizumab als Monotherapie\n Pembrolizumab      200 mg        200 mg          2 x 100 mg         17,4      34,8 x 100 mg\n                    oder\n                    400 mg        400 mg          4 x 100 mg             8,7   34,8 x 100 mg\n Cemiplimab als Monotherapie\n Cemiplimab         350 mg        350 mg          1 x 350 mg      17,4         17,4 x 350 mg\n\nb) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die als\n   Platin-ungeeignet angesehen werden; Erstlinientherapie\n\n Bezeichnung der    Dosierung/    Dosis/          Verbrauch       Behand-      Jahresdurchsc\n Therapie           Anwendung     Patientin       nach            lungstage/   hnitts-\n                                  bzw. Patient/   Wirkstärke/     Patientin    verbrauch\n                                  Behand-         Behandlungs-    bzw.         nach\n                                  lungstage       tag             Patient/     Wirkstärke\n                                                                  Jahr\n\n Zu bewertendes Arzneimittel\n\n Atezolizumab                                                                  17,4 x 1 875\n                    1 875 mg      1 875 mg        1 x 1 875 mg       17,4\n                                                                               mg\n\n Zweckmäßige Vergleichstherapie\n Monotherapie mit Gemcitabin\n                    1 000 mg/m2\n                    KOF =\n Gemcitabin                       1 910 mg         2 x 1 000 mg      39,0      78 x 1 000 mg\n                    1 910 mg\n\n Monotherapie mit Vinorelbin\n                    25 mg/m²      47,8 mg -       1 x 50 mg -        52,1      52,1 x 50 mg -\n                    KOF = 47,8    57,3 mg         1 x 50 mg +                  52,1 x 50 mg\n Vinorelbin\n                    mg -                          1 x 10 mg                    +\n                    30 mg/m²                                                   52,1 x 10 mg"
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": " Bezeichnung der         Dosierung/   Dosis/           Verbrauch         Behand-           Jahresdurchsc\n Therapie                Anwendung    Patientin        nach              lungstage/        hnitts-\n                                      bzw. Patient/    Wirkstärke/       Patientin         verbrauch\n                                      Behand-          Behandlungs-      bzw.              nach\n                                      lungstage        tag               Patient/          Wirkstärke\n                                                                         Jahr\n                         KOF = 57,3\n                         mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-03-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-01-15",
+      "2025-03-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-03-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2025-03-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-01-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-03-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. März 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 14",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklus 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklus 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklus 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Gemcitabin 13,0 3 39,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Vinorelbin 1 x alle 7 Tage 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1137-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2024-10-01-D-1112-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression ≥ 50% auf TC, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2024-10-01-D-1112-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit fortgeschrittenem NSCLC mit einer PD-L1-Expression < 50% auf TC, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑↑",
+            "text_de": "Nebenwirkungen ↑↑ Vorteile in den Endpunkten schwere UE (Im Detail Vorteile in spezifischen UE)",
+            "statement_de": "Vorteile in den Endpunkten schwere UE (Im Detail Vorteile in spezifischen UE)",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D006",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D007",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1137-D008",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 Keine geeigneten Daten vorhanden.",
+          "EORTC QLQ-LC13 Keine geeigneten Daten vorhanden.",
+          "EQ-5D VAS Keine geeigneten Daten vorhanden."
+        ],
+        "availability_statements_de": [
+          "EORTC QLQ-C30 Keine geeigneten Daten vorhanden.",
+          "EORTC QLQ-LC13 Keine geeigneten Daten vorhanden.",
+          "EQ-5D VAS Keine geeigneten Daten vorhanden."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1137-D009",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 Keine geeigneten Daten vorhanden."
+        ],
+        "availability_statements_de": [
+          "EORTC QLQ-C30 Keine geeigneten Daten vorhanden."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1137-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "immunvermittelte Keine geeigneten Daten vorhanden."
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 23,
+            "page": 5
+          },
+          {
+            "text_de": "UEs (ergänzend 128 (55,7) 26 (23,0)",
+            "line": 37,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1137-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamt- überleben",
+        "arm_columns": [
+          {
+            "N": 229,
+            "events": 197,
+            "percent": 86.0,
+            "median_cell_de": "10,2 [8,5; 12,0]"
+          },
+          {
+            "N": 115,
+            "events": 102,
+            "percent": 88.7,
+            "median_cell_de": "8,0 [5,8; 10,9]"
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.76,
+          "ci95": [
+            0.59,
+            0.97
+          ],
+          "p_value": 0.025,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 28,
+            "last_line": 31,
+            "text_de": "  Gesamt-                229          10,2 [8,5; 12,0]     115        8,0 [5,8; 10,9]             0,76\n  überleben                             197 (86,0)                      102 (88,7)            [0,59; 0,97]\n                                                                                                 0,025\n                                                                                                   2,2"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 16,
+            "last_line": 17,
+            "text_de": "  Endpunkt                       Atezolizumab              Gemcitabin oder Vinorelbin       Intervention vs.\n                                                                                               Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 19,
+            "last_line": 26,
+            "text_de": "                         N               Mediane           N             Mediane            Effektschätzer\n                                     Überlebenszeit in               Überlebenszeit in        [95 %-KI] b\n                                        Monaten                         Monaten                 p-Wertc\n                                        [95 %-KI]b                      [95 %-KI]b             Absolute\n                                                                                            Differenz (AD)a\n                                     Patientinnen und                Patientinnen und\n                                      Patienten mit                   Patienten mit\n                                      Ereignis n (%)                  Ereignis n (%)"
+          }
+        ],
+        "section_id": "1137-D007",
+        "group_label": "b",
+        "group_id": "DE-GBA-2024-10-01-D-1112-02",
+        "trial_id": null,
+        "category": "mortality"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1137-D008",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 50,
+        "mention_de": "EORTC QLQ-C30 Keine geeigneten Daten vorhanden.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D008",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 52,
+        "mention_de": "EORTC QLQ-LC13 Keine geeigneten Daten vorhanden.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D008",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 6,
+        "mention_de": "EQ-5D VAS Keine geeigneten Daten vorhanden.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1137-D009",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 9,
+        "mention_de": "EORTC QLQ-C30 Keine geeigneten Daten vorhanden.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "gba-1137-cost-price_dates",
+      "category": "price_dates",
+      "issue": "The decision and reasoning each report Lauer-Taxe dates. The sets differ.",
+      "status": "documented",
+      "field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "handling": "Retain the G-BA figures and separately cited medicine, service and fee schedule dates. Do not reprice or select a common date by assumption.",
+      "sources": [
+        {
+          "component": "decision_medicine",
+          "date": "2025-03-01",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2025)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        },
+        {
+          "component": "decision_medicine",
+          "date": "2025-03-01",
+          "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. März 2025)",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_calculation",
+          "date": "2025-01-15",
+          "anchor_de": "Lauer-Taxe (Stand: 15. Januar 2025).",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ]
+        },
+        {
+          "component": "medicine_table",
+          "date": "2025-03-01",
+          "anchor_de": "Stand Lauer-Taxe: 1. März 2025",
+          "references": [
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                17
+              ]
+            }
+          ]
+        }
+      ],
+      "note": "The observed sets differ. Check the date for each medicine, population and service separately.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            14
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            17
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both sources separately. Verify applicable population, medicine and service dates.",
+      "previous_field_paths": [
+        "/pricing",
+        "/cost_lines"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Price date by component",
+      "input_sha256": "70a11671246fc864f905d17c8bac049da92782ae3e4965b0a3df021187891f76"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "gba-1137-cost-price_dates"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1137/",
+      "sha256": "105d20dc685f2a2025bb88e3972551555505d7c4d7cc3e45f2c3681a30e0acd2"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7117/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_BAnz.pdf",
+      "sha256": "fcffbd9b5bff5589ee897dccc9cbb9e9dba6fdc21254375569ff21e687903153",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11314/2025-03-20_AM-RL-XII_Atezolizumab_D-1112_TrG.pdf",
+      "sha256": "2150d3f760306bc2610d46deecbbb914c64bc99761131368986111a2d69929bd",
+      "pages": 23
+    }
+  }
+}

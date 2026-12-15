@@ -4,7 +4,7 @@
 
 ## Units and identifiers
 
-Each JSON file represents one assessed indication in a specific procedure. The 2020–2022 summaries use `0.4-gba-evidence`. The ten original 2026 pilot records use `0.3-gba-pilot`. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
+Each JSON file represents one assessed indication in a specific procedure. The 2020–2025 summaries use `0.4-gba-evidence`. The ten original 2026 pilot records use `0.3-gba-pilot`. Study and patient-group lists can contain multiple entries. Never join records on brand name alone.
 
 - Use `record_id` to identify a procedure. Keep later reassessments separately.
 - Use `group_id` to join a patient group to its economic evidence in the same record.
@@ -33,13 +33,15 @@ Each JSON file represents one assessed indication in a specific procedure. The 2
 
 The `released` flag is reserved for inclusion in a release that has undergone independent human source verification. It remains `false` for all current public records. The approval date is separate from the extraction date and the G-BA decision date.
 
-## Reading the 2020–2022 records
+## Reading the 2020–2025 records
 
 The year in the [directory](assessments.md) is the G-BA decision year. `assessment.historical_only` identifies a historical decision. Read `related_procedures` and `amendment_summary` where provided. The index uses `null` if the older pilot schema did not capture historical status.
 
 * Start with `patient_groups` and the group's `hta_conclusion`. A summary of `see_patient_groups` means the conclusions are recorded individually.
 * Look up study evidence in `trials` and `additional_evidence`. The German `decision_results` tables provide context, including supplementary estimates. Presence in the tables does not establish that a result drove the decision.
 * For costs, use the entry in `economic_evidence` matching the group. The intervention and comparator each have an `options` list. Its zero-based `line_index` points into `cost_lines`. A single headline value may be absent when the G-BA presents several options. Check `row_source`, `row_page`, `unit`, `period_de` and the population. Keep `service_rows` and `reported_consumption` separate. `superseded_rows` preserve the earlier amounts for audit.
+* When an official amendment changes a group heading, `comparison_heading_de` reflects the correction and `original_comparison_heading_de` retains the earlier wording. See [Mounjaro group d1](../data/DE/assessments/DE-GBA-2023-11-15-D-987-mounjaro.json). Treatment arms, clinical results and benefit ratings remain separate.
+* Where the G-BA reports population estimates by susceptibility to different variants, see `population_estimates_by_variant`. Each scenario has its own eligibility conditions.
 * For every warning ID, read the matching entry in `source_inconsistencies` before using the affected figure. Source links and corrections accompany the data. The `extraction_errors` log records corrections made by the project.
 
 ## Benefit and evidence
@@ -76,7 +78,7 @@ Where available, `effect` supplies the measure, estimate, confidence interval, p
 
 The `rationale_evidence` list uses a one-based paragraph number. The `evidence_paths` and source-note `field_paths` are JSON Pointers with zero-based array indices. For example, `/trials/0/results/0` points to the first result in the first trial. Match each reference’s `source` to the same key under `sources` and open the indicated PDF pages. Page numbering includes the cover.
 
-Source-note status is independent of the clinical finding. The 2020–2022 records use [inconsistency policy 1.0](inconsistency-handling.md) alongside the original pilot fields.
+Source-note status is independent of the clinical finding. The 2020–2025 records use [inconsistency policy 1.0](inconsistency-handling.md) alongside the original pilot fields.
 
 | Field | Use |
 | --- | --- |

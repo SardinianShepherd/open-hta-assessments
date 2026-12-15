@@ -1,0 +1,2419 @@
+{
+  "record_id": "DE-GBA-2023-07-01-D-889",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Yescarta",
+    "indication": "Adults with relapsed or refractory follicular lymphoma after at least three systemic therapies",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Yescarta",
+    "active_substance": "Axicabtagen-Ciloleucel",
+    "company": "Gilead Sciences GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Axicabtagen-Ciloleucel"
+  },
+  "indication": {
+    "population": "Adults with relapsed or refractory follicular lymphoma after at least three systemic therapies",
+    "approved_wording_de": "Yescarta wird angewendet zur Behandlung von erwachsenen Patienten mit rezidiviertem oder refraktärem (r/r) follikulärem Lymphom (FL) nach drei oder mehr systemischen Therapien.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Axicabtagen-Ciloleucel (Neues Anwendungsgebiet: follikuläres Lymphom, nach ≥ 3 Vortherapien)",
+    "disease": "Follicular lymphoma",
+    "regimen": "Axicabtagene ciloleucel",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": "At least three systemic therapies"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-07-01-D-889",
+    "decision_date": "2023-12-21",
+    "procedure_start": "2023-07-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6344/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "21.12.2023",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication",
+    "amendment_summary": [
+      {
+        "source": "amendment1",
+        "date": "2024-06-06",
+        "effective_date": "2024-06-07",
+        "description": "Removed the original 1 July 2024 expiry.",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              1,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/yescarta",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory follicular lymphoma after at least three systemic therapies",
+      "agency_comparators": [
+        {
+          "name": "Individualised therapy selected from bendamustine plus obinutuzumab followed by authorised obinutuzumab maintenance, lenalidomide plus rituximab, rituximab alone, mosunetuzumab or tisagenlecleucel, taking account of prior therapy, disease course and general condition",
+          "rationale": "The comparator strategy addressed relapsed or refractory grades 1–3a requiring systemic treatment without an indication for radiotherapy. Grade 3b was included in the indication but absent from ZUMA-5 and treated analogously to diffuse large B-cell lymphoma.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                10,
+                11,
+                12,
+                13,
+                14,
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 60,
+        "high": 270,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ZUMA-5",
+        "SCHOLAR-5",
+        "DELTA"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Prognostic factors missing",
+          "Experimental controls and limited information on individual drugs"
+        ],
+        "decision_drivers": [
+          "External control comparability uncertain",
+          "No comparative harms"
+        ],
+        "decision_rationale": "The manufacturer compared the single ZUMA-5 arm at months 24 and 36 with the retrospective SCHOLAR-5 cohort. Many control treatments were identified only by class and some were experimental. The G-BA could not establish whether the controls received the required individualised therapy.\n\nOverall survival was the only patient-relevant outcome compared. Extensive missing data prevented inclusion of the FLIPI prognostic score and bone marrow involvement in the propensity model. Selection of the nine final variables was unclear. SCHOLAR-5 did not collect adverse events, preventing a comparison of harms.\n\nThe G-BA considered the groups insufficiently comparable and found no proven added benefit for axicabtagene ciloleucel.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Survival and missing harms",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11,
+              12,
+              13,
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised therapy selected from bendamustine plus obinutuzumab followed by authorised obinutuzumab maintenance, lenalidomide plus rituximab, rituximab alone, mosunetuzumab or tisagenlecleucel, taking account of prior therapy, disease course and general condition",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-07-01-D-889-01",
+      "label": "a",
+      "population_de": "Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "agency_comparator_de": "Patientenindividuelle Therapie unter Auswahl von: - Bendamustin + Obinutuzumab gefolgt von einer Obinutuzumab- Erhaltungstherapie entsprechend der Zulassung, - Lenalidomid + Rituximab, - Rituximab Monotherapie, - Mosunetuzumab, - Tisagenlecleucel unter Berücksichtigung der Vortherapie, des Krankheitsverlaufs und des Allgemeinzustandes.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Axicabtagen-Ciloleucel gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ZUMA-5",
+      "name": "ZUMA-5",
+      "evidence_status": "excluded",
+      "role": "The manufacturer selected 75 of 157 participants for the follicular lymphoma comparison after at least three systemic therapies. The external comparison did not establish comparable groups.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": null,
+        "single_arm": true,
+        "eligibility": "Adults with relapsed or refractory follicular lymphoma grades 1–3a or marginal zone lymphoma after at least two therapies including anti-CD20 treatment with an alkylating agent",
+        "data_cutoff": "Month 24 and month 36 analyses. The latter was unplanned and used 31 March 2022.",
+        "intervention": "Axicabtagene ciloleucel",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Objective response rate"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34895487/",
+        "publication_title": "Axicabtagene ciloleucel in relapsed or refractory indolent non-Hodgkin lymphoma (ZUMA-5): a single-arm, multicentre, phase 2 trial.",
+        "registry_id": "NCT03105336",
+        "registry": "https://clinicaltrials.gov/study/NCT03105336",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "SCHOLAR-5",
+      "name": "SCHOLAR-5",
+      "evidence_status": "excluded",
+      "role": "Retrospective external control cohort of 82 people from IQVIA, Vanderbilt University Medical Center and DELTA. Baseline comparability and implementation of the required treatments remained uncertain.",
+      "design": {
+        "phases": [],
+        "randomised": false,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": "The comparison selected adults with grade 1–3a follicular lymphoma and excluded transformed disease and marginal zone lymphoma.",
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [
+          "Various regimens, often identified only by class, including experimental therapy"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "DELTA",
+      "name": "DELTA",
+      "evidence_status": "excluded",
+      "role": "One source for SCHOLAR-5, with no separate eligible comparison.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": "G-BA documents only",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2023-07-01-D-889-01",
+      "comparator": "Individualised therapy selected from bendamustine plus obinutuzumab followed by authorised obinutuzumab maintenance, lenalidomide plus rituximab, rituximab alone, mosunetuzumab or tisagenlecleucel, taking account of prior therapy, disease course and general condition",
+      "currency": "EUR",
+      "price_date": "2023-12-01",
+      "unit": "see_each_cost_line",
+      "intervention": {
+        "name": "Axicabtagene ciloleucel",
+        "amount": 272000.0,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Axicabtagen-Ciloleucel",
+            "label_de": "Axicabtagen-Ciloleucel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 272000.0,
+            "low": null,
+            "high": null,
+            "value_de": "272 000,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised therapy selected from bendamustine plus obinutuzumab followed by authorised obinutuzumab maintenance, lenalidomide plus rituximab, rituximab alone, mosunetuzumab or tisagenlecleucel, taking account of prior therapy, disease course and general condition",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Bendamustin + Obinutuzumab",
+            "label_de": "Bendamustin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 6023.1,
+            "low": null,
+            "high": null,
+            "value_de": "6 023,10 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Bendamustin + Obinutuzumab",
+            "label_de": "Obinutuzumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 26328.72,
+            "low": null,
+            "high": null,
+            "value_de": "26 328,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Bendamustin + Obinutuzumab",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 32351.82,
+            "low": null,
+            "high": null,
+            "value_de": "32 351,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Lenalidomid + Rituximab",
+            "label_de": "Lenalidomid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 427.76,
+            "low": null,
+            "high": null,
+            "value_de": "427,76 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Lenalidomid + Rituximab",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 21261.68,
+            "low": null,
+            "high": null,
+            "value_de": "21 261,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Lenalidomid + Rituximab",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 21689.44,
+            "low": null,
+            "high": null,
+            "value_de": "21 689,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Rituximab-Monotherapie",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 10630.84,
+            "low": null,
+            "high": null,
+            "value_de": "10 630,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "CAR-T-Zell-Therapie",
+            "label_de": "Tisagenlecleucel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_once",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 239000.0,
+            "low": null,
+            "high": null,
+            "value_de": "239 000,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Mosunetuzumab-Monotherapie",
+            "label_de": "Mosunetuzumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 70709.78,
+            "high": 133676.93,
+            "value_de": "70 709,78 € - 133 676,93 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The table covers the first year of treatment. The assessed medicine is administered once. Keep any comparator costs and service amounts on their stated periods. The named CAR-T medicines in the comparator section also represent one infusion. See the separate administration services. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            17,
+            18
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Axicabtagen-Ciloleucel",
+      "label_de": "Axicabtagen-Ciloleucel",
+      "subheading_de": null,
+      "row_de": "Axicabtagen-Ciloleucel                   272 000,00 €",
+      "row_type": "price_line",
+      "amount": 272000.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "272 000,00 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Bendamustin + Obinutuzumab",
+      "label_de": "Bendamustin",
+      "subheading_de": null,
+      "row_de": "Bendamustin                              6 023,10 €",
+      "row_type": "price_line",
+      "amount": 6023.1,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "6 023,10 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Bendamustin + Obinutuzumab",
+      "label_de": "Obinutuzumab",
+      "subheading_de": null,
+      "row_de": "Obinutuzumab                             26 328,72 €",
+      "row_type": "price_line",
+      "amount": 26328.72,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "26 328,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Bendamustin + Obinutuzumab",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                  32 351,82 €",
+      "row_type": "published_total",
+      "amount": 32351.82,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "32 351,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 43,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Lenalidomid + Rituximab",
+      "label_de": "Lenalidomid",
+      "subheading_de": null,
+      "row_de": "Lenalidomid                              427,76 €",
+      "row_type": "price_line",
+      "amount": 427.76,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "427,76 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Lenalidomid + Rituximab",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                21 261,68 €",
+      "row_type": "price_line",
+      "amount": 21261.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "21 261,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Lenalidomid + Rituximab",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                21 689,44 €",
+      "row_type": "published_total",
+      "amount": 21689.44,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "21 689,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Rituximab-Monotherapie",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                        10 630,84 €",
+      "row_type": "price_line",
+      "amount": 10630.84,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "10 630,84 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "CAR-T-Zell-Therapie",
+      "label_de": "Tisagenlecleucel",
+      "subheading_de": null,
+      "row_de": "Tisagenlecleucel                                 239 000,00 €",
+      "row_type": "price_line",
+      "amount": 239000.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "239 000,00 €",
+      "unit": "per_patient_once",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Mosunetuzumab-Monotherapie",
+      "label_de": "Mosunetuzumab",
+      "subheading_de": null,
+      "row_de": "Mosunetuzumab                                    70 709,78 € - 133 676,93 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 70709.78,
+      "high": 133676.93,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "70 709,78 € - 133 676,93 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-889-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten             762,04 €",
+      "row_type": "additional_service",
+      "amount": 762.04,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "762,04 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Bendamustin + Obinutuzumab",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten        11,40 €",
+      "row_type": "additional_service",
+      "amount": 11.4,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Lenalidomid + Rituximab",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                      78,84 € - 79,17 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 78.84,
+      "high": 79.17,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "78,84 € - 79,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Rituximab-Monotherapie",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                      46,46 € - 46,79 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 46.46,
+      "high": 46.79,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "46,46 € - 46,79 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "CAR-T-Zell-Therapie",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                      410,41 €",
+      "row_type": "additional_service",
+      "amount": 410.41,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "410,41 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": "Mosunetuzumab-Monotherapie",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                      64,02 € - 64,35 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 64.02,
+      "high": 64.35,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "64,02 € - 64,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 20,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cyclophosphamid        Zuschlag für die       100 €       3               3,0               300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Fludarabin             Zuschlag für die       100 €       3               3,0               300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 32,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Bendamustin            Zuschlag für die       100 €       2               6                 1 200 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Obinutuzumab           Zuschlag für die       100 €       Zyklus 1:       11                1 100 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cyclophosphamid        Zuschlag für die      100 €     3              3,0             300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 10,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Fludarabin             Zuschlag für die      100 €     3              3,0             300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rituximab              Zuschlag für die      100 €     Induktions-    Induktions-     800 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rituximab              Zuschlag für die      100 €     1              4               400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Mosunetuzumab          Zuschlag für die      100 €     Zyklus 1:      10 - 19         1 000 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "dargestellt. Erwachsene mit rezidiviertem oder refraktärem follikulärem Lymphom nach drei oder mehr systemischen Therapien",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung einer               3                              1 900 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 18,
+        "table_layout_de": "Verbrauch:\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2017– Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77 kg). Hieraus ergibt sich eine\nKörperoberfläche von 1,90 m² (Berechnung nach Du Bois 1916). 4\nFür Axicabtagen-Ciloleucel und Tisagenlecleucel wird der Verbrauch an Durchstechflaschen\nbzw. Infusionsbeuteln entsprechend den Angaben der Fachinformationen dargestellt. Diese\nwerden der Patientin bzw. dem Patienten in Abhängigkeit der Zellzahl pro Durchstechflasche\nbzw. Infusionsbeutel im Rahmen einer einmaligen Infusion verabreicht. Die\nJahrestherapiekosten von Tisagenlecleucel sind unabhängig von der konkreten Anzahl der\nverbrauchten Durchstechflaschen bzw. Infusionsbeutel.\n\n\n\n\n4 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/"
+      },
+      {
+        "pdf_page": 19,
+        "table_layout_de": "Bezeichnung der    Dosierung/    Dosis/           Verbrauch      Behand-      Jahresdurch-\nTherapie           Anwendung     Patientin bzw.   nach           lungstage/   schnitts-\n                                 Patient/         Wirkstärke/    Patientin    verbrauch nach\n                                 Behand-          Behandlungs-   bzw.         Wirkstärke\n                                 lungstag         tag            Patient/\n                                                                 Jahr\nZu bewertendes Arzneimittel\nAxicabtagen-       < 100 kg:    1 - 2 x 106 /kg   1 Einzel-       1           1\nCiloleucel         1 - 2 x 10 6\n                                CAR-positive      infusionsbeutel             Einzelinfusions-\n                   CAR-positive T-Zellen                                      beutel\n                   lebensfähige\n                   T-Zellen pro\n                   kg\n                   ≥ 100 kg:    2 x 108\n                   2 x 10 8\n                                CAR-positive\n                   CAR-positive T-Zellen\n                   lebensfähige\n                   T-Zellen\n                   (ab 100 kg\n                   unabhängig\n                   vom Körper-\n                   gewicht)\nZweckmäßige Vergleichstherapie\nBendamustin + Obinutuzumab\nBendamustin        90 mg/m² =    171 mg           1 x 100 mg +   12           12 x 100 mg +\n                   171 mg                         3 x 25 mg                   36 x 25 mg\nObinutuzumab       1 000 mg      1 000 mg         1 x 1 000 mg   11           11 x 1 000 mg\nLenalidomid + Rituximab\nLenalidomid        20 mg         20 mg            1 x 20 mg      252          252 x 20 mg\nRituximab          375 mg/m²     712,5 mg         1 x 500 mg +   8            8 x 500 mg +\n                   = 712,5 mg                     3 x 100 mg                  24 x 100 mg\nRituximab-Monotherapie\nRituximab          375 mg/m²     712,5 mg         1 x 500 mg +   4            4 x 500 mg +\n                   = 712,5 mg                     3 x 100 mg                  12 x 100 mg\nTisagenlecleucel\nTisagenlecleucel   0,6 - 6 × 108 0,6 - 6 × 108    1 Einzel-       1           1\n                   CAR-positive CAR-positive      infusionsbeutel             Einzelinfusions-\n                   lebensfähige T-Zellen                                      beutel\n                   T-Zellen\n                   (unabhängig\n                   vom Körper-\n                   gewicht)\nMosunetuzumab\nMosunetuzumab      Zyklus 1:     Zyklus 1:        Zyklus 1:      10 - 19      3 x 1 mg +\n                   Tag 1: 1 mg   Tag 1: 1 mg      Tag 1: 1 mg                 10 x 30 mg"
+      },
+      {
+        "pdf_page": 20,
+        "table_layout_de": " Bezeichnung der      Dosierung/      Dosis/            Verbrauch           Behand-      Jahresdurch-\n Therapie             Anwendung       Patientin bzw.    nach                lungstage/   schnitts-\n                                      Patient/          Wirkstärke/         Patientin    verbrauch nach\n                                      Behand-           Behandlungs-        bzw.         Wirkstärke\n                                      lungstag          tag                 Patient/\n                                                                            Jahr\n                      Tag 8: 2 mg     Tag 8: 2 mg       Tag 8: 2 x 1 mg                  –\n                      Tag 15: 60      Tag 15: 60 mg     Tag 15: 2 x 30                   3 x 1 mg +\n                      mg                                mg                               19 x 30 mg\n                      Zyklus 2:    Zyklus 2:            Zyklus 2:\n                      Tag 1: 60 mg Tag 1: 60 mg         Tag 1: 2 x 30\n                                                        mg\n                      ab Zyklus 3: ab Zyklus 3:         ab Zyklus 3:\n                      Tag 1: 30 mg Tag 1: 30 mg         Tag 1: 1 x 30\n                                                        mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          18,
+          19,
+          20
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2023-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2023-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2023)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2023-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2023).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2023-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2023",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading_with_single_use_input",
+    "interpretation": "The table covers the first year of treatment. The assessed medicine is administered once. Keep any comparator costs and service amounts on their stated periods. The named CAR-T medicines in the comparator section also represent one infusion. See the separate administration services.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Für die Kostendarstellung im Beschluss werden die Kosten für das erste Behandlungsjahr dargestellt.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Es wird für die Abbildung der Kosten rechnerisch für alle Arzneimittel ein Jahr angenommen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Anwendungsgebiet ein Induktionsschema in Kombination mit Bendamustin über 6 Zyklen zu",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "jeweils 28 Tagen vorgesehen. In Abschnitt 5.1 der Fachinformation von Obinutuzumab wird die Dosis von Bendamustin (in Kombination mit Obinutuzumab) mit 90 mg/m2 angegeben. Der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "einmal alle 2 Monate über einen Zeitraum von 2 Jahren oder bis zu einer Krankheitsprogression an.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Therapie über 8 Zyklen zu jeweils 21 Tagen vor, wobei für Patienten, die nach den 8 Zyklen ein",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "vollständiges Ansprechen (CR) aufweisen, keine weitergehenden Behandlungszyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "erforderlich sind. Patienten, die nach den 8 Zyklen ein partielles Ansprechen (PR) aufweisen,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "werden weitere 9 Behandlungszyklen (insgesamt 17 Zyklen) verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "single_administration"
+        ],
+        "anchor_de": "zugrunde liegenden Fachinformation als einmalige intravenöse Infusion verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tag 1 und 2 eines 28- 6 2 12",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "28-Tage-Zyklen;",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklen 2 bis 6:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "3 1 3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 56 Tage 17",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "12 21 252",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tag 1, 8, 15 und 22 eines 1 4 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tag 1 eines 28-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule",
+          "finite_course"
+        ],
+        "anchor_de": "Tisagenlecleucel Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "bzw. Infusionsbeutel im Rahmen einer einmaligen Infusion verabreicht. Die Jahrestherapiekosten von Tisagenlecleucel sind unabhängig von der konkreten Anzahl der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Fludarabin (30 mg/m2 = 57 mg) täglich über 3 Tage, wobei die Infusion 3 bis 5 Tage nach Beginn der Lymphozytendepletion erfolgt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "= 475 mg) und Fludarabin (25 mg/m2 = 47,5 mg) täglich über 3 Tage, wobei die Infusion 2 bis 6 Tage nach Beginn der Lymphozytendepletion erfolgt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "6 Tage nach Beginn der Lymphozytendepletion erfolgt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              22
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Prämedikation für die ersten beiden Zyklen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              24
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16,
+          17,
+          18
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          17
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          18
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "902-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-07-01-D-889-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "902-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-07-01-D-889-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": false,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/902/",
+      "sha256": "ac346be5d841f64f3200f47afaf1781263c02ba9222bb83736d2da4935d5637c"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6344/2023-12-21_AM-RL-XII_Axicabtagen-Ciloleucel_D-889_BAnz.pdf",
+      "sha256": "25fda5a95cc60e1322a4e5eecdd2396eac069c79e7da9e851fe5569574fbe355",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10060/2023-12-21_AM-RL-XII_Axicabtagen-Ciloleucel_D-889_TrG.pdf",
+      "sha256": "a7c1685f6ae685965edec61ffd735c2868da014cc0a5201a1bee7452399657f0",
+      "pages": 29
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-6652/2024-06-06_AM-RL-XII_Axicabtagen-Ciloleucel_D-889_BAnz.pdf",
+      "sha256": "3eff0d3992972925de578df88e8dd5328d1aaa554c66ab13ee28f79df69cfec0",
+      "pages": 2
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10555/2024-06-06_AM-RL-XII_Axicabtagen-Ciloleucel_D-889_TrG.pdf",
+      "sha256": "63e62e2da26c53b6ceed5aeb625c9f307061a57dafe1507b2c14e243d5bed2e5",
+      "pages": 3
+    }
+  }
+}

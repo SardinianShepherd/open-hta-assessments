@@ -1,0 +1,3568 @@
+{
+  "record_id": "DE-GBA-2025-01-01-D-1128",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tevimbra",
+    "indication": "Adults with locally advanced or metastatic non-small cell lung cancer after platinum-based chemotherapy, with prior targeted therapy also indicated for EGFR-mutated or ALK-positive disease",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tevimbra",
+    "active_substance": "Tislelizumab",
+    "company": "BeiGene Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Tislelizumab"
+  },
+  "indication": {
+    "population": "Adults with locally advanced or metastatic non-small cell lung cancer after platinum-based chemotherapy, with prior targeted therapy also indicated for EGFR-mutated or ALK-positive disease",
+    "approved_wording_de": "Tevimbra als Monotherapie wird angewendet zur Behandlung des lokal fortgeschrittenen oder metastasierten NSCLC nach vorheriger platinbasierter Therapie bei erwachsenen Patienten. Patienten mit EGFR-mutiertem oder ALK-positivem NSCLC sollen vor der Behandlung mit Tislelizumab ebenfalls zielgerichtete Therapien erhalten haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Tislelizumab (Neues Anwendungsgebiet: nicht-kleinzelliges Lungenkarzinom, nach Vortherapie)",
+    "disease": "Non-small cell lung cancer",
+    "regimen": "Tislelizumab monotherapy",
+    "biomarker": null,
+    "stage": "Locally advanced or metastatic",
+    "prior_therapy_condition": "Prior platinum chemotherapy and targeted therapy where indicated"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-01-01-D-1128",
+    "decision_date": "2025-06-18",
+    "procedure_start": "2025-01-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7262/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tevimbra",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with locally advanced or metastatic non-small cell lung cancer after platinum-based chemotherapy, with prior targeted therapy also indicated for EGFR-mutated or ALK-positive disease, PD-L1 expression ≥ 1%",
+      "agency_comparators": [
+        {
+          "name": "Nivolumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pembrolizumab for tumour proportion score ≥ 1%",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Atezolizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 440,
+        "high": 970,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Docetaxel was eligible only for PD-L1-negative disease."
+        ],
+        "decision_drivers": [
+          "No data against an eligible checkpoint inhibitor"
+        ],
+        "decision_rationale": "RATIONALE 303 enrolled patients irrespective of PD-L1 expression, but docetaxel was an eligible control only below 1%. At or above 1% the G-BA required comparison with nivolumab, pembrolizumab or atezolizumab. The submitted analyses covered only the lower-expression subgroup.\n\nThe G-BA found no proven added benefit of tislelizumab in patients with PD-L1 expression of at least 1%.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Nivolumab | Pembrolizumab for tumour proportion score ≥ 1% | Atezolizumab",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-01-01-D-1128-01",
+      "label": "a1",
+      "population_de": "Patientinnen und Patienten mit einer PD-L1-Expression ≥ 1 %",
+      "parent_population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "agency_comparator_de": "− Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren) oder − Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie) oder − Nivolumab oder − Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %)) oder − Atezolizumab oder − Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Tislelizumab gegenüber Docetaxel:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        3,
+        4,
+        5
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with locally advanced or metastatic non-small cell lung cancer after platinum-based chemotherapy, with prior targeted therapy also indicated for EGFR-mutated or ALK-positive disease, PD-L1 expression < 1%",
+      "agency_comparators": [
+        {
+          "name": "Docetaxel",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Pemetrexed except in predominantly squamous histology",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Nivolumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Atezolizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Docetaxel with nintedanib only for adenocarcinoma",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 250,
+        "high": 650,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "RATIONALE 303"
+      ],
+      "lead_trial_ids": [
+        "RATIONALE 303"
+      ],
+      "lead_trial_basis": "The PD-L1-negative RATIONALE 303 subgroup allowed comparison with docetaxel.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Early and unequal censoring in patient reports.",
+          "Incomplete assessment of possible immune-mediated adverse events.",
+          "Prior checkpoint inhibition with platinum was now standard."
+        ],
+        "decision_drivers": [
+          "Fewer severe adverse events and delayed alopecia",
+          "No established survival advantage",
+          "Other patient reports and immune-mediated toxicity were unevaluable",
+          "Limited applicability to current prior treatment"
+        ],
+        "decision_rationale": "At the final analysis on 18 January 2024, RATIONALE 303 showed median survival of 15.4 months with tislelizumab versus 11.7 months with docetaxel in patients with PD-L1 below 1%. Deaths since randomisation numbered 166/214 (77.6%) versus 82/103 (79.6%), hazard ratio 0.79 (95% CI 0.61–1.03), p = 0.084. The result did not establish longer survival.\n\nFirst worsening of alopecia by at least 10 points on EORTC QLQ-LC13 occurred later with tislelizumab (34/214 (15.9%) versus 67/103 (65.0%), hazard ratio 0.09 (95% CI 0.06–0.14), p < 0.001). The curves separated immediately. For most other outcomes, heavy censoring preceded separation, with at most ten controls still observed at week 24. The G-BA could not interpret the other symptom, EQ-5D health or QLQ-C30 quality-of-life results.\n\nTime to a grade 3 or 4 event clearly favoured tislelizumab, with median times of 16.4 versus 0.3 months (91/213 (42.7%) versus 71/98 (72.4%), hazard ratio 0.25 (95% CI 0.18–0.35), p < 0.001). Time-to-event analyses for serious events (72/213 (33.8%) versus 26/98 (26.5%), hazard ratio 0.87 (95% CI 0.55–1.37), p = 0.549) and discontinuations due to adverse events (23/213 (10.8%) versus 13/98 (13.3%), hazard ratio 0.59 (95% CI 0.29–1.19), p = 0.134) showed no significant difference.\n\nMost specific toxicity findings favoured tislelizumab, but serious respiratory, thoracic and mediastinal disorders increased (30/213 (14.1%) versus 4/98 (4.1%), hazard ratio 2.87 (95% CI 1.00–8.21), p = 0.040). The G-BA judged this significant on the reported test despite the rounded interval touching 1. Selective inclusion of potential immune-mediated events prevented assessment of this important class toxicity.\n\nThe G-BA gave considerable weight to missing quality-of-life evidence in this palliative setting. Applicability was also limited because prior platinum treatment now typically included a checkpoint inhibitor. Despite fewer severe events and less alopecia, the G-BA found no proven added benefit over docetaxel.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Symptoms and quality of life",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Severe toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "tradeoff",
+            "topic": "Specific harms",
+            "evidence_paths": [
+              "/trials/0/safety/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              9,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Docetaxel",
+        "comparative_endpoint_status": {
+          "mortality": "No statistically significant or relevant difference",
+          "morbidity": "Alopecia benefit without an overall morbidity advantage",
+          "health_related_quality_of_life": "No evaluable data",
+          "adverse_effects": "Fewer severe adverse events"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-01-01-D-1128-02",
+      "label": "a2",
+      "population_de": "Patientinnen und Patienten mit einer PD-L1-Expression < 1 %",
+      "parent_population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "agency_comparator_de": "− Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren) oder − Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie) oder − Nivolumab oder − Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %)) oder − Atezolizumab oder − Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD- L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Tislelizumab gegenüber Docetaxel:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es liegt kein für die Nutzenbewertung relevanter Unterschied vor.",
+          "statement_de": "Es liegt kein für die Nutzenbewertung relevanter Unterschied vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Vorteil beim Endpunkt Alopezie erhoben mittels EORTC QLQ-LC13. Insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Vorteil beim Endpunkt Alopezie erhoben mittels EORTC QLQ-LC13. Insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ Vorteil in der Gesamtrate der schweren UE. Im Detail überwiegend Vorteile bei den spezifischen UE.",
+          "statement_de": "Vorteil in der Gesamtrate der schweren UE. Im Detail überwiegend Vorteile bei den spezifischen UE.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "RATIONALE 303",
+      "name": "RATIONALE 303",
+      "evidence_status": "accepted_direct",
+      "role": "Docetaxel was an eligible comparator only in the analysed PD-L1-negative subgroup, comprising 214 versus 103 of the 805 randomised patients.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Progression after platinum-based treatment and at most two prior systemic chemotherapy lines for advanced disease. Known EGFR mutations and ALK translocations were excluded.",
+        "data_cutoff": "18 January 2024, third and final analysis",
+        "intervention": "Tislelizumab (535 randomised)",
+        "trial_control_arms": [
+          "Docetaxel (270 randomised)"
+        ],
+        "randomised_n": 805,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Death from any cause",
+          "population": "Randomised subgroup with PD-L1 expression below 1%",
+          "timing": "From randomisation to 18 January 2024, third and final analysis",
+          "intervention": "166/214 (77.6%)",
+          "control": "82/103 (79.6%)",
+          "contrast": "hazard ratio 0.79 (95% CI 0.61–1.03), p = 0.084",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "CTCAE grade 3 or 4 adverse events",
+          "population": "Safety population with PD-L1 below 1%",
+          "timing": "18 January 2024, third and final analysis",
+          "intervention": "91/213 (42.7%)",
+          "control": "71/98 (72.4%)",
+          "contrast": "hazard ratio 0.25 (95% CI 0.18–0.35), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Safety population with PD-L1 below 1%",
+          "timing": "18 January 2024, third and final analysis",
+          "intervention": "72/213 (33.8%)",
+          "control": "26/98 (26.5%)",
+          "contrast": "hazard ratio 0.87 (95% CI 0.55–1.37), p = 0.549",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "Safety population with PD-L1 below 1%",
+          "timing": "18 January 2024, third and final analysis",
+          "intervention": "23/213 (10.8%)",
+          "control": "13/98 (13.3%)",
+          "contrast": "hazard ratio 0.59 (95% CI 0.29–1.19), p = 0.134",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        },
+        {
+          "endpoint": "Serious respiratory, thoracic and mediastinal disorders",
+          "population": "Safety population with PD-L1 below 1%",
+          "timing": "18 January 2024, third and final analysis",
+          "intervention": "30/213 (14.1%)",
+          "control": "4/98 (4.1%)",
+          "contrast": "hazard ratio 2.87 (95% CI 1.00–8.21), p = 0.040",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "First worsening of alopecia by ≥ 10 points on EORTC QLQ-LC13",
+          "population": "Randomised subgroup with PD-L1 expression below 1%",
+          "timing": "18 January 2024, third and final analysis",
+          "intervention": "34/214 (15.9%)",
+          "control": "67/103 (65.0%)",
+          "contrast": "hazard ratio 0.09 (95% CI 0.06–0.14), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-01-01-D-1128-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36184068/",
+        "publication_title": "Tislelizumab Versus Docetaxel in Patients With Previously Treated Advanced NSCLC (RATIONALE-303): A Phase 3, Open-Label, Randomized Controlled Trial.",
+        "registry_id": "NCT03358875",
+        "registry": "https://clinicaltrials.gov/study/NCT03358875",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1128-01",
+      "comparator": "Nivolumab | Pembrolizumab for tumour proportion score ≥ 1% | Atezolizumab",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tislelizumab monotherapy",
+        "amount": 75142.25,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tislelizumab",
+            "label_de": "Tislelizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75142.25,
+            "low": null,
+            "high": null,
+            "value_de": "75 142,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Nivolumab | Pembrolizumab for tumour proportion score ≥ 1% | Atezolizumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Nivolumab",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75862.26,
+            "low": null,
+            "high": null,
+            "value_de": "75 862,26 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 81438.79,
+            "low": null,
+            "high": null,
+            "value_de": "81 438,79 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 67771.78,
+            "low": null,
+            "high": null,
+            "value_de": "67 771,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-01-01-D-1128-02",
+      "comparator": "Docetaxel | Pemetrexed except in predominantly squamous histology | Nivolumab | Atezolizumab | Docetaxel with nintedanib only for adenocarcinoma",
+      "currency": "EUR",
+      "price_date": "2025-06-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Tislelizumab monotherapy",
+        "amount": 75142.25,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Tislelizumab",
+            "label_de": "Tislelizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75142.25,
+            "low": null,
+            "high": null,
+            "value_de": "75 142,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Docetaxel | Pemetrexed except in predominantly squamous histology | Nivolumab | Atezolizumab | Docetaxel with nintedanib only for adenocarcinoma",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+            "label_de": "Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 8527.22,
+            "low": null,
+            "high": null,
+            "value_de": "8 527,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18621.48,
+            "low": null,
+            "high": null,
+            "value_de": "18 621,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Nivolumab",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75862.26,
+            "low": null,
+            "high": null,
+            "value_de": "75 862,26 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Atezolizumab",
+            "label_de": "Atezolizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 67771.78,
+            "low": null,
+            "high": null,
+            "value_de": "67 771,78 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+            "label_de": "Docetaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 8527.22,
+            "low": null,
+            "high": null,
+            "value_de": "8 527,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+            "label_de": "Nintedanib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 32010.55,
+            "low": null,
+            "high": null,
+            "value_de": "32 010,55 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 40537.77,
+            "low": null,
+            "high": null,
+            "value_de": "40 537,77 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Tislelizumab",
+      "label_de": "Tislelizumab",
+      "subheading_de": null,
+      "row_de": "Tislelizumab                                                        75 142,25 €",
+      "row_type": "price_line",
+      "amount": 75142.25,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75 142,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-01",
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                                            8 527,22 €",
+      "row_type": "price_line",
+      "amount": 8527.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "8 527,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                                          18 621,48 €",
+      "row_type": "price_line",
+      "amount": 18621.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 621,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Nivolumab",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                                           75 862,26 €",
+      "row_type": "price_line",
+      "amount": 75862.26,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75 862,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-01",
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1 %))",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                                       81 438,79 €",
+      "row_type": "price_line",
+      "amount": 81438.79,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "81 438,79 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Atezolizumab",
+      "label_de": "Atezolizumab",
+      "subheading_de": null,
+      "row_de": "Atezolizumab                                                        67 771,78 €",
+      "row_type": "price_line",
+      "amount": 67771.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "67 771,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-01",
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "common_table_across_patient_groups",
+      "original_group_ids": [],
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "label_de": "Docetaxel",
+      "subheading_de": null,
+      "row_de": "Docetaxel                                                            8 527,22 €",
+      "row_type": "price_line",
+      "amount": 8527.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "8 527,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "label_de": "Nintedanib",
+      "subheading_de": null,
+      "row_de": "Nintedanib                                                          32 010,55 €",
+      "row_type": "price_line",
+      "amount": 32010.55,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "32 010,55 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                             40 537,77 €",
+      "row_type": "published_total",
+      "amount": 40537.77,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "40 537,77 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-06-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-01-01-D-1128-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [],
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                                        75,55 €",
+      "row_type": "additional_service",
+      "amount": 75.55,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75,55 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei überwiegend plattenepithelialer Histologie)",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                           133,14 € – 186,43 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 133.14,
+      "high": 186.43,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "133,14 € – 186,43 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": "Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und Adenokarzinom-Histologie)",
+      "label_de": "Zusätzlich notwendige GKV-Kosten",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Kosten                                        75,55 €",
+      "row_type": "additional_service",
+      "amount": 75.55,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75,55 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Tislelizumab           Zuschlag für die      100 €   1        17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 9,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Docetaxel              Zuschlag für die      100 €   1        17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 14,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab              Zuschlag für die      100 €   1        26,1           2 610 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab          Zuschlag für die      100 €   1        17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 24,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie mit einer Platin-basierten Chemotherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pemetrexed             Zuschlag für die      100 €   1        17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "line": 29,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 16,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt."
+      },
+      {
+        "pdf_page": 17,
+        "table_layout_de": "Bei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2021 – Körpermaße der Bevölkerung“ 2 zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77,7 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,91 m² (Berechnung nach Du Bois 1916).\n\nErwachsene mit lokal fortgeschrittenem oder metastasiertem NSCLC nach vorheriger Therapie\nmit einer Platin-basierten Chemotherapie\n\n    Bezeichnung       Dosierung/       Dosis/          Verbrauch       Behand-       Jahresdurchsc\n    der Therapie      Anwendung        Patientin       nach            lungstage/    hnitts-\n                                       bzw. Patient/   Wirkstärke/     Patientin     verbrauch\n                                       Behand-         Behandlungs-    bzw.          nach\n                                       lungstage       tag             Patient/      Wirkstärke\n                                                                       Jahr\n\n    Zu bewertendes Arzneimittel\n    Tislelizumab          200 mg          200 mg        2 x 100 mg         17,4      34,8 x 100 mg\n\n    Zweckmäßige Vergleichstherapie\n    Docetaxel (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren)\n                      75 mg/m² KOF\n    Docetaxel                            143,3 mg       1 x 160 mg         17,4      17,4 x 160 mg\n                       = 143,3 mg\n    Pemetrexed (nur für Patientinnen und Patienten mit PD-L1 negativen Tumoren und außer bei\n    überwiegend plattenepithelialer Histologie)\n                      500 mg/m²KOF\n    Pemetrexed                            955 mg        1 x 1000 mg        17,4      17,4 x 1000 mg\n                         = 955 mg\n    Nivolumab\n    Nivolumab             240 mg          240 mg        2 x 120 mg         26,1      52,2 x 120 mg\n    Pembrolizumab (nur für Patientinnen und Patienten mit PD-L1 exprimierenden Tumoren (TPS ≥ 1\n    %))\n    Pembrolizumab         200 mg          200 mg        2 x 100 mg         17,4      34,8 x 100 mg\n                                                          oder\n                          400 mg          400 mg        4 x 100 mg         8,7       34,8 x 100 mg\n    Atezolizumab\n    Atezolizumab         1875 mg         1875 mg        1 x 1875 mg        17,4      17,4 x 1875 mg\n    Docetaxel in Kombination mit Nintedanib (nur für Patientinnen und Patienten mit PD-L1 negativen\n    Tumoren und Adenokarzinom-Histologie)\n                      75 mg/m² KOF\n    Docetaxel                            143,3 mg       1 x 160 mg         17,4      17,4 x 160 mg\n                      = 143,3 mg\n    Nintedanib            200 mg          400 mg        4 x 100 mg        348,0      1392 x 100 mg\n\n\n\nGesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n2\n\nGeschlechter, ab 15 Jahren), www.gbe-bund.de"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16,
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-06-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-06-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-06-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Juni 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-06-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Juni 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-06-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Juni 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tislelizumab 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nivolumab 1 x alle 14 Tage 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x alle 42 Tage 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Atezolizumab 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Docetaxel 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Nintedanib 2- 21 eines 21- 17,4 20 348,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 17",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zyklen, i.m.) 1000 μg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          17
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1118-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D002",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2025-01-01-D-1128-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a1) Patientinnen und Patienten mit einer PD-L1-Expression ≥ 1 %",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D003",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2025-01-01-D-1128-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D004",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a2) Patientinnen und Patienten mit einer PD-L1-Expression < 1 %",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D005",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es liegt kein für die Nutzenbewertung relevanter Unterschied vor.",
+            "statement_de": "Es liegt kein für die Nutzenbewertung relevanter Unterschied vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Vorteil beim Endpunkt Alopezie erhoben mittels EORTC QLQ-LC13. Insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Vorteil beim Endpunkt Alopezie erhoben mittels EORTC QLQ-LC13. Insgesamt kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ Vorteil in der Gesamtrate der schweren UE. Im Detail überwiegend Vorteile bei den spezifischen UE.",
+            "statement_de": "Vorteil in der Gesamtrate der schweren UE. Im Detail überwiegend Vorteile bei den spezifischen UE.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D006",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie RATIONALE 303:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D007",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1118-D008",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30 – Zeit bis zur 1. Verschlechterungc",
+          "EORTC QLQ-LC13 – Zeit bis zur 1. Verschlechterungc",
+          "Gesundheitszustand (EQ-5D VAS – Zeit bis zur 1. Verschlechterung)c"
+        ],
+        "availability_statements_de": [
+          "keine geeigneten Datend",
+          "Husten, Dysphagie, keine geeigneten Datend"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1118-D009",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC-QLQ C30"
+        ],
+        "availability_statements_de": [
+          "keine geeigneten Datend"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n.b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Immunvermittelte keine geeigneten Datene"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 30,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1118-D011",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 214,
+            "events": 166,
+            "percent": 77.6,
+            "median_cell_de": "15,4 [13,2; 18,2]"
+          },
+          {
+            "N": 103,
+            "events": 82,
+            "percent": 79.6,
+            "median_cell_de": "11,7 [8,8; 14,9]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.79,
+          "ci95": [
+            0.61,
+            1.03
+          ],
+          "p_value": 0.084,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 31,
+            "last_line": 33,
+            "text_de": "     Gesamtüberleben\n                          214       15,4 [13,2; 18,2]         103         11,7 [8,8; 14,9]       0,79 [0,61; 1,03]\n                                       166 (77,6)                            82 (79,6)                 0,084"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 20,
+            "last_line": 21,
+            "text_de": "     Endpunkt                      Tislelizumab                          Docetaxel               Intervention vs.\n                                                                                                    Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 23,
+            "last_line": 30,
+            "text_de": "                           N        Mediane Zeit bis           N         Mediane Zeit bis         Hazard Ratio\n                                    zum Ereignis in                      zum Ereignis in            [95 %-KI]\n                                      Monaten                              Monaten                   p-Werta\n                                      [95 %-KI]                            [95 %-KI]                Absolute\n                                                                                                 Differenz (AD)b\n                                   Patientinnen und                      Patientinnen und\n                                    Patienten mit                         Patienten mit\n                                    Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1118-D007",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 72,
+            "percent": 33.8,
+            "median_cell_de": "22,4 [16,6; 48,2]"
+          },
+          {
+            "N": 98,
+            "events": 26,
+            "percent": 26.5,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.87,
+          "ci95": [
+            0.55,
+            1.37
+          ],
+          "p_value": 0.549,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 33,
+            "last_line": 35,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                        213     22,4 [16,6; 48,2]       98            n. e.           0,87 [0,55; 1,37]\n                                   72 (33,8)                        26 (26,5)               0,549"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 91,
+            "percent": 42.7,
+            "median_cell_de": "16,4 [10,7; 21,7]"
+          },
+          {
+            "N": 98,
+            "events": 71,
+            "percent": 72.4,
+            "median_cell_de": "0,3 [0,3; 1,0]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.25,
+          "ci95": [
+            0.18,
+            0.35
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 36,
+            "last_line": 38,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        213     16,4 [10,7; 21,7]       98        0,3 [0,3; 1,0]      0,25 [0,18; 0,35]\n                                   91 (42,7)                        71 (72,4)             < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 23,
+            "percent": 10.8,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 13,
+            "percent": 13.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.59,
+          "ci95": [
+            0.29,
+            1.19
+          ],
+          "p_value": 0.134,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 39,
+            "last_line": 41,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        213           n. e.             98            n. e.           0,59 [0,29; 1,19]\n                                    23 (10,8)                       13 (13,3)               0,134"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Gastrointestinal- trakts (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 86,
+            "percent": 40.4,
+            "median_cell_de": "14,5 [7,4; 20,4]"
+          },
+          {
+            "N": 98,
+            "events": 53,
+            "percent": 54.1,
+            "median_cell_de": "2,1 [1,0; 10,6]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.46,
+          "ci95": [
+            0.32,
+            0.66
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 45,
+            "last_line": 47,
+            "text_de": "   Erkrankungen des     213      14,5 [7,4; 20,4]       98       2,1 [1,0; 10,6]      0,46 [0,32; 0,66]\n   Gastrointestinal-                86 (40,4)                      53 (54,1)              < 0,001\n   trakts (SOC, UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Asthenie (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 33,
+            "percent": 15.5,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 22,
+            "percent": 22.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.5,
+          "ci95": [
+            0.28,
+            0.87
+          ],
+          "p_value": 0.012,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 48,
+            "last_line": 49,
+            "text_de": "   Asthenie (PT, UE)    213           n. e.             98            n. e.           0,5 [0,28; 0,87]\n                                    33 (15,5)                       22 (22,4)              0,012"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schlaflosigkeit (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 12,
+            "percent": 5.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 11,
+            "percent": 11.2,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.36,
+          "ci95": [
+            0.15,
+            0.83
+          ],
+          "p_value": 0.013,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "   Schlaflosigkeit (PT,   213         n. e.           98        n. e.           0,36 [0,15; 0,83]\n   UE)                               12 (5,6)                 11 (11,2)               0,013"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Neutropenie (PT, schweres UEf)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 2,
+            "percent": 0.9,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 26,
+            "percent": 26.5,
+            "median_cell_de": "n. e. [7,2; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.03,
+          "ci95": [
+            0.01,
+            0.12
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 23,
+            "last_line": 24,
+            "text_de": "    Neutropenie (PT,      213         n. e.           98   n. e. [7,2; n. b.]   0,03 [0,01; 0,12]\n    schweres UEf)                    2 (0,9)                   26 (26,5)            < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Untersuchungen (SOC, schweres UEf)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 15,
+            "percent": 7.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 36,
+            "percent": 36.7,
+            "median_cell_de": "n. e. [5,4; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.13,
+          "ci95": [
+            0.07,
+            0.24
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 33,
+            "last_line": 34,
+            "text_de": "  Untersuchungen          213         n. e.           98   n. e. [5,4; n. b.]   0,13 [0,07; 0,24]\n  (SOC, schweres UEf)                15 (7,0)                  36 (36,7)            < 0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stoffwechsel- und Ernährungsstör- ungen (SOC, schweres UEf)",
+        "arm_columns": [
+          {
+            "N": 213,
+            "events": 14,
+            "percent": 6.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 98,
+            "events": 13,
+            "percent": 13.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.45,
+          "ci95": [
+            0.21,
+            0.96
+          ],
+          "p_value": 0.034,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 47,
+            "last_line": 50,
+            "text_de": "   Stoffwechsel- und      213         n. e.           98        n. e.           0,45 [0,21; 0,96]\n   Ernährungsstör-                   14 (6,6)                 13 (13,3)               0,034\n   ungen (SOC,\n   schweres UEf)"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 19,
+            "last_line": 20,
+            "text_de": "  Endpunkt                     Tislelizumab                     Docetaxel             Intervention vs.\n                                                                                         Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 22,
+            "last_line": 29,
+            "text_de": "                        N     Mediane Zeit bis zum       N   Mediane Zeit bis zum      Hazard Ratio\n                              Ereignis in Monaten            Ereignis in Monaten         [95 %-KI]\n                                   [95 %-KI]                      [95 %-KI]               p-Werta\n                                                                                         Absolute\n                                Patientinnen und               Patientinnen und\n                                                                                      Differenz (AD)b\n                              Patienten mit Ereignis         Patienten mit Ereignis\n                                      n (%)                          n (%)"
+          }
+        ],
+        "section_id": "1118-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2025-01-01-D-1128-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1118-D008",
+        "group_label": "a2",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 40,
+        "mention_de": "EORTC QLQ-C30 – Zeit bis zur 1. Verschlechterungc",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D008",
+        "group_label": "a2",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 42,
+        "mention_de": "EORTC QLQ-LC13 – Zeit bis zur 1. Verschlechterungc",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D008",
+        "group_label": "a2",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 11,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS – Zeit bis zur 1. Verschlechterung)c",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1118-D009",
+        "group_label": "a2",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 15,
+        "mention_de": "EORTC-QLQ C30",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-01-01-D-1128-E01",
+      "category": "scope",
+      "status": "documented",
+      "issue": "Population, comparator or finding",
+      "note": "Decision p. 2 heads both findings as against docetaxel although it restricts docetaxel to PD-L1-negative disease. Reasons pp. 7 and 9 confirm the restriction. Only the below-1% subgroup has a docetaxel comparison.",
+      "handling": "Use the formal decision for the rated population and comparator. Keep the trial allocation, authorised wording and other contexts distinct.",
+      "field_paths": [
+        "/patient_groups"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/patient_groups"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Assessed population and treatment roles",
+      "input_sha256": "553951c7ab7e073eac88b8dcc1235898f883355deacc2e5a21e853e01318d633"
+    },
+    {
+      "id": "DE-GBA-2025-01-01-D-1128-E02",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Safety result or definition",
+      "note": "Decision p. 5 labels the overall severe event row grade 3 or 4. Reasons pp. 11–12 use grade ≥ 3. The estimate follows the table.",
+      "handling": "Retain the G-BA table and its study-specific definition. Preserve the competing wording and check the event grades before pooling.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Severity threshold",
+      "input_sha256": "553951c7ab7e073eac88b8dcc1235898f883355deacc2e5a21e853e01318d633"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-01-01-D-1128-E01",
+      "DE-GBA-2025-01-01-D-1128-E02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1118/",
+      "sha256": "6b3dd0a712b7fc1280d5eb61100ea3bdc5be012c51a157384de8598ea60e5285"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7262/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_BAnz.pdf",
+      "sha256": "aac7d2b33c5ede8570d7208bfaf478d0394f94065af1cf11d0d0de8e903b96d9",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11575/2025-06-18_AM-RL-XII_Tislelizumab_D-1128_TrG.pdf",
+      "sha256": "eaf967b51e088923887cb7dc7b24036d99222d5533a156c9c47229e9b791f941",
+      "pages": 24
+    }
+  }
+}

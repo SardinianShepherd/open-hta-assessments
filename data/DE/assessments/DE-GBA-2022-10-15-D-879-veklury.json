@@ -1,0 +1,1059 @@
+{
+  "record_id": "DE-GBA-2022-10-15-D-879",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Veklury",
+    "indication": "Children from 4 weeks through 11 years weighing ≥3 kg with COVID-19 pneumonia requiring low-flow or high-flow oxygen or other non-invasive ventilation at treatment initiation",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Veklury",
+    "active_substance": "Remdesivir",
+    "company": "Gilead Sciences GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Remdesivir"
+  },
+  "indication": {
+    "population": "Children from 4 weeks through 11 years weighing ≥3 kg with COVID-19 pneumonia requiring low-flow or high-flow oxygen or other non-invasive ventilation at treatment initiation",
+    "approved_wording_de": "Veklury wird angewendet zur Behandlung der Coronavirus-Krankheit 2019 (COVID-19) bei Erwachsenen und pädiatrischen Patienten (im Alter von mindestens 4 Wochen und mit einem Körpergewicht von mindestens 3 kg) mit einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert. (Low- oder High Flow Sauerstofftherapie oder eine andere nicht- invasive Beatmung zu Therapiebeginn).",
+    "decision_scope_de": "Veklury wird angewendet zur Behandlung der Coronavirus-Krankheit 2019 (COVID-19) bei pädiatrischen Patienten (im Alter von mindestens 4 Wochen bis 11 Jahren und mit einem Körpergewicht von mindestens 3 kg) mit einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert (Low- oder High-Flow Sauerstofftherapie oder eine andere nicht- invasive Beatmung zu Therapiebeginn).",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Remdesivir (Neues Anwendungsgebiet: COVID-19, Erfordernis zusätzlicher Sauerstoffzufuhr, ≥ 4 Wochen - < 12 Jahre)",
+    "disease": "COVID-19 pneumonia",
+    "regimen": "Remdesivir",
+    "biomarker": null,
+    "stage": "Supplemental oxygen or other non-invasive ventilation required at baseline",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-10-15-D-879",
+    "decision_date": "2023-04-06",
+    "procedure_start": "2022-10-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/5957/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "06.04.2023",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/veklury",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children from 4 weeks through 11 years weighing ≥3 kg with COVID-19 pneumonia requiring low-flow or high-flow oxygen or other non-invasive ventilation at treatment initiation",
+      "agency_comparators": [
+        {
+          "name": "Physician-directed therapy according to severity, including respiratory support and appropriate medication such as dexamethasone",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 350,
+        "high": 1060,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "GS5823",
+        "ACTT-1",
+        "GS5774-A",
+        "CAP-2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Age or respiratory support fell outside the assessed criteria in at least 33 of 53 patients"
+        ],
+        "decision_drivers": [
+          "No controlled paediatric comparison",
+          "Insufficient justification for extrapolating the adult meta-analysis"
+        ],
+        "decision_rationale": "GS5823 enrolled hospitalised children and adolescents in a single remdesivir arm. At least 33 of the 53 participants with submitted data fell outside the assessed age or ventilation criteria. There was no physician-directed control arm or suitable indirect comparison.\n\nThe manufacturer did not adequately justify applying pooled adult findings from ACTT-1, GS5774-A and CAP-2 to children from 4 weeks through 11 years who weighed at least 3 kg and required oxygen for COVID-19 pneumonia.\n\nThe G-BA found no proven added benefit for remdesivir in this oxygen-dependent paediatric population.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/1",
+              "/trials/2",
+              "/trials/3"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Physician-directed therapy according to severity, including respiratory support and appropriate medication such as dexamethasone",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable comparative evidence",
+          "morbidity": "No assessable comparative evidence",
+          "health_related_quality_of_life": "No assessable comparative evidence",
+          "adverse_effects": "No assessable comparative evidence"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2022-10-15-D-879-01",
+      "label": "a",
+      "population_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert",
+      "agency_comparator_de": "- Therapie nach ärztlicher Maßgabe",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Remdesivir gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "GS5823",
+      "name": "GS5823",
+      "evidence_status": "excluded",
+      "role": "Uncontrolled study with substantial age and ventilation mismatches.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Hospitalised patients from birth to under 18 years needing care for confirmed COVID-19",
+        "data_cutoff": null,
+        "intervention": "Remdesivir",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT04431453",
+        "registry": "https://clinicaltrials.gov/study/NCT04431453",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "ACTT-1",
+      "name": "ACTT-1",
+      "evidence_status": "excluded",
+      "role": "Part of a pooled adult analysis without sufficient justification for extrapolation to children receiving oxygen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": "Adults in the pooled analysis",
+        "data_cutoff": null,
+        "intervention": "Remdesivir",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32445440/",
+        "publication_title": "Remdesivir for the Treatment of Covid-19 - Final Report.",
+        "registry_id": "NCT04280705",
+        "registry": "https://clinicaltrials.gov/study/NCT04280705",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "GS5774-A",
+      "name": "GS5774-A",
+      "evidence_status": "excluded",
+      "role": "Part of a pooled adult analysis without sufficient justification for extrapolation to children receiving oxygen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": "Adults in the pooled analysis",
+        "data_cutoff": null,
+        "intervention": "Remdesivir",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32821939/",
+        "publication_title": "Effect of Remdesivir vs Standard Care on Clinical Status at 11 Days in Patients With Moderate COVID-19: A Randomized Clinical Trial.",
+        "registry_id": "NCT04292730",
+        "registry": "https://clinicaltrials.gov/study/NCT04292730",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CAP-2",
+      "name": "CAP-2",
+      "evidence_status": "excluded",
+      "role": "Part of a pooled adult analysis without sufficient justification for extrapolation to children receiving oxygen.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": "Adults in the pooled analysis",
+        "data_cutoff": null,
+        "intervention": "Remdesivir",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32423584/",
+        "publication_title": "Remdesivir in adults with severe COVID-19: a randomised, double-blind, placebo-controlled, multicentre trial.",
+        "registry_id": "NCT04257656",
+        "registry": "https://clinicaltrials.gov/study/NCT04257656",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-10-15-D-879-01",
+      "comparator": "Physician-directed therapy according to severity, including respiratory support and appropriate medication such as dexamethasone",
+      "currency": "EUR",
+      "price_date": "2023-03-15",
+      "unit": "per_patient_per_course",
+      "intervention": {
+        "name": "Remdesivir",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Remdesivir",
+            "label_de": "Remdesivir",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_course",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 410.55,
+            "high": 4516.05,
+            "value_de": "410,55 € - 4 516,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe",
+            "label_de": "Therapie nach ärztlicher Maßgabe",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_course",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Physician-directed therapy according to severity, including respiratory support and appropriate medication such as dexamethasone",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Therapie nach ärztlicher Maßgabe",
+            "label_de": "Therapie nach ärztlicher Maßgabe",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_course",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "Patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The calculation for pneumonia with supplemental oxygen uses 1–10 days below 40 kg or 5–10 days at 40 kg or above. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert",
+      "alternative_de": "Remdesivir",
+      "label_de": "Remdesivir",
+      "subheading_de": null,
+      "row_de": "Remdesivir                                       410,55 € - 4 516,05 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 410.55,
+      "high": 4516.05,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "410,55 € - 4 516,05 €",
+      "unit": "per_patient_per_course",
+      "period_de": null,
+      "price_date": "2023-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-10-15-D-879-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe",
+      "label_de": "Therapie nach ärztlicher Maßgabe",
+      "subheading_de": null,
+      "row_de": "Therapie nach ärztlicher Maßgabe                 Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_course",
+      "period_de": null,
+      "price_date": "2023-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-10-15-D-879-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert",
+      "alternative_de": "Therapie nach ärztlicher Maßgabe",
+      "label_de": "Therapie nach ärztlicher Maßgabe",
+      "subheading_de": null,
+      "row_de": "Therapie nach ärztlicher Maßgabe                 Patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "Patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_course",
+      "period_de": null,
+      "price_date": "2023-03-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2022-10-15-D-879-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr erfordert",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\nFür die Berechnung der Dosierungen in Abhängigkeit des Körpergewichts wurden für Kinder\nab einem Alter von einem Jahr die durchschnittlichen Körpermaße aus der amtlichen\nRepräsentativstatistik „Mikrozensus 2017 – Körpermaße der Bevölkerung“ zugrunde gelegt\n(durchschnittliches Körpergewicht 11-Jähriger: 42,1 kg). 2 Für Kinder unter einem Jahr wurden\ndie Referenzperzentile des Robert Koch-Instituts herangezogen. Aus den durchschnittlichen\nKörpergewichten von Jungen und Mädchen ergibt sich im Mittel ein durchschnittliches\nKörpergewicht von 4,35 kg für Kinder im Alter von 1 Monat.3\n\nEs wurden die in der Fachinformation empfohlenen (Tages)-Dosen als Berechnungsgrundlage\nherangezogen.\n\n\n\n Bezeichnung         Dosierung/            Dosis/             Verbrauch         Behand-            Jahresdurchs\n der Therapie        Anwendung             Patient/           nach              lungstage/         chnitts-\n                                           Behand-            Wirkstärke/       Patient/           verbrauch\n                                           lungstage          Behandlung        Jahr               nach\n                                                              stag                                 Wirkstärke\n\n Zu bewertendes Arzneimittel\n Remdesivir          Initialdosis:         Initialdosis:      Initialdosis:     unter 40 kg        1 x 100 mg –\n                     unter 40 kg           21,7 mg -          1 x 100 mg        KG:\n                     KG:                   200 mg             –                 1 – 10             11 x 100 mg\n                     5 mg/kg                                  2 x 100 mg\n                     ab 40 kg KG:                                               ab 40 kg KG:\n                     200 mg                                                     5-10\n\n2 Statistisches Bundesamt, Wiesbaden 2018: http://www.gbe-bund.de/\n3 Robert Koch-Institut. Beiträge zur Gesundheitsberichterstattung des Bundes: Referenzperzentile für anthropometrische\n\n Maßzahlen und Blutdruck aus der Studie zur Gesundheit von Kindern und Jugendlichen in Deutschland (KiGGS) [online].\n [Zugriff: 22.02.2023]. URL:\n https://www.rki.de/DE/Content/Gesundheitsmonitoring/Gesundheitsberichterstattung/GBEDownloadsB/KiGGS_Referen\n zperzentile.pdf?__blob=publicationFile"
+      },
+      {
+        "pdf_page": 9,
+        "table_layout_de": " Bezeichnung         Dosierung/       Dosis/         Verbrauch     Behand-      Jahresdurchs\n der Therapie        Anwendung        Patient/       nach          lungstage/   chnitts-\n                                      Behand-        Wirkstärke/   Patient/     verbrauch\n                                      lungstage      Behandlung    Jahr         nach\n                                                     stag                       Wirkstärke\n\n\n\n\n                     Erhaltungs-      Erhaltungs-    Erhaltungs-\n                     dosis:           dosis:         dosis:\n                     unter 40 kg      10,9 mg –      1 x 100 mg\n                     KG:              100 mg\n                     2,5 mg/kg\n                     ab 40 kg KG:\n                     100 mg\n Therapie            Patientenindividuell unterschiedlich\n nach\n ärztlicher\n Maßgabe\n\n Zweckmäßige Vergleichstherapie\n Therapie            Patientenindividuell unterschiedlich\n nach\n ärztlicher\n Maßgabe"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2023-03-15"
+    ],
+    "reasons_medicine_dates": [
+      "2023-03-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-03-15",
+        "anchor_de": "Kosten der Klinikpackung zzgl. der Mehrwertsteuer von 19% (Stand Lauer-Taxe: 15. März 2023)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2023-03-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. März 2023).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2023-03-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. März 2023",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_course",
+    "assessment": "annual_heading",
+    "interpretation": "The calculation for pneumonia with supplemental oxygen uses 1–10 days below 40 kg or 5–10 days at 40 kg or above.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder im Alter von 4 Wochen bis 11 Jahren und einem Mindestkörpergewicht von 3 kg mit einer COVID-19-Erkrankung und einer Pneumonie, die eine zusätzliche Sauerstoffzufuhr",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "891-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-10-15-D-879-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "891-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-10-15-D-879-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene Lebensqualität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/891/",
+      "sha256": "0e3df76cde6185ccacea60e83ece8c40d7bac9d22ee145deaebfbfd8617d259f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5957/2023-04-06_AM-RL-XII_Remdesivir_D-879_BAnz.pdf",
+      "sha256": "8561784832b2ff06db7b7fc1f89b07bf2e1f5056cbc6623029ad29e8c5e17f05",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9417/2023-04-06_AM-RL-XII_Remdesivir_D-879_TrG.pdf",
+      "sha256": "ee665a3cca0e3ec360facd070a51cdc32c52373ba66b042796df7ebc74b4e9ed",
+      "pages": 12
+    }
+  }
+}

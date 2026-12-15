@@ -1,0 +1,2646 @@
+{
+  "record_id": "DE-GBA-2025-05-15-D-1182",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Rinvoq",
+    "indication": "Adults with giant cell arteritis",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Rinvoq",
+    "active_substance": "Upadacitinib",
+    "company": "AbbVie Deutschland GmbH & Co. KG",
+    "metadata_source": "procedure",
+    "active_substance_de": "Upadacitinib"
+  },
+  "indication": {
+    "population": "Adults with giant cell arteritis",
+    "approved_wording_de": "RINVOQ wird angewendet zur Behandlung der Riesenzellarteriitis bei erwachsenen Patienten.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Upadacitinib (Neues Anwendungsgebiet: Riesenzellarteriitis)",
+    "disease": "Giant cell arteritis",
+    "regimen": "Upadacitinib",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-15-D-1182",
+    "decision_date": "2025-11-06",
+    "procedure_start": "2025-05-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7514/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rinvoq",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with giant cell arteritis who are eligible for glucocorticoid monotherapy",
+      "agency_comparators": [
+        {
+          "name": "Systemic glucocorticoids alone",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2600,
+        "high": 3200,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SELECT-GCA"
+      ],
+      "lead_trial_ids": [
+        "SELECT-GCA"
+      ],
+      "lead_trial_basis": "The licensed-dose comparison in new-onset disease addressed glucocorticoid monotherapy.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low study-level risk of bias"
+        ],
+        "limitations": [
+          "Some patients had comorbidities increasing glucocorticoid toxicity risk",
+          "Uncertain imputation and unequal discontinuation rates"
+        ],
+        "decision_drivers": [
+          "More sustained remissions at a daily glucocorticoid dose of 5 mg or less"
+        ],
+        "decision_rationale": "SELECT-GCA compared upadacitinib 15 mg plus glucocorticoids tapered by week 26 with placebo plus glucocorticoids tapered by week 52. The G-BA restricted the analysis to new-onset disease. Requiring strict taper adherence from the trial protocol could undercount remissions after rescue therapy, especially in controls. The G-BA therefore used the revised definition allowing assessment after rescue. Steroid-free remission at week 52 was supplementary because it measured only one time point.\n\nFrom weeks 36 to 52, 83/148 (56.1%) receiving upadacitinib and 28/76 (36.8%) receiving placebo remained free of signs and symptoms while taking at most 5 mg of glucocorticoids daily (risk ratio 1.50, 95% CI 1.08–2.07, p = 0.014). Maintaining remission at this guideline target helps limit exposure to glucocorticoids. The G-BA judged the effect moderate.\n\nAt week 52, changes of at least 8 FACIT-Fatigue points or 15 EQ-5D visual scale points in either direction, marked PGIC pain worsening and SF-36 physical and mental scores showed no significant differences. The required analysis for marked pain improvement was unavailable. There were two deaths in each arm. Serious events (24.3% versus 25.0%), grade 3 or higher events (34.5% versus 30.3%) and adverse event discontinuations (17.6% versus 25.0%) showed no significant differences.\n\nComorbidities increased the risk of glucocorticoid toxicity in 29% versus 36%, making eligibility for glucocorticoids alone uncertain. Imputation of missing remission and patient-reported data and high, unequal treatment discontinuation rates further reduced confidence.\n\nThe sustained remission advantage led the G-BA to find a hint of minor added benefit over systemic glucocorticoids alone.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Remission definition",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Sustained remission",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "support",
+            "topic": "Other outcomes",
+            "evidence_paths": [
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/results/1",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "limitation",
+            "topic": "Comparator eligibility and attrition",
+            "evidence_paths": [
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Systemic glucocorticoids alone",
+        "comparative_endpoint_status": {
+          "mortality": "No significant or clinically relevant difference",
+          "morbidity": "Sustained remission advantage",
+          "health_related_quality_of_life": "No significant or clinically relevant difference",
+          "adverse_effects": "No significant or clinically relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-05-15-D-1182-01",
+      "label": "a",
+      "population_de": "Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "agency_comparator_de": "- eine Therapie mit systemischen Glukokortikoiden",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Upadacitinib gegenüber systemischen Glukokortikoiden:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil im Endpunkt „anhaltende Remission“.",
+          "statement_de": "Vorteil im Endpunkt „anhaltende Remission“.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with giant cell arteritis who are unsuitable for glucocorticoid monotherapy",
+      "agency_comparators": [
+        {
+          "name": "Systemic glucocorticoids plus tocilizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10500,
+        "high": 12700,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SELECT-GCA"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "SELECT-GCA controls received placebo with tapering glucocorticoids"
+        ],
+        "decision_drivers": [
+          "Missing tocilizumab comparison"
+        ],
+        "decision_rationale": "The G-BA required systemic glucocorticoids plus tocilizumab for adults unsuitable for glucocorticoids alone. SELECT-GCA compared upadacitinib with placebo during glucocorticoid tapering. It provided no comparison against the required combination.\n\nThe G-BA found no proven added benefit for upadacitinib in this group.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Systemic glucocorticoids plus tocilizumab",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-05-15-D-1182-02",
+      "label": "b",
+      "population_de": "Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "agency_comparator_de": "- eine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Upadacitinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SELECT-GCA",
+      "name": "SELECT-GCA",
+      "evidence_status": "accepted_direct",
+      "role": "Three-arm multicentre trial. The G-BA used only new-onset disease in the licensed 15 mg and placebo arms. It excluded the 7.5 mg dose and the selected, re-randomised extension.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Active new-onset or relapsing giant cell arteritis, clinically stable for tapering from at least 20 mg prednisone or prednisolone",
+        "data_cutoff": null,
+        "intervention": "Upadacitinib 15 mg with glucocorticoid taper by week 26",
+        "trial_control_arms": [
+          "Placebo with glucocorticoid taper by week 52"
+        ],
+        "randomised_n": 428,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Trial definition of sustained remission from weeks 12 to 52 with protocol taper adherence, excluded from the benefit assessment"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Sustained absence of signs and symptoms with daily glucocorticoid dose ≤5 mg",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "Weeks 36–52",
+          "intervention": "83/148 (56.1%)",
+          "control": "28/76 (36.8%)",
+          "contrast": "risk ratio 1.50 (95% CI 1.08–2.07), p = 0.014",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        },
+        {
+          "endpoint": "All-cause mortality",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "52 weeks",
+          "intervention": "2/148 (1.4%)",
+          "control": "2/76 (2.6%)",
+          "contrast": "risk ratio 0.51 (95% CI 0.07–3.57), p = 0.597",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "52 weeks",
+          "intervention": "36/148 (24.3%)",
+          "control": "19/76 (25.0%)",
+          "contrast": "risk ratio 0.97 (95% CI 0.60–1.58), p = 0.923",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        },
+        {
+          "endpoint": "Grade 3 or higher adverse events",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "52 weeks",
+          "intervention": "51/148 (34.5%)",
+          "control": "23/76 (30.3%)",
+          "contrast": "risk ratio 1.14 (95% CI 0.76–1.71), p = 0.615",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        },
+        {
+          "endpoint": "Stopping treatment for adverse events",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "52 weeks",
+          "intervention": "26/148 (17.6%)",
+          "control": "19/76 (25.0%)",
+          "contrast": "risk ratio 0.70 (95% CI 0.42–1.19), p = 0.194",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "FACIT-Fatigue and EQ-5D VAS change, marked PGIC pain worsening and SF-36 summary scores",
+          "population": "SELECT-GCA participants with new-onset disease",
+          "timing": "Week 52",
+          "intervention": "148 participants",
+          "control": "76 participants",
+          "contrast": "No significant or clinically relevant difference",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-15-D-1182-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40174237/",
+        "publication_title": "A Phase 3 Trial of Upadacitinib for Giant-Cell Arteritis.",
+        "registry_id": "NCT03725202",
+        "registry": "https://clinicaltrials.gov/study/NCT03725202",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-05-15-D-1182-01",
+      "comparator": "Systemic glucocorticoids alone",
+      "currency": "EUR",
+      "price_date": "2025-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Upadacitinib",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Upadacitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 14166.34,
+            "low": null,
+            "high": null,
+            "value_de": "14 166,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Prednisolon",
+            "label_de": "Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Systemic glucocorticoids alone",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": 2,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Prednisolon",
+            "label_de": "Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-05-15-D-1182-02",
+      "comparator": "Systemic glucocorticoids plus tocilizumab",
+      "currency": "EUR",
+      "price_date": "2025-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Upadacitinib",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Upadacitinib",
+            "label_de": "Upadacitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 14166.34,
+            "low": null,
+            "high": null,
+            "value_de": "14 166,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Prednisolon",
+            "label_de": "Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Systemic glucocorticoids plus tocilizumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Tocilizumab",
+            "label_de": "Tocilizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 21031.55,
+            "low": null,
+            "high": null,
+            "value_de": "21 031,55 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Prednisolon",
+            "label_de": "Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "alternative_de": "Upadacitinib",
+      "label_de": "Upadacitinib",
+      "subheading_de": null,
+      "row_de": "Upadacitinib                                           14 166,34 €",
+      "row_type": "price_line",
+      "amount": 14166.34,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "14 166,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "alternative_de": "Prednisolon",
+      "label_de": "Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednisolon                                            patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "alternative_de": "Prednisolon",
+      "label_de": "Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednisolon                                            patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "alternative_de": "Upadacitinib",
+      "label_de": "Upadacitinib",
+      "subheading_de": null,
+      "row_de": "Upadacitinib                                           14 166,34 €",
+      "row_type": "price_line",
+      "amount": 14166.34,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "14 166,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "alternative_de": "Prednisolon",
+      "label_de": "Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednisolon                                            patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "alternative_de": "Tocilizumab",
+      "label_de": "Tocilizumab",
+      "subheading_de": null,
+      "row_de": "Tocilizumab                                            21 031,55 €",
+      "row_type": "price_line",
+      "amount": 21031.55,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "21 031,55 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 44,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "alternative_de": "Prednisolon",
+      "label_de": "Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednisolon                                            patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-15-D-1182-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden in Frage kommen",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen                   90,96 €",
+      "row_type": "additional_service",
+      "amount": 90.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "90,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in Frage kommen",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen                   19,51 €",
+      "row_type": "additional_service",
+      "amount": 19.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 41,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der    Dosierung/      Dosis/          Verbrauch          Behand-       Jahresdurch-\n Therapie           Anwendung       Patientin       nach               lungstage/    schnitts-\n                                    bzw. Patient/   Wirkstärke/        Patientin     verbrauch\n                                    Behand-         Behandlungs-       bzw.          nach\n                                    lungstage       tag                Patient/      Wirkstärke\n                                                                       Jahr\n\n Zu bewertendes Arzneimittel\nUpadacitinib            15 mg           15 mg          1 x 15 mg          365,0       365 x 15 mg\nPrednisolon         patientenindividuell unterschiedlich\n\n Zweckmäßige Vergleichstherapie\neine Therapie mit systemischen Glukokortikoiden\nPrednisolon         patientenindividuell unterschiedlich\n\n\nb) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht in\n   Frage kommen\n\nBehandlungsdauer:\n\n Bezeichnung der       Behandlungs-          Anzahl                Behandlungs-     Behandlungs-\n Therapie              modus                 Behandlungen/         dauer/           tage/ Patientin\n                                             Patientin bzw.        Behandlung       bzw. Patient/\n                                             Patient/Jahr          (Tage)           Jahr\n\n Zu bewertendes Arzneimittel\n                      kontinuierlich, 1 x\nUpadacitinib\n                      täglich                       365,0                1               365,0\nPrednisolon           patientenindividuell unterschiedlich\n\n Zweckmäßige Vergleichstherapie\neine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab\n                      kontinuierlich, 1 x\nTocilizumab\n                      alle 7 Tage                   52,1                 1               52,1\nPrednisolon           patientenindividuell unterschiedlich\n\nVerbrauch:"
+      },
+      {
+        "pdf_page": 16,
+        "table_layout_de": "    Bezeichnung der    Dosierung/     Dosis/           Verbrauch         Behand-           Jahresdurch-\n    Therapie           Anwendung      Patientin        nach              lungstage/        schnitts-\n                                      bzw. Patient/    Wirkstärke/       Patientin         verbrauch\n                                      Behand-          Behandlungs-      bzw.              nach\n                                      lungstage        tag               Patient/          Wirkstärke\n                                                                         Jahr\n\n    Zu bewertendes Arzneimittel\nUpadacitinib              15 mg           15 mg           1 x 15 mg            365,0        365 x 15 mg\nPrednisolon           patientenindividuell unterschiedlich\n\n    Zweckmäßige Vergleichstherapie\neine Therapie mit systemischen Glukokortikoiden in Kombination mit Tocilizumab\nTocilizumab               162 mg         162 mg          1 x 162 mg            52,1        52,1 x 162 mg\nPrednisolon           patientenindividuell unterschiedlich"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2025-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2025). Für die Berechnung der Therapiekosten wird in der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Upadacitinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "täglich 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "alle 7 Tage 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1217-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Therapie mit Glukokortikoiden",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil im Endpunkt „anhaltende Remission“.",
+            "statement_de": "Vorteil im Endpunkt „anhaltende Remission“.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D004",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie SELECT-GCA: Randomisierte, kontrollierte Studie über 52 Wochen; Upadacitinib",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1217-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Fatigue (FACIT-Fatigue)e, f",
+          "Gesundheitszustand (EQ-5D VAS)e, g",
+          "Schmerz (PGIC)e"
+        ],
+        "availability_statements_de": [
+          "starke oder sehr Keine geeigneten Daten."
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "52d (ergänzend 0,006c",
+            "line": 20,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1217-D007",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "SF-36 (Woche 52)e, h"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1217-D009",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Todesfälle wurden im Rahmen von UEs erhoben.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D010",
+        "group_label": "b",
+        "group_id": "DE-GBA-2025-05-15-D-1182-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit Riesenzellarteriitis, die für eine alleinige Glukokortikoid-Therapie nicht",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D011",
+        "group_label": "b",
+        "group_id": "DE-GBA-2025-05-15-D-1182-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtmortalitäta",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 2,
+            "percent": 1.4
+          },
+          {
+            "N": 76,
+            "events": 2,
+            "percent": 2.6
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.51,
+          "ci95": [
+            0.07,
+            3.57
+          ],
+          "p_value": 0.597,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 3,
+            "first_line": 42,
+            "last_line": 45,
+            "text_de": "     Gesamtmortalitäta\n                               148           2 (1,4)          76            2 (2,6)                  0,51\n                                                                                                 [0,07; 3,57];\n                                                                                                    0,597"
+          }
+        ],
+        "header": [
+          {
+            "page": 3,
+            "first_line": 36,
+            "last_line": 37,
+            "text_de": "     Endpunkt                     Upadacitinib + GC                 Placebo + GC               Intervention vs.\n                                                                                                  Kontrolle"
+          },
+          {
+            "page": 3,
+            "first_line": 39,
+            "last_line": 41,
+            "text_de": "                                N      Patientinnen und        N      Patientinnen und            Risk Ratio\n                                        Patienten mit                  Patienten mit              [95 %-KI];\n                                         Ereignis n (%)                 Ereignis n (%)             p-Wert"
+          }
+        ],
+        "section_id": "1217-D005",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "anhaltende Remission mit GC-Dosis ≤ 5 mg/Tag",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 83,
+            "percent": 56.1
+          },
+          {
+            "N": 76,
+            "events": 28,
+            "percent": 36.8
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.5,
+          "ci95": [
+            1.08,
+            2.07
+          ],
+          "p_value": 0.014,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 14,
+            "last_line": 16,
+            "text_de": "  anhaltende               148         83 (56,1)      76       28 (36,8)            1,50\n  Remission mit                                                                 [1,08; 2,07];\n  GC-Dosis ≤ 5 mg/Tag                                                              0,014c"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 8,
+            "text_de": "  Endpunkt                      Upadacitinib + GC          Placebo + GC        Intervention vs.\n                                                                                  Kontrolle"
+          },
+          {
+            "page": 4,
+            "first_line": 10,
+            "last_line": 12,
+            "text_de": "                            N      Patientinnen und   N     Patientinnen und      Risk Ratio\n                                    Patienten mit            Patienten mit        [95 %-KI];\n                                     Ereignis n (%)           Ereignis n (%)       p-Wert"
+          }
+        ],
+        "section_id": "1217-D006",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUE)",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 36,
+            "percent": 24.3
+          },
+          {
+            "N": 76,
+            "events": 19,
+            "percent": 25.0
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.97,
+          "ci95": [
+            0.6,
+            1.58
+          ],
+          "p_value": 0.923,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 40,
+            "last_line": 43,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUE)\n                         148       36 (24,3)      76          19 (25,0)            0,97\n                                                                               [0,60; 1,58];\n                                                                                  0,923"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 32,
+            "last_line": 33,
+            "text_de": "  Endpunkt                Upadacitinib + GC              Placebo + GC        Intervention vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 35,
+            "last_line": 37,
+            "text_de": "                         N     Patientinnen und      N    Patientinnen und      Risk Ratio\n                                Patienten mit              Patienten mit        [95 %-KI];\n                                 Ereignis n (%)             Ereignis n (%)       p-Wert"
+          }
+        ],
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 51,
+            "percent": 34.5
+          },
+          {
+            "N": 76,
+            "events": 23,
+            "percent": 30.3
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.14,
+          "ci95": [
+            0.76,
+            1.71
+          ],
+          "p_value": 0.615,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 44,
+            "last_line": 47,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)\n                         148       51 (34,5)      76          23 (30,3)            1,14\n                                                                               [0,76; 1,71];\n                                                                                  0,615"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 32,
+            "last_line": 33,
+            "text_de": "  Endpunkt                Upadacitinib + GC              Placebo + GC        Intervention vs.\n                                                                                Kontrolle"
+          },
+          {
+            "page": 5,
+            "first_line": 35,
+            "last_line": 37,
+            "text_de": "                         N     Patientinnen und      N    Patientinnen und      Risk Ratio\n                                Patienten mit              Patienten mit        [95 %-KI];\n                                 Ereignis n (%)             Ereignis n (%)       p-Wert"
+          }
+        ],
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 26,
+            "percent": 17.6
+          },
+          {
+            "N": 76,
+            "events": 19,
+            "percent": 25.0
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.7,
+          "ci95": [
+            0.42,
+            1.19
+          ],
+          "p_value": 0.194,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 12,
+            "last_line": 15,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                             148         26 (17,6)         76          19 (25,0)                 0,70\n                                                                                             [0,42; 1,19];\n                                                                                                0,194"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                     Upadacitinib + GC                Placebo + GC               Intervention vs.\n                                                                                              Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 9,
+            "last_line": 11,
+            "text_de": "                              N     Patientinnen und       N      Patientinnen und             Risk Ratio\n                                     Patienten mit                 Patienten mit               [95 %-KI];\n                                      Ereignis n (%)                Ereignis n (%)              p-Wert"
+          }
+        ],
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Infektionen (SOC, UEs)",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 96,
+            "percent": 64.9
+          },
+          {
+            "N": 76,
+            "events": 42,
+            "percent": 55.3
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 1.17,
+          "ci95": [
+            0.93,
+            1.48
+          ],
+          "p_value": 0.172,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 17,
+            "last_line": 19,
+            "text_de": "   Infektionen (SOC,         148         96 (64,9)         76          42 (55,3)                 1,17\n   UEs)                                                                                      [0,93; 1,48];\n                                                                                                0,172"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                     Upadacitinib + GC                Placebo + GC               Intervention vs.\n                                                                                              Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 9,
+            "last_line": 11,
+            "text_de": "                              N     Patientinnen und       N      Patientinnen und             Risk Ratio\n                                     Patienten mit                 Patienten mit               [95 %-KI];\n                                      Ereignis n (%)                Ereignis n (%)              p-Wert"
+          }
+        ],
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "schwerwiegende Infektionen (SOC, SUEs)",
+        "arm_columns": [
+          {
+            "N": 148,
+            "events": 9,
+            "percent": 6.1
+          },
+          {
+            "N": 76,
+            "events": 8,
+            "percent": 10.5
+          }
+        ],
+        "effect": {
+          "measure": null,
+          "estimate": 0.58,
+          "ci95": [
+            0.23,
+            1.44
+          ],
+          "p_value": 0.309,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 20,
+            "last_line": 22,
+            "text_de": "   schwerwiegende            148          9 (6,1)          76           8 (10,5)                 0,58\n   Infektionen (SOC,                                                                         [0,23; 1,44];\n   SUEs)                                                                                        0,309"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 7,
+            "text_de": "  Endpunkt                     Upadacitinib + GC                Placebo + GC               Intervention vs.\n                                                                                              Kontrolle"
+          },
+          {
+            "page": 6,
+            "first_line": 9,
+            "last_line": 11,
+            "text_de": "                              N     Patientinnen und       N      Patientinnen und             Risk Ratio\n                                     Patienten mit                 Patienten mit               [95 %-KI];\n                                      Ereignis n (%)                Ereignis n (%)              p-Wert"
+          }
+        ],
+        "section_id": "1217-D008",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-05-15-D-1182-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1217-D006",
+        "group_label": "a",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 22,
+        "mention_de": "Fatigue (FACIT-Fatigue)e, f",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D006",
+        "group_label": "a",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 29,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)e, g",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D006",
+        "group_label": "a",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 36,
+        "mention_de": "Schmerz (PGIC)e",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1217-D007",
+        "group_label": "a",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 13,
+        "mention_de": "SF-36 (Woche 52)e, h",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [
+    {
+      "source": "decision",
+      "page": 3,
+      "anchor": "SELECT-GCA"
+    },
+    {
+      "source": "reasons",
+      "page": 6,
+      "anchor": "SELECT-GCA"
+    },
+    {
+      "source": "reasons",
+      "page": 7,
+      "anchor": "SELCT-GCA"
+    }
+  ],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-05-15-D-1182-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "For SF-36, decision p. 6 footnote h gives response thresholds of 9.4 physical and 9.6 mental points. Reasons p. 10 gives 10 points for both. Both report no significant difference.",
+      "handling": "Use the supported endpoint-specific definition and preserve its qualification. Avoid extending it to a different scale, time point or severity category.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Outcome definition or method",
+      "input_sha256": "def0ea0f7f384e3bf0c2baa2555a26c4c6ae75f3adc0410bb8748e0413b31c46"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-05-15-D-1182-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1217/",
+      "sha256": "0e42a6e7320b919ad08798fe9366c6bf51dbe0646fffcc566d745537c7955e00"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7514/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_BAnz.pdf",
+      "sha256": "b232749c3b8468e74b5a38ddc12b2702c850bd8bdd9f2bfa07aabd396702d9a8",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12042/2025-11-06_AM-RL-XII_Upadacitinib_D-1182_TrG.pdf",
+      "sha256": "2f5962683b702481a054da3362f93fdb20c626962523558112bb98c567e7ca08",
+      "pages": 23
+    }
+  }
+}

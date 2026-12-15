@@ -1,0 +1,4218 @@
+{
+  "record_id": "DE-GBA-2025-04-15-D-1181",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Jaypirca",
+    "indication": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with a Bruton tyrosine kinase (BTK) inhibitor",
+    "patient_groups": 3,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Jaypirca",
+    "active_substance": "Pirtobrutinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Pirtobrutinib"
+  },
+  "indication": {
+    "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with a Bruton tyrosine kinase (BTK) inhibitor",
+    "approved_wording_de": "Jaypirca als Monotherapie ist indiziert zur Behandlung von erwachsenen Patienten mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem BTK-Inhibitor behandelt wurden.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Pirtobrutinib (Neues Anwendungsgebiet: Chronische lymphatische Leukämie (CLL), rezidiviert oder refraktär, Monotherapie)",
+    "disease": "Chronic lymphocytic leukaemia",
+    "regimen": "Pirtobrutinib monotherapy",
+    "biomarker": null,
+    "stage": "Relapsed or refractory",
+    "prior_therapy_condition": "Prior BTK inhibitor"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-04-15-D-1181",
+    "decision_date": "2025-10-02",
+    "procedure_start": "2025-04-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7458/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/jaypirca",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with a Bruton tyrosine kinase (BTK) inhibitor without previous BCL-2 inhibition",
+      "agency_comparators": [
+        {
+          "name": "Venetoclax plus rituximab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                14
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 4620,
+        "high": 6060,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No comparison against venetoclax plus rituximab in this setting"
+        ],
+        "decision_drivers": [
+          "No suitable evidence before BCL-2 inhibitor exposure"
+        ],
+        "decision_rationale": "The G-BA required a comparison with venetoclax plus rituximab after BTK inhibition in adults who had never received a BCL-2 inhibitor. The submitted BRUIN CLL-321 analysis covered patients already exposed to both inhibitor classes and used different rituximab combinations.\n\nNo suitable comparison was submitted for patients without prior BCL-2 inhibition. The G-BA found no proven added benefit for pirtobrutinib.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  14
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  14
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8,
+              9,
+              14
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Venetoclax plus rituximab",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-04-15-D-1181-01",
+      "label": "a",
+      "population_de": "Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell-Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "agency_comparator_de": "− Venetoclax in Kombination mit Rituximab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pirtobrutinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with a Bruton tyrosine kinase (BTK) inhibitor and a BCL-2 inhibitor for whom rituximab with idelalisib or bendamustine is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+          "rationale": "Choice depends on previous treatment, response, remission duration, genetic risk and general condition.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The G-BA estimates 770 to 1430 eligible people across both subgroups combined. No separate subgroup estimate is available.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 770,
+          "high": 1430,
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02",
+            "DE-GBA-2025-04-15-D-1181-03"
+          ]
+        }
+      },
+      "trial_ids": [
+        "BRUIN CLL-321"
+      ],
+      "lead_trial_ids": [
+        "BRUIN CLL-321"
+      ],
+      "lead_trial_basis": "BRUIN CLL-321 tested two of the three comparator options in patients previously treated with both inhibitor classes.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [
+          "Low study-level risk of bias and low risk for severe and serious adverse events"
+        ],
+        "limitations": [
+          "Control switching compromised survival",
+          "Unblinded discontinuation decisions",
+          "Uncertain rituximab premedication",
+          "Heavily pretreated trial population"
+        ],
+        "decision_drivers": [
+          "Delayed grade 3 or higher events",
+          "Later discontinuation for toxicity",
+          "Advantages for specific adverse effects"
+        ],
+        "decision_rationale": "The G-BA used the 29 August 2024 BRUIN CLL-321 cut for patients previously treated with both inhibitor classes. Of 62 controls, 48 were assigned rituximab plus idelalisib and 14 rituximab plus bendamustine. These options represented an adequate individual choice only where one of them was appropriate.\n\nAdverse events were collected through 28 days after treatment ended. A first grade 3 or higher event occurred in 34/58 (58.6%) on pirtobrutinib and 43/56 (76.8%) on investigator-selected therapy. Median time to an event was 5.1 versus 2.3 months (hazard ratio 0.49, 95% CI 0.31–0.78, p = 0.003). A benefit was clear in Rai stages 0–II but inconclusive in stages III–IV. The G-BA retained the pooled finding because this interaction appeared for only one endpoint.\n\nAdverse events led 10/58 (17.2%) versus 18/56 (32.1%) to stop at least one drug. Median time to discontinuation was 29.4 versus 13.0 months (hazard ratio 0.31, 95% CI 0.14–0.71, p = 0.004). Bronchitis and fever also favoured pirtobrutinib. Serious events showed no significant difference and bleeding analyses were unusable.\n\nDeaths occurred in 26/60 (43.3%) versus 19/62 (30.6%) from randomisation (hazard ratio 1.39, 95% CI 0.77–2.52, p = 0.279). Survival was inconclusive and 37% of controls switched to pirtobrutinib. The G-BA differed internally on the relevance of progression measured without symptoms. It did not affect the rating. Early, uneven loss of questionnaire responses, particularly in controls, and few early events prevented interpretation of EORTC QLQ-C30 and EQ-5D health ratings.\n\nThe G-BA found a hint of minor added benefit driven by reduced toxicity. Open-label discontinuation decisions, uncertain rituximab premedication and limited applicability of a population with a median of four prior treatments to third-line care reduced confidence.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Applicable subset",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/patient_groups/1/agency_comparators"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Severe toxicity",
+            "evidence_paths": [
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "driver",
+            "topic": "Discontinuation and specific harms",
+            "evidence_paths": [
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3",
+              "/trials/0/safety/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "limitation",
+            "topic": "Other clinical outcomes",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7,
+              8
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11,
+              12,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen geringen Zusatznutzen",
+        "extent": "minor",
+        "certainty_grade": "hint",
+        "comparator": "Rituximab with idelalisib or bendamustine",
+        "comparative_endpoint_status": {
+          "mortality": "No significant or clinically relevant difference",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "Fewer severe events and discontinuations for toxicity"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2025-04-15-D-1181-02",
+      "label": "b1",
+      "population_de": "Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B- Zell-Lymphom-2-(BCL-2)-Inhibitor behandelt wurden und für die Idelalisib + Rituximab oder Bendamustin + Rituximab die geeignete individualisierte Therapie darstellt",
+      "parent_population_de": "Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "agency_comparator_de": "Individualisierte Therapie unter Auswahl von − Idelalisib in Kombination mit Rituximab, − Venetoclax in Kombination mit Rituximab und − Bendamustin in Kombination mit Rituximab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pirtobrutinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ Vorteile bei schweren UEs und Therapieabbrüchen aufgrund von UEs. Im Detail Vorteile bei den spezifischen UEs.",
+          "statement_de": "Vorteile bei schweren UEs und Therapieabbrüchen aufgrund von UEs. Im Detail Vorteile bei den spezifischen UEs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "economic_row_indices": [
+        4,
+        5,
+        6,
+        7,
+        11,
+        12,
+        13
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with relapsed or refractory chronic lymphocytic leukaemia previously treated with a Bruton tyrosine kinase (BTK) inhibitor and a BCL-2 inhibitor for whom venetoclax plus rituximab is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+          "rationale": "Choice depends on previous treatment, response, remission duration, genetic risk and general condition.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3,
+                9
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                9,
+                13
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The G-BA estimates 770 to 1430 eligible people across both subgroups combined. No separate subgroup estimate is available.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 770,
+          "high": 1430,
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02",
+            "DE-GBA-2025-04-15-D-1181-03"
+          ]
+        }
+      },
+      "trial_ids": [
+        "BRUIN CLL-321"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No venetoclax plus rituximab arm",
+          "Prior remission duration unknown"
+        ],
+        "decision_drivers": [
+          "Venetoclax retreatment unrepresented"
+        ],
+        "decision_rationale": "BRUIN CLL-321 allowed rituximab only with idelalisib or bendamustine. Almost all participants in the relevant subset had received venetoclax before. Retreatment could be appropriate after a long remission, but the time since venetoclax and duration of remission were unreported.\n\nFor patients whose individual choice was venetoclax plus rituximab, the G-BA had no comparative data and found no proven added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/2/agency_comparators",
+              "/patient_groups/2/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9,
+                  13
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/2/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3,
+                  9
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  9,
+                  13
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              9
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              9,
+              13
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Venetoclax plus rituximab",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2025-04-15-D-1181-03",
+      "label": "b2",
+      "population_de": "Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B- Zell-Lymphom-2-(BCL-2)-Inhibitor behandelt wurden und für die Venetoclax + Rituximab die geeignete individualisierte Therapie darstellt",
+      "parent_population_de": "Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "agency_comparator_de": "Individualisierte Therapie unter Auswahl von − Idelalisib in Kombination mit Rituximab, − Venetoclax in Kombination mit Rituximab und − Bendamustin in Kombination mit Rituximab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Pirtobrutinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        4,
+        8,
+        9,
+        10
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "BRUIN CLL-321",
+      "name": "BRUIN CLL-321",
+      "evidence_status": "accepted_direct",
+      "role": "The G-BA used the subset previously treated with both inhibitor classes. Controls could switch to pirtobrutinib on progression.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Adults with chronic lymphocytic leukaemia or small lymphocytic lymphoma requiring treatment after BTK inhibition",
+        "data_cutoff": "29 August 2024",
+        "intervention": "Pirtobrutinib",
+        "trial_control_arms": [
+          "Investigator choice of idelalisib plus rituximab or bendamustine plus rituximab"
+        ],
+        "randomised_n": 238,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival from randomisation",
+          "population": "Randomised subset previously treated with BTK and BCL-2 inhibitors",
+          "timing": "29 August 2024",
+          "intervention": "26/60 (43.3%), median 26.3 months",
+          "control": "19/62 (30.6%), median not calculable",
+          "contrast": "hazard ratio 1.39 (95% CI 0.77–2.52), p = 0.279",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        },
+        {
+          "endpoint": "Time to iwCLL 2018 progression or death",
+          "population": "Randomised subset previously treated with BTK and BCL-2 inhibitors",
+          "timing": "29 August 2024",
+          "intervention": "Median 11.4 months",
+          "control": "Median 8.2 months",
+          "contrast": "hazard ratio 0.48 (95% CI 0.30–0.75), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "First grade 3 or higher event",
+          "population": "Safety subset after BTK and BCL-2 inhibitors",
+          "timing": "Through 28 days after treatment ended, cut-off 29 August 2024",
+          "intervention": "34/58 (58.6%), median 5.1 months",
+          "control": "43/56 (76.8%), median 2.3 months",
+          "contrast": "hazard ratio 0.49 (95% CI 0.31–0.78), p = 0.003",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        },
+        {
+          "endpoint": "Stopping at least one component for adverse events",
+          "population": "Safety subset after BTK and BCL-2 inhibitors",
+          "timing": "Through 28 days after treatment ended, cut-off 29 August 2024",
+          "intervention": "10/58 (17.2%), median 29.4 months",
+          "control": "18/56 (32.1%), median 13.0 months",
+          "contrast": "hazard ratio 0.31 (95% CI 0.14–0.71), p = 0.004",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Safety subset after BTK and BCL-2 inhibitors",
+          "timing": "Through 28 days after treatment ended, cut-off 29 August 2024",
+          "intervention": "32/58 (55.2%)",
+          "control": "28/56 (50.0%)",
+          "contrast": "hazard ratio 0.72 (95% CI 0.42–1.22), p = 0.213",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        },
+        {
+          "endpoint": "Bronchitis",
+          "population": "Safety subset after BTK and BCL-2 inhibitors",
+          "timing": "Through 28 days after treatment ended, cut-off 29 August 2024",
+          "intervention": "1/58 (1.7%)",
+          "control": "8/56 (14.3%)",
+          "contrast": "hazard ratio 0.09 (95% CI 0.01–0.70), p = 0.004",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        },
+        {
+          "endpoint": "Fever",
+          "population": "Safety subset after BTK and BCL-2 inhibitors",
+          "timing": "Through 28 days after treatment ended, cut-off 29 August 2024",
+          "intervention": "8/58 (13.8%)",
+          "control": "15/56 (26.8%)",
+          "contrast": "hazard ratio 0.28 (95% CI 0.11–0.73), p = 0.006",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30 symptoms and functioning and EQ-5D visual analogue scale",
+          "population": "Randomised subset previously treated with BTK and BCL-2 inhibitors",
+          "timing": "29 August 2024",
+          "intervention": null,
+          "control": null,
+          "contrast": "Early differential decline in questionnaire completion and few early events prevented interpretation",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-04-15-D-1181-02"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/40479620/",
+        "publication_title": "Phase III Trial of Pirtobrutinib Versus Idelalisib/Rituximab or Bendamustine/Rituximab in Covalent Bruton Tyrosine Kinase Inhibitor-Pretreated Chronic Lymphocytic Leukemia/Small Lymphocytic Lymphoma (BRUIN CLL-321).",
+        "registry_id": "NCT04666038",
+        "registry": "https://clinicaltrials.gov/study/NCT04666038",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-04-15-D-1181-01",
+      "comparator": "Venetoclax plus rituximab",
+      "currency": "EUR",
+      "price_date": "2025-08-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pirtobrutinib monotherapy",
+        "amount": 143363.92,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Pirtobrutinib",
+            "label_de": "Pirtobrutinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 143363.92,
+            "low": null,
+            "high": null,
+            "value_de": "143 363,92 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Venetoclax plus rituximab",
+        "amount": 111491.31,
+        "low": null,
+        "high": null,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Venetoclax",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 72230.25,
+            "low": null,
+            "high": null,
+            "value_de": "72 230,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 39261.06,
+            "low": null,
+            "high": null,
+            "value_de": "39 261,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 111491.31,
+            "low": null,
+            "high": null,
+            "value_de": "111 491,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-04-15-D-1181-02",
+      "comparator": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+      "currency": "EUR",
+      "price_date": "2025-08-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pirtobrutinib monotherapy",
+        "amount": 143363.92,
+        "low": null,
+        "high": null,
+        "headline_line_index": 4,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Pirtobrutinib",
+            "label_de": "Pirtobrutinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 143363.92,
+            "low": null,
+            "high": null,
+            "value_de": "143 363,92 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Idelalisib in Kombination mit Rituximab",
+            "label_de": "Idelalisib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 52044.13,
+            "low": null,
+            "high": null,
+            "value_de": "52 044,13 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Idelalisib in Kombination mit Rituximab",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 49996.16,
+            "low": null,
+            "high": null,
+            "value_de": "49 996,16 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Idelalisib in Kombination mit Rituximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 102040.29,
+            "low": null,
+            "high": null,
+            "value_de": "102 040,29 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Bendamustin in Kombination mit Rituximab",
+            "label_de": "Bendamustin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 6148.05,
+            "low": null,
+            "high": null,
+            "value_de": "6 148,05 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Bendamustin in Kombination mit Rituximab",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19803.68,
+            "low": null,
+            "high": null,
+            "value_de": "19 803,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Bendamustin in Kombination mit Rituximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 25951.73,
+            "low": null,
+            "high": null,
+            "value_de": "25 951,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2025-04-15-D-1181-03",
+      "comparator": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+      "currency": "EUR",
+      "price_date": "2025-08-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Pirtobrutinib monotherapy",
+        "amount": 143363.92,
+        "low": null,
+        "high": null,
+        "headline_line_index": 4,
+        "options": [
+          {
+            "line_index": 4,
+            "alternative_de": "Pirtobrutinib",
+            "label_de": "Pirtobrutinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 143363.92,
+            "low": null,
+            "high": null,
+            "value_de": "143 363,92 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised choice of rituximab with idelalisib, venetoclax or bendamustine",
+        "amount": 111491.31,
+        "low": null,
+        "high": null,
+        "headline_line_index": 10,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Venetoclax",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 72230.25,
+            "low": null,
+            "high": null,
+            "value_de": "72 230,25 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Rituximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 39261.06,
+            "low": null,
+            "high": null,
+            "value_de": "39 261,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Venetoclax in Kombination mit Rituximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 111491.31,
+            "low": null,
+            "high": null,
+            "value_de": "111 491,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Pirtobrutinib",
+      "label_de": "Pirtobrutinib",
+      "subheading_de": null,
+      "row_de": "Pirtobrutinib                                    143 363,92 €",
+      "row_type": "price_line",
+      "amount": 143363.92,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "143 363,92 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Venetoclax",
+      "subheading_de": null,
+      "row_de": "Venetoclax                                       72 230,25 €",
+      "row_type": "price_line",
+      "amount": 72230.25,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "72 230,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                        39 261,06 €",
+      "row_type": "price_line",
+      "amount": 39261.06,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "39 261,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          111 491,31 €",
+      "row_type": "published_total",
+      "amount": 111491.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "111 491,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Pirtobrutinib",
+      "label_de": "Pirtobrutinib",
+      "subheading_de": null,
+      "row_de": "Pirtobrutinib                                    143 363,92 €",
+      "row_type": "price_line",
+      "amount": 143363.92,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "143 363,92 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Idelalisib in Kombination mit Rituximab",
+      "label_de": "Idelalisib",
+      "subheading_de": null,
+      "row_de": "Idelalisib                                       52 044,13 €",
+      "row_type": "price_line",
+      "amount": 52044.13,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "52 044,13 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 45,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Idelalisib in Kombination mit Rituximab",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                        49 996,16 €",
+      "row_type": "price_line",
+      "amount": 49996.16,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "49 996,16 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Idelalisib in Kombination mit Rituximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          102 040,29 €",
+      "row_type": "published_total",
+      "amount": 102040.29,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "102 040,29 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Venetoclax",
+      "subheading_de": null,
+      "row_de": "Venetoclax                                         72 230,25 €",
+      "row_type": "price_line",
+      "amount": 72230.25,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "72 230,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                          39 261,06 €",
+      "row_type": "price_line",
+      "amount": 39261.06,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "39 261,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                            111 491,31 €",
+      "row_type": "published_total",
+      "amount": 111491.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "111 491,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Bendamustin in Kombination mit Rituximab",
+      "label_de": "Bendamustin",
+      "subheading_de": null,
+      "row_de": "Bendamustin                                        6 148,05 €",
+      "row_type": "price_line",
+      "amount": 6148.05,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "6 148,05 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Bendamustin in Kombination mit Rituximab",
+      "label_de": "Rituximab",
+      "subheading_de": null,
+      "row_de": "Rituximab                                          19 803,68 €",
+      "row_type": "price_line",
+      "amount": 19803.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19 803,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Bendamustin in Kombination mit Rituximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                            25 951,73 €",
+      "row_type": "published_total",
+      "amount": 25951.73,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "25 951,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2025-04-15-D-1181-02",
+        "DE-GBA-2025-04-15-D-1181-03"
+      ],
+      "line_index": 13
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "zusätzlich notwendige GKV – Kosten",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV – Kosten               96,88 €",
+      "row_type": "additional_service",
+      "amount": 96.88,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "96,88 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Idelalisib in Kombination mit Rituximab",
+      "label_de": "zusätzlich notwendige GKV – Kosten",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV – Kosten               92,38 €",
+      "row_type": "additional_service",
+      "amount": 92.38,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "92,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Venetoclax in Kombination mit Rituximab",
+      "label_de": "zusätzlich notwendige GKV – Kosten",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV – Kosten                 120,31 €",
+      "row_type": "additional_service",
+      "amount": 120.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "120,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": "Bendamustin in Kombination mit Rituximab",
+      "label_de": "zusätzlich notwendige GKV – Kosten",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV – Kosten                 66,15 €",
+      "row_type": "additional_service",
+      "amount": 66.15,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rituximab          Zuschlag für die      100 €               1             15,0           1500 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 28,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rituximab          Zuschlag für die      100 €               1             11,8           1180 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Bendamustin        Zuschlag für die    100 €                 2             12,0           1200 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 43,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL), die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell- Lymphom-2-(BCL-2)-Inhibitor behandelt wurden",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rituximab          Zuschlag für die    100 €     1            6,0            600 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            10,
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 10,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 17,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2021 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77,7 kg). Hieraus berechnet sich eine\nKörperoberfläche von 1,91 m² (Berechnung nach Du Bois 1916) 6.\n\n6\n    Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\n    Geschlechter, 18 Jahre und älter), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 18,
+        "table_layout_de": "Es wurden die in den Fachinformationen bzw. den gekennzeichneten Publikationen\nempfohlenen (Tages)-Dosen als Berechnungsgrundlage herangezogen.\n\nBezeichnung        Dosierung/     Dosis/        Verbrauch      Behand-         Jahresdurchs\nder Therapie       Anwendung      Patientin     nach           lungstage/      chnitts-\n                                  bzw.          Wirkstärke/    Patientin       verbrauch\n                                  Patient/      Behandlungs-   bzw. Patient/   nach\n                                  Behand-       tag            Jahr            Wirkstärke\n                                  lungstage\n\nZu bewertendes Arzneimittel\nPirtobrutinib     200 mg         200 mg         2 x 100 mg     365,0           730 x 100 mg\n\nZweckmäßige Vergleichstherapie\na) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),\n   die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und nicht mit einem B-Zell-\n   Lymphom-2-(BCL-2)-Inhibitor behandelt wurden\nVenetoclax in Kombination mit Rituximab\nVenetoclax        Woche 1:       Woche 1:       Woche 1:       365,0           14 x 10 mg\n                  20 mg          20 mg          2 x 10 mg                      +\n                  Woche 2: 50    Woche 2:       Woche 2:                       7 x 50 mg\n                  mg             50 mg          1 x 50 mg                      +\n                  Woche 3:       Woche 3:       Woche 3:                       1 369 x 100\n                  100 mg         100 mg         1 x 100 mg                     mg\n                  Woche 4:       Woche 4:       Woche 4:\n                  200 mg         200 mg         2 x 100 mg\n                  Woche 5ff:     Woche 5ff:     Woche 5ff:\n                  400 mg         400 mg         4 x 100 mg\nRituximab         Zyklus 1:   Zyklus 1:         Zyklus 1:      11,8            3 x 100 mg\n                  375 mg/m2 = 716,3 mg          3 x 100 mg +                   +\n                  716,3 mg                      1 x 500 mg                     22,6 x 500 mg\n\n                  Zyklus 2 ff: Zyklus 2 ff:     Zyklus 2 ff:\n                  500 mg/m = 955 mg\n                             2                  2 x 500 mg\n                  955 mg\nb) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),\n   die zuvor mit einem Bruton-Tyrosinkinase-Inhibitor (BTKi) und mit einem B-Zell-Lymphom-\n   2-(BCL-2)-Inhibitor behandelt wurden\nIdelalisib in Kombination mit Rituximab\nIdelalisib        150 mg         300 mg         2 x 150 mg     365,0           730 x 150 mg\nRituximab         Zyklus 1:   Zyklus 1:         Zyklus 1:      15,0            3 x 100 mg\n                  375 mg/m2 = 716,3 mg          3 x 100 mg +                   +\n                  716,3 mg                      1 x 500 mg                     29 x 500 mg\n\n                  Zyklus 2 ff:   Zyklus 2 ff:   Zyklus 2 ff:"
+      },
+      {
+        "pdf_page": 19,
+        "table_layout_de": "    Bezeichnung         Dosierung/        Dosis/            Verbrauch          Behand-             Jahresdurchs\n    der Therapie        Anwendung         Patientin         nach               lungstage/          chnitts-\n                                          bzw.              Wirkstärke/        Patientin           verbrauch\n                                          Patient/          Behandlungs-       bzw. Patient/       nach\n                                          Behand-           tag                Jahr                Wirkstärke\n                                          lungstage\n                       500 mg/m2 = 955 mg                  2 x 500 mg\n                       955 mg\nVenetoclax in Kombination mit Rituximab\nVenetoclax             Woche 1:          Woche 1:          Woche 1:       365,0                   14 x 10 mg\n                       20 mg             20 mg             2 x 10 mg                              +\n                       Woche 2:          Woche 2:          Woche 2:                               7 x 50 mg\n                       50 mg             50 mg             1 x 50 mg                              +\n                       Woche 3:          Woche 3:          Woche 3:                               1 369 x 100\n                       100 mg            100 mg            1 x 100 mg                             mg\n                       Woche 4:          Woche 4:          Woche 4:\n                       200 mg            200 mg            2 x 100 mg\n                       Woche 5ff:        Woche 5ff:        Woche 5ff: 4 x\n                       400 mg            400 mg            100 mg\nRituximab              Zyklus 1:   Zyklus 1:               Zyklus 1:          11,8                3 x 100 mg\n                       375 mg/m = 716,3 mg\n                                 2                         3 x 100 mg +                           +\n                       716,3 mg                            1 x 500 mg                             22,6 x 500 mg\n\n                       Zyklus 2 ff: Zyklus 2 ff:           Zyklus 2 ff:\n                       500 mg/m2 = 955 mg                  2 x 500 mg\n                       955 mg\nBendamustin in Kombination mit Rituximab (BR) 7\nBendamustin            90 mg/m2 =        171,9 mg          1 x 100 mg         12,0                12 x 100 mg\n                       171,9 mg                            +                                      +\n                                                           3 x 25 mg                              36 x 25 mg\nRituximab              Zyklus 1:   Zyklus 1:               Zyklus 1:          6,0                 3 x 100 mg\n                       375 mg/m2 = 716,3 mg                3 x 100 mg +                           +\n                       716,3 mg                            1 x 500 mg                             11 x 500 mg\n                       Zyklus 2 - 6:     Zyklus 2 - 6:     Zyklus 2 - 6:\n                       500 mg/m2 = 955 mg                  2 x 500 mg\n                       955 mg\n\n\n\n\n7\n  Flinn, I. W., Van Der Jagt, R., Kahl, B. S., Wood, P., Hawkins, T. E., MacDonald, D., ... & Burke, J. M. (2014).\nRandomized trial of bendamustine-rituximab or R-CHOP/R-CVP in first-line treatment of indolent NHL or MCL:\nthe BRIGHT study. Blood, The Journal of the American Society of Hematology, 123(19), 2944-2952."
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          17,
+          18,
+          19
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-08-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-08-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-08-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. August 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2025-08-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. August 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-08-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. August 2025). Für die Berechnung der Therapiekosten wird in der Regel",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-08-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. August 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Behandlungsdauer (6 Zyklen) basieren auf den Angaben in der Fachinformation von",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Chemotherapie über insgesamt 6 Zyklen verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tag 1 eines 28- 11,8 1 11,8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Idelalisib Kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Rituximab 15,0 1 15,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Tag 1 eines 28- 11,8 1 11,8",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Bendamustin Tag 1 und 2 6,0 2 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Rituximab Tag 1 eines 28- 6,0 1 6,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, 18 Jahre und älter), www.gbe-bund.de 17",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              17
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          16,
+          17
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1199-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-04-15-D-1181-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2025-04-15-D-1181-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D004",
+        "group_label": "b",
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D005",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b1) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D006",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ Vorteile bei schweren UEs und Therapieabbrüchen aufgrund von UEs. Im Detail Vorteile bei den spezifischen UEs.",
+            "statement_de": "Vorteile bei schweren UEs und Therapieabbrüchen aufgrund von UEs. Im Detail Vorteile bei den spezifischen UEs.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D007",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Offene, randomisierte Phase-III-Studie BRUIN CLL-321:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D008",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1199-D009",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Symptomatik (EORTC QLQ-C30)",
+          "Gesundheitszustand (EQ-5D VAS)"
+        ],
+        "availability_statements_de": [
+          "keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1199-D010",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC-QLQ C30"
+        ],
+        "availability_statements_de": [
+          "keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Schwere keine geeigneten Daten",
+          "Blutungen (SMQ, keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 39,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1199-D012",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. individualisierte Therapie unter Auswahl von Idelalisib + Rituximab und Bendamustin + Rituximab",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D013",
+        "group_label": "b2",
+        "group_id": "DE-GBA-2025-04-15-D-1181-03",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b2) Erwachsene mit rezidivierter oder refraktärer chronischer lymphatischer Leukämie (CLL),",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D014",
+        "group_label": "b2",
+        "group_id": "DE-GBA-2025-04-15-D-1181-03",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 60,
+            "events": 26,
+            "percent": 43.3,
+            "median_cell_de": "26,3 [16,0; 29,7]"
+          },
+          {
+            "N": 62,
+            "events": 19,
+            "percent": 30.6,
+            "median_cell_de": "n. b. [28,0; n. e.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 1.39,
+          "ci95": [
+            0.77,
+            2.52
+          ],
+          "p_value": 0.279,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 20,
+            "last_line": 23,
+            "text_de": "  Gesamtüberleben\n                        60    26,3 [16,0; 29,7]     62     n. b. [28,0; n. e.]         1,39\n                                 26 (43,3)                     19 (30,6)           [0,77; 2,52]\n                                                                                      0,279"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 7,
+            "last_line": 11,
+            "text_de": "  Endpunkt                   Pirtobrutinib           Idelalisib + Rituximab      Pirtobrutinib vs.\n                                                               oder                 Idelalisib +\n                                                   Bendamustin + Rituximaba      Rituximab oder\n                                                                                 Bendamustin +\n                                                                                    Rituximaba"
+          },
+          {
+            "page": 5,
+            "first_line": 13,
+            "last_line": 19,
+            "text_de": "                        N       Mediane             N        Mediane                   HR\n                             Überlebenszeit in            Überlebenszeit in         [95 %-KI]\n                                Monaten                      Monaten                 p-Wert\n                                [95 %-KI]                    [95 %-KI]\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D008",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUEs)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 32,
+            "percent": 55.2,
+            "median_cell_de": "13,5 [6,9; 18,9]"
+          },
+          {
+            "N": 56,
+            "events": 28,
+            "percent": 50.0,
+            "median_cell_de": "6,8 [3,0; n. e.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.72,
+          "ci95": [
+            0.42,
+            1.22
+          ],
+          "p_value": 0.213,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 42,
+            "last_line": 45,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUEs)\n                        58     13,5 [6,9; 18,9]     56      6,8 [3,0; n. e.]         0,72\n                                  32 (55,2)                   28 (50,0)          [0,42; 1,22]\n                                                                                    0,213"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 34,
+            "percent": 58.6,
+            "median_cell_de": "5,1 [2,8; n. e.]"
+          },
+          {
+            "N": 56,
+            "events": 43,
+            "percent": 76.8,
+            "median_cell_de": "2,3 [1,8; 3,3]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.49,
+          "ci95": [
+            0.31,
+            0.78
+          ],
+          "p_value": 0.003,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 46,
+            "last_line": 49,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)\n                        58     5,1 [2,8; n. e.]     56       2,3 [1,8; 3,3]         0,49\n                                 34 (58,6)                     43 (76,8)        [0,31; 0,78]\n                                                                                    0,003"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissend",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 10,
+            "percent": 17.2,
+            "median_cell_de": "29,4 [n. e.; n. e.]"
+          },
+          {
+            "N": 56,
+            "events": 18,
+            "percent": 32.1,
+            "median_cell_de": "13,0 [8,8; n. e.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.31,
+          "ci95": [
+            0.14,
+            0.71
+          ],
+          "p_value": 0.004,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 6,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissend"
+          },
+          {
+            "page": 7,
+            "first_line": 8,
+            "last_line": 10,
+            "text_de": "                        58   29,4 [n. e.; n. e.]      56     13,0 [8,8; n. e.]           0,31\n                                10 (17,2)                       18 (32,1)            [0,14; 0,71]\n                                                                                        0,004"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Herzer- krankungen (SOC, UE)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 5,
+            "percent": 8.6,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 56,
+            "events": 8,
+            "percent": 14.3,
+            "median_cell_de": "24,5 [24,5; n. e.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.46,
+          "ci95": [
+            0.15,
+            1.43
+          ],
+          "p_value": 0.172,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 23,
+            "last_line": 25,
+            "text_de": "   Herzer-              58         n. e.              56     24,5 [24,5; n. e.]          0,46\n   krankungen                     5 (8,6)                        8 (14,3)            [0,15; 1,43]\n   (SOC, UE)                                                                            0,172"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Bronchitis (PT, UE)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 1,
+            "percent": 1.7,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 56,
+            "events": 8,
+            "percent": 14.3,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.09,
+          "ci95": [
+            0.01,
+            0.7
+          ],
+          "p_value": 0.004,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 26,
+            "last_line": 28,
+            "text_de": "   Bronchitis (PT,      58         n. e.              56            n. e.                0,09\n   UE)                            1 (1,7)                         8 (14,3)           [0,01; 0,70]\n                                                                                        0,004"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen der Haut und des Unterhaut- gewebes (SOC, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 2,
+            "percent": 3.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 56,
+            "events": 7,
+            "percent": 12.5,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.19,
+          "ci95": [
+            0.04,
+            0.96
+          ],
+          "p_value": 0.027,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 47,
+            "last_line": 51,
+            "text_de": "   Erkrankungen         58         n. e.              56            n. e.                0,19\n   der Haut und                   2 (3,4)                         7 (12,5)           [0,04; 0,96]\n   des Unterhaut-                                                                       0,027\n   gewebes (SOC,\n   schwere UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Stoffwechsel- und Ernährungs- störungen (SOC, schwere UE)",
+        "arm_columns": [
+          {
+            "N": 58,
+            "events": 1,
+            "percent": 1.7,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 56,
+            "events": 4,
+            "percent": 7.1,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.09,
+          "ci95": [
+            0.01,
+            1.12
+          ],
+          "p_value": 0.035,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              8
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 8,
+            "first_line": 6,
+            "last_line": 9,
+            "text_de": "   Stoffwechsel-        58              n. e.            56             n. e.                   0,09\n   und Ernährungs-                     1 (1,7)                         4 (7,1)              [0,01; 1,12]\n   störungen (SOC,                                                                             0,035\n   schwere UE)"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 26,
+            "last_line": 38,
+            "text_de": "  Endpunkt                   Pirtobrutinib            Idelalisib + Rituximab   Pirtobrutinib vs.\n                                                                oder              Idelalisib +\n                                                    Bendamustin + Rituximaba   Rituximab oder\n                                                                               Bendamustin +\n                                                                                  Rituximaba\n                        N     Mediane Zeit bis       N     Mediane Zeit bis          HR\n                              zum Ereignis in              zum Ereignis in        [95 %-KI]\n                                Monaten                      Monaten               p-Wert\n                                [95 %-KI]                    [95 %-KI]            Absolute\n                                                                               Differenz (AD)b\n                              Patientinnen und             Patientinnen und\n                               Patienten mit                Patienten mit\n                               Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1199-D011",
+        "group_label": "b1",
+        "group_id": "DE-GBA-2025-04-15-D-1181-02",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1199-D009",
+        "group_label": "b1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 46,
+        "mention_de": "Symptomatik (EORTC QLQ-C30)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D009",
+        "group_label": "b1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 48,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1199-D010",
+        "group_label": "b1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 21,
+        "mention_de": "EORTC-QLQ C30",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-04-15-D-1181-stats-7",
+      "issue": "Check statistical interpretation of Stoffwechsel- und Ernährungs- störungen (SOC, schwere UE)",
+      "category": "clinical",
+      "status": "documented",
+      "note": "Decision p. 7 lists 5/56 (8.6%) for severe investigation findings on control, a count and percentage mismatch, and a hazard ratio of 0.09 (95% CI 0.01–1.12), p = 0.035 for severe metabolic and nutritional disorders on p. 8. Reasons p. 11 describes advantages. Neither specific estimate is used as a driver.",
+      "handling": "Retain the reported estimates, uncertainty and G-BA interpretation. Do not repair intervals or classify significance from a single statistic.",
+      "field_paths": [
+        "/decision_results/outcomes/7",
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Retain both printed values for review. Verify methods and population before interpretation.",
+      "previous_field_paths": [
+        "/decision_results/outcomes/7",
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Statistical uncertainty",
+      "input_sha256": "64c15e887e5143953ae515be170f1226c327f639f973bac6fa7a2c0d018ef837"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-04-15-D-1181-stats-7"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1199/",
+      "sha256": "c26f7695496585d198174cb336488a6a7198360f55d31f4af5ba11a268ea65db"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7458/2025-10-02_AM-RL-XII_Pirtobrutinib_D-1181_BAnz.pdf",
+      "sha256": "c41c1ca1e62970e5b08c6224eb0a8a984043a8e106a15eaa5e748d1edb8a004d",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11936/2025-10-02_AM-RL-XII_Pirtobrutinib_D-1181_TrG.pdf",
+      "sha256": "15f22b010a06d6323842751c4512b233824a45000ecbc57628651d57a99cadcf",
+      "pages": 27
+    }
+  }
+}

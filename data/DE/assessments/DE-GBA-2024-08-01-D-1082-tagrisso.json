@@ -1,0 +1,2436 @@
+{
+  "record_id": "DE-GBA-2024-08-01-D-1082",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Tagrisso",
+    "indication": "Adults with advanced NSCLC and an EGFR exon 19 deletion or exon 21 L858R substitution receiving first-line treatment",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Tagrisso",
+    "active_substance": "Osimertinib",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Osimertinib"
+  },
+  "indication": {
+    "population": "Adults with advanced NSCLC and an EGFR exon 19 deletion or exon 21 L858R substitution receiving first-line treatment",
+    "approved_wording_de": "Tagrisso ist angezeigt in Kombination mit Pemetrexed und platinhaltiger Chemotherapie zur Erstlinientherapie von erwachsenen Patienten mit fortgeschrittenem NSCLC, deren Tumoren EGFR-Mutationen als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Osimertinib (Neues Anwendungsgebiet: nicht-kleinzelliges Lungenkarzinom, Erstlinie, Kombination mit Pemetrexed und platinhaltiger Chemotherapie)",
+    "disease": "Advanced non-small cell lung cancer",
+    "regimen": "Osimertinib plus pemetrexed and platinum chemotherapy",
+    "biomarker": "EGFR exon 19 deletion or exon 21 L858R",
+    "stage": "Advanced, first line",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-08-01-D-1082",
+    "decision_date": "2025-02-06",
+    "procedure_start": "2024-08-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7057/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/tagrisso",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with advanced NSCLC and an EGFR exon 19 deletion or exon 21 L858R substitution receiving first-line treatment",
+      "agency_comparators": [
+        {
+          "name": "Osimertinib",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                12
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Afatinib for exon 19 deletion only",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                12
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 840,
+        "high": 2720,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "FLAURA-2"
+      ],
+      "lead_trial_ids": [
+        "FLAURA-2"
+      ],
+      "lead_trial_basis": "Direct comparison with an accepted treatment option.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The third cut provided survival alone. Updated morbidity and adverse-event analyses were absent."
+        ],
+        "decision_drivers": [
+          "No overall patient-reported advantage despite longer PFS",
+          "More severe and serious toxicity and more component discontinuation",
+          "Later survival update incomplete"
+        ],
+        "decision_rationale": "Median progression-free survival in FLAURA-2 was 25.5 months with added pemetrexed and platinum versus 16.7 months with osimertinib alone, hazard ratio 0.62 (95% CI 0.49–0.79, p < 0.0001). The G-BA saw no corresponding overall benefit in symptoms, EORTC QLQ-C30 quality of life or EQ-5D VAS health status.\n\nThe main survival comparison included 71/279 versus 78/278 deaths, hazard ratio 0.90 (95% CI 0.65–1.24, p = 0.524). The 8 January 2024 update favoured the combination, hazard ratio 0.75 (95% CI 0.57–0.97, p = 0.028). The G-BA treated it as supplementary because the unplanned cut lacked concurrent morbidity and harm analyses.\n\nBy the April 2023 cut, grade 3 or higher events affected 63.8% versus 27.3% and serious events affected 37.7% versus 19.3%. At least one treatment component was stopped due to adverse events in 132/276 versus 17/275 patients, risk ratio 7.74 (95% CI 4.80–12.46, p < 0.001). The G-BA considered these disadvantages substantial.\n\nWeighing the toxicity against the supplementary survival signal and lack of corresponding symptomatic benefit, the G-BA found no proven added benefit over osimertinib alone.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "support",
+            "topic": "Progression and symptoms",
+            "evidence_paths": [
+              "/trials/0/results/2",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "context",
+            "topic": "Overall survival",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Treatment burden",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              12
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Osimertinib",
+        "comparative_endpoint_status": {
+          "mortality": "No significant difference in main analysis",
+          "morbidity": "No overall relevant difference",
+          "health_related_quality_of_life": "No overall relevant difference",
+          "adverse_effects": "More serious and severe events and component discontinuations"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-08-01-D-1082-01",
+      "label": "a",
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "agency_comparator_de": "- Afatinib (nur für Patientinnen und Patienten mit der aktivierenden EGFR- Mutation Deletion im Exon 19) oder - Osimertinib",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie gegenüber Osimertinib:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↓↓",
+          "text_de": "Nebenwirkungen ↓↓ Nachteile in schweren UEs, SUEs und Abbruch wegen UEs. Im Detail Nachteile bei einzelnen spezifischen UEs.",
+          "statement_de": "Nachteile in schweren UEs, SUEs und Abbruch wegen UEs. Im Detail Nachteile bei einzelnen spezifischen UEs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Disadvantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "FLAURA-2",
+      "name": "FLAURA-2",
+      "evidence_status": "accepted_direct",
+      "role": "Osimertinib plus chemotherapy versus osimertinib alone. The later, incomplete survival update was supplementary.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Adults with advanced NSCLC and an EGFR exon 19 deletion or exon 21 L858R substitution receiving first-line treatment",
+        "data_cutoff": "3 April 2023 for the primary PFS analysis, symptoms, quality of life and safety. Additional survival data from 8 January 2024.",
+        "intervention": "Osimertinib plus pemetrexed and platinum chemotherapy",
+        "trial_control_arms": [
+          "Osimertinib"
+        ],
+        "randomised_n": 557,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "FLAURA-2 randomised population",
+          "timing": "Main comparison",
+          "intervention": "71/279 deaths (25.4%)",
+          "control": "78/278 (28.1%)",
+          "contrast": "Hazard ratio 0.90 (95% CI 0.65–1.24), p = 0.524",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        },
+        {
+          "endpoint": "Overall survival",
+          "population": "FLAURA-2 randomised population",
+          "timing": "8 January 2024",
+          "intervention": "100/279 deaths (35.8%)",
+          "control": "126/278 (45.3%)",
+          "contrast": "Hazard ratio 0.75 (95% CI 0.57–0.97), p = 0.028",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9,
+                12
+              ]
+            }
+          ],
+          "supplementary": true,
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        },
+        {
+          "endpoint": "Radiographic progression or death",
+          "population": "FLAURA-2 randomised population",
+          "timing": "3 April 2023",
+          "intervention": "Median 25.5 months",
+          "control": "Median 16.7 months",
+          "contrast": "Hazard ratio 0.62 (95% CI 0.49–0.79), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                9
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "FLAURA-2 safety analysis",
+          "timing": "3 April 2023",
+          "intervention": "104/276 (37.7%)",
+          "control": "53/275 (19.3%)",
+          "contrast": "Risk ratio 1.96 (95% CI 1.47–2.60), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        },
+        {
+          "endpoint": "CTCAE grade 3 or higher events",
+          "population": "FLAURA-2 safety analysis",
+          "timing": "3 April 2023",
+          "intervention": "176/276 (63.8%)",
+          "control": "75/275 (27.3%)",
+          "contrast": "Risk ratio 2.34 (95% CI 1.89–2.89), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        },
+        {
+          "endpoint": "Adverse event causing discontinuation of at least one component",
+          "population": "FLAURA-2 safety analysis",
+          "timing": "3 April 2023",
+          "intervention": "132/276 (47.8%)",
+          "control": "17/275 (6.2%)",
+          "contrast": "Risk ratio 7.74 (95% CI 4.80–12.46), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "EORTC QLQ-C30, QLQ-LC13 and PGIS symptoms",
+          "population": "FLAURA-2",
+          "timing": "3 April 2023",
+          "intervention": null,
+          "control": null,
+          "contrast": "Mixed effects with no overall relevant difference",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        },
+        {
+          "endpoint": "EORTC QLQ-C30 quality of life and EQ-5D VAS health status",
+          "population": "FLAURA-2",
+          "timing": "3 April 2023",
+          "intervention": null,
+          "control": null,
+          "contrast": "No overall relevant difference",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6,
+                7,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11,
+                12
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1082-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            9,
+            10
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            11,
+            12
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37937763/",
+        "publication_title": "Osimertinib with or without Chemotherapy in EGFR-Mutated Advanced NSCLC.",
+        "registry_id": "NCT04035486",
+        "registry": "https://clinicaltrials.gov/study/NCT04035486",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-08-01-D-1082-01",
+      "comparator": "Osimertinib | Afatinib for exon 19 deletion only",
+      "currency": "EUR",
+      "price_date": "2025-01-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Osimertinib plus pemetrexed and platinum chemotherapy",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+            "label_de": "Osimertinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 66095.17,
+            "low": null,
+            "high": null,
+            "value_de": "66 095,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18617.48,
+            "low": null,
+            "high": null,
+            "value_de": "18 617,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+            "label_de": "Cisplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 461.88,
+            "low": null,
+            "high": null,
+            "value_de": "461,88 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 85174.53,
+            "low": null,
+            "high": null,
+            "value_de": "85 174,53 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+            "label_de": "Osimertinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 66095.17,
+            "low": null,
+            "high": null,
+            "value_de": "66 095,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+            "label_de": "Pemetrexed",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18617.48,
+            "low": null,
+            "high": null,
+            "value_de": "18 617,48 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1451.04,
+            "low": null,
+            "high": null,
+            "value_de": "1 451,04 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 86163.69,
+            "low": null,
+            "high": null,
+            "value_de": "86 163,69 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Osimertinib | Afatinib for exon 19 deletion only",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Afatinib (nur für Patientinnen und Patienten mit der aktivierenden EGFR-Mutation Deletion im Exon 19)",
+            "label_de": "Afatinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 30932.71,
+            "low": null,
+            "high": null,
+            "value_de": "30 932,71 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Osimertinib als Monotherapie",
+            "label_de": "Osimertinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 66095.17,
+            "low": null,
+            "high": null,
+            "value_de": "66 095,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+      "label_de": "Osimertinib",
+      "subheading_de": null,
+      "row_de": "Osimertinib                                 66 095,17 €",
+      "row_type": "price_line",
+      "amount": 66095.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66 095,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 46,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                  18 617,48 €",
+      "row_type": "price_line",
+      "amount": 18617.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 617,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 47,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+      "label_de": "Cisplatin",
+      "subheading_de": null,
+      "row_de": "Cisplatin                                   461,88 €",
+      "row_type": "price_line",
+      "amount": 461.88,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "461,88 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                   85 174,53 €",
+      "row_type": "published_total",
+      "amount": 85174.53,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "85 174,53 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+      "label_de": "Osimertinib",
+      "subheading_de": null,
+      "row_de": "Osimertinib                                        66 095,17 €",
+      "row_type": "price_line",
+      "amount": 66095.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66 095,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+      "label_de": "Pemetrexed",
+      "subheading_de": null,
+      "row_de": "Pemetrexed                                         18 617,48 €",
+      "row_type": "price_line",
+      "amount": 18617.48,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 617,48 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                        1 451,04 €",
+      "row_type": "price_line",
+      "amount": 1451.04,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 451,04 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           86 163,69 €",
+      "row_type": "published_total",
+      "amount": 86163.69,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "86 163,69 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Afatinib (nur für Patientinnen und Patienten mit der aktivierenden EGFR-Mutation Deletion im Exon 19)",
+      "label_de": "Afatinib",
+      "subheading_de": null,
+      "row_de": "Afatinib                                           30 932,71 €",
+      "row_type": "price_line",
+      "amount": 30932.71,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "30 932,71 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib als Monotherapie",
+      "label_de": "Osimertinib",
+      "subheading_de": null,
+      "row_de": "Osimertinib                                        66 095,17 €",
+      "row_type": "price_line",
+      "amount": 66095.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "66 095,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1082-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 9
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie Osimertinib + Pemetrexed + Cisplatin",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen        264,62 € - 323,03 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 264.62,
+      "high": 323.03,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "264,62 € - 323,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": "Osimertinib + Pemetrexed + Carboplatin",
+      "label_de": "Zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "Zusätzlich notwendige GKV-Leistungen               133,64 € - 186,93 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 133.64,
+      "high": 186.93,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "133,64 € - 186,93 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 12,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen 100 €               1                   17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 34,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen 100 €               1                   4              400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen 100 €               1                   17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit fortgeschrittenem NSCLC, deren Tumoren Mutationen des EGFR als Deletion im Exon 19 oder Substitutionsmutation im Exon 21 (L858R) aufweisen; Erstlinienbehandlung",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen 100 €        1          4             400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "line": 8,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 17,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\n Bezeichnung der    Dosierung/      Dosis/          Verbrauch      Behand-      Jahresdurchsc\n Therapie           Anwendung       Patientin       nach           lungstage/   hnitts-\n                                    bzw. Patient/   Wirkstärke/    Patientin    verbrauch\n                                    Behand-         Behandlungs-   bzw.         nach\n                                    lungstage       tag            Patient/     Wirkstärke\n                                                                   Jahr\n\n Zu bewertendes Arzneimittel\n\n Osimertinib in Kombination mit Pemetrexed und platinhaltiger Chemotherapie\n\n Osimertinib + Pemetrexed + Cisplatin\n Osimertinib        80 mg           80 mg           1 x 80 mg         365,0     365 x 80 mg\n                    500 mg/m2\n                                                                                17,4 x 1 000\n Pemetrexed         KOF =           955 mg          1 x 1 000 mg      17,4\n                                                                                mg\n                    955 mg\n                    75 mg/m2\n                                                    1 x 50 mg +                 1 x 50 mg +\n Cisplatin          KOF = 143,3     143,3 mg                            4\n                                                    1 x 100 mg                  1 x 100 mg\n                    mg\n Osimertinib + Pemetrexed + Carboplatin\n Osimertinib        80 mg           80 mg           1 x 80 mg         365,0     365 x 80 mg\n                    500 mg/m    2\n                                                                                17,4 x 1 000\n Pemetrexed         KOF =           955 mg          1 x 1 000 mg      17,4\n                                                                                mg\n                    955 mg\n                    AUC 5 =         700,7 mg        1 x 600 mg +                4 x 600 mg +\n Carboplatin                                                            4\n                    700,7 mg                        1 x 150 mg                  4 x 150 mg\n\n Zweckmäßige Vergleichstherapie\n\n Afatinib (nur für Patientinnen und Patienten mit der aktivierenden EGFR-Mutation Deletion im\n Exon 19)\n Afatinib               40 mg           40 mg         1 x 40 mg       365,0     365 x 40 mg\n Osimertinib als Monotherapie\n Osimertinib            80 mg           80 mg         1 x 80 mg       365,0     365 x 80 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          17
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-01-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-01-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-01-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Januar 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-01-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Januar 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-01-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Januar 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Frauen und Männern in Deutschland im Jahr 2021 (Frauen: 46 Jahre, Männer: 43,4 Jahre) 10 9 Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide Geschlechter, ab",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "15 Jahren), www.gbe-bund.de 10",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Osimertinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Osimertinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Afatinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Osimertinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed (17,4 Zyklen)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "3 Zyklen12 AMP Cisplatin (4 Zyklen)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Cisplatin (4 Zyklen)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Pemetrexed (17,4 Zyklen)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "3 Zyklen12 AMP Sonstige GKV-Leistungen:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          15,
+          16,
+          19,
+          20
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1107-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene ↔ Kein für die Nutzenbewertung relevanter Lebensqualität Unterschied",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↓↓",
+            "text_de": "Nebenwirkungen ↓↓ Nachteile in schweren UEs, SUEs und Abbruch wegen UEs. Im Detail Nachteile bei einzelnen spezifischen UEs.",
+            "statement_de": "Nachteile in schweren UEs, SUEs und Abbruch wegen UEs. Im Detail Nachteile bei einzelnen spezifischen UEs.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie FLAURA-2",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend 126 (45,3) 0,028",
+            "line": 26,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Symptomatik (EORTC-QLQ-30)l",
+          "Symptomatik (EORTC QLQ-LC13)l",
+          "Symptomatik (PGIS)l",
+          "Gesundheitszustand (EQ-5D VAS)m"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1107-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC-QLQ-30m"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1107-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9,
+              10
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PRO-CTCAE keine geeigneten Daten"
+        ],
+        "availability_statements_de": [
+          "PRO-CTCAE keine geeigneten Daten"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↓↓",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1107-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Angabe zur absoluten Differenz (AD) nur bei statistisch signifikantem Unterschied; eigene Berechnung",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Gesamtüberleben",
+        "arm_columns": [
+          {
+            "N": 279,
+            "events": 71,
+            "percent": 25.4,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 278,
+            "events": 78,
+            "percent": 28.1,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.9,
+          "ci95": [
+            0.65,
+            1.24
+          ],
+          "p_value": 0.524,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 19,
+            "last_line": 22,
+            "text_de": "     Gesamtüberleben\n                         279            n. e.          278           n. e.                 HR: 0,90\n                                    [31,9; n. b.]                                        [0,65; 1,24];\n                                     71 (25,4)                     78 (28,1)                0,524e"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 7,
+            "last_line": 18,
+            "text_de": "     Endpunkt                    Osimertinib +                Osimertinib               Intervention vs.\n                                 Pemetrexed +                                              Kontrolle\n                                 Platinhaltige\n                                Chemotherapieb\n                          Nc         Mediane            Nc        Mediane               Effektschätzer\n                                  Überlebenszeit in            Überlebenszeit in           [95 %-KI]\n                                     Monaten                      Monaten                   p-Wertd\n                                     [95 %-KI]                    [95 %-KI]                Absolute\n                                                                                        Differenz (AD)a\n                                  Patientinnen und             Patientinnen und\n                                   Patienten mit                Patienten mit\n                                   Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1107-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "mortality"
+      },
+      {
+        "endpoint_de": "Progressionsfreies Überleben (PFS) 2",
+        "arm_columns": [
+          {
+            "N": 279,
+            "events": 120,
+            "percent": 43.0,
+            "median_cell_de": "25,5"
+          },
+          {
+            "N": 278,
+            "events": 166,
+            "percent": 59.7,
+            "median_cell_de": "16,7"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.62,
+          "ci95": [
+            0.49,
+            0.79
+          ],
+          "p_value": 0.0001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 42,
+            "last_line": 45,
+            "text_de": "     Progressionsfreies Überleben (PFS) 2\n                          279            25,5           278           16,7                 HR: 0,62\n                                      [24,7; n.e.]                 [14,1; 21,3]          [0,49; 0,79];\n                                      120 (43,0)                    166 (59,7)             <0,0001"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 31,
+            "last_line": 41,
+            "text_de": "     Endpunkt                    Osimertinib +                Osimertinib               Intervention vs.\n                                 Pemetrexed +                                              Kontrolle\n                                 Platinhaltige\n                                Chemotherapieb\n                           N          Mediane            N         Mediane              Effektschätzer\n                                   Überlebenszeit in            Überlebenszeit in          [95 %-KI]\n                                      Monaten                      Monaten                  p-Wert\n                                      [95 %-KI]                    [95 %-KI]\n                                   Patientinnen und             Patientinnen und\n                                    Patienten mit                Patienten mit\n                                    Ereignis n (%)               Ereignis n (%)"
+          }
+        ],
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1082-01",
+        "trial_id": null,
+        "category": "morbidity"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 20,
+        "mention_de": "Symptomatik (EORTC-QLQ-30)l",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 54,
+        "mention_de": "Symptomatik (EORTC QLQ-LC13)l",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 42,
+        "mention_de": "Symptomatik (PGIS)l",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 46,
+        "mention_de": "Gesundheitszustand (EQ-5D VAS)m",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 19,
+        "mention_de": "EORTC-QLQ-30m",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1107-D007",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "adverse_effects",
+        "line": 34,
+        "mention_de": "PRO-CTCAE keine geeigneten Daten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1107/",
+      "sha256": "e7a8d8dde7e84965988ebc95316cf4adaea900833eb8deb4bbc8727df6f318e1"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7057/2025-02-06_AM-RL-XII_Osimertinib_D-1082_BAnz.pdf",
+      "sha256": "eec623dd27fad4e45b30669ed38f0e0cfd92174ed6812d82f3a53dfe4eef7c1d",
+      "pages": 13
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11182/2025-02-06_AM-RL-XII_Osimertinib_D-1082_TrG.pdf",
+      "sha256": "e7771c11d6854ebbd7d31cc13539052c29c12a7f50b4b3b4be6ba79eaae11db0",
+      "pages": 25
+    }
+  }
+}

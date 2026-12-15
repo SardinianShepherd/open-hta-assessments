@@ -1,0 +1,1530 @@
+{
+  "record_id": "DE-GBA-2025-06-01-D-1201",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Vydura",
+    "indication": "Adults with migraine with or without aura requiring acute treatment of migraine headache",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Vydura",
+    "active_substance": "Rimegepant",
+    "company": "Pfizer Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Rimegepant"
+  },
+  "indication": {
+    "population": "Adults with migraine with or without aura requiring acute treatment of migraine headache",
+    "approved_wording_de": "VYDURA wird angewendet zur • Akuttherapie der Migräne mit oder ohne Aura bei Erwachsenen. • präventiven Behandlung von episodischer Migräne bei Erwachsenen, die mindestens 4 Migräneattacken pro Monat haben.",
+    "decision_scope_de": "Akuttherapie der Migräne mit oder ohne Aura bei Erwachsenen.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Rimegepant (Migräne Akutbehandlung)",
+    "disease": "Migraine with or without aura",
+    "regimen": "Rimegepant for acute treatment",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-06-01-D-1201",
+    "decision_date": "2025-11-20",
+    "procedure_start": "2025-06-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7533/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vydura",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with migraine with or without aura requiring acute treatment of migraine headache",
+      "agency_comparators": [
+        {
+          "name": "Individualised choice of a triptan (almotriptan, eletriptan, frovatriptan, naratriptan, rizatriptan, sumatriptan or zolmitriptan) or a non-steroidal anti-inflammatory drug (aspirin, diclofenac or ibuprofen)",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 2825000,
+        "high": 2825000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "BHV3000-301",
+        "BHV3000-302",
+        "BHV3000-303"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The three registration trials were placebo controlled."
+        ],
+        "decision_drivers": [
+          "No individualised active comparator for acute treatment"
+        ],
+        "decision_rationale": "BHV3000-301, BHV3000-302 and BHV3000-303 compared rimegepant with placebo for acute migraine. The G-BA required an individually selected triptan or non-steroidal anti-inflammatory drug. The manufacturer mentioned additional studies without presenting their results.\n\nNo study provided the required comparison. The G-BA found no proven added benefit for acute headache treatment with or without aura.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Individualised choice of a triptan (almotriptan, eletriptan, frovatriptan, naratriptan, rizatriptan, sumatriptan or zolmitriptan) or a non-steroidal anti-inflammatory drug (aspirin, diclofenac or ibuprofen)",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-06-01-D-1201-01",
+      "label": "a",
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "agency_comparator_de": "Eine individualisierte Therapie unter Auswahl von – selektiven Serotonin-5HT1-Rezeptoragonisten (Almotriptan, Eletriptan, Frovatriptan, Naratriptan, Rizatriptan, Sumatriptan, Zolmitriptan) und – nicht-steroidalen Antirheumatika (Acetylsalicylsäure, Diclofenac, Ibuprofen)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Rimegepant gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "BHV3000-301",
+      "name": "BHV3000-301",
+      "evidence_status": "excluded",
+      "role": "Placebo-controlled registration trial without the required individualised active treatment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Rimegepant",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39070853/",
+        "publication_title": "Efficacy and Safety of Rimegepant 75 mg Oral Tablet, a CGRP Receptor Antagonist, for the Acute Treatment of Migraine: A Randomized, Double-Blind, Placebo-Controlled Trial.",
+        "registry_id": "NCT03235479",
+        "registry": "https://clinicaltrials.gov/study/NCT03235479",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "BHV3000-302",
+      "name": "BHV3000-302",
+      "evidence_status": "excluded",
+      "role": "Placebo-controlled registration trial without the required individualised active treatment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Rimegepant",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31291516/",
+        "publication_title": "Rimegepant, an Oral Calcitonin Gene-Related Peptide Receptor Antagonist, for Migraine.",
+        "registry_id": "NCT03237845",
+        "registry": "https://clinicaltrials.gov/study/NCT03237845",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "BHV3000-303",
+      "name": "BHV3000-303",
+      "evidence_status": "excluded",
+      "role": "Placebo-controlled registration trial without the required individualised active treatment.",
+      "design": {
+        "phases": [],
+        "randomised": null,
+        "masking": null,
+        "single_arm": null,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Rimegepant",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/31311674/",
+        "publication_title": "Efficacy, safety, and tolerability of rimegepant orally disintegrating tablet for the acute treatment of migraine: a randomised, phase 3, double-blind, placebo-controlled trial.",
+        "registry_id": "NCT03461757",
+        "registry": "https://clinicaltrials.gov/study/NCT03461757",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-06-01-D-1201-01",
+      "comparator": "Individualised choice of a triptan (almotriptan, eletriptan, frovatriptan, naratriptan, rizatriptan, sumatriptan or zolmitriptan) or a non-steroidal anti-inflammatory drug (aspirin, diclofenac or ibuprofen)",
+      "currency": "EUR",
+      "price_date": "2025-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Rimegepant for acute treatment",
+        "amount": null,
+        "low": 455.36,
+        "high": 1707.6,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Rimegepant",
+            "label_de": "Rimegepant",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 455.36,
+            "high": 1707.6,
+            "value_de": "455,36 € – 1 707,60 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Individualised choice of a triptan (almotriptan, eletriptan, frovatriptan, naratriptan, rizatriptan, sumatriptan or zolmitriptan) or a non-steroidal anti-inflammatory drug (aspirin, diclofenac or ibuprofen)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Almotriptan",
+            "label_de": "Almotriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 0.0,
+            "high": 258.34,
+            "value_de": "0 € – 258,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Eletriptan",
+            "label_de": "Eletriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 19.19,
+            "high": 276.9,
+            "value_de": "19,19 € – 276,90 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Frovatriptan",
+            "label_de": "Frovatriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14.6,
+            "high": 274.3,
+            "value_de": "14,60 € – 274,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Naratriptan",
+            "label_de": "Naratriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 0.0,
+            "high": 274.3,
+            "value_de": "0 € – 274,30 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Rizatriptan",
+            "label_de": "Rizatriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14.68,
+            "high": 238.93,
+            "value_de": "14,68 € – 238,93 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Sumatriptan",
+            "label_de": "Sumatriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 0.0,
+            "high": 279.6,
+            "value_de": "0 € – 279,60 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Zolmitriptan",
+            "label_de": "Zolmitriptan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14.31,
+            "high": 281.9,
+            "value_de": "14,31 € – 281,90 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Diclofenac",
+            "label_de": "Diclofenac",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 25.31,
+            "high": 458.0,
+            "value_de": "25,31 € – 458,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Rimegepant",
+      "label_de": "Rimegepant",
+      "subheading_de": null,
+      "row_de": "Rimegepant                                                     455,36 € – 1 707,60 € 1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 455.36,
+      "high": 1707.6,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "455,36 € – 1 707,60 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Almotriptan",
+      "label_de": "Almotriptan",
+      "subheading_de": null,
+      "row_de": "Almotriptan                                                     0 € – 258,34 €1, 3",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 0.0,
+      "high": 258.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "0 € – 258,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Eletriptan",
+      "label_de": "Eletriptan",
+      "subheading_de": null,
+      "row_de": "Eletriptan                                                      19,19 € – 276,90 €1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 19.19,
+      "high": 276.9,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "19,19 € – 276,90 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Frovatriptan",
+      "label_de": "Frovatriptan",
+      "subheading_de": null,
+      "row_de": "Frovatriptan                                                    14,60 € – 274,30 €1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14.6,
+      "high": 274.3,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14,60 € – 274,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Naratriptan",
+      "label_de": "Naratriptan",
+      "subheading_de": null,
+      "row_de": "Naratriptan                                                     0 € – 274,30 €1, 3",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 0.0,
+      "high": 274.3,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "0 € – 274,30 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Rizatriptan",
+      "label_de": "Rizatriptan",
+      "subheading_de": null,
+      "row_de": "Rizatriptan                                                     14,68 € – 238,93 €1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14.68,
+      "high": 238.93,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14,68 € – 238,93 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Sumatriptan",
+      "label_de": "Sumatriptan",
+      "subheading_de": null,
+      "row_de": "Sumatriptan                                                     0 € – 279,60 €1, 3",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 0.0,
+      "high": 279.6,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "0 € – 279,60 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Zolmitriptan",
+      "label_de": "Zolmitriptan",
+      "subheading_de": null,
+      "row_de": "Zolmitriptan                                                    14,31 € – 281,90 €1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14.31,
+      "high": 281.9,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14,31 € – 281,90 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": "Diclofenac",
+      "label_de": "Diclofenac",
+      "subheading_de": null,
+      "row_de": "Diclofenac                                                      25,31 € – 458,00 €1",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 25.31,
+      "high": 458.0,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "25,31 € – 458,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1201-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Die Jahrestherapiekosten sind in Abhängigkeit der Attackenhäufigkeit patientenindividuell unterschiedlich.",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 32,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Migräne mit oder ohne Aura, die einer Akuttherapie zur Behandlung der Migräne-Kopfschmerzen bedürfen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "nach § 34 SGB V und § 12 der AM-RL mit einer unteren Grenze von 0 € abgebildet.",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 45,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung     Dosierung/ Dosis/ Patientin Verbrauch nach               Behand- Jahresdurch-\n der Therapie    Anwendung bzw. Patient/     Wirkstärke/                  lungstage/ schnitts-\n                            Behandlungs- Behandlungstag                   Patientin verbrauch nach\n                            tage                                          bzw.       Wirkstärke\n                                                                          Patient/\n                                                                          Jahr\n Zu bewertendes Arzneimittel\n                                                                                       1 x 75 mg\n Rimegepant         75 mg          75 mg                1 x 75 mg           1 – 60          –\n                                                                                       60 x 75 mg\n Zweckmäßige Vergleichstherapie\n Eine individualisierte Therapie unter Auswahl von\n  –   selektiven Serotonin-5HT1-Rezeptoragonisten (Almotriptan, Eletriptan, Frovatriptan,\n      Naratriptan, Rizatriptan, Sumatriptan, Zolmitriptan), und\n  –   nicht-steroidalen Antirheumatika (Acetylsalicylsäure, Diclofenac, Ibuprofen)\n                                                       1 x 12,5 mg                    1 x 12,5 mg\n Almotriptan       12,5 mg      12,5 – 25 mg                –               1 – 60         –\n                                                       2 x 12,5 mg                   120 x 12,5 mg\n                                                        1 x 40 mg                      1 x 40 mg\n Eletriptan         40 mg        40 – 80 mg                  –              1 – 60          –\n                                                        2 x 40 mg                     120 x 40 mg\n                                                       1 x 2,5 mg                      1 x 2,5 mg\n Frovatriptan       2,5 mg       2,5 – 5 mg                 –               1 – 60          –\n                                                       2 x 2,5 mg                     120 x 2,5 mg\n                                                       1 x 2,5 mg                      1 x 2,5 mg\n Naratriptan        2,5 mg       2,5 – 5 mg                 –               1 – 60          –\n                                                       2 x 2,5 mg                     120 x 2,5 mg\n                                                        1 x 10 mg                      1 x 10 mg\n Rizatriptan        10 mg        10 – 20 mg                  –              1 – 60          –\n                                                        2 x 10 mg                     120 x 10 mg\n                   50 mg                               1 x 50 mg                       1 x 50 mg\n Sumatriptan         –          50 – 200 mg                 –               1 – 60          –\n                   100 mg                              2 x 100 mg                     120 x 100 mg"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": "    Bezeichnung    Dosierung/ Dosis/ Patientin Verbrauch nach              Behand- Jahresdurch-\n    der Therapie   Anwendung bzw. Patient/     Wirkstärke/                 lungstage/ schnitts-\n                              Behandlungs- Behandlungstag                  Patientin verbrauch nach\n                              tage                                         bzw.       Wirkstärke\n                                                                           Patient/\n                                                                           Jahr\n                      2,5 mg                           1 x 2,5 mg                          1 x 2,5 mg\n    Zolmitriptan         –      2,5 – 10 mg                 –                 1 – 60            –\n                       5 mg                             2 x 5 mg                           120 x 5 mg\n                                                                                           1 x 50 mg\n                                                       1 x 50 mg\n    Diclofenac                                                                                  –\n                      50 mg     50 – 200 mg                 –\n                                                                              1 – 60      240 x 50 mg\n    (50 mg/ml)       (≙ 1 ml)   (≙ 1 – 4 ml)           4 x 50 mg\n                                                                                          (≙ 1 x 1 ml –\n                                                 (≙ 1 x 1 ml – 1 x 4 ml)\n                                                                                           60 x 4 ml)"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-09-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-09-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. September 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Die Jahrestherapiekosten sind in Abhängigkeit der Attackenhäufigkeit patientenindividuell unterschiedlich.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "apothekenpflichtige, nicht verschreibungspflichtige Arzneimittel verfügbar. Die Jahrestherapiekosten werden",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Rimegepant 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Almotriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Eletriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Frovatriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Naratriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Rizatriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Sumatriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Zolmitriptan 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Diclofenac 1 – 60 1 1 – 60",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1226-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-06-01-D-1201-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1226-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-06-01-D-1201-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1226/",
+      "sha256": "ee7f3daadfd7ba331d5895f42ba53210ebe3a7d56b53830cd7ab984703b5e2dd"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7533/2025-11-20_AM-RL-XII_Rimegepant_D-1201_BAnz.pdf",
+      "sha256": "8542358aaac987994292511a7d923904595aa1a7c849ca3bbde823f6e5af4552",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12072/2025-11-20_AM-RL-XII_Rimegepant_D-1201_TrG.pdf",
+      "sha256": "134ad7ea20163d7c170c4f51ac7192237a3ef22d3db054e3a4d7083624101f63",
+      "pages": 18
+    }
+  }
+}

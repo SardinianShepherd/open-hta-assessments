@@ -1,0 +1,5542 @@
+{
+  "record_id": "DE-GBA-2024-07-15-D-1088",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Locametz",
+    "indication": "Adults with progressive metastatic castration-resistant prostate cancer undergoing PSMA imaging for possible PSMA-targeted therapy",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Locametz",
+    "active_substance": "Gozetotid",
+    "company": "Novartis Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Gozetotid"
+  },
+  "indication": {
+    "population": "Adults with progressive metastatic castration-resistant prostate cancer undergoing PSMA imaging for possible PSMA-targeted therapy",
+    "approved_wording_de": "Dieses Arzneimittel ist ein Diagnostikum. Gozetotid ist nach Radiomarkierung mit Gallium-68 angezeigt für die Detektion von Prostata- spezifischen-Membranantigen-(PSMA-)positiven Läsionen durch Positronenemissions- tomographie (PET) bei Erwachsenen mit Prostatakrebs (PCa) in den folgenden klinischen Situationen: - Primäres Staging von Patienten mit Hochrisiko-PCa vor der initialen kurativen Therapie, - Verdacht auf ein PCa-Rezidiv bei Patienten mit steigendem Spiegel des prostata- spezifischen Antigens (PSA) im Serum nach einer initialen kurativen Therapie, - Identifizierung von Patienten mit einem PSMA-positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist.",
+    "decision_scope_de": "Gozetotid ist nach Radiomarkierung mit Gallium-68 angezeigt für die Detektion von Prostata- spezifischen-Membranantigen-(PSMA-)positiven Läsionen durch Positronenemissions- tomographie (PET) bei Erwachsenen mit Prostatakrebs (PCa) in den folgenden klinischen Situationen: - Identifizierung von Patienten mit einem PSMA-positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Gozetotid (Detektion des PSMA-positiven Prostatakarzinoms (mCRPC), PSMA-abzielende Therapie)",
+    "disease": "Metastatic castration-resistant prostate cancer",
+    "regimen": "Gallium-68 gozetotide PET to identify candidates for PSMA-targeted treatment",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-07-15-D-1088",
+    "decision_date": "2025-01-16",
+    "procedure_start": "2024-07-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7015/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/locametz",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with progressive metastatic castration-resistant prostate cancer undergoing PSMA imaging for possible PSMA-targeted therapy for whom abiraterone with prednisone or prednisolone, enzalutamide or best supportive care is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Abiraterone plus prednisone or prednisolone",
+          "rationale": "Individual choice depends on previous therapy, comorbidity, general condition and BRCA1/2 status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Enzalutamide",
+          "rationale": "Individual choice depends on previous therapy, comorbidity, general condition and BRCA1/2 status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Best supportive care",
+          "rationale": "Individual choice depends on previous therapy, comorbidity, general condition and BRCA1/2 status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                15,
+                16
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The total is for both groups combined. The G-BA also reports a split by PSMA status, which differs from the subgroup definition.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 1870,
+          "high": 2760,
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01",
+            "DE-GBA-2024-07-15-D-1088-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "VISION"
+      ],
+      "lead_trial_ids": [
+        "VISION"
+      ],
+      "lead_trial_basis": "Randomised evidence for imaging followed by treatment in a1.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Imaging effect cannot be separated from subsequent treatment",
+          "Differential non-treatment and missing FACT-P responses"
+        ],
+        "decision_drivers": [
+          "Longer overall survival",
+          "Delayed symptomatic skeletal events",
+          "Later serious adverse events"
+        ],
+        "decision_rationale": "VISION compared adding lutetium-177 vipivotide tetraxetan to androgen deprivation and individualised care after a positive scan. Median survival was 15.3 versus 11.3 months, hazard ratio 0.62 (95% CI 0.52–0.74, p < 0.001). Among patients randomised from 5 March 2019, when the imbalance in treatment initiation was smaller, survival was 14.6 versus 10.5 months, hazard ratio 0.63 (95% CI 0.50–0.78, p < 0.001). The G-BA attributed the effect to the sequence as a whole.\n\nIn the later randomised subset, the first symptomatic pathological fracture, spinal cord compression, tumour-related orthopaedic procedure or radiotherapy for bone pain occurred later with radioligand therapy. The hazard ratio was 0.36 (95% CI 0.23–0.56, p < 0.001). This supported a morbidity benefit. Unequal exclusions prevented interpretation of FACT-P quality of life.\n\nMedian time to a serious adverse event in the subset safety analysis was 18.20 versus 13.34 months, hazard ratio 0.64 (95% CI 0.45–0.91, p = 0.013). The G-BA saw an overall advantage despite specific harms including severe myelosuppression, hazard ratio 2.16 (95% CI 1.11–4.19, p = 0.020).\n\nThe survival and morbidity advantages, supported by the overall safety finding, led to an indication of considerable added benefit. The G-BA judged the survival analysis at low risk of bias despite uncertainties in follow-up for other endpoints.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Survival with the treatment sequence",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Skeletal morbidity",
+            "evidence_paths": [
+              "/trials/0/results/2",
+              "/trials/0/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  13,
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Time to adverse events",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  14,
+                  15
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  15,
+                  16
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15,
+              16
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Hinweis auf einen beträchtlichen Zusatznutzen.",
+        "extent": "considerable",
+        "certainty_grade": "indication",
+        "comparator": "Abiraterone plus prednisone or prednisolone | Enzalutamide | Best supportive care",
+        "comparative_endpoint_status": {
+          "mortality": "Survival benefit",
+          "morbidity": "Delayed symptomatic skeletal events",
+          "health_related_quality_of_life": "No suitable FACT-P data",
+          "adverse_effects": "Overall advantage for serious events, mixed specific harms"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2024-07-15-D-1088-01",
+      "label": "a1",
+      "population_de": "Erwachsene, für die Abirateron in Kombination mit Prednison oder Prednisolon, Enzalutamid oder Best-Supportive-Care die patientenindividuell geeignete Therapie darstellt",
+      "parent_population_de": "Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "agency_comparator_de": "Eine patientenindividuelle Therapie unter Auswahl von - Abirateron in Kombination mit Prednison oder Prednisolon, - Enzalutamid, - Cabazitaxel, - Olaparib, - Best-Supportive-Care, unter Berücksichtigung der Vortherapien, der Komorbidität, des Allgemeinzustandes sowie des BRCA1/2-Mutationsstatus.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Gozetotid gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↑↑",
+          "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+          "statement_de": "Vorteil im Gesamtüberleben.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteil bei dem Endpunkt symptomatisches skelettbezogenes Ereignis.",
+          "statement_de": "Vorteil bei dem Endpunkt symptomatisches skelettbezogenes Ereignis.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↑",
+          "text_de": "Nebenwirkungen ↑ Vorteile in SUEs. Im Detail Vor- und Nachteile in einzelnen spezifischen UEs.",
+          "statement_de": "Vorteile in SUEs. Im Detail Vor- und Nachteile in einzelnen spezifischen UEs.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        25,
+        26,
+        27,
+        31
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with progressive metastatic castration-resistant prostate cancer undergoing PSMA imaging for possible PSMA-targeted therapy for whom cabazitaxel or olaparib is appropriate",
+      "agency_comparators": [
+        {
+          "name": "Cabazitaxel",
+          "rationale": "Individual choice depends on previous therapy, comorbidity, general condition and BRCA1/2 status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                18
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Olaparib",
+          "rationale": "Individual choice depends on previous therapy, comorbidity, general condition and BRCA1/2 status.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                16,
+                18
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "The total is for both groups combined. The G-BA also reports a split by PSMA status, which differs from the subgroup definition.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 1870,
+          "high": 2760,
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01",
+            "DE-GBA-2024-07-15-D-1088-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "VISION"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "VISION used neither cabazitaxel nor olaparib in the individualised treatment arm. The survival result for patients eligible for other options cannot be transferred to this group."
+        ],
+        "decision_drivers": [
+          "Neither required comparator was used."
+        ],
+        "decision_rationale": "VISION used neither cabazitaxel nor olaparib in the individualised treatment arm. The survival result for patients eligible for other options cannot be transferred to this group.\n\nFor this treatment pathway the G-BA found no proven added benefit.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  18
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  16,
+                  18
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16,
+              18
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Cabazitaxel | Olaparib",
+        "comparative_endpoint_status": {
+          "mortality": "No suitable comparative results",
+          "morbidity": "No suitable comparative results",
+          "health_related_quality_of_life": "No suitable comparative results",
+          "adverse_effects": "No suitable comparative results"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 3
+      },
+      "group_id": "DE-GBA-2024-07-15-D-1088-02",
+      "label": "a2",
+      "population_de": "Erwachsene, für die Cabazitaxel oder Olaparib die patientenindividuell geeignete Therapie darstellt",
+      "parent_population_de": "Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "agency_comparator_de": "Eine patientenindividuelle Therapie unter Auswahl von - Abirateron in Kombination mit Prednison oder Prednisolon, - Enzalutamid, - Cabazitaxel, - Olaparib, - Best-Supportive-Care, unter Berücksichtigung der Vortherapien, der Komorbidität, des Allgemeinzustandes sowie des BRCA1/2-Mutationsstatus.",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Gozetotid gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        21,
+        22,
+        23,
+        24,
+        28,
+        29,
+        30
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "VISION",
+      "name": "VISION",
+      "evidence_status": "accepted_direct",
+      "role": "Evidence for the diagnostic and treatment sequence in a1 only. The radioligand was compared after PSMA imaging, so the independent effect of the scan cannot be isolated.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": "Previously treated PSMA-positive metastatic castration-resistant prostate cancer",
+        "data_cutoff": "27 January 2021",
+        "intervention": "Lutetium-177 vipivotide tetraxetan plus androgen deprivation and individualised therapy",
+        "trial_control_arms": [
+          "Androgen deprivation plus individualised therapy"
+        ],
+        "randomised_n": 831,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Radiographic progression-free survival",
+        "Overall survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival",
+          "population": "Full randomised population",
+          "timing": "27 January 2021",
+          "intervention": "Median 15.3 months, 343/551 deaths",
+          "control": "Median 11.3 months, 187/280 deaths",
+          "contrast": "Hazard ratio 0.62 (95% CI 0.52–0.74), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        },
+        {
+          "endpoint": "Overall survival",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019",
+          "timing": "27 January 2021",
+          "intervention": "Median 14.6 months, 240/385 deaths",
+          "control": "Median 10.5 months, 129/196 deaths",
+          "contrast": "Hazard ratio 0.63 (95% CI 0.50–0.78), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                11,
+                12,
+                15
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        },
+        {
+          "endpoint": "Time to first symptomatic skeletal event",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019",
+          "timing": "27 January 2021",
+          "intervention": "60/385 (15.6%)",
+          "control": "34/196 (17.3%)",
+          "contrast": "Hazard ratio 0.36 (95% CI 0.23–0.56), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                13,
+                15
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        },
+        {
+          "endpoint": "Radiographic progression-free survival",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019",
+          "timing": "27 January 2021",
+          "intervention": "Median 8.7 months",
+          "control": "Median 3.5 months",
+          "contrast": "Hazard ratio 0.42 (95% CI 0.32–0.54), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                12,
+                13
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Time to serious adverse event",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019, safety set",
+          "timing": "27 January 2021",
+          "intervention": "18.20 months, 129/366",
+          "control": "13.34 months, 44/167",
+          "contrast": "Hazard ratio 0.64 (95% CI 0.45–0.91), p = 0.013",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        },
+        {
+          "endpoint": "Time to severe myelosuppression",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019, safety set",
+          "timing": "27 January 2021",
+          "intervention": "88/366",
+          "control": "10/167",
+          "contrast": "Hazard ratio 2.16 (95% CI 1.11–4.19), p = 0.020",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14,
+                15
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "FACT-P quality of life",
+          "population": "PSMA-positive VISION participants randomised from 5 March 2019",
+          "timing": "27 January 2021",
+          "intervention": null,
+          "control": null,
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                14
+              ]
+            }
+          ],
+          "limitation": "Large between-arm difference in the share of participants omitted from the analysis.",
+          "group_ids": [
+            "DE-GBA-2024-07-15-D-1088-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34161051/",
+        "publication_title": "Lutetium-177-PSMA-617 for Metastatic Castration-Resistant Prostate Cancer.",
+        "registry_id": "NCT03511664",
+        "registry": "https://clinicaltrials.gov/study/NCT03511664",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-07-15-D-1088-01",
+      "comparator": "Abiraterone plus prednisone or prednisolone | Enzalutamide | Best supportive care",
+      "currency": "EUR",
+      "price_date": "2024-12-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Gallium-68 gozetotide PET to identify candidates for PSMA-targeted treatment",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gozetotid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1100.0,
+            "low": null,
+            "high": null,
+            "value_de": "1 100,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "(177Lu)Lutetiumvipivotidtetraxetan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 110098.8,
+            "low": null,
+            "high": null,
+            "value_de": "110 098,80 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 112482.5,
+            "high": 113536.66,
+            "value_de": "112 482,50 € - 113 536,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Abirateronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1456.96,
+            "low": null,
+            "high": null,
+            "value_de": "1 456,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 113995.31,
+            "high": 115060.96,
+            "value_de": "113 995,31 € - 115 060,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Enzalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 40687.07,
+            "low": null,
+            "high": null,
+            "value_de": "40 687,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 153169.57,
+            "high": 154223.73,
+            "value_de": "153 169,57 € - 154 223,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gozetotid 3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1100.0,
+            "low": null,
+            "high": null,
+            "value_de": "1 100,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 2383.7,
+            "high": 3437.86,
+            "value_de": "2 383,70 €- 3 437,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Abirateronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1456.96,
+            "low": null,
+            "high": null,
+            "value_de": "1 456,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 3896.51,
+            "high": 4962.16,
+            "value_de": "3 896,51 € - 4 962,16 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Enzalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 40687.07,
+            "low": null,
+            "high": null,
+            "value_de": "40 687,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 43070.77,
+            "high": 44124.93,
+            "value_de": "43 070,77 € - 44 124,93 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Abiraterone plus prednisone or prednisolone | Enzalutamide | Best supportive care",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 17,
+            "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Abirateronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1456.96,
+            "low": null,
+            "high": null,
+            "value_de": "1 456,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 18,
+            "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 19,
+            "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 20,
+            "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 2796.51,
+            "high": 3862.16,
+            "value_de": "2 796,51 € - 3 862,16 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 25,
+            "alternative_de": "Enzalutamid + GnRH-Analoga",
+            "label_de": "Enzalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 40687.07,
+            "low": null,
+            "high": null,
+            "value_de": "40 687,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 26,
+            "alternative_de": "Enzalutamid + GnRH-Analoga",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 27,
+            "alternative_de": "Enzalutamid + GnRH-Analoga",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 41970.77,
+            "high": 43024.93,
+            "value_de": "41 970,77 € - 43 024,93 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 31,
+            "alternative_de": "Best-Supportive-Care",
+            "label_de": "Best-Supportive-Care 4",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "patient_specific",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "patientenindividuell unterschiedlich",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2024-07-15-D-1088-02",
+      "comparator": "Cabazitaxel | Olaparib",
+      "currency": "EUR",
+      "price_date": "2024-12-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Gallium-68 gozetotide PET to identify candidates for PSMA-targeted treatment",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gozetotid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1100.0,
+            "low": null,
+            "high": null,
+            "value_de": "1 100,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "(177Lu)Lutetiumvipivotidtetraxetan",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 110098.8,
+            "low": null,
+            "high": null,
+            "value_de": "110 098,80 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 112482.5,
+            "high": 113536.66,
+            "value_de": "112 482,50 € - 113 536,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Abirateronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1456.96,
+            "low": null,
+            "high": null,
+            "value_de": "1 456,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 113995.31,
+            "high": 115060.96,
+            "value_de": "113 995,31 € - 115 060,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Enzalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 40687.07,
+            "low": null,
+            "high": null,
+            "value_de": "40 687,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 153169.57,
+            "high": 154223.73,
+            "value_de": "153 169,57 € - 154 223,73 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gozetotid 3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1100.0,
+            "low": null,
+            "high": null,
+            "value_de": "1 100,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 2383.7,
+            "high": 3437.86,
+            "value_de": "2 383,70 €- 3 437,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Abirateronacetat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 1456.96,
+            "low": null,
+            "high": null,
+            "value_de": "1 456,96 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 14,
+            "alternative_de": "Gozetotid + GnRH-Analoga",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 3896.51,
+            "high": 4962.16,
+            "value_de": "3 896,51 € - 4 962,16 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 15,
+            "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Enzalutamid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 40687.07,
+            "low": null,
+            "high": null,
+            "value_de": "40 687,07 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 16,
+            "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 43070.77,
+            "high": 44124.93,
+            "value_de": "43 070,77 € - 44 124,93 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Cabazitaxel | Olaparib",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 21,
+            "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Cabazitaxel",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 19021.51,
+            "low": null,
+            "high": null,
+            "value_de": "19 021,51 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 22,
+            "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Prednison oder Prednisolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 55.85,
+            "high": 67.34,
+            "value_de": "55,85 € - 67,34 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 23,
+            "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 24,
+            "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 20361.06,
+            "high": 21426.71,
+            "value_de": "20 361,06 € - 21 426,71 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 28,
+            "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+            "label_de": "Olaparib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 58564.51,
+            "low": null,
+            "high": null,
+            "value_de": "58 564,51 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 29,
+            "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+            "label_de": "GnRH-Analoga",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 1283.7,
+            "high": 2337.86,
+            "value_de": "1 283,70 € - 2 337,86 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 30,
+            "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 59848.21,
+            "high": 60902.37,
+            "value_de": "59 848,21 € - 60 902,37 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "Gozetotid",
+      "subheading_de": null,
+      "row_de": "Gozetotid                                1 100,00 €",
+      "row_type": "price_line",
+      "amount": 1100.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 100,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "(177Lu)Lutetiumvipivotidtetraxetan",
+      "subheading_de": null,
+      "row_de": "(177Lu)Lutetiumvipivotidtetraxetan       110 098,80 €",
+      "row_type": "price_line",
+      "amount": 110098.8,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "110 098,80 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                             1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          112 482,50 € - 113 536,66 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 112482.5,
+      "high": 113536.66,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "112 482,50 € - 113 536,66 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+      "label_de": "Abirateronacetat",
+      "subheading_de": null,
+      "row_de": "Abirateronacetat                         1 456,96 €",
+      "row_type": "price_line",
+      "amount": 1456.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 456,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+      "label_de": "Prednison oder Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednison oder Prednisolon               55,85 € - 67,34 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 55.85,
+      "high": 67.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "55,85 € - 67,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          113 995,31 € - 115 060,96 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 113995.31,
+      "high": 115060.96,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "113 995,31 € - 115 060,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "Enzalutamid",
+      "subheading_de": null,
+      "row_de": "Enzalutamid                              40 687,07 €",
+      "row_type": "price_line",
+      "amount": 40687.07,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "40 687,07 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 7
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                          153 169,57 € - 154 223,73 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 153169.57,
+      "high": 154223.73,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "153 169,57 € - 154 223,73 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "Gozetotid 3",
+      "subheading_de": null,
+      "row_de": "Gozetotid 3                                    1 100,00 €",
+      "row_type": "price_line",
+      "amount": 1100.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 100,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 9
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                                   1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 10
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-) Signalwegs",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                 2 383,70 €- 3 437,86 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 2383.7,
+      "high": 3437.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 383,70 €- 3 437,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 11
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga",
+      "label_de": "Abirateronacetat",
+      "subheading_de": null,
+      "row_de": "Abirateronacetat                               1 456,96 €",
+      "row_type": "price_line",
+      "amount": 1456.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 456,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 12
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga",
+      "label_de": "Prednison oder Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednison oder Prednisolon                     55,85 € - 67,34 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 55.85,
+      "high": 67.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "55,85 € - 67,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 13
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                 3 896,51 € - 4 962,16 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 3896.51,
+      "high": 4962.16,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "3 896,51 € - 4 962,16 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 14
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "Enzalutamid",
+      "subheading_de": null,
+      "row_de": "Enzalutamid                                    40 687,07 €",
+      "row_type": "price_line",
+      "amount": 40687.07,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "40 687,07 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 15
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                 43 070,77 € - 44 124,93 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 43070.77,
+      "high": 44124.93,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "43 070,77 € - 44 124,93 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "parent_cost_table_shared_across_subgroups",
+      "line_index": 16
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Abirateronacetat",
+      "subheading_de": null,
+      "row_de": "Abirateronacetat                               1 456,96 €",
+      "row_type": "price_line",
+      "amount": 1456.96,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "1 456,96 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 17
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Prednison oder Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednison oder Prednisolon                     55,85 € - 67,34 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 55.85,
+      "high": 67.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "55,85 € - 67,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 18
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                                   1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 19
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Eine patientenindividuelle Therapie unter Auswahl von Abirateronacetat + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                          2 796,51 € - 3 862,16 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 2796.51,
+      "high": 3862.16,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 796,51 € - 3 862,16 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 20
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Cabazitaxel",
+      "subheading_de": null,
+      "row_de": "Cabazitaxel                                    19 021,51 €",
+      "row_type": "price_line",
+      "amount": 19021.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "19 021,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 21
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Prednison oder Prednisolon",
+      "subheading_de": null,
+      "row_de": "Prednison oder Prednisolon                     55,85 € - 67,34 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 55.85,
+      "high": 67.34,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "55,85 € - 67,34 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 22
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                                   1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 23
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Cabazitaxel + Prednison oder Prednisolon + GnRH-Analoga",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                          20 361,06 € - 21 426,71 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 20361.06,
+      "high": 21426.71,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "20 361,06 € - 21 426,71 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 24
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Enzalutamid + GnRH-Analoga",
+      "label_de": "Enzalutamid",
+      "subheading_de": null,
+      "row_de": "Enzalutamid                                    40 687,07 €",
+      "row_type": "price_line",
+      "amount": 40687.07,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "40 687,07 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 25
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Enzalutamid + GnRH-Analoga",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                                   1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 26
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Enzalutamid + GnRH-Analoga",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           41 970,77 € - 43 024,93 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 41970.77,
+      "high": 43024.93,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "41 970,77 € - 43 024,93 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 27
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+      "label_de": "Olaparib",
+      "subheading_de": null,
+      "row_de": "Olaparib                                         58 564,51 €",
+      "row_type": "price_line",
+      "amount": 58564.51,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "58 564,51 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 28
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+      "label_de": "GnRH-Analoga",
+      "subheading_de": null,
+      "row_de": "GnRH-Analoga                                     1 283,70 € - 2 337,86 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 1283.7,
+      "high": 2337.86,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "1 283,70 € - 2 337,86 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 29
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Olaparib als Monotherapie + GnRH-Analoga",
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           59 848,21 € - 60 902,37 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 59848.21,
+      "high": 60902.37,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "59 848,21 € - 60 902,37 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 30
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Best-Supportive-Care",
+      "label_de": "Best-Supportive-Care 4",
+      "subheading_de": null,
+      "row_de": "Best-Supportive-Care 4                           patientenindividuell unterschiedlich",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "patient_specific",
+      "value_de": "patientenindividuell unterschiedlich",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-12-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 11,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01"
+      ],
+      "group_link_basis": "editorial_mapping_by_group_and_comparator_restriction",
+      "scope_references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2,
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            15,
+            16
+          ]
+        }
+      ],
+      "original_group_ids": [
+        "DE-GBA-2024-07-15-D-1088-01",
+        "DE-GBA-2024-07-15-D-1088-02"
+      ],
+      "line_index": 31
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + (177Lu)Lutetiumvipivotidtetraxetan + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen     531,77 € - 674,62 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 531.77,
+      "high": 674.62,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "531,77 € - 674,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": "Gozetotid + GnRH-Analoga + Abirateronacetat + Prednison oder Prednisolon",
+      "label_de": "zusätzlich notwendige GKV-Leistungen",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen           531,77 € - 674,62 €",
+      "row_type": "additional_service",
+      "amount": null,
+      "low": 531.77,
+      "high": 674.62,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "531,77 € - 674,62 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 10,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Erwachsene mit einem progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC); Diagnostik; Identifizierung von Patienten mit einem Prostata- spezifischen-Membranantigen- (PSMA-)positiven, progredienten, metastasierten, kastrationsresistenten Prostatakarzinom (mCRPC), bei denen eine auf PSMA abzielende Therapie angezeigt ist",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Cabazitaxel       Zuschlag für die Herstellung       100 €       1             17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 23,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der             Dosierung/An-         Dosis/           Verbrauch           Behand-    Jahresdurch-\n Therapie                    wendung               Patient/         nach Wirk-          lungs-     schnitts-\n                                                   Behand-          stärke/             tage/      verbrauch\n                                                   lungstage        Behandlungs-        Patient/   nach Wirk-\n                                                                    tag                 Jahr       stärke\n Zu bewertendes Arzneimittel\n Gozetotid gefolgt von (177Lu)Lutetiumvipivotidtetraxetan in Kombination mit\n Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des Androgenrezeptor-(AR-)\n Signalwegs\n Gozetotid\n Gozetotid                   1,8 – 2,2             154,4            1 x 25 µg Kit       1          1 x 25 µg Kit\n                             MBq/kg KG =           MBq –            (≙ max. 1                      (≙ max.\n                             154,4 – 188,8         188,8            369 MBq)                       1 369 MBq)\n                             MBq                   MBq\n\n\n\n\n4 Bei einem Vergleich gegenüber Best-Supportive-Care sind die Kosten von Best-Supportive-Care auch für das zu bewertende\n Arzneimittel zusätzlich zu berücksichtigen."
+      },
+      {
+        "pdf_page": 24,
+        "table_layout_de": "Bezeichnung der       Dosierung/An-    Dosis/      Verbrauch       Behand-    Jahresdurch-\nTherapie              wendung          Patient/    nach Wirk-      lungs-     schnitts-\n                                       Behand-     stärke/         tage/      verbrauch\n                                       lungstage   Behandlungs-    Patient/   nach Wirk-\n                                                   tag             Jahr       stärke\n(177Lu) Lutetiumvipivotidtetraxetan\n(177Lu) Lutetium-     7 400 MBq        7 400       1 x 7 400       6          6 x 7 400 MBq\nvipivotidtetraxetan                    MBq         MBq\nGnRH-Analoga\nBuserelin             9,45 mg          9,45 mg     1 x 9,45 mg     4,0        4 x 9,45 mg\nDegarelix             80 mg            80 mg       1 x 80 mg       12,0       12 x 80 mg\nGoserelin             10,8 mg          10,8 mg     1 x 10,8 mg     4,0        4 x 10,8 mg\nLeuprorelin           11,25 mg         11,25 mg    1 x 11,25 mg    4,0        4 x 11,25 mg\nTriptorelin           22,5 mg          22,5 mg     1 x 22,5 mg     2,0        2 x 22,5 mg\nEnzalutamid\nEnzalutamid           160 mg           160 mg      4 x 40 mg       365,0      1 460 x 40 mg\nAbirateronacetat + Prednison oder Prednisolon\nAbirateronacetat      1 000 mg         1 000 mg    4 x 250 mg      365,0      1 460 x 250 mg\nPrednison oder        10 mg            10 mg       1 x 10 mg       365,0      365 x 10 mg\nPrednisolon\nGozetotid gefolgt von Androgendeprivationstherapie (ADT) mit oder ohne Inhibition des\nAndrogenrezeptor-(AR-) Signalwegs\nGozetotid             1,8 – 2,2        154,4       1 x 25 µg Kit   1          1 x 25 µg Kit\n                      MBq/kg KG =      MBq –       (≙ max. 1                  (≙ max. 1 369\n                      154,4 – 188,8    188,8       369 MBq)                   MBq)\n                      MBq              MBq\nGnRH-Analoga\nBuserelin             9,45 mg          9,45 mg     1 x 9,45 mg     4,0        4 x 9,45 mg\nDegarelix             80 mg            80 mg       1 x 80 mg       12,0       12 x 80 mg\nGoserelin             10,8 mg          10,8 mg     1 x 10,8 mg     4,0        4 x 10,8 mg\nLeuprorelin           11,25 mg         11,25 mg    1 x 11,25 mg    4,0        4 x 11,25 mg\nTriptorelin           22,5 mg          22,5 mg     1 x 22,5 mg     2,0        2 x 22,5 mg\nEnzalutamid\nEnzalutamid           160 mg           160 mg      4 x 40 mg       365,0      1 460 x 40 mg\nAbirateronacetat + Prednison oder Prednisolon\nAbirateronacetat      1 000 mg         1 000 mg    4 x 250 mg      365,0      1 460 x 250 mg\nPrednison oder        10 mg            10 mg       1 x 10 mg       365,0      365 x 10 mg\nPrednisolon"
+      },
+      {
+        "pdf_page": 25,
+        "table_layout_de": "Bezeichnung der      Dosierung/An-     Dosis/      Verbrauch      Behand-    Jahresdurch-\nTherapie             wendung           Patient/    nach Wirk-     lungs-     schnitts-\n                                       Behand-     stärke/        tage/      verbrauch\n                                       lungstage   Behandlungs-   Patient/   nach Wirk-\n                                                   tag            Jahr       stärke\nZweckmäßige Vergleichstherapie\nEine patientenindividuelle Therapie unter Auswahl von\nAbirateronacetat + Prednison oder Prednisolon + GnRH-Analoga\nAbirateronacetat     1 000 mg          1 000 mg    4 x 250 mg     365,0      1 460 x 250 mg\nPrednison oder       10 mg             10 mg       1 x 10 mg      365,0      365 x 10 mg\nPrednisolon\nGnRH-Analoga\nBuserelin            9,45 mg           9,45 mg     1 x 9,45 mg    4,0        4 x 9,45 mg\nDegarelix            80 mg             80 mg       1 x 80 mg      12,0       12 x 80 mg\nGoserelin            10,8 mg           10,8 mg     1 x 10,8 mg    4,0        4 x 10,8 mg\nLeuprorelin          11,25 mg          11,25 mg    1 x 11,25 mg   4,0        4 x 11,25 mg\nTriptorelin          22,5 mg           22,5 mg     1 x 22,5 mg    2,0        2 x 22,5 mg\nCabazitaxel + Prednison oder Prednisolon + GnRH-Analoga\nCabazitaxel          25 mg/m2 KOF      51,3 mg     1 x 60 mg      17,4       17,4 x 60 mg\n                     = 51,3 mg\nPrednison oder       10 mg             10 mg       1 x 10 mg      365,0      365 x 10 mg\nPrednisolon\nGnRH-Analoga\nBuserelin            9,45 mg           9,45 mg     1 x 9,45 mg    4,0        4 x 9,45 mg\nDegarelix            80 mg             80 mg       1 x 80 mg      12,0       12 x 80 mg\nGoserelin            10,8 mg           10,8 mg     1 x 10,8 mg    4,0        4 x 10,8 mg\nLeuprorelin          11,25 mg          11,25 mg    1 x 11,25 mg   4,0        4 x 11,25 mg\nTriptorelin          22,5 mg           22,5 mg     1 x 22,5 mg    2,0        2 x 22,5 mg\nEnzalutamid + GnRH-Analoga\nEnzalutamid          160 mg            160 mg      4 x 40 mg      365,0      1 460 x 40 mg\nGnRH-Analoga\nBuserelin            9,45 mg           9,45 mg     1 x 9,45 mg    4,0        4 x 9,45 mg\nDegarelix            80 mg             80 mg       1 x 80 mg      12,0       12 x 80 mg\nGoserelin            10,8 mg           10,8 mg     1 x 10,8 mg    4,0        4 x 10,8 mg\nLeuprorelin          11,25 mg          11,25 mg    1 x 11,25 mg   4,0        4 x 11,25 mg\nTriptorelin          22,5 mg           22,5 mg     1 x 22,5 mg    2,0        2 x 22,5 mg"
+      },
+      {
+        "pdf_page": 26,
+        "table_layout_de": " Bezeichnung der        Dosierung/An-        Dosis/       Verbrauch      Behand-      Jahresdurch-\n Therapie               wendung              Patient/     nach Wirk-     lungs-       schnitts-\n                                             Behand-      stärke/        tage/        verbrauch\n                                             lungstage    Behandlungs-   Patient/     nach Wirk-\n                                                          tag            Jahr         stärke\n Olaparib als Monotherapie + GnRH-Analoga\n Olaparib               300 mg               600 mg       4 x 150 mg     365,0        1 460 x 150 mg\n GnRH-Analoga\n Buserelin              9,45 mg              9,45 mg      1 x 9,45 mg    4,0          4 x 9,45 mg\n Degarelix              80 mg                80 mg        1 x 80 mg      12,0         12 x 80 mg\n Goserelin              10,8 mg              10,8 mg      1 x 10,8 mg    4,0          4 x 10,8 mg\n Leuprorelin            11,25 mg             11,25 mg     1 x 11,25 mg   4,0          4 x 11,25 mg\n Triptorelin            22,5 mg              22,5 mg      1 x 22,5 mg    2,0          2 x 22,5 mg\n Best-Supportive-Care\n Best-Supportive-       patientenindividuell unterschiedlich\n Care4"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          23,
+          24,
+          25,
+          26
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-12-15"
+    ],
+    "reasons_medicine_dates": [
+      "2024-12-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-12-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Dezember 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-12-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Dezember 2024) und dem Einheitlichen Bewertungsmaßstab (EBM).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-12-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Dezember 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              27
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              19
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Gozetotid Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "(177Lu)Lutetiumvipivotid- 1 x alle 6 6,0 1 6,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "tetraxetan 3 Wochen GnRH-Analoga",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Buserelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Degarelix kontinuierlich, 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Degarelix kontinuierlich, 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Goserelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Leuprorelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Leuprorelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Triptorelin kontinuierlich, 2,0 1 2,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Triptorelin kontinuierlich, 2,0 1 2,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 6 Monate Enzalutamid",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Enzalutamid kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Abirateronacetat kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "15 Jahren), www.gbe-bund.de ( Lu)Lutetiumvipivotidtetraxetan wird laut Fachinformation bis zu einer Gesamtzahl von maximal 6 Dosen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              20
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Prednison oder Prednisolon kontinuierlich, 365 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Gozetotid Einmalgabe 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Buserelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Degarelix kontinuierlich, 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Degarelix kontinuierlich, 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Goserelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Leuprorelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Leuprorelin kontinuierlich, 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 3 Monate Triptorelin kontinuierlich, 2,0 1 2,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Triptorelin kontinuierlich, 2,0 1 2,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 6 Monate Enzalutamid",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Enzalutamid kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Abirateronacetat kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Prednison oder Prednisolon kontinuierlich, 365 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Abirateronacetat kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Prednison oder Prednisolon kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              21
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9,
+          10,
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          19,
+          20
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1101-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D002",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a1) Erwachsene, für die Abirateron in Kombination mit Prednison oder Prednisolon,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D003",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↑↑",
+            "text_de": "Mortalität ↑↑ Vorteil im Gesamtüberleben.",
+            "statement_de": "Vorteil im Gesamtüberleben.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteil bei dem Endpunkt symptomatisches skelettbezogenes Ereignis.",
+            "statement_de": "Vorteil bei dem Endpunkt symptomatisches skelettbezogenes Ereignis.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↑",
+            "text_de": "Nebenwirkungen ↑ Vorteile in SUEs. Im Detail Vor- und Nachteile in einzelnen spezifischen UEs.",
+            "statement_de": "Vorteile in SUEs. Im Detail Vor- und Nachteile in einzelnen spezifischen UEs.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D004",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie VISION:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D005",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1101-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Schmerz (BPI-SF)",
+          "(BPI-SF Item 3)e",
+          "EQ-5D-VASf Keine geeigneten Daten vorhanden."
+        ],
+        "availability_statements_de": [
+          "Stärkster Schmerz Keine geeigneten Daten vorhanden.",
+          "Beeinträchtigung Keine geeigneten Daten vorhanden.",
+          "EQ-5D-VASf Keine geeigneten Daten vorhanden."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1101-D007",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "FACT-Pg"
+        ],
+        "availability_statements_de": [
+          "Keine geeigneten Daten vorhanden."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungenh",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse (ergänzend dargestellt)",
+            "line": 45,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1101-D009",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D010",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2024-07-15-D-1088-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a2) Erwachsene, für die Cabazitaxel oder Olaparib die patientenindividuell geeignete",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D011",
+        "group_label": "a2",
+        "group_id": "DE-GBA-2024-07-15-D-1088-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Rückenmarks- kompression",
+        "arm_columns": [
+          {
+            "N": 385,
+            "events": 7,
+            "percent": 1.8,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 196,
+            "events": 12,
+            "percent": 6.1,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.14,
+          "ci95": [
+            0.05,
+            0.38
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 48,
+            "last_line": 49,
+            "text_de": "    Rückenmarks-            385           n. e.           196          n. e.          0,14 [0,05; 0,38];\n    kompression                          7 (1,8)                      12 (6,1)             <0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 26,
+            "last_line": 35,
+            "text_de": "  Endpunkt                  (177Lu) Lutetiumvipivotid-              ADT +              Intervention vs.\n                                tetraxetan + ADT +           patientenindividuelle        Kontrolle\n                              patientenindividuelle                Therapie\n                                     Therapie\n                              N     Mediane Zeit bis       N      Mediane Zeit bis           HR\n                                    zum Ereignis in               zum Ereignis in         [95 %-KI]\n                                       Monaten                       Monaten               p-Werta\n                                       [95 %-KI]                     [95 %-KI]            Absolute\n                                     Patienten mit                 Patienten mit       Differenz (AD)b\n                                     Ereignis n (%)                Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D006",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "morbidity"
+      },
+      {
+        "endpoint_de": "Schwerwiegende unerwünschte Ereignisse (SUEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 129,
+            "percent": 35.2,
+            "median_cell_de": "18,20 [n. b.; n. b.]"
+          },
+          {
+            "N": 167,
+            "events": 44,
+            "percent": 26.3,
+            "median_cell_de": "13,34 [n. b.; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.64,
+          "ci95": [
+            0.45,
+            0.91
+          ],
+          "p_value": 0.013,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 48,
+            "last_line": 50,
+            "text_de": "  Schwerwiegende unerwünschte Ereignisse (SUEs)\n                        366         18,20 [n. b.; n. b.]   167          13,34 [n. b.; n. b.]   0,64 [0,45; 0,91];\n                                        129 (35,2)                          44 (26,3)                0,013"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 187,
+            "percent": 51.1,
+            "median_cell_de": "8,08 [6,77; 11,5]"
+          },
+          {
+            "N": 167,
+            "events": 59,
+            "percent": 35.3,
+            "median_cell_de": "6,05 [n. b.; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.79,
+          "ci95": [
+            0.58,
+            1.07
+          ],
+          "p_value": 0.121,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 6,
+            "last_line": 8,
+            "text_de": "  Schwere unerwünschte Ereignisse (CTCAE-Grad 3 oder 4)\n                        366       8,08 [6,77; 11,5]       167       6,05 [n. b.; n. b.]     0,79 [0,58; 1,07];\n                                     187 (51,1)                         59 (35,3)                 0,121"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Therapieabbrüche aufgrund von unerwünschten Ereignissen",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 63,
+            "percent": 17.2,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 167,
+            "events": 14,
+            "percent": 8.4,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.98,
+          "ci95": [
+            0.54,
+            1.77
+          ],
+          "p_value": 0.94,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 9,
+            "last_line": 11,
+            "text_de": "  Therapieabbrüche aufgrund von unerwünschten Ereignissen\n                        366             n. e.             167             n. e.             0,98 [0,54; 1,77];\n                                      63 (17,2)                          14 (8,4)                 0,940"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Myelosuppression (SMQi, schwere UEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 88,
+            "percent": 24.0,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 167,
+            "events": 10,
+            "percent": 6.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.16,
+          "ci95": [
+            1.11,
+            4.19
+          ],
+          "p_value": 0.02,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 13,
+            "last_line": 15,
+            "text_de": "  Myelosuppression 366                  n. e.             167             n. e.                    2,16\n  (SMQi, schwere                      88 (24,0)                          10 (6,0)             [1,11; 4,19];\n  UEs)                                                                                            0,020"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Mundtrockenheit (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 140,
+            "percent": 38.3,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 167,
+            "events": 1,
+            "percent": 0.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 51.27,
+          "ci95": [
+            7.17,
+            366.89
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 16,
+            "last_line": 18,
+            "text_de": "  Mundtrockenheit       366             n. e.             167             n. e.                   51,27\n  (PT, UEs)                           140 (38,3)                         1 (0,6)             [7,17; 366,89];\n                                                                                                 <0,001"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Akutes Nierenversagen (SMQ, SUEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 4,
+            "percent": 1.1,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 167,
+            "events": 5,
+            "percent": 3.0,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 0.18,
+          "ci95": [
+            0.05,
+            0.74
+          ],
+          "p_value": 0.009,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 19,
+            "last_line": 21,
+            "text_de": "  Akutes                366              n. e.            167             n. e.                   0,18\n  Nierenversagen                        4 (1,1)                          5 (3,0)              [0,05; 0,74];\n  (SMQ, SUEs)                                                                                     0,009"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Erkrankungen des Gastrointestinal- trakts (SOC, UEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 277,
+            "percent": 75.7,
+            "median_cell_de": "1,97 [1,71; 2,56]"
+          },
+          {
+            "N": 167,
+            "events": 59,
+            "percent": 35.3,
+            "median_cell_de": "6,47 [n. b.; n. b.]"
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 2.04,
+          "ci95": [
+            1.54,
+            2.7
+          ],
+          "p_value": 0.001,
+          "p_operator": "<"
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 22,
+            "last_line": 24,
+            "text_de": "  Erkrankungen des      366       1,97 [1,71; 2,56]       167       6,47 [n. b.; n. b.]     2,04 [1,54; 2,70];\n  Gastrointestinal-                  277 (75,7)                         59 (35,3)                < 0,001\n  trakts (SOC, UEs)                                                                          AD: 4,5 Monate"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Harnwegsinfek- tion (PT, UEs)",
+        "arm_columns": [
+          {
+            "N": 366,
+            "events": 45,
+            "percent": 12.3,
+            "median_cell_de": "n. e."
+          },
+          {
+            "N": 167,
+            "events": 1,
+            "percent": 0.6,
+            "median_cell_de": "n. e."
+          }
+        ],
+        "effect": {
+          "measure": "hazard_ratio",
+          "estimate": 11.53,
+          "ci95": [
+            1.58,
+            84.1
+          ],
+          "p_value": 0.002,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 7,
+            "first_line": 25,
+            "last_line": 27,
+            "text_de": "  Harnwegsinfek-        366             n. e.             167             n. e.                   11,53\n  tion (PT, UEs)                      45 (12,3)                          1 (0,6)              [1,58; 84,10];\n                                                                                                  0,002"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 36,
+            "last_line": 44,
+            "text_de": "  Endpunkt                (177Lu) Lutetiumvipivotid-       ADT + patientenindividuelle            Intervention vs.\n                              tetraxetan + ADT +                    Therapie                         Kontrolle\n                            patientenindividuelle\n                                   Therapie\n                          N     Mediane Zeit bis zum           N      Mediane Zeit bis zum              HR\n                                Ereignis in Monaten                   Ereignis in Monaten            [95 %-KI]\n                                     [95 %-KI]                             [95 %-KI]                  p-Werta\n                                   Patienten mit                         Patienten mit\n                                   Ereignis n (%)                        Ereignis n (%)"
+          }
+        ],
+        "section_id": "1101-D008",
+        "group_label": "a1",
+        "group_id": "DE-GBA-2024-07-15-D-1088-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1101-D006",
+        "group_label": "a1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 14,
+        "mention_de": "Schmerz (BPI-SF)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D006",
+        "group_label": "a1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 16,
+        "mention_de": "(BPI-SF Item 3)e",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D006",
+        "group_label": "a1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 21,
+        "mention_de": "EQ-5D-VASf Keine geeigneten Daten vorhanden.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1101-D007",
+        "group_label": "a1",
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 32,
+        "mention_de": "FACT-Pg",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1101/",
+      "sha256": "ba6e5ca13f2ced915df1bae9f005c2edd424f0f6509ef6c85fa11a0f39b8f043"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7015/2025-01-16_AM-RL-XII_Gozetotid_D-1088_BAnz.pdf",
+      "sha256": "7b9d865fbbafcd3e9f45bb49cfff15cd2f091a83b145fd7eaada728afd86b5fc",
+      "pages": 12
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11125/2025-01-16_AM-RL-XII_Gozetotid_D-1088_TrG.pdf",
+      "sha256": "69181be5ee24aa6bba735118cba9a5a65063524eafff25454ba658a5c8b9fd45",
+      "pages": 33
+    }
+  }
+}

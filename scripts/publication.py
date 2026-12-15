@@ -15,7 +15,7 @@ from inconsistencies import validate
 # Keep assessment data, official labels, source links and corrected numbers. Raw
 # PDF page dumps, reviewer scratch work and intermediate extracts stay private.
 PUBLIC_FIELDS = """
-record_id schema_version method_revision review_status checked_on summary
+record_id schema_version method_revision review_status checked_on summary population_estimates_by_variant
 product indication assessment eligibility patient_groups trials additional_evidence
 economic_evidence cost_lines service_rows reported_consumption pricing cost_period
 reimbursement decision_results trial_source_variants clinical_amendments

@@ -1,0 +1,1729 @@
+{
+  "record_id": "DE-GBA-2025-05-01-D-1193",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Hetronifly",
+    "indication": "Adults with previously untreated extensive-stage small cell lung cancer",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Hetronifly",
+    "active_substance": "Serplulimab",
+    "company": "Accord Healthcare GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Serplulimab"
+  },
+  "indication": {
+    "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+    "approved_wording_de": "Hetronifly in Kombination mit Carboplatin und Etoposid ist für die Erstlinienbehandlung erwachsener Patienten mit kleinzelligem Bronchialkarzinom im fortgeschrittenen Stadium (ES-SCLC) indiziert.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Serplulimab (kleinzelliges Lungenkarzinom, in Kombination mit Carboplatin und Etoposid, Erstlinie)",
+    "disease": "Extensive-stage small cell lung cancer",
+    "regimen": "Serplulimab plus carboplatin and etoposide",
+    "biomarker": null,
+    "stage": "Extensive stage",
+    "prior_therapy_condition": "First line"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-01-D-1193",
+    "decision_date": "2025-10-16",
+    "procedure_start": "2025-05-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7474/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/hetronifly",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 3210,
+        "high": 7719,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ASTRUM-005",
+        "IMpower133"
+      ],
+      "lead_trial_ids": [
+        "ASTRUM-005",
+        "IMpower133"
+      ],
+      "lead_trial_basis": "The two phase III trials supplied both sides of the accepted adjusted indirect comparison.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Uncertainty inherent to an indirect comparison",
+          "Different safety windows and discordant discontinuation frequencies in placebo arms",
+          "No usable symptom or quality-of-life comparison"
+        ],
+        "decision_drivers": [
+          "Orphan-drug benefit established by law",
+          "Inconclusive indirect survival comparison",
+          "No reliable safety advantage or disadvantage"
+        ],
+        "decision_rationale": "The G-BA compared serplulimab with atezolizumab indirectly through the placebo plus carboplatin and etoposide arms of ASTRUM-005 and IMpower133. It accepted the pooled global and Chinese IMpower133 populations despite differences between trials in ancestry and smoking history. Each immunotherapy was added to the same chemotherapy backbone.\n\nAt the June 2022 ASTRUM-005 analysis, 223/389 (57.3%) patients receiving serplulimab and 140/196 (71.4%) receiving placebo had died. The G-BA aligned follow-up with the January 2019 global and July 2019 Chinese IMpower133 analyses. The resulting comparison with atezolizumab was inconclusive for overall survival (hazard ratio 0.78, 95% CI 0.58–1.04, p = 0.10).\n\nThe safety comparison used the earlier April 2018 global IMpower133 cut. Time to first serious adverse event showed no clear difference (hazard ratio 0.76, 95% CI 0.50–1.15, p = 0.20). Unequal exposure and collection up to 90 versus 30 days after treatment precluded a risk comparison for grade 3–4 events. The significant indirect difference in stopping at least one component for toxicity used only global IMpower133 data against ASTRUM-005. Divergent placebo-arm event rates made it unreliable. The EQ-5D health rating lacked sufficient reliability and EORTC QLQ-C30 methods differed between trials.\n\nAuthorisation established added benefit under the orphan-drug provisions. With no conclusive survival or safety difference and substantial uncertainty from indirect evidence, the G-BA found a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Common control",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/1",
+              "/additional_evidence"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Indirect survival comparison",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/1/results/0",
+              "/additional_evidence/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Safety and patient reports",
+            "evidence_paths": [
+              "/additional_evidence/safety/0",
+              "/additional_evidence/safety/1",
+              "/additional_evidence/patient_reported_outcomes/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht-quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No significant or clinically relevant difference",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No significant or clinically relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2025-05-01-D-1193-01",
+      "label": "a",
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Serplulimab:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ASTRUM-005",
+      "name": "ASTRUM-005",
+      "evidence_status": "accepted_indirect",
+      "role": "Randomised serplulimab comparison against the common chemotherapy control for the Bucher analysis.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "data_cutoff": "13 June 2022",
+        "intervention": "Serplulimab plus carboplatin and etoposide",
+        "trial_control_arms": [
+          "Placebo plus carboplatin and etoposide"
+        ],
+        "randomised_n": 585,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival, direct comparison with placebo plus chemotherapy",
+          "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+          "timing": "13 June 2022",
+          "intervention": "223/389 (57.3%), median 15.8 months",
+          "control": "140/196 (71.4%), median 11.1 months",
+          "contrast": "hazard ratio 0.62 (95% CI 0.50–0.76), p < 0.001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-01-D-1193-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36166026/",
+        "publication_title": "Effect of First-Line Serplulimab vs Placebo Added to Chemotherapy on Survival in Patients With Extensive-Stage Small Cell Lung Cancer: The ASTRUM-005 Randomized Clinical Trial.",
+        "registry_id": "NCT04063163",
+        "registry": "https://clinicaltrials.gov/study/NCT04063163",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "IMpower133",
+      "name": "IMpower133",
+      "evidence_status": "accepted_indirect",
+      "role": "Randomised atezolizumab comparison against the common chemotherapy control for the Bucher analysis.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "data_cutoff": "24 January 2019 for global survival, 24 April 2018 for global safety, 31 July 2019 for the China cohort",
+        "intervention": "Atezolizumab plus carboplatin and etoposide",
+        "trial_control_arms": [
+          "Placebo plus carboplatin and etoposide"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Overall survival, direct comparison with placebo plus chemotherapy",
+          "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+          "timing": "24 January 2019 global and 31 July 2019 China",
+          "intervention": "183/258 (70.9%)",
+          "control": "201/255 (78.8%)",
+          "contrast": "hazard ratio 0.79 (95% CI 0.65–0.97), p < 0.03",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2025-05-01-D-1193-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/30280641/",
+        "publication_title": "First-Line Atezolizumab plus Chemotherapy in Extensive-Stage Small-Cell Lung Cancer.",
+        "registry_id": "NCT02763579",
+        "registry": "https://clinicaltrials.gov/study/NCT02763579",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Adjusted indirect Bucher comparison of serplulimab versus atezolizumab with carboplatin and etoposide in each regimen. No separate appropriate comparator was designated under the orphan pathway.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          2,
+          3,
+          5,
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "results": [
+      {
+        "endpoint": "Overall survival",
+        "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "timing": "ASTRUM-005 on 13 June 2022, IMpower133 global on 24 January 2019 and China on 31 July 2019",
+        "intervention": "Serplulimab plus carboplatin and etoposide",
+        "control": "Atezolizumab plus carboplatin and etoposide",
+        "contrast": "hazard ratio 0.78 (95% CI 0.58–1.04), p = 0.10",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2025-05-01-D-1193-01"
+        ]
+      }
+    ],
+    "safety": [
+      {
+        "endpoint": "Time to first serious adverse event",
+        "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "timing": "ASTRUM-005 on 13 June 2022, IMpower133 global on 24 April 2018 and China on 31 July 2019",
+        "intervention": "Serplulimab plus carboplatin and etoposide",
+        "control": "Atezolizumab plus carboplatin and etoposide",
+        "contrast": "hazard ratio 0.76 (95% CI 0.50–1.15), p = 0.20",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2025-05-01-D-1193-01"
+        ]
+      },
+      {
+        "endpoint": "Discontinuation of at least one component due to adverse events",
+        "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "timing": "ASTRUM-005 on 13 June 2022 and global IMpower133 on 24 April 2018",
+        "intervention": "Serplulimab plus carboplatin and etoposide",
+        "control": "Atezolizumab plus carboplatin and etoposide",
+        "contrast": "Statistically significant indirect result judged too unreliable for inference",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2025-05-01-D-1193-01"
+        ]
+      }
+    ],
+    "patient_reported_outcomes": [
+      {
+        "endpoint": "EQ-5D visual analogue scale and EORTC QLQ-C30",
+        "population": "Adults with previously untreated extensive-stage small cell lung cancer",
+        "timing": "Indirect comparison",
+        "intervention": null,
+        "control": null,
+        "contrast": "Insufficient reliability for health status and incompatible collection and analysis of quality-of-life data",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2025-05-01-D-1193-01"
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-05-01-D-1193-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Serplulimab plus carboplatin and etoposide",
+        "amount": null,
+        "low": 100738.64,
+        "high": 103112.54,
+        "headline_line_index": 3,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Serplulimab",
+            "label_de": "Serplulimab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 92126.74,
+            "low": null,
+            "high": null,
+            "value_de": "92 126,74 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Carboplatin",
+            "label_de": "Carboplatin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 5620.68,
+            "low": null,
+            "high": null,
+            "value_de": "5 620,68 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Etoposid",
+            "label_de": "Etoposid",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 2991.22,
+            "high": 5365.12,
+            "value_de": "2 991,22 € - 5 365,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": null,
+            "label_de": "Gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 100738.64,
+            "high": 103112.54,
+            "value_de": "100 738,64 € - 103 112,54 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Serplulimab",
+      "label_de": "Serplulimab",
+      "subheading_de": null,
+      "row_de": "Serplulimab                                       92 126,74 €",
+      "row_type": "price_line",
+      "amount": 92126.74,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "92 126,74 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Carboplatin",
+      "label_de": "Carboplatin",
+      "subheading_de": null,
+      "row_de": "Carboplatin                                       5 620,68 €",
+      "row_type": "price_line",
+      "amount": 5620.68,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "5 620,68 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": "Etoposid",
+      "label_de": "Etoposid",
+      "subheading_de": null,
+      "row_de": "Etoposid                                          2 991,22 € - 5 365,12 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 2991.22,
+      "high": 5365.12,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "2 991,22 € - 5 365,12 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": "Gesamt",
+      "subheading_de": null,
+      "row_de": "Gesamt                                           100 738,64 € - 103 112,54 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 100738.64,
+      "high": 103112.54,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "100 738,64 € - 103 112,54 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1193-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Serplulimab       Zuschlag für die      100 €            1                  17,4           1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Carboplatin       Zuschlag für die    100 €              1                  13,0           1 300 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 37,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Etoposid          Zuschlag für die    100 €              3                  13,0           3 900 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 42,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC); Erstlinie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "zytostatikahaltigen                                       17,4           5 220 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 44,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder"
+      },
+      {
+        "pdf_page": 9,
+        "table_layout_de": " Komorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\n berücksichtigt.\n Bei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF) der\n erwachsenen Patientinnen und Patienten wurden die durchschnittlichen Körpermaße aus der\n amtlichen Repräsentativstatistik „Mikrozensus 2021 – Körpermaße der Bevölkerung“\n zugrunde gelegt (durchschnittliche Körpergröße: 1,72 m, durchschnittliches Körpergewicht:\n 77,7 kg). Hieraus berechnet sich eine Körperoberfläche von 1,91 m² (Berechnung nach Du Bois\n 1916)2.\n\n Das Dosierungsschema der Kombinationspartner Etoposid und Carboplatin beruht auf den\n jeweilig zugrunde liegenden Fachinformationen. Dementsprechend wird Carboplatin in einer\n Dosis von 400 mg/m2 im 28 Tage-Zyklus und Etoposid in einer Dosis von 100 mg/m2 –\n 120 mg/m2 an den Tagen 1, 3 und 5 eines 21- oder 28 Tage-Zyklus verabreicht.\n\n Erwachsene mit kleinzelligem Lungenkarzinom im fortgeschrittenen Stadium (ES-SCLC);\n Erstlinie\n\n     Bezeichnung der      Dosierung/      Dosis/       Verbrauch        Behand-        Jahresdurchschnit\n     Therapie             Anwendung       Patientin    nach             lungstage/     tsverbrauch nach\n                                          bzw.         Wirkstärke/      Patientin      Wirkstärke\n                                          Patient/     Behandlungs      bzw.\n                                          Behand-      tag              Patient/\n                                          lungstage                     Jahr\n\n     Zu bewertendes Arzneimittel\n                           4,5 mg/kg\n     Serplulimab                           349,7 mg      4 x 100 mg         17,4         69,6 x 100 mg\n                           = 349,7 mg\n                           400 mg/m2                    2 x 450 mg                      26,0 x 450 mg\n     Carboplatin                            764 mg                         13,0\n                            = 764 mg\n                                                                                        78,0 x 100 mg\n                                                                                            oder\n                                                                                       104,4 x 100 mg\n                           100 mg/m2                    2 x 100 mg\n                            = 191 mg       191 mg             –            39,0                –\n     Etoposid                   –            –          1 x 200 mg         oder         39,0 x 200 mg\n                           120 mg/m2      229,2 mg      + 1 x 50 mg        52,2         + 39,0 x 50 mg\n                           = 229,2 mg                                                        oder\n                                                                                        52,2 x 200 mg\n                                                                                        + 52,2 x 50 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2025). Für die Berechnung der Therapiekosten wird in der Regel",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patientin bzw. Patient/Jahr“, Zeitintervalle",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Die dargestellten Jahrestherapiekosten beziehen sich auf das erste Behandlungsjahr.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Serplulimab 1 x alle 21 Tage 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Carboplatin 1 x alle 28 Tage 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Etoposid eines 21- oder 28- 13,0 - 17,4 3 39,0 - 52,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Dosis von 400 mg/m2 im 28 Tage-Zyklus und Etoposid in einer Dosis von 100 mg/m2 – 120 mg/m2 an den Tagen 1, 3 und 5 eines 21- oder 28 Tage-Zyklus verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "120 mg/m2 an den Tagen 1, 3 und 5 eines 21- oder 28 Tage-Zyklus verabreicht.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 9",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1206-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1206-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1206-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Adjustierter indirekter Vergleich nach Bucher aus den Studien ASTRUM-005 und IMpower133",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1206-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1206-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "Allgemeiner Gesundheitszustand mittels EQ-5D-VAS"
+        ],
+        "availability_statements_de": [
+          "Brückenkomparator: Keine verwertbaren Datenh"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1206-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "EORTC QLQ-C30"
+        ],
+        "availability_statements_de": [
+          "Brückenkomparator: Keine verwertbaren Dateni"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1206-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Serplulimab + CE vs. Keine verwertbaren Datenl"
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1206-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1193-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Verwendete Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1206-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 32,
+        "mention_de": "Allgemeiner Gesundheitszustand mittels EQ-5D-VAS",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1206-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 8,
+        "mention_de": "EORTC QLQ-C30",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [
+    {
+      "source": "decision",
+      "page": 3,
+      "anchor": "Studie IMpower133: Serplulimab + Carboplatin + Etoposid"
+    },
+    {
+      "source": "decision",
+      "page": 6,
+      "anchor": "Atezolizumab + CE vs. Placebo + CE"
+    },
+    {
+      "source": "reasons",
+      "page": 4,
+      "anchor": "Atezolizumab in Kombination mit Carboplatin und Etoposid (IMpower133)"
+    },
+    {
+      "source": "reasons",
+      "page": 7,
+      "anchor": "IMpower133 (Atezolizumab + Chemotherapie vs. Chemotherapie)"
+    }
+  ],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-05-01-D-1193-trial",
+      "status": "documented",
+      "category": "clinical",
+      "issue": "IMpower133 trial arm labels differ between source passages",
+      "note": "Decision p. 3 labels IMpower133 as serplulimab in the heading. The table rows and reasons pp. 4–5 identify atezolizumab. Decision p. 7 footnote r also says IMpower244 before identifying the global IMpower133 cohort. The summary follows the trial descriptions and endpoint rows.",
+      "handling": "Retain the study description and the cited variants. Do not join studies on an inconsistent identifier alone.",
+      "field_paths": [
+        "/trial_source_variants",
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep both passages for verification.",
+      "previous_field_paths": [
+        "/trial_source_variants",
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Study identification or design",
+      "input_sha256": "5a5c7d7dbaa36c1e79463c618e65bf7233667b66c57bce563672fe272ab1e336"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2025-05-01-D-1193-trial"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1206/",
+      "sha256": "d33b4aff799b3907040ed404f7910ee02a465051bfe160996e9b34450261f4df"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7474/2025-10-16_AM-RL-XII_Serplulimab_D-1193_BAnz.pdf",
+      "sha256": "ee841b418e8f1046eb23d5c5ed5932e44b41fcf1d3e93c54d51e571db2a0e791",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11976/2025-10-16_AM-RL-XII_Serplulimab_D-1193_TrG.pdf",
+      "sha256": "b9200d078cb56a4480bd2590208d847c229c511f48beae55356432d4b2c54122",
+      "pages": 15
+    }
+  }
+}

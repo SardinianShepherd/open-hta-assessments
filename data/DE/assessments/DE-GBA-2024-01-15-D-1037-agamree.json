@@ -1,0 +1,1514 @@
+{
+  "record_id": "DE-GBA-2024-01-15-D-1037",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Agamree",
+    "indication": "Patients aged 4 years or older with Duchenne muscular dystrophy",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Agamree",
+    "active_substance": "Vamorolon",
+    "company": "Santhera Pharmaceuticals GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Vamorolon"
+  },
+  "indication": {
+    "population": "Patients aged 4 years or older with Duchenne muscular dystrophy",
+    "approved_wording_de": "Agamree wird angewendet für die Behandlung von Duchenne-Muskeldystrophie (DMD) bei Patienten ab 4 Jahren.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Vamorolon (Duchenne-Muskeldystrophie, ≥ 4 Jahren)",
+    "disease": "Duchenne muscular dystrophy",
+    "regimen": "Vamorolone",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-01-15-D-1037",
+    "decision_date": "2024-07-04",
+    "procedure_start": "2024-01-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6703/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/agamree",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged 4 years or older with Duchenne muscular dystrophy",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 740,
+        "high": 3670,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "VB15-004 (VISION-DMD)",
+        "FOR-DMD"
+      ],
+      "lead_trial_ids": [
+        "VB15-004 (VISION-DMD)"
+      ],
+      "lead_trial_basis": "Direct randomised comparison with prednisone at week 24.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Only 24 weeks of comparison",
+          "Baseline growth imbalances",
+          "Unclear study bias",
+          "Insufficient details for long-term indirect comparison"
+        ],
+        "decision_drivers": [
+          "No significant motor function differences",
+          "Clinical importance of growth differences unclear"
+        ],
+        "decision_rationale": "The G-BA used the first 24 weeks of VISION-DMD in ambulant boys aged 4 to under 7. It selected vamorolone 6 mg/kg daily against prednisone 0.75 mg/kg daily because glucocorticoids were usual care for most patients. The longer-term indirect comparison with FOR-DMD lacked essential details about confounders, endpoint definitions and comparability.\n\nTime to stand from supine decreased by 0.89 seconds in 30 boys receiving vamorolone and by 1.24 seconds in 31 receiving prednisone at week 24 (adjusted mean difference 0.36 seconds, 95% CI −0.63 to 1.34, p = 0.48). The G-BA preferred elapsed time because velocity distorted changes at the extremes. Six-minute walk distance increased by 24.1 versus 43.3 metres (adjusted difference −19.14 metres, 95% CI −44.78 to 6.51, p = 0.14). Neither these measures nor times to cover 10 metres or climb four steps showed a significant difference. Quality of life was not collected.\n\nNo deaths or serious events occurred. Grade 3 or higher events and discontinuations for adverse events each affected 0/28 versus 1/31. At week 24, adjusted differences in age- and sex-standardised z-scores favoured vamorolone for height (0.22, 95% CI 0.05–0.39, p = 0.013) but showed greater weight gain (0.27, 95% CI 0.05–0.48, p = 0.018). Short follow-up and baseline imbalances left the clinical importance uncertain.\n\nOrphan authorisation established added benefit by law. With unclear risk of bias and no outcome establishing its magnitude, the G-BA found a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Choice of active control",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "driver",
+            "topic": "Motor function",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/results/2",
+              "/trials/0/results/3",
+              "/trials/0/results/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Growth and adverse events",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/safety/0",
+              "/trials/0/safety/1",
+              "/trials/0/safety/2",
+              "/trials/0/safety/3",
+              "/trials/0/safety/4"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No deaths",
+          "morbidity": "No significant or clinically relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No significant or clinically relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2024-01-15-D-1037-01",
+      "label": "a",
+      "population_de": "Patienten ab einem Alter von 4 Jahren mit Duchenne-Muskeldystrophie",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Vamorolon:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+          "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0
+      ],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "VB15-004 (VISION-DMD)",
+      "name": "VB15-004 (VISION-DMD)",
+      "evidence_status": "accepted_direct",
+      "role": "Phase IIb. The G-BA used the licensed dose against prednisone during the first 24 weeks. After a four-week transition all arms received vamorolone.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Ambulant boys aged 4 to under 7 with Duchenne muscular dystrophy, weighing over 13 to 39.9 kg and able to stand from supine unaided in under 10 seconds",
+        "data_cutoff": null,
+        "intervention": "Vamorolone 6 or 2 mg/kg daily",
+        "trial_control_arms": [
+          "Prednisone 0.75 mg/kg daily",
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Deaths",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "None",
+          "control": "None",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in seconds to stand from supine",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "−0.89 seconds (30 participants)",
+          "control": "−1.24 seconds (31 participants)",
+          "contrast": "least-squares mean difference 0.36 seconds (95% CI −0.63 to 1.34), p = 0.48",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in distance walked in six minutes",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "24.1 m (30 participants)",
+          "control": "43.3 m (31 participants)",
+          "contrast": "least-squares mean difference −19.14 m (95% CI −44.78 to 6.51), p = 0.14",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in time to walk or run 10 m",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "−0.79 seconds (28 participants)",
+          "control": "−0.96 seconds (31 participants)",
+          "contrast": "least-squares mean difference 0.17 seconds (95% CI −0.35 to 0.69), p = 0.527",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in time to climb four steps",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "−1.15 seconds",
+          "control": "−1.23 seconds",
+          "contrast": "least-squares mean difference 0.08 seconds (95% CI −0.71 to 0.87), p = 0.843",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Serious adverse events",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "0/28",
+          "control": "0/31",
+          "contrast": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Grade 3 or higher adverse events",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "0/28",
+          "control": "1/31 (3.2%)",
+          "contrast": "risk ratio 0.37 (95% CI 0.02–8.68), p = 0.54",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Discontinuation due to adverse events",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "0/28",
+          "control": "1/31 (3.2%)",
+          "contrast": "risk ratio 0.37 (95% CI 0.02–8.68), p = 0.54",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in height z-score",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "0.51 (28 participants)",
+          "control": "0.40 (30 participants)",
+          "contrast": "least-squares mean difference 0.22 (95% CI 0.05–0.39), p = 0.013",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        },
+        {
+          "endpoint": "Change in weight z-score",
+          "population": "Boys aged 4 to under 7 in the licensed-dose vamorolone and prednisone arms",
+          "timing": "First treatment phase through week 24",
+          "intervention": "0.59 (27 participants)",
+          "control": "0.33 (30 participants)",
+          "contrast": "least-squares mean difference 0.27 (95% CI 0.05–0.48), p = 0.018",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-01-15-D-1037-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36036925/",
+        "publication_title": "Efficacy and Safety of Vamorolone vs Placebo and Prednisone Among Boys With Duchenne Muscular Dystrophy: A Randomized Clinical Trial.",
+        "registry_id": "NCT03439670",
+        "registry": "https://clinicaltrials.gov/study/NCT03439670",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "FOR-DMD",
+      "name": "FOR-DMD",
+      "evidence_status": "excluded",
+      "role": "The proposed long-term indirect comparison lacked adequate details on confounders, outcome definitions and propensity score overlap.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": "Steroid-naive boys aged 4–7 with Duchenne muscular dystrophy",
+        "data_cutoff": null,
+        "intervention": null,
+        "trial_control_arms": [
+          "Prednisone 0.75 mg/kg daily and deflazacort 0.9 mg/kg daily were used for the proposed comparison"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": null,
+        "registry": null,
+        "verification_access": null,
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-01-15-D-1037-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2024-06-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Vamorolone",
+        "amount": null,
+        "low": 21063.45,
+        "high": 140423.02,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Vamorolon",
+            "label_de": "Vamorolon",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 21063.45,
+            "high": 140423.02,
+            "value_de": "21 063,45 € - 140 423,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12,
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patienten ab einem Alter von 4 Jahren mit Duchenne-Muskeldystrophie",
+      "alternative_de": "Vamorolon",
+      "label_de": "Vamorolon",
+      "subheading_de": null,
+      "row_de": "Vamorolon                                          21 063,45 € - 140 423,02 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 21063.45,
+      "high": 140423.02,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "21 063,45 € - 140 423,02 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-06-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 6,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-01-15-D-1037-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Patienten ab einem Alter von 4 Jahren mit Duchenne-Muskeldystrophie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "line": 54,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 6
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der      Dosierung/       Dosis/       Verbrauch nach      Behand-        Jahresdurchsc\n Therapie             Anwendung        Patientin    Wirkstärke/         lungstage/     hnitts-\n                                       bzw.         Behandlungstag      Patientin      verbrauch\n                                       Patient/                         bzw.           nach\n                                       Behand-                          Patient/       Wirkstärke\n                                       lungstage                        Jahr\n\n Zu bewertendes Arzneimittel\n Patienten im Alter von 4 Jahren/ Körpergewicht bis zu 40 kg\n                       36 mg = 0,9\n                                       1 x 0,9 ml\n                           ml -                       1 x 0,9 ml –            365,0     365 x 0,9 ml -\n Vamorolon                                  -\n                       108 mg = 2,7                   1 x 2,7 ml                        365 x 2,7 ml\n                                       1 x 2,7 ml\n                           ml\n Patienten mit einem Körpergewicht über 40 kg\n                      80 mg = 2 ml\n                           -           1 x 2 ml -      1 x 2 ml -             365,0     365 x 2 ml -\n Vamorolon\n                      240 mg = 6       1 x 6 ml        1 x 6 ml                         365 x 6 ml\n                      ml"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-06-15"
+    ],
+    "reasons_medicine_dates": [
+      "2024-06-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-06-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juni 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-06-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juni 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-06-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juni 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patienten ab einem Alter von 4 Jahren mit Duchenne-Muskeldystrophie Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "ab 15 Jahren), www.gbe-bund.de 11",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Vamorolon 1 x täglich 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patienten im Alter von 4 Jahren/ Körpergewicht bis zu 40 kg 36 mg = 0,9",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patienten ab einem Alter von 4 Jahren mit Duchenne Muskeldystrophie Bezeichnung der Therapie Packungs- Kosten Rabatt Rabatt Kosten nach",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12,
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1050-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1050-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Kein für die Nutzenbewertung relevanter Unterschied.",
+            "statement_de": "Kein für die Nutzenbewertung relevanter Unterschied.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1050-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie VB15-004: RCT; Vergleich Vamorolon (6,0mg/kg/tgl.) gegenüber Prednison",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1050-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1050-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1050-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1050-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "und 2 Personen (6,4%) im Kontrollarm „Prednison 0,75mg/kg/tgl.“ konnten keine Angaben zu den fehlenden"
+        ],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 40,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1050-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "Abkürzungen:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse (CTCAE-Grad ≥ 3)",
+        "arm_columns": [
+          {
+            "N": 28,
+            "events": 0,
+            "percent": 0.0
+          },
+          {
+            "N": 31,
+            "events": 1,
+            "percent": 3.2
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.37,
+          "ci95": [
+            0.02,
+            8.68
+          ],
+          "p_value": 0.54,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 4,
+            "first_line": 44,
+            "last_line": 45,
+            "text_de": "  Schwere unerwünschte Ereignisse        28            0 (0,0)     31             1 (3,2) 0,37 [0,02; 8,68]\n  (CTCAE-Grad ≥ 3)                                                                                     0,54"
+          }
+        ],
+        "header": [
+          {
+            "page": 4,
+            "first_line": 31,
+            "last_line": 37,
+            "text_de": "  Endpunkt                                     Vamorolon                 Prednison            Vamorolon\n  MedDRA-Systemorganklassen;                                                                 vs. Prednison\n      Preferred Terms\n                                         N8)     Patientinnen      N8)     Patientinnen      RR [95%-KI]9)\n                                                und Patienten             und Patienten       p-Wert10)\n                                                mit Ereignis n            mit Ereignis n\n                                                      (%)                       (%)"
+          }
+        ],
+        "section_id": "1050-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-01-15-D-1037-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-01-15-D-1037-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 5 footnote 5 identifies only modified intention-to-treat data for the 10 m test. Reasons p. 6 describes subsequent intention-to-treat analyses. The draft uses the published decision counts.",
+      "handling": "Keep the endpoint-specific denominators. Separate the randomised, treated and evaluable populations and avoid back-calculating missing counts.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Analysis population and denominators",
+      "input_sha256": "88af2c0be52f5602a1e79ee5699292fef33fda7dfb65270faf9f44ca27b3abfc"
+    },
+    {
+      "id": "DE-GBA-2024-01-15-D-1037-E02",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 5 gives height changes of 0.51 and 0.40 but a modelled difference of 0.22. The published values are retained for review.",
+      "handling": "Keep the published figures in context and retain the stated omissions. Do not reconstruct a missing estimate or replace an agency value with arithmetic.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Reported counts, percentages or differences",
+      "input_sha256": "88af2c0be52f5602a1e79ee5699292fef33fda7dfb65270faf9f44ca27b3abfc"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2024-01-15-D-1037-E01",
+      "DE-GBA-2024-01-15-D-1037-E02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1050/",
+      "sha256": "0a590f203d69795f3d6ae840f16bd748323786217040f90b34e44d98979ec58f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6703/2024-07-04_AM-RL-XII_Vamorolon_D-1037_BAnz.pdf",
+      "sha256": "e8dc3fc5d58716e34b34d6dbb4269ed9dfbf7aa33d9571cdbc2e053e3c104283",
+      "pages": 7
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10615/2024-07-04_AM-RL-XII_Vamorolon_D-1037_TrG.pdf",
+      "sha256": "788d3bb6b1abee8343fa71025d952335b476da3b323157b3f5d1dcfdf92e6d7f",
+      "pages": 18
+    }
+  }
+}

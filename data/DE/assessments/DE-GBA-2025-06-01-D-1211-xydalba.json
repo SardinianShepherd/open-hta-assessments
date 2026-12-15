@@ -1,0 +1,669 @@
+{
+  "record_id": "DE-GBA-2025-06-01-D-1211",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Xydalba",
+    "indication": "Infants from birth to under 3 months with acute bacterial skin and skin structure infections",
+    "patient_groups": 1,
+    "added_benefit": null,
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Xydalba",
+    "active_substance": "Dalbavancin",
+    "company": "Advanz Pharma Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Dalbavancin"
+  },
+  "indication": {
+    "population": "Infants from birth to under 3 months with acute bacterial skin and skin structure infections",
+    "approved_wording_de": "Xydalba ist für die Behandlung von akuten bakteriellen Haut- und Weichgewebeinfektionen (ABSSSI) bei Erwachsenen und pädiatrischen Patienten ab der Geburt indiziert.",
+    "decision_scope_de": "Xydalba ist für die Behandlung von akuten bakteriellen Haut- und Weichgewebeinfektionen (ABSSSI) bei pädiatrischen Patienten ab der Geburt bis unter 3 Monaten indiziert.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Dalbavancin (Neues Anwendungsgebiet: akute bakterielle Haut- und Weichgewebeinfektionen (ABSSSI), ab Geburt bis < 3 Monate)",
+    "disease": "Acute bacterial skin and skin structure infections",
+    "regimen": "Dalbavancin",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-06-01-D-1211",
+    "decision_date": "2025-11-20",
+    "procedure_start": "2025-06-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7534/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "reserve_antibiotic",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/xydalba",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Infants from birth to under 3 months with acute bacterial skin and skin structure infections",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 16,
+        "high": 38,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      "trial_ids": [],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "The statutory pathway does not assess magnitude or therapeutic significance."
+        ],
+        "decision_drivers": [
+          "Statutory recognition under the reserve antibiotic exemption"
+        ],
+        "decision_rationale": "On 20 April 2023 the G-BA exempted dalbavancin from submitting the usual comparative evidence under section 35a(1c) of SGB V because it is a reserve antibiotic. The G-BA restricted use to patients with limited treatment options and confirmed or, exceptionally, strongly suspected methicillin-resistant Staphylococcus aureus (MRSA) infection.\n\nFor infants from birth to under 3 months with these infections, added benefit is deemed established by law. The G-BA did not quantify its extent or assess its therapeutic significance.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Reserve antibiotic exemption",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              3,
+              4,
+              5
+            ]
+          },
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Der Zusatznutzen gilt als belegt.",
+        "extent": null,
+        "certainty_grade": null,
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Statutory exemption",
+          "morbidity": "Statutory exemption",
+          "health_related_quality_of_life": "Statutory exemption",
+          "adverse_effects": "Statutory exemption"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_not_assessed"
+      },
+      "group_id": "DE-GBA-2025-06-01-D-1211-01",
+      "label": "a",
+      "population_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebeinfektionen (ABSSSI)",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Zusatznutzen von Dalbavancin:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-06-01-D-1211-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-09-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Dalbavancin",
+        "amount": 917.22,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Dalbavancin",
+            "label_de": "Dalbavancin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 917.22,
+            "low": null,
+            "high": null,
+            "value_de": "917,22 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebe- infektionen (ABSSSI)",
+      "alternative_de": "Dalbavancin",
+      "label_de": "Dalbavancin",
+      "subheading_de": null,
+      "row_de": "Dalbavancin                                       917,22 €",
+      "row_type": "price_line",
+      "amount": 917.22,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "917,22 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-09-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-01-D-1211-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebe- infektionen (ABSSSI)",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebe- infektionen (ABSSSI)",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Dalbavancin      Zuschlag für die Herstellung       39 €          1             1              39 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 27,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 8,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der     Dosierung/      Dosis/ Patientin   Verbrauch     Behand-     Jahresdurch-\n Therapie            Anwendung       bzw. Patient/      nach          lungs-      schnitts-\n                                     Behandlungstage    Wirkstärke/   tage/       verbrauch\n                                                        Behand-       Patien-     nach\n                                                        lungstag      tin bzw.    Wirkstärke\n                                                                      Patient/\n                                                                      Jahr\n\n Zu bewertendes Arzneimittel\n                    Geburt bis < 3\n                    Monate:\nDalbavancin         22,5 mg/kg     77,9 mg – 117,5 mg 1 x 500 mg          1,0       1 x 500 mg\n                    = 77,9 mg –\n                    117,5 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-09-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-09-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-09-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. September 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-09-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. September 2025). Für die Berechnung der Therapiekosten wird in der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-09-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. September 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebe- infektionen (ABSSSI)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "herangezogen. Die Anwendung von Dalbavancin ist auf eine Anwendung begrenzt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "im Alter von zwei Monaten (als Annäherung zu < 3 Monaten).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder ab Geburt bis < 3 Monaten mit einer akuten bakteriellen Haut- und Weichgewebe- infektionen (ABSSSI)",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Dalbavancin Einzeldosis 1 1 1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1229-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-06-01-D-1211-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "1. Ausmaß des Zusatznutzens und Aussagekraft der Nachweise",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1229/",
+      "sha256": "84082b7a4640563baf4e0d1076ea6dd1e8ab1e42f6a7243fb4e2defc3f5da64f"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7534/2025-11-20_AM-RL-XII_Dalbavancin_D-1211_BAnz.pdf",
+      "sha256": "1ddae04500a4bba6a42d5ee746c6ed2f2cbadeb0b52dc197e294c8b59320e806",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12073/2025-11-20_AM-RL-XII_Dalbavancin_D-1211_TrG.pdf",
+      "sha256": "52497ad1907448e3edb56bf01e514462497ee3eba8ef97c0501c9e4800564db6",
+      "pages": 14
+    }
+  }
+}

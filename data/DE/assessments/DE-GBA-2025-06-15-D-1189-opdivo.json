@@ -1,0 +1,1802 @@
+{
+  "record_id": "DE-GBA-2025-06-15-D-1189",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Opdivo",
+    "indication": "Adults starting first-line treatment for unresectable or metastatic colorectal cancer with mismatch repair deficiency (dMMR) or high microsatellite instability (MSI-H)",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Opdivo",
+    "active_substance": "Nivolumab",
+    "company": "Bristol-Myers Squibb GmbH & Co. KGaA",
+    "metadata_source": "procedure",
+    "active_substance_de": "Nivolumab"
+  },
+  "indication": {
+    "population": "Adults starting first-line treatment for unresectable or metastatic colorectal cancer with mismatch repair deficiency (dMMR) or high microsatellite instability (MSI-H)",
+    "approved_wording_de": "Opdivo ist in Kombination mit Ipilimumab zur Behandlung des Kolorektalkarzinoms mit Mismatch-Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität bei Erwachsenen in den folgenden Fällen indiziert: – Erstlinientherapie des nicht resezierbaren oder metastasierten Kolorektalkarzinoms",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Nivolumab (Neues Anwendungsgebiet: Kolorektalkarzinom mit MSI-H oder mit dMMR, Erstlinie, Kombination mit Ipilimumab)",
+    "disease": "Colorectal cancer",
+    "regimen": "Nivolumab plus ipilimumab",
+    "biomarker": "dMMR or MSI-H",
+    "stage": "Unresectable or metastatic",
+    "prior_therapy_condition": "First line"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-06-15-D-1189",
+    "decision_date": "2025-12-18",
+    "procedure_start": "2025-06-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/7596/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/opdivo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults starting first-line treatment for unresectable or metastatic colorectal cancer with mismatch repair deficiency (dMMR) or high microsatellite instability (MSI-H)",
+      "agency_comparators": [
+        {
+          "name": "Pembrolizumab monotherapy",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8,
+                9,
+                10
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 560,
+        "high": 1800,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "CA209-8HW",
+        "KEYNOTE 177"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No pembrolizumab arm in CA209-8HW.",
+          "KEYNOTE 177 lacked central retesting and used different local tests."
+        ],
+        "decision_drivers": [
+          "Indirect survival comparison too sensitive to differences in biomarker ascertainment"
+        ],
+        "decision_rationale": "CA209-8HW did not compare nivolumab plus ipilimumab with pembrolizumab. During consultation the manufacturer submitted an adjusted indirect comparison using investigator-selected chemotherapy as the common control. It linked 202 combination recipients and 101 controls in the first-line subset of CA209-8HW to 153 pembrolizumab recipients and 154 controls in KEYNOTE 177.\n\nCentral testing confirmed the local dMMR or MSI-H result in 171/202 and 84/101 patients in CA209-8HW. Survival patterns suggested that confirmation status could modify the treatment effect. KEYNOTE 177 used different local tests and no central confirmation. The G-BA could not establish that the two populations were sufficiently similar for the marginally significant survival finding to be reliable.\n\nOverall survival was central to the decision and other patient-relevant evidence was limited. The G-BA rejected the indirect comparison as a whole and found no proven added benefit over pembrolizumab.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Biomarker testing",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/1",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8,
+              9,
+              10
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Pembrolizumab monotherapy",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-06-15-D-1189-01",
+      "label": "a",
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "agency_comparator_de": "– Pembrolizumab als Monotherapie",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Nivolumab in Kombination mit Ipilimumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "CA209-8HW",
+      "name": "CA209-8HW",
+      "evidence_status": "excluded",
+      "role": "No direct comparison with pembrolizumab. The first-line subset entered an unsuitable indirect comparison.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Adults with metastatic or recurrent unresectable colorectal cancer with locally determined dMMR or MSI-H. The indirect comparison used the first-line subset (202 versus 101).",
+        "data_cutoff": "12 October 2023 (dossier) and 30 April 2025 (interim overall survival in the consultation)",
+        "intervention": "Nivolumab plus ipilimumab (354)",
+        "trial_control_arms": [
+          "Nivolumab alone (353)",
+          "Investigator choice of mFOLFOX6 or FOLFIRI, with or without bevacizumab or cetuximab (132)"
+        ],
+        "randomised_n": 839,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival versus chemotherapy in the first line and versus nivolumab regardless of previous therapy"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/39874977/",
+        "publication_title": "Nivolumab plus ipilimumab versus nivolumab in microsatellite instability-high metastatic colorectal cancer (CheckMate 8HW): a randomised, open-label, phase 3 trial.",
+        "registry_id": "NCT04008030",
+        "registry": "https://clinicaltrials.gov/study/NCT04008030",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "KEYNOTE 177",
+      "name": "KEYNOTE 177",
+      "evidence_status": "excluded",
+      "role": "Pembrolizumab side of the rejected indirect comparison. Local biomarker results lacked central confirmation.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Adults with MSI-H or dMMR metastatic colorectal cancer and no systemic treatment for metastatic disease",
+        "data_cutoff": "19 February 2021 for survival and 19 February 2020 for harms",
+        "intervention": "Pembrolizumab (153)",
+        "trial_control_arms": [
+          "Investigator choice of mFOLFOX6 or FOLFIRI, with or without bevacizumab or cetuximab (154)"
+        ],
+        "randomised_n": 307,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall survival",
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            9,
+            10
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/35427471/",
+        "publication_title": "Pembrolizumab versus chemotherapy for microsatellite instability-high or mismatch repair-deficient metastatic colorectal cancer (KEYNOTE-177): final analysis of a randomised, open-label, phase 3 study.",
+        "registry_id": "NCT02563002",
+        "registry": "https://clinicaltrials.gov/study/NCT02563002",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-06-15-D-1189-01",
+      "comparator": "Pembrolizumab monotherapy",
+      "currency": "EUR",
+      "price_date": "2025-10-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Nivolumab plus ipilimumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 11626.4,
+            "low": null,
+            "high": null,
+            "value_de": "11 626,40 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+            "label_de": "Ipilimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 26331.84,
+            "low": null,
+            "high": null,
+            "value_de": "26 331,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+            "label_de": "Initiale Behandlung: gesamt",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 37958.24,
+            "low": null,
+            "high": null,
+            "value_de": "37 958,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": "Folgebehandlung",
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 58132.0,
+            "low": null,
+            "high": null,
+            "value_de": "58 132,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+            "label_de": "Initiale Behandlung + Folgebehandlung:",
+            "subheading_de": null,
+            "period_de": "Folgebehandlung",
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 96090.24,
+            "low": null,
+            "high": null,
+            "value_de": "96 090,24 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "gesamt",
+            "label_de": "Nivolumab",
+            "subheading_de": null,
+            "period_de": "Zweites Behandlungsjahr",
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 75571.6,
+            "low": null,
+            "high": null,
+            "value_de": "75 571,60 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Pembrolizumab monotherapy",
+        "amount": 81438.79,
+        "low": null,
+        "high": null,
+        "headline_line_index": 6,
+        "options": [
+          {
+            "line_index": 6,
+            "alternative_de": "Pembrolizumab",
+            "label_de": "Pembrolizumab",
+            "subheading_de": null,
+            "period_de": "Erstes Behandlungsjahr und Folgejahre",
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 81438.79,
+            "low": null,
+            "high": null,
+            "value_de": "81 438,79 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "Annual table. Keep the specified treatment periods and phases separate. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                        11 626,40 €",
+      "row_type": "price_line",
+      "amount": 11626.4,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 626,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+      "label_de": "Ipilimumab",
+      "subheading_de": null,
+      "row_de": "Ipilimumab                                       26 331,84 €",
+      "row_type": "price_line",
+      "amount": 26331.84,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "26 331,84 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+      "label_de": "Initiale Behandlung: gesamt",
+      "subheading_de": null,
+      "row_de": "Initiale Behandlung: gesamt                              37 958,24 €",
+      "row_type": "price_line",
+      "amount": 37958.24,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "37 958,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 27,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                        58 132,00 €",
+      "row_type": "price_line",
+      "amount": 58132.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "58 132,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Folgebehandlung",
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Erstes Behandlungsjahr Initiale Behandlung",
+      "label_de": "Initiale Behandlung + Folgebehandlung:",
+      "subheading_de": null,
+      "row_de": "Initiale Behandlung + Folgebehandlung:                   96 090,24 €",
+      "row_type": "price_line",
+      "amount": 96090.24,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "96 090,24 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Folgebehandlung",
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "gesamt",
+      "label_de": "Nivolumab",
+      "subheading_de": null,
+      "row_de": "Nivolumab                                        75 571,60 €",
+      "row_type": "price_line",
+      "amount": 75571.6,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "75 571,60 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Zweites Behandlungsjahr",
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": "Pembrolizumab",
+      "label_de": "Pembrolizumab",
+      "subheading_de": null,
+      "row_de": "Pembrolizumab                                    81 438,79 €",
+      "row_type": "price_line",
+      "amount": 81438.79,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "81 438,79 €",
+      "unit": "per_patient_per_year",
+      "period_de": "Erstes Behandlungsjahr und Folgejahre",
+      "price_date": "2025-10-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2025-06-15-D-1189-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab              Zuschlag für die        100 €   1         14 – 24      1 400 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 17,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung bei                                        2 400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 18,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ipilimumab             Zuschlag für die        100 €   1         4            400 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Nivolumab              Zuschlag für die        100 €   1         13 - 26      1 300 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 29,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung bei                                        2 600 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 30,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Pembrolizumab Zuschlag für die                 100 €   1         8,7 – 17,4   870 € -",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 38,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit nicht resezierbarem oder metastasiertem Kolorektalkarzinom mit Mismatch- Reparatur-Defizienz oder hoher Mikrosatelliteninstabilität; Erstlinientherapie",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Herstellung bei                                                 1 740 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 13,
+        "table_layout_de": "Verbrauch:\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2021 – Körpermaße der Bevölkerung“ zugrunde gelegt (durchschnittliche\nKörpergröße: 1,72 m, durchschnittliches Körpergewicht: 77,7 kg). 3\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\n\n    Bezeichnung der Dosierung/         Dosis/          Verbrauch         Behand-        Jahresdurchs\n    Therapie        Anwendung          Patientin       nach              lungstage/     chnitts-\n                                       bzw.            Wirkstärke/       Patientin      verbrauch\n                                       Patient/        Behandlungs-      bzw.           nach\n                                       Behand-         tag               Patient/       Wirkstärke\n                                       lungstage                         Jahr\n\n    Zu bewertendes Arzneimittel\n    Erstes Behandlungsjahr\n    Initiale Behandlung\n    Nivolumab             240 mg         240 mg          2 x 120 mg            4          8 x 120 mg\n    Ipilimumab         1 mg/kg KG        77,7 mg           2 x 50 mg           4          8 x 50 mg\n\n3\n Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide\nGeschlechter, ab 15 Jahren: https://www.gbe-bund.de/gbe/"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": " Bezeichnung der Dosierung/       Dosis/        Verbrauch       Behand-      Jahresdurchs\n Therapie        Anwendung        Patientin     nach            lungstage/   chnitts-\n                                  bzw.          Wirkstärke/     Patientin    verbrauch\n                                  Patient/      Behandlungs-    bzw.         nach\n                                  Behand-       tag             Patient/     Wirkstärke\n                                  lungstage                     Jahr\n Folgebehandlung\n                      240 mg        240 mg       2 x 120 mg         20        40 x 120 mg\n Nivolumab         oder\n                      480 mg        480 mg       4 x 120 mg         10        40 x 120 mg\n Zweites Behandlungsjahr\n                      240 mg        240 mg       2 x 120 mg         26        52 x 120 mg\n Nivolumab         oder\n                      480 mg        480 mg       4 x 120 mg         13        52 x 120 mg\n\n Zweckmäßige Vergleichstherapie\n Erstes Behandlungsjahr und Folgejahre\n                      200 mg        200 mg       2 x 100 mg        17,4        34,8 x 100\n                                                                                  mg\n Pembrolizumab     oder\n                      400 mg        400 mg       4 x 100 mg         8,7        34,8 x 100\n                                                                                  mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-10-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-10-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-10-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Oktober 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-10-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Oktober 2025). Für die Berechnung der Therapiekosten wird vorliegend",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-10-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Oktober 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading_with_multiple_periods",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr Initiale Behandlung",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Zweites Behandlungsjahr Nivolumab 75 571,60 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year",
+          "subsequent_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr und Folgejahre Pembrolizumab 81 438,79 €",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr Nivolumab Zuschlag für die 100 € 1 14 – 24 1 400 € -",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Zweites Behandlungsjahr Nivolumab Zuschlag für die 100 € 1 13 - 26 1 300 € -",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year",
+          "subsequent_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr und Folgejahre Pembrolizumab Zuschlag für die 100 € 1 8,7 – 17,4 870 € -",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die Behandlung mit Nivolumab ist gemäß Fachinformation auf maximal 24 Monate begrenzt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Behandlungsdauer Bezeichnung der Behandlungs- Anzahl Behandlungs- Behandlungs-",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr Initiale Behandlung",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 21-Tage- 4 1 4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 14-Tage- 20 1 20",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 28-Tage- 10 1 10",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Zweites Behandlungsjahr 1 x pro 14-Tage- 26 1 26",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 14-Tage- 26 1 26",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 28-Tage- 13 1 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year",
+          "subsequent_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr und Folgejahre 1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 21-Tage- 17,4 1 17,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x pro 42-Tage- 8,7 1 8,7",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr Initiale Behandlung",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren: https://www.gbe-bund.de/gbe/ 13",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Zweites Behandlungsjahr 240 mg 240 mg 2 x 120 mg 26 52 x 120 mg",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "first_year",
+          "subsequent_year"
+        ],
+        "anchor_de": "Erstes Behandlungsjahr und Folgejahre 200 mg 200 mg 2 x 100 mg 17,4 34,8 x 100",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13,
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": true,
+    "includes_subsequent_year_text": true,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1170-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-06-15-D-1189-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1170-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-06-15-D-1189-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2025-06-15-D-1189-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Study name or treatment assignment",
+      "note": "The opening study description on reasons p. 7 repeats nivolumab as its own partner. The explicit allocation on the same page and decision p. 2 identify ipilimumab.",
+      "handling": "Use the explicit allocation and decision naming ipilimumab. Preserve the repeated name in the audit note.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Keep the cited wording and estimates under review. Verify the original passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 1,
+      "action": "audit",
+      "scope": "Treatment name in the introductory sentence",
+      "input_sha256": "f7bbad6e245cbbb4f00d3b2983531682b6039a69d17ff377d11a404045243d58"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1170/",
+      "sha256": "8d175aed07a9a93ad749a8c17e977108c246e5b4f195ad069592a6be8e3c70d9"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7596/2025-12-18_AM-RL-XII_Nivolumab_D-1189_BAnz.pdf",
+      "sha256": "5e4c975006ea9a70debe1ed572be660872a180686a426923758f66c73cb31546",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12195/2025-12-18_AM-RL-XII_Nivolumab_D-1189_TrG.pdf",
+      "sha256": "ef234166a912e6fc1c47e04759ad248e6587b262eb6e6f158ce6a770f1ca574e",
+      "pages": 20
+    }
+  }
+}

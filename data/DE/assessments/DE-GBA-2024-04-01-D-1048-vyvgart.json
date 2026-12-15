@@ -1,0 +1,1321 @@
+{
+  "record_id": "DE-GBA-2024-04-01-D-1048",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Vyvgart",
+    "indication": "Adults with anti-acetylcholine receptor antibody-positive generalised myasthenia gravis eligible for an addition to standard treatment",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Vyvgart",
+    "active_substance": "Efgartigimod alfa",
+    "company": "Argenx Germany GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Efgartigimod alfa"
+  },
+  "indication": {
+    "population": "Adults with anti-acetylcholine receptor antibody-positive generalised myasthenia gravis eligible for an addition to standard treatment",
+    "approved_wording_de": "Vyvgart wird zusätzlich zur Standardtherapie zur Behandlung von erwachsenen Patienten mit generalisierter Myasthenia gravis (gMG) angewendet, die Anti-Acetylcholin-Rezeptor (AChR)-Antikörper positiv sind.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Efgartigimod alfa (Neubewertung Orphan > 30 Mio: Myasthenia gravis, AChR-Antikörper+)",
+    "disease": "Generalised myasthenia gravis",
+    "regimen": "Efgartigimod alfa added to standard treatment",
+    "biomarker": "Anti-acetylcholine receptor antibody positive",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-04-01-D-1048",
+    "decision_date": "2024-09-19",
+    "procedure_start": "2024-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6795/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/vyvgart",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with anti-acetylcholine receptor antibody-positive generalised myasthenia gravis eligible for an addition to standard treatment",
+      "agency_comparators": [
+        {
+          "name": "Eculizumab for refractory disease only",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Ravulizumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9,
+                10,
+                11
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 6300,
+        "high": 19000,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ADAPT",
+        "CHAMPION",
+        "REGAIN"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Response-driven treatment cycles with early transfer to an extension",
+          "Different definitions of refractory disease and different age at onset"
+        ],
+        "decision_drivers": [
+          "No direct comparison",
+          "Incompatible assessment times and study populations"
+        ],
+        "decision_rationale": "There was no direct comparison with ravulizumab or with eculizumab for refractory disease. Two adjusted indirect comparisons used placebo to link ADAPT to CHAMPION and REGAIN. ADAPT assessed activities of daily living on the MG-ADL scale after a first treatment cycle. Both comparator trials assessed change at week 26 on fixed dosing schedules.\n\nADAPT used response-dependent cycles. Participants requiring another cycle after day 127 had to transfer early to the single-arm extension ADAPT+. Median observation in each ADAPT arm was 142 days (20.3 weeks), compared with 26 weeks in the other trials. The timing mattered because response could fluctuate between cycles.\n\nThe ADAPT refractory subgroup did not reproduce the REGAIN criteria for duration of prior immunosuppression. CHAMPION predominantly enrolled people with onset after age 50, while ADAPT included early and late onset. Use of rescue treatment also differed.\n\nThe G-BA rejected both indirect comparisons. In this reassessment after the orphan-drug sales threshold was exceeded, it found no proven added benefit of efgartigimod alfa as an addition to standard care.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Timing and response",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "limitation",
+            "topic": "Population comparability",
+            "evidence_paths": [
+              "/trials/0",
+              "/trials/1",
+              "/trials/2"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  11,
+                  12
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9,
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Eculizumab for refractory disease only | Ravulizumab",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2024-04-01-D-1048-01",
+      "label": "a",
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "agency_comparator_de": "Eculizumab (für refraktäre Patientinnen und Patienten) oder Ravulizumab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Efgartigimod alfa gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ADAPT",
+      "name": "ADAPT",
+      "evidence_status": "excluded",
+      "role": "Efgartigimod arm of two indirect comparisons. Early transfer to ADAPT+ shortened follow-up.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "MGFA class II–IV with MG-ADL ≥5 and more than half of the score from non-ocular symptoms despite stable standard treatment. Of 167 enrolled, only the anti-AChR-positive subgroup was relevant.",
+        "data_cutoff": null,
+        "intervention": "Efgartigimod alfa added to standard treatment in one to three cycles (65 antibody-positive participants)",
+        "trial_control_arms": [
+          "Placebo plus standard therapy (64 antibody-positive participants)"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Reduction in MG-ADL after the first cycle relative to cycle start"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            8,
+            10,
+            11
+          ]
+        }
+      ],
+      "enrolled_n": 167,
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34146511/",
+        "publication_title": "Safety, efficacy, and tolerability of efgartigimod in patients with generalised myasthenia gravis (ADAPT): a multicentre, randomised, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT03669588",
+        "registry": "https://clinicaltrials.gov/study/NCT03669588",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CHAMPION",
+      "name": "CHAMPION",
+      "evidence_status": "excluded",
+      "role": "Fixed 26-week ravulizumab comparison with a different age-at-onset profile from ADAPT.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with anti-AChR-positive disease, MGFA class II–IV and MG-ADL ≥6",
+        "data_cutoff": null,
+        "intervention": "Ravulizumab with maintenance every eight weeks",
+        "trial_control_arms": [
+          "Placebo, with existing standard treatment as applicable in both arms"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change from baseline in MG-ADL at week 26"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "enrolled_n": 175,
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36852670/",
+        "publication_title": "Ravulizumab for the treatment of myasthenia gravis.",
+        "registry_id": "NCT03920293",
+        "registry": "https://clinicaltrials.gov/study/NCT03920293",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "REGAIN",
+      "name": "REGAIN",
+      "evidence_status": "excluded",
+      "role": "Refractory eligibility criteria were incompletely reproduced in ADAPT.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with refractory anti-AChR-positive disease, MGFA class II–IV and MG-ADL ≥6",
+        "data_cutoff": null,
+        "intervention": "Eculizumab with maintenance every two weeks",
+        "trial_control_arms": [
+          "Placebo, with existing standard treatment as applicable in both arms"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Change from baseline in MG-ADL at week 26"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            7,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "enrolled_n": 126,
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/29066163/",
+        "publication_title": "Safety and efficacy of eculizumab in anti-acetylcholine receptor antibody-positive refractory generalised myasthenia gravis (REGAIN): a phase 3, randomised, double-blind, placebo-controlled, multicentre study.",
+        "registry_id": "NCT01997229",
+        "registry": "https://clinicaltrials.gov/study/NCT01997229",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-04-01-D-1048-01",
+      "comparator": "Eculizumab for refractory disease only | Ravulizumab",
+      "currency": "EUR",
+      "price_date": "2024-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Efgartigimod alfa added to standard treatment",
+        "amount": null,
+        "low": 66801.76,
+        "high": 494333.02,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Efgartigimod alfa",
+            "label_de": "Efgartigimod alfa",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 66801.76,
+            "high": 494333.02,
+            "value_de": "66 801,76 € - 494 333,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Eculizumab for refractory disease only | Ravulizumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Eculizumab",
+            "label_de": "Eculizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 505317.31,
+            "high": 673756.42,
+            "value_de": "505 317,31 € - 673 756,42 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Ravulizumab",
+            "label_de": "Ravulizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 331003.14,
+            "low": null,
+            "high": null,
+            "value_de": "331 003,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            13
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": "Efgartigimod alfa",
+      "label_de": "Efgartigimod alfa",
+      "subheading_de": null,
+      "row_de": "Efgartigimod alfa                                              66 801,76 € - 494 333,02 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 66801.76,
+      "high": 494333.02,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "66 801,76 € - 494 333,02 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-04-01-D-1048-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": "Eculizumab",
+      "label_de": "Eculizumab",
+      "subheading_de": null,
+      "row_de": "Eculizumab                                                    505 317,31 € - 673 756,42 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 505317.31,
+      "high": 673756.42,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "505 317,31 € - 673 756,42 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-04-01-D-1048-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": "Ravulizumab",
+      "label_de": "Ravulizumab",
+      "subheading_de": null,
+      "row_de": "Ravulizumab                                                             331 003,14 €",
+      "row_type": "price_line",
+      "amount": 331003.14,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "331 003,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-04-01-D-1048-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 21,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Eculizumab      Zuschlag für die          100,00 €     1          22,8 - 30,4    2 280,00 € - 3 040,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit Anti-AChR-Antikörper-positiver generalisierter Myasthenia gravis, die für eine Zusatzbehandlung zu einer Standardtherapie in Frage kommen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Ravulizumab Zuschlag für die              100,00 €     1          6,5            650,00 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 36,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) wurden die durchschnittlichen\nKörpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2021 – Körpermaße der\nBevölkerung“ 3 zugrunde gelegt (durchschnittliches Körpergewicht: 77,7 kg).\n Bezeichnung      Dosierung     Dosis/          Verbrauch     Behand-    Jahresdurch-\n der Therapie     / An-         Patientin       nach          lungstage/ schnittsverbrauch\n                  wendung       bzw.            Wirkstärke/   Patientin  nach Wirkstärke\n                                Patient/        Behand-       bzw.\n                                Behand-         lungstag      Patient/\n                                lungstage                     Jahr\n\n Zu bewertendes Arzneimittel\n Efgartigimod      1000 mg        1000 mg       1 x 1000 mg    4,0 - 29,6    4,0 - 29,6 x 1000 mg\n alfa\n\n Zweckmäßige Vergleichstherapie\n Eculizumab (für refraktäre Patientinnen und Patienten) oder Ravulizumab\n Eculizumab        1200 mg        1200 mg       4 x 300 mg    22,8 - 30,4   91,2 -121,6 x 300 mg\n Ravulizumab       3300 mg        3300 mg       3 x 1100 mg       6,5          19,5 x 1100 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2024-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "herangezogen. Ein Behandlungszyklus von Efgartigimod alfa dauert 4 Wochen. Weitere Behandlungszyklen werden patientenindividuell entsprechend der klinischen Beurteilung und",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Behandlungszyklen werden patientenindividuell entsprechend der klinischen Beurteilung und",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "frühestens 7 Wochen nach der ersten Infusion durchgeführt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Efgartigimod alfa 1 x alle 7 Tage pro 1 – 7,4 4 4 - 29,6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 – 7,4 4 4 - 29,6",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "4 Wochen-Zyklus Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "22,8 - 30,4 1 22,8 - 30,4",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 12-16 Tage Ravulizumab kontinuierlich, 6,5 1 6,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ravulizumab kontinuierlich, 6,5 1 6,5",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 56 Tage",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Geschlechter, ab 15 Jahren), www.gbe-bund.de 14",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1070-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-04-01-D-1048-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1070-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-04-01-D-1048-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene n. b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1070/",
+      "sha256": "3807944b1d173a2cd8f4fb887fe5871a0035164949a208ba461f63933e6bb29e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6795/2024-09-19_AM-RL-XII_Efgartigimod-alfa_D-1048_BAnz.pdf",
+      "sha256": "f8f92e276cbfad475e1af173e6b9506969d1539ed5a783ebe75df83eee1067cb",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10791/2024-09-19_AM-RL-XII_Efgartigimod-alfa_D-1048_TrG.pdf",
+      "sha256": "1962a58416d319cf5739ac00e9e0c0d0b6e8b3f845fcc94fc86ea591f13d9ef1",
+      "pages": 20
+    }
+  }
+}

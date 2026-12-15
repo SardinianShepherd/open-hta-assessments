@@ -1,0 +1,2902 @@
+{
+  "record_id": "DE-GBA-2023-07-01-D-949",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Bimzelx",
+    "indication": "Adults with active ankylosing spondylitis who had an inadequate response to conventional treatment or could not tolerate it",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Bimzelx",
+    "active_substance": "Bimekizumab",
+    "company": "UCB Pharma GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Bimekizumab"
+  },
+  "indication": {
+    "population": "Adults with active ankylosing spondylitis who had an inadequate response to conventional treatment or could not tolerate it",
+    "approved_wording_de": "Bimzelx wird angewendet zur Behandlung erwachsener Patienten mit aktiver ankylosierender Spondylitis (AS), die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Bimekizumab (Neues Anwendungsgebiet: Ankylosierende Spondylitis)",
+    "disease": "Ankylosing spondylitis",
+    "regimen": "Bimekizumab",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Inadequate response or intolerance to conventional treatment"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-07-01-D-949",
+    "decision_date": "2023-12-21",
+    "procedure_start": "2023-07-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6347/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "21.12.2023",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/bimzelx",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with active ankylosing spondylitis who had an inadequate response to conventional treatment or could not tolerate it",
+      "agency_comparators": [
+        {
+          "name": "A TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 10700,
+        "high": 10700,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "BE MOBILE 2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Placebo control"
+        ],
+        "decision_drivers": [
+          "No comparison against a recommended biologic"
+        ],
+        "decision_rationale": "The G-BA considered TNF-α and IL-17 inhibitors equally appropriate after inadequate response or intolerance to conventional treatment. The randomised BE MOBILE 2 trial compared bimekizumab with placebo and included no active control from either class.\n\nThe G-BA found no proven added benefit for bimekizumab over the recommended biologic options.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "A TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-07-01-D-949-01",
+      "label": "a",
+      "population_de": "Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben",
+      "agency_comparator_de": "− ein TNF-α-Inhibitor (Adalimumab oder Certolizumab pegol oder Etanercept oder Golimumab oder Infliximab) oder ein IL-17-Inhibitor (Secukinumab oder Ixekizumab)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Bimekizumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Adults with active ankylosing spondylitis who had an inadequate response to a biologic disease-modifying antirheumatic drug or could not tolerate it",
+      "agency_comparators": [
+        {
+          "name": "Switch to another biologic, either a TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 6100,
+        "high": 6100,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "BE MOBILE 2"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Placebo control"
+        ],
+        "decision_drivers": [
+          "The study did not test a switch to another biologic"
+        ],
+        "decision_rationale": "After failure or intolerance of a biologic, the G-BA required a switch to a different TNF-α or IL-17 inhibitor. Selection depends on previous treatment and individual factors. In BE MOBILE 2, controls received placebo, so the trial could not assess that switch.\n\nThe G-BA found no proven added benefit for bimekizumab over switching biologics.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Switch to another biologic, either a TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-07-01-D-949-02",
+      "label": "b",
+      "population_de": "Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "agency_comparator_de": "− der Wechsel auf ein anderes biologisches krankheitsmodifizierendes Antirheumatikum: TNF-α-Inhibitor (Adalimumab oder Certolizumab pegol oder Etanercept oder Golimumab oder Infliximab) oder IL-17-Inhibitor (Secukinumab oder Ixekizumab)",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Bimekizumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "BE MOBILE 2",
+      "name": "BE MOBILE 2",
+      "evidence_status": "excluded",
+      "role": "The placebo comparison did not answer either treatment question.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": null,
+        "single_arm": false,
+        "eligibility": "Adults with active ankylosing spondylitis",
+        "data_cutoff": null,
+        "intervention": "Bimekizumab",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT03928743",
+        "registry": "https://clinicaltrials.gov/study/NCT03928743",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2023-07-01-D-949-01",
+      "comparator": "A TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+      "currency": "EUR",
+      "price_date": "2023-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Bimekizumab",
+        "amount": 18775.15,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Bimekizumab",
+            "label_de": "Bimekizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18700.37,
+            "low": null,
+            "high": null,
+            "value_de": "18 700,37 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Bimekizumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 18775.15,
+            "low": null,
+            "high": null,
+            "value_de": "18 775,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "A TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Adalimumab",
+            "label_de": "Adalimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 11434.54,
+            "low": null,
+            "high": null,
+            "value_de": "11 434,54 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Adalimumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11615.72,
+            "low": null,
+            "high": null,
+            "value_de": "11 615,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Certolizumab Pegol",
+            "label_de": "Certolizumab Pegol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 12381.2,
+            "high": 12428.82,
+            "value_de": "12 381,20 € - 12 428,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Certolizumab Pegol",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 12562.38,
+            "high": 12610.0,
+            "value_de": "12 562,38 € - 12 610,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Etanercept",
+            "label_de": "Etanercept",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 11412.64,
+            "low": null,
+            "high": null,
+            "value_de": "11 412,64 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Etanercept",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11593.82,
+            "low": null,
+            "high": null,
+            "value_de": "11 593,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Golimumab",
+            "label_de": "Golimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 10415.84,
+            "low": null,
+            "high": null,
+            "value_de": "10 415,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Golimumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 10597.02,
+            "low": null,
+            "high": null,
+            "value_de": "10 597,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Infliximab",
+            "label_de": "Infliximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 16177.17,
+            "low": null,
+            "high": null,
+            "value_de": "16 177,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Infliximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 16358.35,
+            "low": null,
+            "high": null,
+            "value_de": "16 358,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Ixekizumab",
+            "label_de": "Ixekizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 16583.41,
+            "low": null,
+            "high": null,
+            "value_de": "16 583,41 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Secukinumab",
+            "label_de": "Secukinumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 8929.06,
+            "high": 17858.12,
+            "value_de": "8 929,06 € - 17 858,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The estimates use an annual cost table. The G-BA generally excludes initial induction from this calculation. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-07-01-D-949-02",
+      "comparator": "Switch to another biologic, either a TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+      "currency": "EUR",
+      "price_date": "2023-12-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Bimekizumab",
+        "amount": 18775.15,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Bimekizumab",
+            "label_de": "Bimekizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 18700.37,
+            "low": null,
+            "high": null,
+            "value_de": "18 700,37 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Bimekizumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 18775.15,
+            "low": null,
+            "high": null,
+            "value_de": "18 775,15 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Switch to another biologic, either a TNF-α inhibitor (adalimumab, certolizumab pegol, etanercept, golimumab or infliximab) or an IL-17 inhibitor (ixekizumab or secukinumab)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 2,
+            "alternative_de": "Adalimumab",
+            "label_de": "Adalimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 11434.54,
+            "low": null,
+            "high": null,
+            "value_de": "11 434,54 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "Adalimumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11615.72,
+            "low": null,
+            "high": null,
+            "value_de": "11 615,72 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Certolizumab Pegol",
+            "label_de": "Certolizumab Pegol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 12381.2,
+            "high": 12428.82,
+            "value_de": "12 381,20 € - 12 428,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Certolizumab Pegol",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "range",
+            "amount": null,
+            "low": 12562.38,
+            "high": 12610.0,
+            "value_de": "12 562,38 € - 12 610,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Etanercept",
+            "label_de": "Etanercept",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 11412.64,
+            "low": null,
+            "high": null,
+            "value_de": "11 412,64 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Etanercept",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 11593.82,
+            "low": null,
+            "high": null,
+            "value_de": "11 593,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Golimumab",
+            "label_de": "Golimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 10415.84,
+            "low": null,
+            "high": null,
+            "value_de": "10 415,84 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Golimumab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 10597.02,
+            "low": null,
+            "high": null,
+            "value_de": "10 597,02 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Infliximab",
+            "label_de": "Infliximab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 16177.17,
+            "low": null,
+            "high": null,
+            "value_de": "16 177,17 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Infliximab",
+            "label_de": "Gesamt:",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "published_total",
+            "value_status": "point",
+            "amount": 16358.35,
+            "low": null,
+            "high": null,
+            "value_de": "16 358,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Ixekizumab",
+            "label_de": "Ixekizumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 16583.41,
+            "low": null,
+            "high": null,
+            "value_de": "16 583,41 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 13,
+            "alternative_de": "Secukinumab",
+            "label_de": "Secukinumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 8929.06,
+            "high": 17858.12,
+            "value_de": "8 929,06 € - 17 858,12 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The estimates use an annual cost table. The G-BA generally excludes initial induction from this calculation. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Check whether the total already includes additional services before using separate service amounts. Some prices are shared across groups. A cost listing does not establish suitability for every patient.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10,
+            11
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Bimekizumab",
+      "label_de": "Bimekizumab",
+      "subheading_de": null,
+      "row_de": "Bimekizumab                                                 18 700,37 €",
+      "row_type": "price_line",
+      "amount": 18700.37,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 700,37 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 48,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Bimekizumab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                     18 775,15 €",
+      "row_type": "published_total",
+      "amount": 18775.15,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "18 775,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 50,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Adalimumab",
+      "label_de": "Adalimumab",
+      "subheading_de": null,
+      "row_de": "Adalimumab                                                          11 434,54 €",
+      "row_type": "price_line",
+      "amount": 11434.54,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 434,54 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 7,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Adalimumab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                             11 615,72 €",
+      "row_type": "published_total",
+      "amount": 11615.72,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 615,72 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 9,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Certolizumab Pegol",
+      "label_de": "Certolizumab Pegol",
+      "subheading_de": null,
+      "row_de": "Certolizumab Pegol                                   12 381,20 € - 12 428,82 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 12381.2,
+      "high": 12428.82,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "12 381,20 € - 12 428,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 10,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Certolizumab Pegol",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                              12 562,38 € - 12 610,00 €",
+      "row_type": "published_total",
+      "amount": null,
+      "low": 12562.38,
+      "high": 12610.0,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "12 562,38 € - 12 610,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Etanercept",
+      "label_de": "Etanercept",
+      "subheading_de": null,
+      "row_de": "Etanercept                                                          11 412,64 €",
+      "row_type": "price_line",
+      "amount": 11412.64,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 412,64 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Etanercept",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                             11 593,82 €",
+      "row_type": "published_total",
+      "amount": 11593.82,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "11 593,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Golimumab",
+      "label_de": "Golimumab",
+      "subheading_de": null,
+      "row_de": "Golimumab                                                           10 415,84 €",
+      "row_type": "price_line",
+      "amount": 10415.84,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "10 415,84 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Golimumab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                             10 597,02 €",
+      "row_type": "published_total",
+      "amount": 10597.02,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "10 597,02 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 18,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Infliximab",
+      "label_de": "Infliximab",
+      "subheading_de": null,
+      "row_de": "Infliximab                                                          16 177,17 €",
+      "row_type": "price_line",
+      "amount": 16177.17,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "16 177,17 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Infliximab",
+      "label_de": "Gesamt:",
+      "subheading_de": null,
+      "row_de": "Gesamt:                                                             16 358,35 €",
+      "row_type": "published_total",
+      "amount": 16358.35,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "16 358,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Ixekizumab",
+      "label_de": "Ixekizumab",
+      "subheading_de": null,
+      "row_de": "Ixekizumab                                                          16 583,41 €",
+      "row_type": "price_line",
+      "amount": 16583.41,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "16 583,41 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 22,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 12
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Secukinumab",
+      "label_de": "Secukinumab",
+      "subheading_de": null,
+      "row_de": "Secukinumab                                            8 929,06 € - 17 858,12 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 8929.06,
+      "high": 17858.12,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "8 929,06 € - 17 858,12 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-12-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-07-01-D-949-01",
+        "DE-GBA-2023-07-01-D-949-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 13
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                         74,78 €",
+      "row_type": "additional_service",
+      "amount": 74.78,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "74,78 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 49,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                 181,18 €",
+      "row_type": "additional_service",
+      "amount": 181.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                181,18 €",
+      "row_type": "additional_service",
+      "amount": 181.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 11,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                181,18 €",
+      "row_type": "additional_service",
+      "amount": 181.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                 181,18 €",
+      "row_type": "additional_service",
+      "amount": 181.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a",
+        "b"
+      ],
+      "population_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie unzureichend angesprochen oder diese nicht vertragen haben und b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie mit biologischen Antirheumatika (bDMARD) unzureichend angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "zusätzlich notwendige GKV-Leistungen:",
+      "subheading_de": null,
+      "row_de": "zusätzlich notwendige GKV-Leistungen:                                181,18 €",
+      "row_type": "additional_service",
+      "amount": 181.18,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "181,18 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 11,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der Dosierung/        Dosis/        Verbrauch      Behand-     Jahresdurchsc\n Therapie        Anwendung         Patientin     nach           lungstag    hnitts-\n                                   bzw.          Wirkstärke/    e/          verbrauch\n                                   Patient/      Behandlungs-   Patientin   nach\n                                   Behand-       tag            bzw.        Wirkstärke\n                                   lungstage                    Patient/\n                                                                Jahr\n\n Zu bewertendes Arzneimittel"
+      },
+      {
+        "pdf_page": 12,
+        "table_layout_de": " Bezeichnung der Dosierung/       Dosis/        Verbrauch       Behand-     Jahresdurchsc\n Therapie        Anwendung        Patientin     nach            lungstag    hnitts-\n                                  bzw.          Wirkstärke/     e/          verbrauch\n                                  Patient/      Behandlungs-    Patientin   nach\n                                  Behand-       tag             bzw.        Wirkstärke\n                                  lungstage                     Patient/\n                                                                Jahr\n Bimekizumab       160 mg         160 mg        1 x 160 mg      13,0        13,0 x 160 mg\n\n Zweckmäßige Vergleichstherapie\n TNF-α-Inhibitor\n Adalimumab        40 mg          40 mg         1 x 40 mg       26,1        26,1 x 40 mg\n                   200 mg         200 mg        1 x 200 mg      26,1        26,1 x 200 mg\n Certolizumab\n                   oder           oder          oder            oder        oder\n pegol\n                   400 mg         400 mg        2 x 200 mg      13,0        26,0 x 200 mg\n                   25 mg          25 mg         1 x 25 mg       104,2       104,2 x 25 mg\n Etanercept        oder           oder          oder            oder        oder\n                   50 mg          50 mg         1 x 50 mg       52,1        52,1 x 50 mg\n Golimumab         50 mg          50 mg         1 x 50 mg       12,0        12,0 x 50 mg\n Infliximab        120 mg         120 mg        1 x 120 mg      26,1        26,1 x 120 mg\n IL-17-Inhibitor\n Ixekizumab        80 mg          80 mg         1 x 80 mg       13,0        13,0 x 80 mg\n                   150 mg –       150 mg –      1 x 150 mg –                12,0 x 150 mg –\n Secukinumab                                                    12,0\n                   300 mg         300 mg        1 x 300 mg                  12,0 x 300 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2023-12-01"
+    ],
+    "reasons_medicine_dates": [
+      "2023-12-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-12-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Dezember 2023)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2023-12-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Dezember 2023).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2023-12-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Dezember 2023",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": "The estimates use an annual cost table. The G-BA generally excludes initial induction from this calculation.",
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patientin bzw. Patient/Jahr“, Zeitintervalle",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zwischen einzelnen Behandlungen und für die maximale Therapiedauer, sofern in der Fachinformation angegeben, wird die Zeiteinheit „Tage“ verwendet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Bimekizumab kontinuierlich, 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Adalimumab 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 14 Tage kontinuierlich,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 14 Tage Certolizumab pegol oder oder oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage kontinuierlich,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "2 x innerhalb von 52,1 2 104,2",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "7 Tagen Etanercept oder oder oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 7 Tage kontinuierlich,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Golimumab 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 14 Tage IL-17-Inhibitor",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Ixekizumab 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage kontinuierlich,",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Secukinumab 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4,
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "969-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "969-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2023-07-01-D-949-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine konventionelle Therapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "969-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2023-07-01-D-949-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "969-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2023-07-01-D-949-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Erwachsene mit aktiver ankylosierender Spondylitis, die auf eine vorhergehende Therapie",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "969-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2023-07-01-D-949-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/969/",
+      "sha256": "0c63eb46a9b4a4bf94502d98c41f34cfd10da5e6a90a3fa86695b0005f272c37"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6347/2023-12-21_AM-RL-XII_Bimekizumab_D-949_BAnz.pdf",
+      "sha256": "109abf24db396b1a47f4e99ae4329781bbf8f199eab6c17da07b7c744edba37f",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10063/2023-12-21_AM-RL-XII_Bimekizumab_D-949_TrG.pdf",
+      "sha256": "cdff748c93003ae30d425d324b3fd6568fac039316038719d312194c904242e6",
+      "pages": 19
+    }
+  }
+}

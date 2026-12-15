@@ -1,0 +1,2067 @@
+{
+  "record_id": "DE-GBA-2022-09-01-D-852",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Crysvita",
+    "indication": "Patients aged at least one year with FGF23-mediated hypophosphataemia in tumour-induced osteomalacia associated with phosphaturic mesenchymal tumours that cannot be located or cured surgically",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Crysvita",
+    "active_substance": "Burosumab",
+    "company": "Kyowa Kirin GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Burosumab"
+  },
+  "indication": {
+    "population": "Patients aged at least one year with FGF23-mediated hypophosphataemia in tumour-induced osteomalacia associated with phosphaturic mesenchymal tumours that cannot be located or cured surgically",
+    "approved_wording_de": "Crysvita wird angewendet zur Behandlung der FGF23-bedingten Hypophosphatämie bei tumorinduzierter Osteomalazie in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können, bei Kindern und Jugendlichen im Alter von 1 bis 17 Jahren, und bei Erwachsenen.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Burosumab (Neues Anwendungsgebiet: FGF23-bedingte Hypophosphatämie bei tumorinduzierter Osteomalazie)",
+    "disease": "Tumour-induced osteomalacia",
+    "regimen": "Burosumab",
+    "biomarker": "FGF23-mediated hypophosphataemia",
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2022-09-01-D-852",
+    "decision_date": "2023-02-16",
+    "procedure_start": "2022-09-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/5872/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "16.02.2023",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication",
+    "amendment_summary": [
+      {
+        "source": "amendment1",
+        "date": "2023-07-25",
+        "effective_date": "2023-07-27",
+        "description": "Revised the treatment cost table. See the amended rows and the original decision.",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              1,
+              2,
+              3
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/crysvita",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Patients aged at least one year with FGF23-mediated hypophosphataemia in tumour-induced osteomalacia associated with phosphaturic mesenchymal tumours that cannot be located or cured surgically",
+      "agency_comparators": [
+        {
+          "name": "Phosphate supplementation with active vitamin D (calcitriol or alfacalcidol)",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 60,
+        "high": 140,
+        "note": "Approximate statutory health insurance population from age one. The G-BA rejected restricting the estimate to adults.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "UX023T-CL201",
+        "KRN23-002"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Both studies enrolled adults only and had no control arm"
+        ],
+        "decision_drivers": [
+          "No controlled evidence against combined supplementation"
+        ],
+        "decision_rationale": "UX023T-CL201 enrolled adults with two causes of osteomalacia and KRN23-002 enrolled adults with tumour-induced disease. Both required withdrawal of existing phosphate or vitamin D replacement at least two weeks before screening. Neither included a control arm receiving phosphate plus active vitamin D.\n\nThe G-BA recognised burosumab as an option in individual cases but could not establish added benefit over combined supplementation in the population aged one year or older.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0",
+              "/trials/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Phosphate supplementation with active vitamin D (calcitriol or alfacalcidol)",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2022-09-01-D-852-01",
+      "label": "a",
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "agency_comparator_de": "eine Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Burosumab gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "UX023T-CL201",
+      "name": "UX023T-CL201",
+      "evidence_status": "excluded",
+      "role": "Single-arm study with 48 weeks of treatment and an extension of up to 252 weeks. No comparator receiving phosphate plus active vitamin D.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Adults with tumour-induced osteomalacia or osteomalacia associated with epidermal naevus syndrome",
+        "data_cutoff": null,
+        "intervention": "Subcutaneous burosumab every four weeks",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02304367",
+        "registry": "https://clinicaltrials.gov/study/NCT02304367",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "KRN23-002",
+      "name": "KRN23-002",
+      "evidence_status": "excluded",
+      "role": "Single-arm study with 48 weeks of treatment and an extension of up to 96 weeks. No comparator receiving phosphate plus active vitamin D.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open label",
+        "single_arm": true,
+        "eligibility": "Adults with tumour-induced osteomalacia",
+        "data_cutoff": null,
+        "intervention": "Subcutaneous burosumab every four weeks",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT02722798",
+        "registry": "https://clinicaltrials.gov/study/NCT02722798",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2022-09-01-D-852-01",
+      "comparator": "Phosphate supplementation with active vitamin D (calcitriol or alfacalcidol)",
+      "currency": "EUR",
+      "price_date": "2023-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Burosumab",
+        "amount": null,
+        "low": 66909.7,
+        "high": 1001445.26,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Burosumab",
+            "label_de": "Burosumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 66909.7,
+            "high": 1001445.26,
+            "value_de": "66 909,70 € - 1 001 445,26 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Phosphate supplementation with active vitamin D (calcitriol or alfacalcidol)",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+            "label_de": "Kinder und Jugendliche",
+            "subheading_de": "Phosphat",
+            "period_de": null,
+            "stratum_or_period_de": "Kinder und Jugendliche",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 77.78,
+            "high": 388.91,
+            "value_de": "77,78 € - 388,91 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+            "label_de": "Erwachsene",
+            "subheading_de": "Phosphat",
+            "period_de": null,
+            "stratum_or_period_de": "Erwachsene",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 388.91,
+            "high": 622.25,
+            "value_de": "388,91 € - 622,25 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 3,
+            "alternative_de": "aktives Vitamin D",
+            "label_de": "Calcitriol1",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 73.91,
+            "high": 513.99,
+            "value_de": "73,91 € - 513,99 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Alfacalcidol",
+            "label_de": "Kinder bis 4 Jahre",
+            "subheading_de": "Alfacalcidol",
+            "period_de": null,
+            "stratum_or_period_de": "Kinder bis 4 Jahre",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 189.98,
+            "high": 321.38,
+            "value_de": "189,98 € - 321,38 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 5,
+            "alternative_de": "Alfacalcidol",
+            "label_de": "Kinder ab 5 Jahren und Erwachsene",
+            "subheading_de": "Alfacalcidol",
+            "period_de": null,
+            "stratum_or_period_de": "Kinder ab 5 Jahren und Erwachsene",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 321.38,
+            "high": 964.15,
+            "value_de": "321,38 € - 964,15 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Summe",
+            "label_de": "Kinder und Jugendliche",
+            "subheading_de": "Phosphat + Calcitriol",
+            "period_de": null,
+            "stratum_or_period_de": "Kinder und Jugendliche",
+            "unit": "per_patient_per_year",
+            "row_type": "unquantified",
+            "value_status": "unquantified",
+            "amount": null,
+            "low": null,
+            "high": null,
+            "value_de": "nicht bezifferbar",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Summe",
+            "label_de": "Erwachsene",
+            "subheading_de": "Phosphat + Calcitriol",
+            "period_de": null,
+            "stratum_or_period_de": "Erwachsene",
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 462.82,
+            "high": 1136.25,
+            "value_de": "462,82 € - 1 136,25 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 8,
+            "alternative_de": "Summe",
+            "label_de": "Phosphat + Alfacalcidol",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 267.76,
+            "high": 1586.4,
+            "value_de": "267,76 € - 1 586,40 €",
+            "references": [
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1,
+                  2
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Replacement prices come from the linked amendment.",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            8,
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Burosumab",
+      "label_de": "Burosumab",
+      "subheading_de": null,
+      "row_de": "Burosumab                                              66 909,70 € - 1 001 445,26 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 66909.7,
+      "high": 1001445.26,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "66 909,70 € - 1 001 445,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 8,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+      "label_de": "Kinder und Jugendliche",
+      "subheading_de": "Phosphat",
+      "row_de": "Kinder und Jugendliche                         77,78 € - 388,91 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 77.78,
+      "high": 388.91,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "77,78 € - 388,91 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 12,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Kinder und Jugendliche",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+      "label_de": "Erwachsene",
+      "subheading_de": "Phosphat",
+      "row_de": "Erwachsene                                  388,91 € - 622,25 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 388.91,
+      "high": 622.25,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "388,91 € - 622,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 14,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Erwachsene",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "aktives Vitamin D",
+      "label_de": "Calcitriol1",
+      "subheading_de": null,
+      "row_de": "Calcitriol1                                        73,91 € - 513,99 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 73.91,
+      "high": 513.99,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "73,91 € - 513,99 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Alfacalcidol",
+      "label_de": "Kinder bis 4 Jahre",
+      "subheading_de": "Alfacalcidol",
+      "row_de": "Kinder bis 4 Jahre                            189,98 € - 321,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 189.98,
+      "high": 321.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "189,98 € - 321,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Kinder bis 4 Jahre",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 4
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Alfacalcidol",
+      "label_de": "Kinder ab 5 Jahren und Erwachsene",
+      "subheading_de": "Alfacalcidol",
+      "row_de": "Kinder ab 5 Jahren und Erwachsene           321,38 € - 964,15 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 321.38,
+      "high": 964.15,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "321,38 € - 964,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Kinder ab 5 Jahren und Erwachsene",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 5
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Summe",
+      "label_de": "Kinder und Jugendliche",
+      "subheading_de": "Phosphat + Calcitriol",
+      "row_de": "Kinder und Jugendliche                         nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 24,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Kinder und Jugendliche",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 6
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Summe",
+      "label_de": "Erwachsene",
+      "subheading_de": "Phosphat + Calcitriol",
+      "row_de": "Erwachsene                                     462,82 € - 1 136,25 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 462.82,
+      "high": 1136.25,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "462,82 € - 1 136,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "stratum_or_period_de": "Erwachsene",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": "Summe",
+      "label_de": "Phosphat + Alfacalcidol",
+      "subheading_de": null,
+      "row_de": "Phosphat + Alfacalcidol                            267,76 € - 1 586,40 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 267.76,
+      "high": 1586.4,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "267,76 € - 1 586,40 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        }
+      ],
+      "line": 26,
+      "row_page": 2,
+      "row_source": "amendment1",
+      "version_status": "replacement_table",
+      "group_ids": [
+        "DE-GBA-2022-09-01-D-852-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 8
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 31,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Burosumab           Zuschlag für        100 €         1            13,0 – 26,1         1 300 € - 2 610 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "line": 39,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "replacement_table",
+      "row_source": "amendment1",
+      "row_page": 2
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der       Dosierung/      Dosis/      Verbrauch nach     Behand-        Jahresdurch-\n Therapie              Anwendung       Patientin   Wirkstärke/        lungstage/     schnitts-\n                                       bzw.        Behandlungstag     Patientin      verbrauch\n                                       Patient/                       bzw.           nach\n                                       Behand-                        Patient/       Wirkstärke\n                                       lungstage                      Jahr\n\n Zu bewertendes Arzneimittel\n Burosumab             Kinder im Alter von 1 Jahr bis 12 Jahren\n                       0,4 mg / kg 10 mg -         1 x 10 mg          26,1           26,1 x 10 mg -\n                       KG = 4,64 mg\n                       -\n                       90 mg           90 mg       3 x 30 mg                         78,3 x 30 mg\n                       Jugendliche im Alter von 13 Jahren bis 17 Jahren\n                       0,3 mg / kg 20 mg -         1 x 20 mg          26,1           26,1 x 20 mg -\n                       KG = 15,72\n                       mg -\n                       2 mg / kg KG 130 mg         4 x 30 mg +                       104,4 x 30 mg\n                       = 134 mg                    1 x 10 mg                         +\n                                                                                     26,1 x 10 mg\n                       Erwachsene\n                       0,3 mg / kg 20 mg -         1 x 20 mg          13,0 – 26,1    13,0 x 20 mg\n                       KG = 23,1 mg                                                  -26,1 x 20 mg\n                       -                                                             -\n                       2 mg / kg KG 150 mg         5 x 30 mg                         65,0 x 30 mg\n                       = 154 mg                                                      - 130,5 x 30 mg\n\n Zweckmäßige Vergleichstherapie\n Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination\n  Phosphat             1-Jährige\n                       50 mg / kg = 580 mg         1 x 612,2 mg       365            365 x 612,2\n                       580 mg                                                        mg\n                       17-Jährige\n                       50 mg / kg =    3 350 mg    5 x 612,2 mg       365            1 825 x 612,2\n                       3 350 mg                                                      mg\n\n                       Erwachsene\n                       3 061 mg -      3 061 mg    5 x 612,2 mg -     365            1 825 x 612,2\n                                                                                     mg -\n                       4 897,6 mg      4 897,6     8 x 612,2 mg       365            2 920 x 612,2\n                                       mg                                            mg\n aktives Vitamin D\n  Calcitriol           Erwachsene2"
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": " Bezeichnung der     Dosierung/       Dosis/         Verbrauch nach        Behand-       Jahresdurch-\n Therapie            Anwendung        Patientin      Wirkstärke/           lungstage/    schnitts-\n                                      bzw.           Behandlungstag        Patientin     verbrauch\n                                      Patient/                             bzw.          nach\n                                      Behand-                              Patient/      Wirkstärke\n                                      lungstage                            Jahr\n                     0,25 µg -        0,25 µg -      1 x 0,25 µg -         182,5 - 365   182,5 x 0,25\n                                                                                         µg -\n                     1 µg             1 µg           2 x 0,5 µg                          730 x 0,5 µg\n  Oder\n  Alfacalcidol       Kinder unter 20 kg Körpergewicht (2- bis 4-Jährige)\n                     0,05 µg / kg     0,58 µg -      1 x 0,5 µg            365           365 x 0,5 µg -\n                     = 0,58 µg -\n                     0,05 µg / kg     0,93 µg        1 x 1 µg              365           365 x 1 µg\n                     = 0,925 µg\n                     Erwachsene und Kinder über 20 kg Körpergewicht (ab 5 Jahren)\n                     1 µg -           1 µg -         1 x 1 µg -            365           365 x 1 µg -\n                     3 µg             3 µg           3 x 1 µg                            1095 x 1 µg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2023-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2023-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2023)",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2023-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2023).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2023-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2023",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      }
+    ],
+    "original_decision_inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2023)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "replacement_inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2023)",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "amendment_reasons_inputs": []
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "„Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "I. Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder bis 4 Jahre 189,98 € - 321,38 €",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder ab 5 Jahren und Erwachsene 321,38 € - 964,15 €",
+        "references": [
+          {
+            "source": "amendment1",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "werden das durchschnittliche Körpergewicht von Kindern mit 1 Jahr (11,6 kg), 4 Jahren (18,5 kg), 12 Jahren (47,1 kg), 13 Jahren (52,4 kg) und 17 Jahren (67 kg) sowie das durchschnittliche",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "kg), 12 Jahren (47,1 kg), 13 Jahren (52,4 kg) und 17 Jahren (67 kg) sowie das durchschnittliche Körpergewicht von Erwachsenen ab 18 Jahren (77 kg) zugrunde gelegt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Körpergewicht von Erwachsenen ab 18 Jahren (77 kg) zugrunde gelegt.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "18 Jahren (77 kg). Die in der FI genannte maximale Höchstgrenze von 180 mg wird unter Berücksichtigung des Durchschnittsgewichts von 77 kg nicht erreicht und bleibt daher bei der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, 1 x 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 14 Tage Erwachsene",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, 1 x 13,0 – 26,1 1 13,0 – 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 14 Tage oder 28 Tage",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "28 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Phosphat kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, 182,5 - 365 1 182,5 - 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "alle 1 - 2 Tage Oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Alfacalcidol kontinuierlich, 365 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Burosumab Kinder im Alter von 1 Jahr bis 12 Jahren 0,4 mg / kg 10 mg - 1 x 10 mg 26,1 26,1 x 10 mg -",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Jugendliche im Alter von 13 Jahren bis 17 Jahren 0,3 mg / kg 20 mg - 1 x 20 mg 26,1 26,1 x 20 mg -",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Erwachsene und Kinder über 20 kg Körpergewicht (ab 5 Jahren) 1 µg - 1 µg - 1 x 1 µg - 365 365 x 1 µg -",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "amendment1",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8,
+          9
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "870-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-09-01-D-852-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "870-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2022-09-01-D-852-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": true,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_cost_section",
+      "old_count": 11,
+      "new_count": 11,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "superseded_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Burosumab",
+      "label_de": "Burosumab",
+      "subheading_de": null,
+      "row_de": "Burosumab                                              66 909,70 € - 1 001 445,26 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 66909.7,
+      "high": 1001445.26,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "66 909,70 € - 1 001 445,26 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+      "label_de": "Kinder und Jugendliche",
+      "subheading_de": "Phosphat",
+      "row_de": "Kinder und Jugendliche                           77,78 € - 388,91 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 77.78,
+      "high": 388.91,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "77,78 € - 388,91 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 21,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Kinder und Jugendliche",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Phosphatsubstitution und aktives Vitamin D (Calcitriol oder Alfacalcidol) in Kombination",
+      "label_de": "Erwachsene",
+      "subheading_de": "Phosphat",
+      "row_de": "Erwachsene                                    388,91 € - 622,25 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 388.91,
+      "high": 622.25,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "388,91 € - 622,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 23,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Erwachsene",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "aktives Vitamin D",
+      "label_de": "Calcitriol 1",
+      "subheading_de": null,
+      "row_de": "Calcitriol 1                                         73,91 € - 513,99 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 73.91,
+      "high": 513.99,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "73,91 € - 513,99 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 25,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Alfacalcidol",
+      "label_de": "Kinder bis 4 Jahren",
+      "subheading_de": "Alfacalcidol",
+      "row_de": "Kinder bis 4 Jahren                             189,98 € - 321,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 189.98,
+      "high": 321.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "189,98 € - 321,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 28,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Kinder bis 4 Jahren",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Alfacalcidol",
+      "label_de": "Kinder ab 5 Jahren und Erwachsene",
+      "subheading_de": "Alfacalcidol",
+      "row_de": "Kinder ab 5 Jahren und Erwachsene             321,38 € - 964,15 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 321.38,
+      "high": 964.15,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "321,38 € - 964,15 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 30,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Kinder ab 5 Jahren und Erwachsene",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Summe",
+      "label_de": "Kinder und Jugendliche",
+      "subheading_de": "Phosphat + Calcitriol",
+      "row_de": "Kinder und Jugendliche                           Nicht bezifferbar",
+      "row_type": "unquantified",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "currency": null,
+      "value_status": "unquantified",
+      "value_de": "Nicht bezifferbar",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Kinder und Jugendliche",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Summe",
+      "label_de": "Erwachsene",
+      "subheading_de": "Phosphat + Calcitriol",
+      "row_de": "Erwachsene                                       462,82 € - 1 136,25 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 462.82,
+      "high": 1136.25,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "462,82 € - 1 136,25 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 4,
+      "row_source": "decision",
+      "stratum_or_period_de": "Erwachsene",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": "Summe",
+      "label_de": "Phosphat + Alfacalcidol",
+      "subheading_de": null,
+      "row_de": "Phosphat + Alfacalcidol                              267,76 € - 943,63 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 267.76,
+      "high": 943.63,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "267,76 € - 943,63 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 35,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "superseded"
+    },
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 40,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Patientinnen und Patienten ab 1 Jahr mit FGF23-bedingter Hypophosphatämie bei tumorinduzierter Osteomalazie, in Verbindung mit phosphaturischen mesenchymalen Tumoren, die nicht durch eine Operation kurativ behandelt oder nicht lokalisiert werden können",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Burosumab         Zuschlag für   100 €     1         13,0 – 26,1      1 300 € - 2 610 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5
+          ]
+        }
+      ],
+      "line": 12,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "superseded"
+    }
+  ],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/870/",
+      "sha256": "11883a3877bc273cf30fc8d596617c7a40edb4f9242c4485f2fd34c8b3f65834"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-5872/2023-02-16_AM-RL-XII_Burosumab_D-852_BAnz.pdf",
+      "sha256": "104972b7ae1d8109bd3defba0d769de3482128dc72ca0d327397fdd7a201bddc",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9268/2023-02-16_AM-RL-XII_Burosumab_D-852_TrG.pdf",
+      "sha256": "6cfa50082a341027324f42711f6d7d5deb8868d384e901a27c5cec59466822d8",
+      "pages": 14
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-6115/2023-07-25_AM-RL-XII_Burosumab_D-852_BAnz.pdf",
+      "sha256": "49fb4f910d20bd8dcdebb6abb8de6c62d36487f78d674eb1b6e648c3bfc4f657",
+      "pages": 3
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9684/2023-07-25_AM-RL-XII_Burosumab_D-852_TrG.pdf",
+      "sha256": "04922dfb36cf2325d08c7f37fd6b446ae092108dc52d28ad78d963d4bf01ff05",
+      "pages": 4
+    }
+  }
+}

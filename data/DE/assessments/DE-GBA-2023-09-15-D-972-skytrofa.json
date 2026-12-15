@@ -1,0 +1,1350 @@
+{
+  "record_id": "DE-GBA-2023-09-15-D-972",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Skytrofa",
+    "indication": "Children and adolescents aged 3 to under 18 with growth failure due to inadequate growth hormone secretion",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 1,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Skytrofa",
+    "active_substance": "Lonapegsomatropin",
+    "company": "Ascendis Pharma Endocrinology GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Lonapegsomatropin"
+  },
+  "indication": {
+    "population": "Children and adolescents aged 3 to under 18 with growth failure due to inadequate growth hormone secretion",
+    "approved_wording_de": "Wachstumsstörung bei Kindern und Jugendlichen von 3 Jahren bis 18 Jahren aufgrund unzureichender Sekretion des endogenen Wachstumshormons (Wachstumshormonmangel [GHD])",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Lonapegsomatropin (Wachstumsstörung durch Wachstumshormonmangel, ≥ 3 bis < 18 Jahre)",
+    "disease": "Growth failure due to growth hormone deficiency",
+    "regimen": "Lonapegsomatropin",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-09-15-D-972",
+    "decision_date": "2024-03-07",
+    "procedure_start": "2023-09-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6495/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/skytrofa",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children and adolescents aged 3 to under 18 with growth failure due to inadequate growth hormone secretion",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 5710,
+        "high": 6550,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "heiGHt",
+        "CT-301-CN"
+      ],
+      "lead_trial_ids": [
+        "heiGHt",
+        "CT-301-CN"
+      ],
+      "lead_trial_basis": "Both trials informed the pooled height and safety analyses.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Open-label treatment.",
+          "Growth hormone entry threshold differed from German guidance."
+        ],
+        "decision_drivers": [
+          "Unclear clinical relevance of the pooled height difference",
+          "No longer-term height trajectory"
+        ],
+        "decision_rationale": "The G-BA prioritised height adjusted for age and sex over annualised growth velocity, the supplementary primary endpoint. At month 12 the pooled adjusted height score changes with weekly lonapegsomatropin and daily somatropin were 1.03 (205 children) versus 0.88 (109 children), mean difference 0.15 (95% CI 0.07–0.23), p = 0.0002. The covariance model was prespecified in CT-301-CN but post hoc in heiGHt. The prespecified repeated measures analysis in heiGHt showed no significant difference (1.05 versus 0.94, mean difference 0.11 (95% CI −0.03–0.26), p = 0.12). The clinical importance of the pooled difference and the longer-term growth trajectory remained uncertain.\n\nOver 52 weeks no deaths occurred. The pooled comparison showed no significant difference in serious events (5/205 (2.4%) versus 3/109 (2.8%), risk ratio 0.88 (95% CI 0.22–3.62), p = 0.86). Severe events (3/205 (1.5%) versus 0/109) and discontinuations due to adverse events (2/205 (1.0%) versus 0/109) were rare. In heiGHt, abnormal injection site reactions were more frequent (30/105 (28.6%) versus 3/56 (5.4%), risk ratio 5.2799 (95% CI 1.7005–16.3935), p = 0.0005), including more redness. The G-BA found no overall safety advantage or disadvantage. Neither study supplied quality-of-life data.\n\nThe G-BA judged bias low for standardised height but high overall because treatment was open. Entry required peak stimulated growth hormone of at most 10 ng/mL, while German guidance used below 8 ng/mL. Some participants might therefore lack confirmed deficiency. Orphan authorisation established benefit by law, but these data supported only a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Standardised height",
+            "evidence_paths": [
+              "/additional_evidence/results/0",
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Harms and quality of life",
+            "evidence_paths": [
+              "/additional_evidence/safety/0",
+              "/additional_evidence/safety/1",
+              "/additional_evidence/safety/2",
+              "/trials/0/safety/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  7
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              5,
+              6,
+              7
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No deaths",
+          "morbidity": "No significant or clinically relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "More injection site reactions in heiGHt without overall disadvantage"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2023-09-15-D-972-01",
+      "label": "a",
+      "population_de": "Kinder und Jugendliche im Alter von 3 bis < 18 Jahre mit Wachstumsstörung aufgrund unzureichender Sekretion des Wachstumshormons",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Lonapegsomatropin:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "heiGHt",
+      "name": "heiGHt",
+      "evidence_status": "accepted_direct",
+      "role": "Randomised 52-week study contributing to pooled analyses.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Prepubertal boys aged 3–12 or girls aged 3–11 with short stature, delayed skeletal maturation and peak stimulated growth hormone ≤10 ng/mL",
+        "data_cutoff": null,
+        "intervention": "Weekly lonapegsomatropin (106 randomised, 105 at baseline, 104 measured at month 12)",
+        "trial_control_arms": [
+          "Daily somatropin (56 randomised, 56 at baseline, 55 measured at month 12)"
+        ],
+        "randomised_n": 162,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Annualised height velocity after 12 months"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Height standard deviation score change, prespecified repeated measures model",
+          "population": "heiGHt analysis population",
+          "timing": "Month 12",
+          "intervention": "1.05",
+          "control": "0.94",
+          "contrast": "mean difference 0.11 (95% CI −0.03–0.26), p = 0.12",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2023-09-15-D-972-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Abnormal injection site reactions",
+          "population": "heiGHt analysis population",
+          "timing": "52 weeks",
+          "intervention": "30/105 (28.6%)",
+          "control": "3/56 (5.4%)",
+          "contrast": "risk ratio 5.2799 (95% CI 1.7005–16.3935), p = 0.0005",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2023-09-15-D-972-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/34272849/",
+        "publication_title": "Weekly Lonapegsomatropin in Treatment-Naïve Children With Growth Hormone Deficiency: The Phase 3 heiGHt Trial.",
+        "registry_id": "NCT02781727",
+        "registry": "https://clinicaltrials.gov/study/NCT02781727",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "CT-301-CN",
+      "name": "CT-301-CN",
+      "evidence_status": "accepted_direct",
+      "role": "Randomised 52-week study contributing to pooled analyses.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open label",
+        "single_arm": false,
+        "eligibility": "Children and adolescents aged 3–17 in China with short stature, delayed skeletal maturation and peak stimulated growth hormone ≤10 ng/mL",
+        "data_cutoff": null,
+        "intervention": "Weekly lonapegsomatropin (101 randomised, 100 at baseline, 98 measured at month 12)",
+        "trial_control_arms": [
+          "Daily somatropin (53 randomised, 53 at baseline, 52 measured at month 12)"
+        ],
+        "randomised_n": 154,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Annualised height velocity after 12 months"
+      ],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/41758754/",
+        "publication_title": "Once-Weekly Lonapegsomatropin Was Efficacious and Well Tolerated in Chinese Children with Growth Hormone Deficiency: Results from a Phase 3 Randomized Trial.",
+        "registry_id": "NCT04326374",
+        "registry": "https://clinicaltrials.gov/study/NCT04326374",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Meta-analysis of heiGHt and CT-301-CN. Standardised height was recalculated using the heiGHt formula.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4,
+          5,
+          6
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          5,
+          6
+        ]
+      }
+    ],
+    "results": [
+      {
+        "endpoint": "Pooled height standard deviation score, ANCOVA change",
+        "population": "Pooled analysis of 205 versus 109 children from both trials",
+        "timing": "Month 12",
+        "intervention": "1.03 (205 children)",
+        "control": "0.88 (109 children)",
+        "contrast": "mean difference 0.15 (95% CI 0.07–0.23), p = 0.0002",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2023-09-15-D-972-01"
+        ]
+      }
+    ],
+    "safety": [
+      {
+        "endpoint": "Serious events",
+        "population": "Pooled safety analysis",
+        "timing": "52 weeks",
+        "intervention": "5/205 (2.4%)",
+        "control": "3/109 (2.8%)",
+        "contrast": "risk ratio 0.88 (95% CI 0.22–3.62), p = 0.86",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2023-09-15-D-972-01"
+        ]
+      },
+      {
+        "endpoint": "Severe events",
+        "population": "Pooled safety counts",
+        "timing": "52 weeks",
+        "intervention": "3/205 (1.5%)",
+        "control": "0/109",
+        "contrast": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2023-09-15-D-972-01"
+        ]
+      },
+      {
+        "endpoint": "Adverse events leading to treatment discontinuation",
+        "population": "Pooled safety counts",
+        "timing": "52 weeks",
+        "intervention": "2/205 (1.0%)",
+        "control": "0/109",
+        "contrast": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2023-09-15-D-972-01"
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2023-09-15-D-972-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2024-02-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Lonapegsomatropin",
+        "amount": null,
+        "low": 14287.51,
+        "high": 59328.35,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Lonapegsomatropin",
+            "label_de": "Lonapegsomatropin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14287.51,
+            "high": 59328.35,
+            "value_de": "14 287,51 € - 59 328,35 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Kinder und Jugendliche im Alter von 3 bis < 18 Jahre mit Wachstumsstörung aufgrund unzureichender Sekretion des Wachstumshormons",
+      "alternative_de": "Lonapegsomatropin",
+      "label_de": "Lonapegsomatropin",
+      "subheading_de": null,
+      "row_de": "Lonapegsomatropin                                14 287,51 € - 59 328,35 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14287.51,
+      "high": 59328.35,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14 287,51 € - 59 328,35 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-02-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-09-15-D-972-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Kinder und Jugendliche im Alter von 3 bis < 18 Jahre mit Wachstumsstörung aufgrund unzureichender Sekretion des Wachstumshormons",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt. Generell bleiben initiale Induktionsschemata für die Kostendarstellung\nunberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung\nmit kontinuierlichem Therapiebedarf handelt und in der Regel nach initialer Titration keine\nerneute Titration bzw. Dosisanpassung erforderlich ist. Bei Dosierungen in Abhängigkeit von\nKörpergewicht (KG) oder Körperoberfläche (KOF) wurden die durchschnittlichen Körpermaße\nzugrunde gelegt (durchschnittliches Körpergewicht eines Kindes mit 3 Jahren: 16,2 kg,\ndurchschnittliches Körpergewicht eines Jugendlichen mit 17 Jahren: 67,2 kg) 2.\n\n\n\n\nStatistisches Bundesamt, Wiesbaden 2021: http://www.gbe-bund.de\n2"
+      },
+      {
+        "pdf_page": 10,
+        "table_layout_de": "    Bezeichnung der          Dosierung/       Dosis/          Verbrauch      Behand-       Jahresdurchsc\n    Therapie                 Anwendung        Patientin       nach           lungstage/    hnitts-\n                                              bzw.            Wirkstärke/    Patientin     verbrauch\n                                              Patient/        Behandlungs    bzw.          nach\n                                              Behand-         tag            Patient/      Wirkstärke\n                                              lungstage                      Jahr\n\n    Zu bewertendes Arzneimittel\n    Lonapegsomatropin        Patientinnen und Patienten ≥ 3 – unter 4 Jahre\n                                                                                               52,1 x\n                             0,24 mg 3 /KG      3,6 mg4         3,6 mg            52,1\n                                                                                               3,6 mg\n                             Patientinnen und Patienten ≥ 17 – unter 18 Jahre\n                                                                                               104,2 x\n                             0,24 mg3/KG        15,2 mg4       2 x 7,6 mg         52,1\n                                                                                               7,6 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-02-01"
+    ],
+    "reasons_medicine_dates": [
+      "2024-02-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-02-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Februar 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-02-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Februar 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-02-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Februar 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Kinder und Jugendliche im Alter von 3 bis < 18 Jahre mit Wachstumsstörung aufgrund unzureichender Sekretion des Wachstumshormons",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Lonapegsomatropin 1 x alle 7 Tage 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "berücksichtigt. Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "zugrunde gelegt (durchschnittliches Körpergewicht eines Kindes mit 3 Jahren: 16,2 kg, durchschnittliches Körpergewicht eines Jugendlichen mit 17 Jahren: 67,2 kg) 2.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "durchschnittliches Körpergewicht eines Jugendlichen mit 17 Jahren: 67,2 kg) 2.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Lonapegsomatropin Patientinnen und Patienten ≥ 3 – unter 4 Jahre 52,1 x",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patientinnen und Patienten ≥ 17 – unter 18 Jahre 104,2 x",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "996-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "996-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "statement_de": "Insgesamt keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "996-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie heiGHt und CT-301-CN: randomisierte, offene, aktiv kontrollierte Phase-III-Studien,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "996-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "996-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Wachstumsgeschwindigkeit [cm/Jahr]p) (ergänzend dargestellt)",
+            "line": 43,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "996-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine Daten zur Endpunktkategorie Lebensqualität vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "996-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 18,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "996-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-09-15-D-972-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a) Todesfälle wurden über die Sicherheit erhoben.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2023-09-15-D-972-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision pp. 4–6 contain misaligned model footnotes for standardised height. Reasons pp. 5–6 identify the prespecified repeated measures analysis in heiGHt and the post hoc covariance analysis. Kept the model labels in the table and the interpretation in the reasons.",
+      "handling": "Use the supported endpoint-specific definition and preserve its qualification. Avoid extending it to a different scale, time point or severity category.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Outcome definition or method",
+      "input_sha256": "65fe1c18eee404ef0f3fd0290884638a1aef4e6d25c4540e29efa6706cd37b40"
+    }
+  ],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2023-09-15-D-972-E01"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/996/",
+      "sha256": "77ed68586ef548b81ac17dd66acf29fc7c2aad3ccb4cb33ae567c0ec09e6d2ba"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6495/2024-03-07_AM-RL-XII_Lonapegsomatropin_D-972_BAnz.pdf",
+      "sha256": "e0c6711661d6c1a3960a2b306a88e0ab1d9c8a668cbb52c147c4fcfb9402b46d",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10275/2024-03-07_AM-RL-XII_Lonapegsomatropin_D-972_TrG.pdf",
+      "sha256": "b874130c5858f7d2080d62383efb0d99a8ddfc0c71b4c4ce5945065e3b8091f9",
+      "pages": 16
+    }
+  }
+}

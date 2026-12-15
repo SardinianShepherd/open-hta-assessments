@@ -1,0 +1,1570 @@
+{
+  "record_id": "DE-GBA-2024-02-01-D-1046",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Rezzayo",
+    "indication": "Adults with invasive Candida infections",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 2,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Rezzayo",
+    "active_substance": "Rezafungin",
+    "company": "Mundipharma",
+    "metadata_source": "procedure",
+    "active_substance_de": "Rezafungin"
+  },
+  "indication": {
+    "population": "Adults with invasive Candida infections",
+    "approved_wording_de": "Rezzayo wird angewendet zur Behandlung der invasiven Candidainfektion bei Erwachsenen.",
+    "decision_scope_de": "Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Rezafungin (invasive Candidainfektionen)",
+    "disease": "Invasive Candida infections",
+    "regimen": "Rezafungin",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-02-01-D-1046",
+    "decision_date": "2024-08-01",
+    "procedure_start": "2024-02-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6753/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/rezzayo",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with invasive Candida infections",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 31800,
+        "high": 34600,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "ReSTORE",
+        "STRIVE"
+      ],
+      "lead_trial_ids": [
+        "ReSTORE"
+      ],
+      "lead_trial_basis": "ReSTORE was pivotal. STRIVE supplied supportive evidence.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Unclear mortality cut-offs and inconsistent control counts",
+          "Deaths during admission excluded from length of stay",
+          "No quality-of-life data"
+        ],
+        "decision_drivers": [
+          "No significant difference in hospital or intensive care days",
+          "No significant difference in harms",
+          "Mortality data unusable"
+        ],
+        "decision_rationale": "ReSTORE and the authorised-dose subset of STRIVE compared rezafungin with caspofungin. ReSTORE treated patients for 14 to 28 days. STRIVE used 14 to 21 days for candidaemia alone and up to 28 days for invasive candidiasis. Final visits fell on days 52–59 except for candidaemia alone in STRIVE, where they fell on days 45–52.\n\nThe G-BA could not use mortality because cut-offs were unclear and control deaths in ReSTORE differed between reports. It treated day 14 global cure in ReSTORE and overall response in STRIVE as supplementary. Both relied on mycological clearance of uncertain patient relevance. Symptom assessment was also unclear, and the G-BA’s modified intention-to-treat analysis did not confirm a symptom advantage.\n\nMean hospital stays across admissions showed no significant difference in ReSTORE (25.8 days versus 27.1 days, mean difference −1.24 days (95% CI −7.32 to 4.84), p = 0.69) or STRIVE (25.4 days versus 31.2 days, mean difference −5.73 days (95% CI −13.3 to 1.57), p = 0.12). Intensive care days were also inconclusive in ReSTORE (13.9 days versus 23.1 days, mean difference −9.13 days (95% CI −21.12 to 2.86), p = 0.13) and STRIVE (17.7 days versus 22.8 days, mean difference −5.12 days (95% CI −16.13 to 5.89), p = 0.35). Different observation periods precluded pooling. Excluding patients who died during admission introduced selection bias. Neither trial measured quality of life.\n\nSevere events meant grade 3 or higher in ReSTORE and investigator-rated severe events in STRIVE. The pooled rates showed no significant difference (74/151 (49.0%) versus 85/166 (51.2%), risk ratio 0.96 (95% CI 0.77–1.19), p = 0.74). Serious events (83/151 (55.0%) versus 81/166 (48.8%), risk ratio 1.13 (95% CI 0.91–1.39), p = 0.31) and adverse event discontinuations (14/151 (9.3%) versus 15/166 (9.0%), risk ratio 1.03 (95% CI 0.51–2.05), p = 1.00) were also inconclusive. Events could include manifestations of the underlying infection.\n\nMarketing authorisation established added benefit under the orphan-drug provision. Despite low study-level risk of bias, unresolved mortality data and selection in the length-of-stay analyses without sensitivity checks limited the conclusion to a hint of non-quantifiable added benefit.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Evidence selection",
+            "evidence_paths": [
+              "/trials/0/design",
+              "/trials/1/design"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "limitation",
+            "topic": "Mortality and response",
+            "evidence_paths": [
+              "/trials/0/primary_endpoints",
+              "/trials/1/primary_endpoints",
+              "/patient_groups/0/agency_critique/limitations"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  5,
+                  6,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "driver",
+            "topic": "Duration of admission",
+            "evidence_paths": [
+              "/trials/0/results/0",
+              "/trials/0/results/1",
+              "/trials/1/results/0",
+              "/trials/1/results/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3,
+                  5,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  4,
+                  7
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "support",
+            "topic": "Pooled safety",
+            "evidence_paths": [
+              "/additional_evidence/safety/0",
+              "/additional_evidence/safety/1",
+              "/additional_evidence/safety/2"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  6,
+                  7
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 5,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt.",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "No relevant difference",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No relevant difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2024-02-01-D-1046-01",
+      "label": "a",
+      "population_de": "Erwachsene mit invasiven Candidainfektionen",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Rezafungin:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar",
+          "statement_de": "Die Daten sind nicht bewertbar",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↔",
+          "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "ReSTORE",
+      "name": "ReSTORE",
+      "evidence_status": "accepted_direct",
+      "role": "Pivotal comparison. Final visit between days 52 and 59.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with mycologically confirmed candidaemia or invasive candidiasis and at least one associated systemic sign",
+        "data_cutoff": null,
+        "intervention": "Rezafungin for 14–28 days",
+        "trial_control_arms": [
+          "Caspofungin"
+        ],
+        "randomised_n": 199,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Day 14 global cure for the EMA, shown as supplementary only"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Hospital days across admissions",
+          "population": "ReSTORE, 93 versus 94 in the table. Patients dying during the stay were excluded.",
+          "timing": "Through final follow-up at days 52–59",
+          "intervention": "25.8 days",
+          "control": "27.1 days",
+          "contrast": "mean difference −1.24 days (95% CI −7.32 to 4.84), p = 0.69",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-02-01-D-1046-01"
+          ]
+        },
+        {
+          "endpoint": "Intensive care days across admissions",
+          "population": "ReSTORE, 93 versus 94 in the table. Patients dying during the stay were excluded.",
+          "timing": "Through final follow-up at days 52–59",
+          "intervention": "13.9 days",
+          "control": "23.1 days",
+          "contrast": "mean difference −9.13 days (95% CI −21.12 to 2.86), p = 0.13",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-02-01-D-1046-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/36442484/",
+        "publication_title": "Rezafungin versus caspofungin for treatment of candidaemia and invasive candidiasis (ReSTORE): a multicentre, double-blind, double-dummy, randomised phase 3 trial.",
+        "registry_id": "NCT03667690",
+        "registry": "https://clinicaltrials.gov/study/NCT03667690",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "STRIVE",
+      "name": "STRIVE",
+      "evidence_status": "accepted_direct",
+      "role": "Supportive trial restricted to authorised dosing, 57 versus 69 participants. Final visit between days 45 and 52 for candidaemia and days 52 and 59 for invasive candidiasis.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Adults with mycologically confirmed candidaemia or invasive candidiasis and at least one associated systemic sign",
+        "data_cutoff": null,
+        "intervention": "Rezafungin for 14–21 days in candidaemia or up to 28 days in invasive candidiasis",
+        "trial_control_arms": [
+          "Caspofungin"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Overall response at day 14, shown as supplementary only"
+      ],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Hospital days across admissions",
+          "population": "STRIVE, 46 versus 61 in the table. Patients dying during the stay were excluded.",
+          "timing": "Through days 45–52 for candidaemia or days 52–59 for invasive candidiasis",
+          "intervention": "25.4 days",
+          "control": "31.2 days",
+          "contrast": "mean difference −5.73 days (95% CI −13.3 to 1.57), p = 0.12",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-02-01-D-1046-01"
+          ]
+        },
+        {
+          "endpoint": "Intensive care days across admissions",
+          "population": "STRIVE, 46 versus 61 in the table. Patients dying during the stay were excluded.",
+          "timing": "Through days 45–52 for candidaemia or days 52–59 for invasive candidiasis",
+          "intervention": "17.7 days",
+          "control": "22.8 days",
+          "contrast": "mean difference −5.12 days (95% CI −16.13 to 5.89), p = 0.35",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3,
+                5,
+                7
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                4,
+                7
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-02-01-D-1046-01"
+          ]
+        }
+      ],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/32955088/",
+        "publication_title": "Rezafungin Versus Caspofungin in a Phase 2, Randomized, Double-blind Study for the Treatment of Candidemia and Invasive Candidiasis: The STRIVE Trial.",
+        "registry_id": "NCT02734862",
+        "registry": "https://clinicaltrials.gov/study/NCT02734862",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": "Pooled safety results for ReSTORE and STRIVE",
+    "safety": [
+      {
+        "endpoint": "Severe adverse events (grade ≥3 in ReSTORE, investigator-rated severe in STRIVE)",
+        "population": "Pooled ReSTORE and STRIVE safety populations",
+        "timing": "Continuous recording through trial-specific follow-up",
+        "intervention": "74/151 (49.0%)",
+        "control": "85/166 (51.2%)",
+        "contrast": "risk ratio 0.96 (95% CI 0.77–1.19), p = 0.74",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2024-02-01-D-1046-01"
+        ]
+      },
+      {
+        "endpoint": "Serious adverse events",
+        "population": "Pooled ReSTORE and STRIVE safety populations",
+        "timing": "Continuous recording through trial-specific follow-up",
+        "intervention": "83/151 (55.0%)",
+        "control": "81/166 (48.8%)",
+        "contrast": "risk ratio 1.13 (95% CI 0.91–1.39), p = 0.31",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2024-02-01-D-1046-01"
+        ]
+      },
+      {
+        "endpoint": "Discontinuation due to adverse events",
+        "population": "Pooled ReSTORE and STRIVE safety populations",
+        "timing": "Continuous recording through trial-specific follow-up",
+        "intervention": "14/151 (9.3%)",
+        "control": "15/166 (9.0%)",
+        "contrast": "risk ratio 1.03 (95% CI 0.51–2.05), p = 1.00",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              6,
+              7
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4,
+              7,
+              8
+            ]
+          }
+        ],
+        "group_ids": [
+          "DE-GBA-2024-02-01-D-1046-01"
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          6,
+          7
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-02-01-D-1046-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2024-07-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Rezafungin",
+        "amount": null,
+        "low": 8616.3,
+        "high": 14360.5,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Rezafungin",
+            "label_de": "Rezafungin",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 8616.3,
+            "high": 14360.5,
+            "value_de": "8 616,30 € - 14 360,50 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9,
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit invasiven Candidainfektionen",
+      "alternative_de": "Rezafungin",
+      "label_de": "Rezafungin",
+      "subheading_de": null,
+      "row_de": "Rezafungin                                         8 616,30 € - 14 360,50 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 8616.3,
+      "high": 14360.5,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "8 616,30 € - 14 360,50 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-07-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 8,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-02-01-D-1046-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit invasiven Candidainfektionen",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 19,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene mit invasiven Candidainfektionen",
+      "alternative_de": null,
+      "label_de": null,
+      "row_de": "Rezafungin        Herstellung            54 €               2-4                   108 € - 216 €",
+      "row_type": "service_table_line",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": "EUR",
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            8
+          ]
+        }
+      ],
+      "line": 26,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 8
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\n  Bezeichnung der     Dosierung/      Dosis/      Verbrauch nach   Behand-       Durchschnitts\n  Therapie            Anwendung       Patientin   Wirkstärke/      lungstage/    verbrauch\n                                      bzw.        Behandlungstag   Patientin     nach\n                                      Patient/                     bzw.          Wirkstärke/In\n                                      Behand-                      Patient/      fektion\n                                      lungstage                    Infektion\n\n  Zu bewertendes Arzneimittel\n                      400 mg an       400 mg      2 x 200 mg an    2,0 -         3,0 x 200 mg -\n                      Tag 1,          an Tag 1,   Tag 1,\n  Rezafungin\n                      anschließend    anschließ   anschließend\n                                      end\n                      200 mg          200 mg      1 x 200 mg       4,0           5,0 x 200 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-07-15"
+    ],
+    "reasons_medicine_dates": [
+      "2024-07-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-07-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. Juli 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-07-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. Juli 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-07-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. Juli 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Therapiekosten/ Patientin bzw. Patient/",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die Dauer der Behandlung mit Rezafungin sollte sich gemäß Fachinformation nach dem klinischen und mikrobiologischen Ansprechen der Patientin/des Patienten richten. Im",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Allgemeinen sollte eine antimykotische Therapie über mindestens 14 Tage nach dem letzten positiven Kulturergebnis fortgesetzt werden. Während klinischer Studien wurden die",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patientinnen und Patienten bis zu 28 Tage lang mit Rezafungin behandelt. Die Sicherheitsinformationen zu einer Behandlung mit Rezafungin über mehr als 4 Wochen sind",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Sicherheitsinformationen zu einer Behandlung mit Rezafungin über mehr als 4 Wochen sind begrenzt. Für die Kostenberechnung wird für die Behandlung einer Infektion ein Zeitraum von",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "14 Tagen (Mindestbehandlungsdauer ab positivem Kulturergebnis) und 28 Tagen (maximaler in Studien erreichter Behandlungszeitraum) herangezogen. Die tatsächliche",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Behandlungsdauer kann patientenindividuelle variieren und auch mehr als 28 Tage betragen.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Rezafungin 1 x alle 7 Tage 2,0 - 1 2,0 - 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          8
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9,
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1057-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Die Daten sind nicht bewertbar",
+            "statement_de": "Die Daten sind nicht bewertbar",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↔",
+            "text_de": "Morbidität ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1057-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie ReSTORE: doppelblinde pivotale RCT der Phase III, Rezafungin vs. Caspofungin,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1057-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Gesamtmortalität (ergänzend dargestellt)",
+            "line": 49,
+            "page": 3
+          },
+          {
+            "text_de": "Gesamtmortalität (ergänzend dargestellt)",
+            "line": 17,
+            "page": 4
+          }
+        ],
+        "summary_direction_de": "n. b.",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1057-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Globale Heilung an Tag 14 (primärer Endpunkt, ergänzend dargestellt)",
+            "line": 34,
+            "page": 4
+          },
+          {
+            "text_de": "Gesamtansprechen an Tag 14 (primärer Endpunkt, ergänzend dargestellt)",
+            "line": 37,
+            "page": 4
+          },
+          {
+            "text_de": "Mykologische Eradikation finaler Follow-Up (ergänzend dargestellt)",
+            "line": 42,
+            "page": 4
+          },
+          {
+            "text_de": "Klinisches Ansprechen finaler Follow-Up (ergänzend dargestellt)",
+            "line": 49,
+            "page": 4
+          },
+          {
+            "text_de": "Abklingen der systemischen Anzeichen u. Symptome an Tag 14c (ergänzend dargestellt)",
+            "line": 10,
+            "page": 5
+          },
+          {
+            "text_de": "Abklingen der systemischen Anzeichen u. Symptome finaler Follow-Up (ergänzend dargestellt)",
+            "line": 17,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1057-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es wurden keine Daten zur gesundheitsbezogenen Lebensqualität erhoben."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "∅",
+        "extraction": "unassessed_or_unclear_domain",
+        "outcome_indices": []
+      },
+      {
+        "section_id": "1057-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "UE (ergänzend dargestellt)",
+            "line": 18,
+            "page": 6
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1057-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-02-01-D-1046-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. Im Dossier und im Studienbericht betrug die Anzahl der verstorbenen Personen in diesem Studienarm 22,",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6,
+              7
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [
+    {
+      "id": "DE-GBA-2024-02-01-D-1046-E01",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Check reported estimate against table",
+      "note": "Decision pp. 3–4 and 6 report 24 ReSTORE control deaths in the updated analysis versus 22 in the final report. Reasons p. 4 confirms the unresolved discrepancy. Mortality was supplementary and no comparative estimate was used.",
+      "handling": "Preserve the finding selected by the G-BA and the distinctions between analyses. Keep supplementary and omitted figures out of decision drivers.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "Agency interpretation and analysis choice",
+      "input_sha256": "9f2fadf0423b97d88f5ecea0b7c1bcb02dfa19dbf45cadd3be1b3d5ed291dcdf"
+    },
+    {
+      "id": "DE-GBA-2024-02-01-D-1046-E02",
+      "category": "clinical",
+      "status": "documented",
+      "issue": "Clinical source discrepancy",
+      "note": "Decision p. 3 describes two parts of STRIVE. Reasons p. 4 describes three phases. Retain the authorised-dose subset without inferring a common number of parts.",
+      "handling": "Use the assessed dose subset. Leave the overall number of segments unspecified.",
+      "field_paths": [
+        "/trials"
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "previous_status": "open",
+      "previous_handling": "Preserve the agency figures and check the cited passages before release.",
+      "previous_field_paths": [
+        "/trials"
+      ],
+      "origin": "source_inconsistency",
+      "level": 3,
+      "action": "warning",
+      "scope": "STRIVE study segments",
+      "input_sha256": "9f2fadf0423b97d88f5ecea0b7c1bcb02dfa19dbf45cadd3be1b3d5ed291dcdf"
+    }
+  ],
+  "extraction_errors": [
+    {
+      "id": "DE-GBA-2024-02-01-D-1046-E01-citation",
+      "origin": "extraction_error",
+      "status": "corrected",
+      "scope": "Source note citation",
+      "handling": "Add decision page 6, cited in the note but missing from the original page links.",
+      "field_paths": [
+        "/source_inconsistencies/0/references"
+      ],
+      "before": {
+        "/source_inconsistencies/0/references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "after": {
+        "/source_inconsistencies/0/references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4,
+              6
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [
+      "DE-GBA-2024-02-01-D-1046-E01",
+      "DE-GBA-2024-02-01-D-1046-E02"
+    ],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1057/",
+      "sha256": "53381b4f415410d7e1525ceeab91f6866f6a2f6d6b135306b605f9bd6bf6e2e0"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6753/2024-08-01_AM-RL-XII_Rezafungin_D-1046_BAnz.pdf",
+      "sha256": "ab035215829df0b12372a22e7dcd0dd61f1ff732a73d05ca3eb5fd4706774fee",
+      "pages": 9
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10702/2024-08-01_AM-RL-XII_Rezafungin_D-1046_TrG.pdf",
+      "sha256": "fefd8c49045ee95481dc2514786fc3d71e8c72da0f1ee7d5097fc99eb3e249f1",
+      "pages": 16
+    }
+  }
+}

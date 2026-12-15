@@ -1,0 +1,1022 @@
+{
+  "record_id": "DE-GBA-2025-05-01-D-1144",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Wainzua",
+    "indication": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Wainzua",
+    "active_substance": "Eplontersen",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Eplontersen"
+  },
+  "indication": {
+    "population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy",
+    "approved_wording_de": "Wainzua wird angewendet zur Behandlung der hereditären Transthyretin-Amyloidose (ATTRv) bei erwachsenen Patienten mit Polyneuropathie der Stadien 1 oder 2.",
+    "decision_scope_de": "Siehe Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Eplontersen (Hereditäre Transthyretin-Amyloidose mit Polyneuropathie (Stadium 1 oder 2))",
+    "disease": "Hereditary transthyretin amyloidosis with polyneuropathy",
+    "regimen": "Eplontersen",
+    "biomarker": null,
+    "stage": "Stage 1 or 2 polyneuropathy",
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2025-05-01-D-1144",
+    "decision_date": "2025-10-16",
+    "procedure_start": "2025-05-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7472/",
+    "scope": "other_or_market_entry",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Other procedure or initial assessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/wainzua",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults with hereditary transthyretin amyloidosis and stage 1 or 2 polyneuropathy",
+      "agency_comparators": [
+        {
+          "name": "Vutrisiran",
+          "rationale": "The G-BA favoured vutrisiran based on comparative evidence. Inotersen had a limited role in German care and a different efficacy and safety profile.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2,
+                3
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 360,
+        "high": 360,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "NEURO-TTRansform"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "No suitable comparison with vutrisiran"
+        ],
+        "decision_drivers": [
+          "Inotersen did not establish relative benefit versus vutrisiran"
+        ],
+        "decision_rationale": "The open-label phase III trial NEURO-TTRansform randomised patients to eplontersen or inotersen and allowed one-way crossover. Although both inotersen and vutrisiran silence transthyretin expression, the G-BA considered their shared mechanism insufficient to infer an effect against vutrisiran.\n\nWith no relevant comparison against vutrisiran, the G-BA found no proven added benefit for eplontersen in stage 1 or 2 polyneuropathy.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Vutrisiran",
+        "comparative_endpoint_status": {
+          "mortality": "No assessable data",
+          "morbidity": "No assessable data",
+          "health_related_quality_of_life": "No assessable data",
+          "adverse_effects": "No assessable data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2025-05-01-D-1144-01",
+      "label": "a",
+      "population_de": "Erwachsene mit hereditärer Transthyretin-Amyloidose mit Polyneuropathie der Stadien 1 oder 2",
+      "agency_comparator_de": "Vutrisiran",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Eplontersen gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n.b.",
+          "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n.b.",
+          "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n.b.",
+          "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n.b.",
+          "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "NEURO-TTRansform",
+      "name": "NEURO-TTRansform",
+      "evidence_status": "excluded",
+      "role": "Registration trial with one-way crossover. Inotersen could not substitute for vutrisiran.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Open-label",
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Eplontersen",
+        "trial_control_arms": [
+          "Inotersen"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37768671/",
+        "publication_title": "Eplontersen for Hereditary Transthyretin Amyloidosis With Polyneuropathy.",
+        "registry_id": "NCT04136184",
+        "registry": "https://clinicaltrials.gov/study/NCT04136184",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2025-05-01-D-1144-01",
+      "comparator": "Vutrisiran",
+      "currency": "EUR",
+      "price_date": "2025-08-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Eplontersen",
+        "amount": 361468.08,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Eplontersen",
+            "label_de": "Eplontersen",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 361468.08,
+            "low": null,
+            "high": null,
+            "value_de": "361 468,08 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              },
+              {
+                "source": "amendment1",
+                "pdf_pages": [
+                  1
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Vutrisiran",
+        "amount": 300962.0,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Vutrisiran",
+            "label_de": "Vutrisiran",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 300962.0,
+            "low": null,
+            "high": null,
+            "value_de": "300 962,00 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata. Replacement prices come from the linked amendment.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Eplontersen",
+      "label_de": "Eplontersen",
+      "subheading_de": null,
+      "row_de": "Eplontersen                           361 468,08 €",
+      "row_type": "price_line",
+      "amount": 361468.08,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "361 468,08 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 1,
+      "row_source": "amendment1",
+      "version_status": "replacement_line",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1144-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Vutrisiran",
+      "label_de": "Vutrisiran",
+      "subheading_de": null,
+      "row_de": "Vutrisiran                                       300 962,00 €",
+      "row_type": "price_line",
+      "amount": 300962.0,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "300 962,00 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review",
+      "group_ids": [
+        "DE-GBA-2025-05-01-D-1144-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 22,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "original_pending_amendment_review"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 9,
+        "table_layout_de": "Verbrauch:\n\n Bezeichnung der Dosierung/               Dosis/       Verbrauch       Behand-       Jahresdurch-\n Therapie        Anwendung                Patientin    nach            lungstage/    schnitts-\n                                          bzw.         Wirkstärke/     Patientin     verbrauch\n                                          Patient/     Behandlungs-    bzw.          nach\n                                          Behand-      tag             Patient/      Wirkstärke\n                                          lungstage                    Jahr\n\n Zu bewertendes Arzneimittel\n\n Eplontersen             45 mg            45 mg        1 x 45 mg       13,0          13,0 x 45 mg\n\n Zweckmäßige Vergleichstherapie\n\n Vutrisiran              25 mg            25 mg        1 x 25 mg       4,0           4,0 x 25 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          9
+        ]
+      }
+    ],
+    "amendment": {
+      "source": "amendment1_reasons",
+      "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+      "pages": [
+        {
+          "pdf_page": 3,
+          "table_layout_de": "Verbrauch:\n\n Bezeichnung der Dosierung/       Dosis/         Verbrauch       Behand-       Jahresdurch-\n Therapie        Anwendung        Patientin      nach            lungstage/    schnitts-\n                                  bzw.           Wirkstärke/     Patientin     verbrauch\n                                  Patient/       Behandlungs-    bzw.          nach\n                                  Behand-        tag             Patient/      Wirkstärke\n                                  lungstage                      Jahr\n\n Zu bewertendes Arzneimittel\n\n Eplontersen        45 mg         45 mg          1 x 45 mg       12,0          12,0 x 45 mg\n\n Zweckmäßige Vergleichstherapie\n\n Vutrisiran         25 mg         25 mg          1 x 25 mg       4,0           4,0 x 25 mg"
+        }
+      ],
+      "references": [
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            3
+          ]
+        }
+      ]
+    }
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-08-15"
+    ],
+    "reasons_medicine_dates": [
+      "2025-08-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-08-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. August 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-08-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. August 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-08-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. August 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Eplontersen 13,0 1 13,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 28 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Vutrisiran 4,0 1 4,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 3 Monate",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          8
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1209-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1144-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1209-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2025-05-01-D-1144-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n.b.",
+            "text_de": "Mortalität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n.b.",
+            "text_de": "Morbidität n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n.b.",
+            "text_de": "Gesundheitsbezogene n.b. Es liegen keine bewertbaren Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n.b.",
+            "text_de": "Nebenwirkungen n.b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [
+    {
+      "source": "amendment1",
+      "possible_cost_change": true,
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1,
+            2
+          ]
+        },
+        {
+          "source": "amendment1_reasons",
+          "pdf_pages": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "applied_replacements": [
+    {
+      "source": "amendment1",
+      "groups": [],
+      "operation": "replace_line",
+      "old_de": "Eplontersen 391 590,42 €",
+      "new_de": "Eplontersen 361 468,08 €",
+      "references": [
+        {
+          "source": "amendment1",
+          "pdf_pages": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "superseded_rows": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": null,
+      "alternative_de": "Eplontersen",
+      "label_de": "Eplontersen",
+      "subheading_de": null,
+      "row_de": "Eplontersen                                      391 590,42 €",
+      "row_type": "price_line",
+      "amount": 391590.42,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "391 590,42 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-08-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 13,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "original_pending_amendment_review"
+    }
+  ],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1209/",
+      "sha256": "730cc1157dd6405c6f30b302c4a6c7ead14dced53c3647c67fd012d66ea4e5b5"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7472/2025-10-16_AM-RL-XII_Eplontersen_D-1144_BAnz.pdf",
+      "sha256": "4a611982788dd6f6235bebccbec8256e86206cfdfbdf9e4507c45c198f86312d",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11974/2025-10-16_AM-RL-XII_Eplontersen_D-1144_TrG.pdf",
+      "sha256": "296f0e744d2325e50c67f79c9c1dbdb71df8e295721caf4358a64f4e041ea8a0",
+      "pages": 15
+    },
+    "amendment1": {
+      "url": "https://www.g-ba.de/downloads/39-261-7641/2026-01-13_AM-RL-XII_Eplontersen_D-1144_Therapiekosten_BAnz.pdf",
+      "sha256": "33fc65a4daa5ecd2301a03140ac8c2f4a46e51c2094d2fd2127cf239e7145464",
+      "pages": 2
+    },
+    "amendment1_reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-12258/2026-01-13_AM-RL-XII_Eplontersen_D-1144_Therapiekosten_TrG.pdf",
+      "sha256": "51b6d952f017f53c5b0b3a5244c7dbdc12f78caecf206842b21b83aea58bb2ee",
+      "pages": 4
+    }
+  }
+}

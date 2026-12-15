@@ -54,3 +54,21 @@ class PublicationTests(unittest.TestCase):
         self.assertTrue(amount_on_page("426 020 – 852 040 €", 426020))
         self.assertTrue(amount_on_page("1.200, 45 €", 1200.45))
         self.assertFalse(amount_on_page("1.200,45 €", 1200))
+
+    def test_amended_intervention_and_original_heading(self):
+        path = next((ROOT / "data/DE/assessments").glob("*-D-987-*.json"))
+        record = json.loads(path.read_bytes())
+        group = next(g for g in record["patient_groups"] if g["label"] == "d1")
+        self.assertIn("Tirzepatid + Insulin lispro", group["original_comparison_heading_de"])
+        self.assertIn("Tirzepatid + Insulin glargin", group["comparison_heading_de"])
+        self.assertIn({"source": "amendment1", "pdf_pages": [5]}, group["references"])
+        self.assertEqual(group["hta_conclusion"]["extent"], "minor")
+        self.assertTrue(any(n["level"] == 2 for n in record["source_inconsistencies"]))
+
+    def test_variant_specific_population_is_preserved(self):
+        path = next((ROOT / "data/DE/assessments").glob("*-D-881-*.json"))
+        estimates = json.loads(path.read_bytes())["population_estimates_by_variant"]
+        self.doc["population_estimates_by_variant"] = estimates
+        result = public_summary(self.doc, self.approval)
+        self.assertEqual(len({x["variant_susceptibility"] for x in estimates}), 2)
+        self.assertEqual(result["population_estimates_by_variant"], estimates)

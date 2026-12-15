@@ -1,0 +1,2516 @@
+{
+  "record_id": "DE-GBA-2023-11-15-D-1004",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Olumiant",
+    "indication": "Children and adolescents aged 2 years or older with active enthesitis-related arthritis and inadequate response or intolerance to at least one conventional synthetic or biological disease-modifying antirheumatic drug",
+    "patient_groups": 2,
+    "added_benefit": "see_patient_groups",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Olumiant",
+    "active_substance": "Baricitinib",
+    "company": "Lilly Deutschland GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Baricitinib"
+  },
+  "indication": {
+    "population": "Children and adolescents aged 2 years or older with active enthesitis-related arthritis and inadequate response or intolerance to at least one conventional synthetic or biological disease-modifying antirheumatic drug",
+    "approved_wording_de": "Baricitinib wird angewendet zur Behandlung der aktiven juvenilen idiopathischen Arthritis bei Patienten ab 2 Jahren, die zuvor unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben: − Enthesitis-assoziierte Arthritis. Baricitinib kann als Monotherapie oder in Kombination mit Methotrexat angewendet werden.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Baricitinib (Neues Anwendungsgebiet: Enthesitis-assoziierte Arthritis, ≥ 2 Jahre)",
+    "disease": "Enthesitis-related arthritis",
+    "regimen": "Baricitinib alone or with methotrexate",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": "Inadequate response or intolerance to one or more conventional synthetic or biological disease-modifying antirheumatic drugs"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-11-15-D-1004",
+    "decision_date": "2024-05-02",
+    "procedure_start": "2023-11-15",
+    "decision_url": "https://www.g-ba.de/beschluesse/6584/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/olumiant",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Children aged 2–5 years with active enthesitis-related arthritis and inadequate response or intolerance to at least one conventional synthetic or biological disease-modifying antirheumatic drug",
+      "agency_comparators": [
+        {
+          "name": "Adalimumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Etanercept",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 310–390 children and adolescents across both age groups. No age-specific breakdown.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 310,
+          "high": 390,
+          "group_ids": [
+            "DE-GBA-2023-11-15-D-1004-01",
+            "DE-GBA-2023-11-15-D-1004-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "I4V-MC-JAHV"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Only initial responders entered the placebo comparison"
+        ],
+        "decision_drivers": [
+          "Randomised withdrawal did not test the required active treatments"
+        ],
+        "decision_rationale": "For children aged 2–5 years the G-BA considered off-label adalimumab or etanercept medically appropriate. In JUVE-BASIS all participants first received baricitinib for 12 weeks. Responders then continued baricitinib or switched to placebo for up to 32 weeks. This withdrawal design provided no comparison against the specified treatments.\n\nWithout a suitable active comparison, the G-BA found added benefit unproven in children aged 2–5 years with enthesitis-related arthritis.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Adalimumab | Etanercept",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-11-15-D-1004-01",
+      "label": "a",
+      "population_de": "Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "agency_comparator_de": "− Adalimumab oder Etanercept",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Baricitinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "economic_row_index_target": "/cost_lines"
+    },
+    {
+      "population": "Children and adolescents aged 6 years or older with active enthesitis-related arthritis and inadequate response or intolerance to at least one conventional synthetic or biological disease-modifying antirheumatic drug",
+      "agency_comparators": [
+        {
+          "name": "Adalimumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Etanercept from age 12",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Secukinumab",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                7,
+                8,
+                9
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": null,
+        "high": null,
+        "note": "Combined estimate of 310–390 children and adolescents across both age groups. No age-specific breakdown.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "shared_estimate": {
+          "low": 310,
+          "high": 390,
+          "group_ids": [
+            "DE-GBA-2023-11-15-D-1004-01",
+            "DE-GBA-2023-11-15-D-1004-02"
+          ]
+        }
+      },
+      "trial_ids": [
+        "I4V-MC-JAHV"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Only initial responders entered the placebo comparison"
+        ],
+        "decision_drivers": [
+          "Randomised withdrawal did not test the required active treatments"
+        ],
+        "decision_rationale": "For patients aged 6 years or older the G-BA accepted adalimumab or secukinumab, with etanercept also an option from age 12. In JUVE-BASIS all participants first received baricitinib for 12 weeks. Responders then continued baricitinib or switched to placebo for up to 32 weeks. This withdrawal design provided no comparison against the specified treatments.\n\nWithout a suitable active comparison, the G-BA found added benefit unproven in children and adolescents aged 6 years or older with enthesitis-related arthritis.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/1/agency_comparators",
+              "/patient_groups/1/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/1/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8,
+                  9
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              7,
+              8,
+              9
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Adalimumab | Etanercept from age 12 | Secukinumab",
+        "comparative_endpoint_status": {
+          "mortality": "No data",
+          "morbidity": "No data",
+          "health_related_quality_of_life": "No data",
+          "adverse_effects": "No data"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-11-15-D-1004-02",
+      "label": "b",
+      "population_de": "Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "agency_comparator_de": "− Adalimumab oder Etanercept (≥ 12 Jahre) oder Secukinumab",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Baricitinib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "∅",
+          "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "∅",
+          "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "∅",
+          "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "∅",
+          "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+          "statement_de": "Es liegen keine Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No data"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "I4V-MC-JAHV",
+      "name": "JUVE-BASIS",
+      "evidence_status": "excluded",
+      "role": "Responders to 12 weeks of baricitinib entered randomised withdrawal. Placebo did not represent an active comparator.",
+      "design": {
+        "phases": [],
+        "randomised": true,
+        "masking": "Double-blind withdrawal phase",
+        "single_arm": false,
+        "eligibility": null,
+        "data_cutoff": null,
+        "intervention": "Continued baricitinib",
+        "trial_control_arms": [
+          "Placebo after baricitinib"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "duration": "12 weeks of baricitinib followed by up to 32 weeks of randomised treatment",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/37423231/",
+        "publication_title": "Baricitinib in juvenile idiopathic arthritis: an international, phase 3, randomised, double-blind, placebo-controlled, withdrawal, efficacy, and safety trial.",
+        "registry_id": "NCT03773978",
+        "registry": "https://clinicaltrials.gov/study/NCT03773978",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2023-11-15-D-1004-01",
+      "comparator": "Adalimumab | Etanercept",
+      "currency": "EUR",
+      "price_date": "2024-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Baricitinib alone or with methotrexate",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Baricitinib",
+            "label_de": "Baricitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 14205.65,
+            "low": null,
+            "high": null,
+            "value_de": "14 205,65 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Methotrexat 2",
+            "label_de": "Methotrexat 2",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 610.92,
+            "high": 819.66,
+            "value_de": "610,92 € - 819,66 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 2,
+            "alternative_de": "Kombinationstherapie",
+            "label_de": "Kombinationstherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14816.57,
+            "high": 15025.31,
+            "value_de": "14 816,57 € - 15 025,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Adalimumab | Etanercept",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 3,
+            "alternative_de": "Adalimumab",
+            "label_de": "Adalimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 6281.23,
+            "low": null,
+            "high": null,
+            "value_de": "6 281,23 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 4,
+            "alternative_de": "Etanercept",
+            "label_de": "Etanercept",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 5059.69,
+            "high": 5064.55,
+            "value_de": "5 059,69 € - 5 064,55 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    },
+    {
+      "group_id": "DE-GBA-2023-11-15-D-1004-02",
+      "comparator": "Adalimumab | Etanercept from age 12 | Secukinumab",
+      "currency": "EUR",
+      "price_date": "2024-04-15",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Baricitinib alone or with methotrexate",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 5,
+            "alternative_de": "Baricitinib",
+            "label_de": "Baricitinib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 14205.65,
+            "low": null,
+            "high": null,
+            "value_de": "14 205,65 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 6,
+            "alternative_de": "Methotrexat 3",
+            "label_de": "Methotrexat 3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 64.66,
+            "high": 181.38,
+            "value_de": "64,66 € - 181,38 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 7,
+            "alternative_de": "Kombinationstherapie",
+            "label_de": "Kombinationstherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 14270.31,
+            "high": 14387.03,
+            "value_de": "14 270,31 € - 14 387,03 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Adalimumab | Etanercept from age 12 | Secukinumab",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 8,
+            "alternative_de": "Adalimumab",
+            "label_de": "Adalimumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 6281.23,
+            "high": 12428.82,
+            "value_de": "6 281,23 € - 12 428,82 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 9,
+            "alternative_de": "Etanercept",
+            "label_de": "Etanercept",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 10129.09,
+            "high": 12405.01,
+            "value_de": "10 129,09 € - 12 405,01 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 10,
+            "alternative_de": "Secukinumab",
+            "label_de": "Secukinumab",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 4852.92,
+            "high": 9304.06,
+            "value_de": "4 852,92 € - 9 304,06 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 11,
+            "alternative_de": "Methotrexat3",
+            "label_de": "Methotrexat3",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 64.66,
+            "high": 181.38,
+            "value_de": "64,66 € - 181,38 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 12,
+            "alternative_de": "Kombinationstherapie",
+            "label_de": "Kombinationstherapie",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 4917.58,
+            "high": 9485.44,
+            "value_de": "4 917,58 € - 9 485,44 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            11,
+            12
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Baricitinib",
+      "label_de": "Baricitinib",
+      "subheading_de": null,
+      "row_de": "Baricitinib                                                               14 205,65 €",
+      "row_type": "price_line",
+      "amount": 14205.65,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "14 205,65 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 15,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Methotrexat 2",
+      "label_de": "Methotrexat 2",
+      "subheading_de": null,
+      "row_de": "Methotrexat 2                                                    610,92 € - 819,66 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 610.92,
+      "high": 819.66,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "610,92 € - 819,66 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 16,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 1
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Kombinationstherapie",
+      "label_de": "Kombinationstherapie",
+      "subheading_de": null,
+      "row_de": "Kombinationstherapie                                        14 816,57 € - 15 025,31 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14816.57,
+      "high": 15025.31,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14 816,57 € - 15 025,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 17,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 2
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Adalimumab",
+      "label_de": "Adalimumab",
+      "subheading_de": null,
+      "row_de": "Adalimumab                                                                  6 281,23 €",
+      "row_type": "price_line",
+      "amount": 6281.23,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "6 281,23 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 19,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 3
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "a"
+      ],
+      "population_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Etanercept",
+      "label_de": "Etanercept",
+      "subheading_de": null,
+      "row_de": "Etanercept                                                     5 059,69 € - 5 064,55 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 5059.69,
+      "high": 5064.55,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "5 059,69 € - 5 064,55 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 20,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-01"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 4
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Baricitinib",
+      "label_de": "Baricitinib",
+      "subheading_de": null,
+      "row_de": "Baricitinib                                                               14 205,65 €",
+      "row_type": "price_line",
+      "amount": 14205.65,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "14 205,65 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 32,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 5
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Methotrexat 3",
+      "label_de": "Methotrexat 3",
+      "subheading_de": null,
+      "row_de": "Methotrexat 3                                                      64,66 € - 181,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 64.66,
+      "high": 181.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "64,66 € - 181,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 33,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 6
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Kombinationstherapie",
+      "label_de": "Kombinationstherapie",
+      "subheading_de": null,
+      "row_de": "Kombinationstherapie                                        14 270,31 € - 14 387,03 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 14270.31,
+      "high": 14387.03,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "14 270,31 € - 14 387,03 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 34,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 7
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Adalimumab",
+      "label_de": "Adalimumab",
+      "subheading_de": null,
+      "row_de": "Adalimumab                                                     6 281,23 € - 12 428,82 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 6281.23,
+      "high": 12428.82,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "6 281,23 € - 12 428,82 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 36,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 8
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Etanercept",
+      "label_de": "Etanercept",
+      "subheading_de": null,
+      "row_de": "Etanercept                                                    10 129,09 € - 12 405,01 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 10129.09,
+      "high": 12405.01,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "10 129,09 € - 12 405,01 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 37,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 9
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Secukinumab",
+      "label_de": "Secukinumab",
+      "subheading_de": null,
+      "row_de": "Secukinumab                                                    4 852,92 € - 9 304,06 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 4852.92,
+      "high": 9304.06,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "4 852,92 € - 9 304,06 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 38,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 10
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Methotrexat3",
+      "label_de": "Methotrexat3",
+      "subheading_de": null,
+      "row_de": "Methotrexat3                                                       64,66 € - 181,38 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 64.66,
+      "high": 181.38,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "64,66 € - 181,38 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 11
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": "Kombinationstherapie",
+      "label_de": "Kombinationstherapie",
+      "subheading_de": null,
+      "row_de": "Kombinationstherapie                                           4 917,58 € - 9 485,44 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 4917.58,
+      "high": 9485.44,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "4 917,58 € - 9 485,44 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2024-04-15",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 40,
+      "row_page": 5,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-11-15-D-1004-02"
+      ],
+      "group_link_basis": "explicit_label",
+      "line_index": 12
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [
+        "b"
+      ],
+      "population_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische DMARDs angesprochen oder diese nicht vertragen haben",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            5
+          ]
+        }
+      ],
+      "line": 44,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 5
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 12,
+        "table_layout_de": "Verbrauch:\n\nIst in der Fachinformation keine maximale Therapiedauer angegeben, wird als\nBehandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche\nTherapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für\ndie Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen\nBehandlungen und für die maximale Therapiedauer, sofern in der Fachinformation\nangegeben, wird die Zeiteinheit „Tage“ verwendet.\n\nMethotrexat ist sowohl als orale, als auch parenterale Darreichungsform auf dem Markt\nverfügbar. Für die Kostendarstellung wird davon ausgegangen, dass Patientinnen und\nPatienten ab 6 Jahren im Regelfall die wirtschaftlichere Option (Tabletten) erhalten. Im\nUmkehrschluss wird für die Berechnung der Jahrestherapiekosten für die untere Grenze der\nSpanne (Kinder ≥ 2 Jahre) die parenterale Darreichungsform herangezogen, da die\nVerabreichung von Tabletten bei Kindern im Alter von 2-5 Jahren häufig nicht möglich ist.\n\na) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die\n   unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische\n   DMARDs angesprochen oder diese nicht vertragen haben\n\nDie Wirkstoffe Adalimumab und Etanercept sind für die Enthesitis-assoziierte Arthritis in der\nhier betrachteten Altersgruppe nicht zugelassen. Zur Kostendarstellung wurden vor diesem\nHintergrund die Angaben zur Dosierung bei Juveniler idiopathischer Arthritis aus den"
+      },
+      {
+        "pdf_page": 13,
+        "table_layout_de": "jeweiligen Fachinformationen herangezogen. Methotrexat ist für Kinder ab 3 Jahren\nzugelassen. Zur Kostendarstellung wurde hier die Dosierung in Abhängigkeit der\nKörperoberfläche für Kinder ab 2 Jahren berechnet.\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2017 – Körpermaße der Bevölkerung 5“ (durchschnittliches Körpergewicht von\nZweijährigen mit 14,1 kg und 5-Jährigen mit 20,8 kg, sowie einer Körpergröße von\nZweijährigen mit 0,93 m und 5-Jährigen mit 1,15 m) zugrunde gelegt. Hieraus berechnet sich\nfür Zweijährige eine Körperoberfläche von 0,59 m², für 5-Jährige von 0,81 m² (Berechnung\nnach Du Bois 1916).\n\n    Bezeichnung der Dosierung/         Dosis/         Verbrauch         Behand-     Jahresdurchsc\n    Therapie        Anwendung          Patientin      nach              lungstag    hnitts-\n                                       bzw.           Wirkstärke/       e/          verbrauch\n                                       Patient/       Behandlungs-      Patientin   nach\n                                       Behand-        tag               bzw.        Wirkstärke\n                                       lungstage                        Patient/\n                                                                        Jahr\n\n    Zu bewertendes Arzneimittel\n    Baricitinib        2 mg            2 mg           1 x 2 mg          365,0       365,0 x 2 mg\n                       10-15 mg/m2\n                       KOF\n    Methotrexat\n                       5,9 mg –        5,9 mg –       1 x 7,5 mg –                  52,1 x 7,5 mg –\n                                                                        52,1\n                       12,15 mg        12,15 mg       1 x 12,5 mg                   52,1 x 12,5 mg\n\n    Zweckmäßige Vergleichstherapie\n    Adalimumab oder Etanercept\n    Adalimumab         20 mg           20 mg          1 x 20 mg         26,1        26,1 x 20 mg\n                       0,4-0,8\n                                       5,64 mg        1 x 10 mg         104,3       104,3 x 10 mg\n                       mg/kg KG\n    Etanercept                         –              –                 –           –\n                       5,64 mg –\n                                       16,64 mg       2 x 10 mg         52,1        104,2 x 10 mg\n                       16,64 mg\n\n\nb) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die\n   unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische\n   DMARDs angesprochen oder diese nicht vertragen haben\n\nBei Dosierungen in Abhängigkeit von Körpergewicht (KG) oder Körperoberfläche (KOF)\nwurden die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik\n„Mikrozensus 2017 – Körpermaße der Bevölkerung5“ (durchschnittliches Körpergewicht von\n6-Jährigen mit 23,6 kg und 12-Jährigen mit 47,1 kg, sowie einer Körpergröße von 6-Jährigen\nmit 1,22 m) zugrunde gelegt. Hieraus berechnet sich für 6-Jährige eine Körperoberfläche von\n\n\n5\n    Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2017, beide\n    Geschlechter, ab 1 Jahr), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 14,
+        "table_layout_de": "0,9 m² (Berechnung nach Du Bois 1916). Der „Mikrozensus 2021 – Körpermaße der\nBevölkerung 6“ wurde für die 17-Jährigen zugrunde gelegt (durchschnittliches Körpergewicht:\n67,2 kg, durchschnittliche Körpergröße: 1,74 m). Hieraus berechnet sich eine\nKörperoberfläche von 1,81 m² (Berechnung nach Du Bois 1916).\n\n    Bezeichnung der Dosierung/       Dosis/          Verbrauch        Behand-      Jahresdurchsc\n    Therapie        Anwendung        Patientin       nach             lungstag     hnitts-\n                                     bzw.            Wirkstärke/      e/           verbrauch\n                                     Patient/        Behandlungs-     Patientin    nach\n                                     Behand-         tag              bzw.         Wirkstärke\n                                     lungstage                        Patient/\n                                                                      Jahr\n\n    Zu bewertendes Arzneimittel\n                                                     1 x 2 mg –                    365,0 x 2 mg –\n    Baricitinib        2 mg – 4 mg   2 mg – 4 mg                      365,0\n                                                     1 x 4 mg                      365,0 x 4 mg\n                       10-15 mg/m2\n                       KOF                           1 x 10 mg –                   52,1 x 10 mg –\n    ggf. Methotrexat                                                  52,1\n                       9,0 mg –      9,0 mg –        2 x 10 mg +                   104,2 x 10 mg +\n                       27,15 mg      27,15 mg        1 x 7,5 mg                    52,1 x 7,5 mg\n\n    Zweckmäßige Vergleichstherapie\n    Adalimumab oder Etanercept 7 oder Secukinumab8\n                       20 mg –       20 mg –         1 x 20 mg –                   26,1 x 20 mg–\n    Adalimumab                                                        26,1\n                       40 mg         40 mg           1 x 40 mg                     26,1 x 40 mg\n                       0,4-0,8\n                                     18,84 mg        2 x 10 mg        104,3        208,6 x 10 mg\n                       mg/kg KG\n    Etanercept                       –               –                –            –\n                       18,84 mg –\n                                     50,00 mg        1 x 50 mg        52,1         52,1 x 50 mg\n                       50,00 mg9\n                       75 mg –       75 mg –         1 x 75 mg –                   12,0 x 75 mg –\n    Secukinumab                                                       12,0\n                       150 mg        150 mg          1 x 150 mg                    12,0 x 150,0 mg\n                       10-15 mg/m2\n                       KOF                           1 x 10 mg –                   52,1 x 10 mg –\n    ggf. Methotrexat                                                  52,1\n                       9,0 mg –      9,0 mg –        2 x 10 mg +                   104,2 x 10 mg +\n                       27,15 mg      27,15 mg        1 x 7,5 mg                    52,1 x 7,5 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          12,
+          13,
+          14
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2024-04-15"
+    ],
+    "reasons_medicine_dates": [
+      "2024-04-15"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2024-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "decision_medicine",
+        "date": "2024-04-15",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 15. April 2024)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2024-04-15",
+        "anchor_de": "Lauer-Taxe (Stand: 15. April 2024).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2024-04-15",
+        "anchor_de": "Stand Lauer-Taxe: 15. April 2024",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Für die Berechnung der Jahrestherapiekosten wird die parenterale Darreichungsform für die Darstellung der",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Für die Berechnung der Jahrestherapiekosten wird die orale Darreichungsform für die Darstellung der Spanne",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Baricitinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "ggf. Methotrexat 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 7 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Adalimumab 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 14 Tage kontinuierlich, 104,3 1 104,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, 104,3 1 104,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "2 x in 7 Tagen Etanercept oder oder oder oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x in 7 Tagen 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Baricitinib 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "ggf. Methotrexat 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 7 Tage Zweckmäßige Vergleichstherapie",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Adalimumab 26,1 1 26,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 14 Tage kontinuierlich, 104,3 1 104,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "kontinuierlich, 104,3 1 104,3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "2 x in 7 Tagen Etanercept oder oder oder oder",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "1 x in 7 Tagen 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Secukinumab 12,0 1 12,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "ggf. Methotrexat 52,1 1 52,1",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "1 x alle 7 Tage Verbrauch:",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "verfügbar. Für die Kostendarstellung wird davon ausgegangen, dass Patientinnen und Patienten ab 6 Jahren im Regelfall die wirtschaftlichere Option (Tabletten) erhalten. Im",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Patienten ab 6 Jahren im Regelfall die wirtschaftlichere Option (Tabletten) erhalten. Im Umkehrschluss wird für die Berechnung der Jahrestherapiekosten für die untere Grenze der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Spanne (Kinder ≥ 2 Jahre) die parenterale Darreichungsform herangezogen, da die Verabreichung von Tabletten bei Kindern im Alter von 2-5 Jahren häufig nicht möglich ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Verabreichung von Tabletten bei Kindern im Alter von 2-5 Jahren häufig nicht möglich ist.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die unzureichend auf eines oder mehrere herkömmlich synthetische oder biologische",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              12
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "jeweiligen Fachinformationen herangezogen. Methotrexat ist für Kinder ab 3 Jahren zugelassen. Zur Kostendarstellung wurde hier die Dosierung in Abhängigkeit der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Körperoberfläche für Kinder ab 2 Jahren berechnet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          5
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          11,
+          12
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1015-D001",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1015-D002",
+        "group_label": "a",
+        "group_id": "DE-GBA-2023-11-15-D-1004-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "a) Kinder im Alter von 2 bis 5 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1015-D003",
+        "group_label": "a",
+        "group_id": "DE-GBA-2023-11-15-D-1004-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1015-D004",
+        "group_label": "b",
+        "group_id": "DE-GBA-2023-11-15-D-1004-02",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "b) Kinder und Jugendliche ab 6 Jahren mit aktiver Enthesitis-assoziierter Arthritis, die",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1015-D005",
+        "group_label": "b",
+        "group_id": "DE-GBA-2023-11-15-D-1004-02",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "∅",
+            "text_de": "Mortalität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "∅",
+            "text_de": "Morbidität ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "∅",
+            "text_de": "Gesundheitsbezogene ∅ Es liegen keine Daten vor. Lebensqualität",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "∅",
+            "text_de": "Nebenwirkungen ∅ Es liegen keine Daten vor.",
+            "statement_de": "Es liegen keine Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1015/",
+      "sha256": "dc9f9cfd4265e41778d2e95cccc69d1d000e84f15c7911b0a58a7331e16926df"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6584/2024-05-02_AM-RL-XII_Baricitinib_D-1004_BAnz.pdf",
+      "sha256": "038df416e70d65229caf50edafba0fbcfe054bac74f33c9a8f402f5824834fff",
+      "pages": 6
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-10456/2024-05-02_AM-RL-XII_Baricitinib_D-1004_TrG.pdf",
+      "sha256": "9ec500077176fec23f4708a6a38887e899656283afabbd91395a01418e314e5b",
+      "pages": 21
+    }
+  }
+}

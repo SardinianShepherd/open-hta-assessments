@@ -1,0 +1,918 @@
+{
+  "record_id": "DE-GBA-2023-04-01-D-929",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Lynparza",
+    "indication": "Adult women with FIGO stage III or IV high-grade epithelial ovarian, fallopian tube or primary peritoneal cancer, a germline or somatic BRCA1 or BRCA2 mutation, or both, and a complete or partial response after completing first-line platinum chemotherapy",
+    "patient_groups": 1,
+    "added_benefit": "added_benefit_not_proven",
+    "certainty": null,
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Lynparza",
+    "active_substance": "Olaparib",
+    "company": "AstraZeneca GmbH",
+    "metadata_source": "procedure",
+    "active_substance_de": "Olaparib"
+  },
+  "indication": {
+    "population": "Adult women with FIGO stage III or IV high-grade epithelial ovarian, fallopian tube or primary peritoneal cancer, a germline or somatic BRCA1 or BRCA2 mutation, or both, and a complete or partial response after completing first-line platinum chemotherapy",
+    "approved_wording_de": "Lynparza wird angewendet als Monotherapie für die: Erhaltungstherapie von erwachsenen Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2-mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin-basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Olaparib (Neubewertung nach Fristablauf: Ovarialkarzinom, Eileiterkarzinom oder primäres Peritonealkarzinom, BRCA-mutiert, FIGO-Stadien III und IV, Erhaltungstherapie)",
+    "disease": "High-grade epithelial ovarian, fallopian tube or primary peritoneal cancer",
+    "regimen": "Olaparib maintenance monotherapy",
+    "biomarker": "Germline and/or somatic BRCA1/2 mutation",
+    "stage": "FIGO III or IV",
+    "prior_therapy_condition": "Complete or partial response after first-line platinum chemotherapy"
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2023-04-01-D-929",
+    "decision_date": "2023-09-21",
+    "procedure_start": "2023-04-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/6174/",
+    "scope": "reassessment",
+    "historical_only": false,
+    "related_procedures": [],
+    "procedure_register_date_de": "21.09.2023",
+    "assessment_pathway": "regular",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "Reassessment"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/lynparza",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adult women with FIGO stage III or IV high-grade epithelial ovarian, fallopian tube or primary peritoneal cancer, a germline or somatic BRCA1 or BRCA2 mutation, or both, and a complete or partial response after completing first-line platinum chemotherapy",
+      "agency_comparators": [
+        {
+          "name": "Niraparib",
+          "rationale": null,
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                2
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                8
+              ]
+            }
+          ]
+        }
+      ],
+      "estimated_eligible_population": {
+        "low": 520,
+        "high": 630,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "SOLO-1"
+      ],
+      "lead_trial_ids": [],
+      "lead_trial_basis": "No lead study designated for this group.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "Practice changed since the earlier assessment"
+        ],
+        "decision_drivers": [
+          "No comparison with niraparib"
+        ],
+        "decision_rationale": "The manufacturer met the follow-up requirement by submitting the prespecified SOLO-1 analysis seven years after the last participant entered the trial. The final event-driven survival analysis was expected later.\n\nMaintenance practice had changed and the G-BA now required a comparison with niraparib. The double-blind SOLO-1 study randomised 260 women to olaparib and 131 to placebo in its main cohort. The G-BA excluded this placebo comparison.\n\nThe G-BA found no proven added benefit of olaparib over niraparib after response to first-line platinum chemotherapy.",
+        "accepted_for_comparative_benefit": false,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "context",
+            "topic": "Reassessment after longer follow-up",
+            "evidence_paths": [
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "evidence_gap",
+            "topic": "Comparative evidence",
+            "evidence_paths": [
+              "/patient_groups/0/agency_comparators",
+              "/patient_groups/0/agency_critique/limitations",
+              "/trials/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2,
+                  3
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  8
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              6,
+              7,
+              8
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Ein Zusatznutzen ist nicht belegt.",
+        "extent": "added_benefit_not_proven",
+        "certainty_grade": null,
+        "comparator": "Niraparib",
+        "comparative_endpoint_status": {
+          "mortality": "Not assessable",
+          "morbidity": "Not assessable",
+          "health_related_quality_of_life": "Not assessable",
+          "adverse_effects": "Not assessable"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": false,
+        "source_page": 2
+      },
+      "group_id": "DE-GBA-2023-04-01-D-929-01",
+      "label": "a",
+      "population_de": "Erwachsene Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2- mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin- basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben; Erhaltungstherapie",
+      "agency_comparator_de": "Niraparib",
+      "comparison_heading_de": "Ausmaß und Wahrscheinlichkeit des Zusatznutzens von Olaparib gegenüber der zweckmäßigen Vergleichstherapie:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "n. b.",
+          "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "n. b.",
+          "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "n. b.",
+          "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "n. b.",
+          "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+          "statement_de": "Es liegen keine bewertbaren Daten vor.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Not assessable"
+        }
+      ],
+      "outcome_indices": [],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "SOLO-1",
+      "name": "SOLO-1",
+      "evidence_status": "excluded",
+      "role": "The prespecified seven-year analysis met the reassessment requirement but the control was placebo.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "Main cohort of women with BRCA1/2-mutated FIGO stage III or IV high-grade serous or endometrioid disease, ECOG performance status 0 or 1 and a response to first-line platinum chemotherapy",
+        "data_cutoff": "7 March 2022 for mortality, morbidity except EQ-5D VAS and safety. 17 May 2018 for EQ-5D VAS and health-related quality of life.",
+        "intervention": "Olaparib",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": 391,
+        "treated_n": null
+      },
+      "primary_endpoints": [
+        "Progression-free survival"
+      ],
+      "secondary_endpoints": [
+        "Overall survival",
+        "Health status",
+        "Health-related quality of life",
+        "Adverse events"
+      ],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "duration": "Up to two years of treatment",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/33862001/",
+        "publication_title": "Patient-centred outcomes and effect of disease progression on health status in patients with newly diagnosed advanced ovarian cancer and a BRCA mutation receiving maintenance olaparib or placebo (SOLO1): a randomised, phase 3 trial.",
+        "registry_id": "NCT01844986",
+        "registry": "https://clinicaltrials.gov/study/NCT01844986",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2023-04-01-D-929-01",
+      "comparator": "Niraparib",
+      "currency": "EUR",
+      "price_date": "2023-09-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Olaparib maintenance monotherapy",
+        "amount": 58206.42,
+        "low": null,
+        "high": null,
+        "headline_line_index": 0,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Olaparib",
+            "label_de": "Olaparib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 58206.42,
+            "low": null,
+            "high": null,
+            "value_de": "58 206,42 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": "Niraparib",
+        "amount": 46717.31,
+        "low": null,
+        "high": null,
+        "headline_line_index": 1,
+        "options": [
+          {
+            "line_index": 1,
+            "alternative_de": "Niraparib",
+            "label_de": "Niraparib",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "point",
+            "amount": 46717.31,
+            "low": null,
+            "high": null,
+            "value_de": "46 717,31 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            10
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2- mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin- basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben; Erhaltungstherapie",
+      "alternative_de": "Olaparib",
+      "label_de": "Olaparib",
+      "subheading_de": null,
+      "row_de": "Olaparib                                         58 206,42 €",
+      "row_type": "price_line",
+      "amount": 58206.42,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "58 206,42 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 29,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-929-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "comparator",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2- mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin- basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben; Erhaltungstherapie",
+      "alternative_de": "Niraparib",
+      "label_de": "Niraparib",
+      "subheading_de": null,
+      "row_de": "Niraparib                                        46 717,31 €",
+      "row_type": "price_line",
+      "amount": 46717.31,
+      "low": null,
+      "high": null,
+      "currency": "EUR",
+      "value_status": "point",
+      "value_de": "46 717,31 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2023-09-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 31,
+      "row_page": 4,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2023-04-01-D-929-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene Patientinnen mit einem fortgeschrittenen (FIGO-Stadien III und IV) BRCA1/2- mutierten (in der Keimbahn und/oder somatisch), high-grade epithelialen Ovarialkarzinom, Eileiterkarzinom oder primären Peritonealkarzinom, die nach einer abgeschlossenen Platin- basierten Erstlinien-Chemotherapie ein Ansprechen (vollständig oder partiell) haben; Erhaltungstherapie",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            4
+          ]
+        }
+      ],
+      "line": 35,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision",
+      "row_source": "decision",
+      "row_page": 4
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 10,
+        "table_layout_de": "Verbrauch:\n\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt."
+      },
+      {
+        "pdf_page": 11,
+        "table_layout_de": " Bezeichnung der          Dosierung/      Dosis/       Verbrauch nach   Behand-      Jahresdurch-\n Therapie                 Anwendung       Patientin/   Wirkstärke/      lungstage/   schnitts-\n                                          Behand-      Behandlungstag   Patientin/   verbrauch\n                                          lungstage                     Jahr         nach\n                                                                                     Wirkstärke\n\n Zu bewertendes Arzneimittel\n Olaparib                 300 mg          600 mg       4 x 150 mg       365,0        1 460 x 150\n                                                                                     mg\n\n Zweckmäßige Vergleichstherapie\n Niraparib                200 mg          200 mg       2 x 100 mg       365,0        730 x 100 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2023-09-01"
+    ],
+    "reasons_medicine_dates": [
+      "2023-09-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2023-09-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. September 2023)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2023-09-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. September 2023).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2023-09-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. September 2023",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              11
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Olaparib kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Niraparib kontinuierlich, 365,0 1 365,0",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          4
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          10
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": false
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "936-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-04-01-D-929-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten:1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "936-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2023-04-01-D-929-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "n. b.",
+            "text_de": "Mortalität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "n. b.",
+            "text_de": "Morbidität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "n. b.",
+            "text_de": "Gesundheitsbezogene Lebensqualität n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "n. b.",
+            "text_de": "Nebenwirkungen n. b. Es liegen keine bewertbaren Daten vor.",
+            "statement_de": "Es liegen keine bewertbaren Daten vor.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [],
+    "patient_reported_outcome_mentions": [],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/936/",
+      "sha256": "f6731f00a45badb360dad5406d81b0c50244b8cf257c1c22c3d2a236fdcf2366"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-6174/2023-09-21_AM-RL-XII_Olaparib_D-929_BAnz.pdf",
+      "sha256": "786832f650dab5ad6a05d436c4a126ac229992d2cf8d065d001f396e3899e34f",
+      "pages": 5
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-9783/2023-09-21_AM-RL-XII_Olaparib_D-929_TrG.pdf",
+      "sha256": "db1bfe49baecf5e458237112a94f1c41c0ae5fb0cd8b9fe68586479bc4c51d2c",
+      "pages": 14
+    }
+  }
+}

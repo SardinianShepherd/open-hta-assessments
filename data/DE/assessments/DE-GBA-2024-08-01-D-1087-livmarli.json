@@ -1,0 +1,1733 @@
+{
+  "record_id": "DE-GBA-2024-08-01-D-1087",
+  "schema_version": "0.4-gba-evidence",
+  "method_revision": "2026.2",
+  "review_status": "approved_for_publication",
+  "checked_on": "2026-12-15",
+  "summary": {
+    "product": "Livmarli",
+    "indication": "Adults, adolescents and children aged three months or older with progressive familial intrahepatic cholestasis",
+    "patient_groups": 1,
+    "added_benefit": "non_quantifiable",
+    "certainty": "hint",
+    "source_inconsistencies": 0,
+    "review_flags": 0
+  },
+  "product": {
+    "brand": "Livmarli",
+    "active_substance": "Maralixibat",
+    "company": "Mirum Pharmaceuticals International B.V.",
+    "metadata_source": "procedure",
+    "active_substance_de": "Maralixibat"
+  },
+  "indication": {
+    "population": "Adults, adolescents and children aged three months or older with progressive familial intrahepatic cholestasis",
+    "approved_wording_de": "Livmarli wird angewendet zur Behandlung der progressiven familiären intrahepatischen Cholestase (PFIC) bei Patienten ab dem Alter von 3 Monaten.",
+    "decision_scope_de": "Siehe neues Anwendungsgebiet laut Zulassung.",
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          1,
+          2
+        ]
+      }
+    ],
+    "title_de": "Maralixibat (Neues Anwendungsgebiet: progressive familiäre intrahepatische Cholestase (PFIC), ≥ 3 Monate)",
+    "disease": "Progressive familial intrahepatic cholestasis",
+    "regimen": "Maralixibat",
+    "biomarker": null,
+    "stage": null,
+    "prior_therapy_condition": null
+  },
+  "assessment": {
+    "jurisdiction": "DE",
+    "agency": "Gemeinsamer Bundesausschuss (G-BA)",
+    "procedure": "2024-08-01-D-1087",
+    "decision_date": "2025-02-06",
+    "procedure_start": "2024-08-01",
+    "decision_url": "https://www.g-ba.de/beschluesse/7061/",
+    "scope": "indication_extension",
+    "historical_only": false,
+    "related_procedures": [],
+    "assessment_pathway": "orphan_magnitude",
+    "source_rule": "G-BA decision and amendments for the assessment and costs. Written reasons for the interpretation. Published papers for study identification only.",
+    "scope_label": "New indication"
+  },
+  "eligibility": {
+    "ema_url": "https://www.ema.europa.eu/en/medicines/human/EPAR/livmarli",
+    "generic": false,
+    "biosimilar": false,
+    "snapshot": "2026-12-14"
+  },
+  "patient_groups": [
+    {
+      "population": "Adults, adolescents and children aged three months or older with progressive familial intrahepatic cholestasis",
+      "agency_comparators": [],
+      "estimated_eligible_population": {
+        "low": 80,
+        "high": 180,
+        "note": "Approximate statutory health insurance population.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      },
+      "trial_ids": [
+        "MARCH-PFIC",
+        "RISE"
+      ],
+      "lead_trial_ids": [
+        "MARCH-PFIC"
+      ],
+      "lead_trial_basis": "Only placebo-controlled study used for quantification.",
+      "agency_critique": {
+        "strengths_explicitly_endorsed": [],
+        "limitations": [
+          "High risk of bias for weight and PedsQL outcomes",
+          "RISE provides only supplementary infant data"
+        ],
+        "decision_drivers": [
+          "Improvement in itching, weight and fatigue",
+          "Dose mismatch in young children prevents quantification"
+        ],
+        "decision_rationale": "In MARCH-PFIC, 57.5% on maralixibat versus 21.7% on placebo improved by at least one point or scored at most one on morning caregiver ItchRO in weeks 15–26. The risk ratio was 2.64 (95% CI 1.45–4.82, p = 0.0004). The G-BA considered relief of itching a benefit.\n\nIn weeks 18–26 the between-arm difference in change in weight z-score was 0.26 (95% CI 0.09–0.44, p = 0.0031), an improvement the G-BA considered clinically relevant. In children aged at least two years, parent-reported PedsQL Fatigue favoured treatment by 17.07 points (95% CI 8.86–25.28, p = 0.0001). The overall PedsQL quality-of-life score showed no significant advantage.\n\nDiarrhoea affected 29/47 versus 9/46 participants, risk ratio 3.15 (95% CI 1.68–5.91, p < 0.0001). Serious events affected 5/47 versus 3/46. The G-BA did not identify an overall safety difference that offset the symptom benefits.\n\nMost participants received 600 micrograms/kg twice daily, above the authorised maximum of 285 micrograms/kg twice daily for children under five. The age distribution made this discrepancy material. Dose uncertainty and high risk of bias for several outcomes left a hint of non-quantifiable added benefit. For this orphan medicine, authorisation established added benefit by law. The assessment concerned its extent and certainty.",
+        "accepted_for_comparative_benefit": true,
+        "rationale_evidence": [
+          {
+            "paragraph": 1,
+            "role": "driver",
+            "topic": "Caregiver-reported itching",
+            "evidence_paths": [
+              "/trials/0/results/0"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  6,
+                  7,
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 2,
+            "role": "support",
+            "topic": "Growth and fatigue",
+            "evidence_paths": [
+              "/trials/0/results/1",
+              "/trials/0/patient_reported_outcomes/0",
+              "/trials/0/patient_reported_outcomes/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  4,
+                  5,
+                  8
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  8,
+                  9,
+                  10,
+                  11
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 3,
+            "role": "tradeoff",
+            "topic": "Diarrhoea",
+            "evidence_paths": [
+              "/trials/0/safety/0",
+              "/trials/0/safety/1"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  5,
+                  6
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10
+                ]
+              }
+            ]
+          },
+          {
+            "paragraph": 4,
+            "role": "conclusion",
+            "topic": "Overall assessment",
+            "evidence_paths": [
+              "/patient_groups/0/hta_conclusion"
+            ],
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  2
+                ]
+              },
+              {
+                "source": "reasons",
+                "pdf_pages": [
+                  10,
+                  11
+                ]
+              }
+            ]
+          }
+        ],
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          },
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              10,
+              11
+            ]
+          }
+        ]
+      },
+      "hta_conclusion": {
+        "rating_de": "Anhaltspunkt für einen nicht quantifizierbaren Zusatznutzen, weil die wissenschaftliche Datengrundlage eine Quantifizierung nicht zulässt",
+        "extent": "non_quantifiable",
+        "certainty_grade": "hint",
+        "comparator": null,
+        "comparative_endpoint_status": {
+          "mortality": "No deaths",
+          "morbidity": "Less itching and fatigue, better weight trajectory",
+          "health_related_quality_of_life": "No significant difference",
+          "adverse_effects": "More diarrhoea, no overall difference"
+        },
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              2
+            ]
+          }
+        ],
+        "statutory_benefit": true,
+        "source_page": 2,
+        "statutory_finding": "added_benefit_deemed_established_extent_assessed"
+      },
+      "group_id": "DE-GBA-2024-08-01-D-1087-01",
+      "label": "a",
+      "population_de": "Erwachsene, Jugendliche und Kinder ab einem Alter von 3 Monaten mit progressiver familiärer intrahepatischer Cholestase",
+      "agency_comparator_de": null,
+      "comparison_heading_de": "Ausmaß des Zusatznutzens und Aussagekraft der Nachweise von Maralixibat:",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            2
+          ]
+        }
+      ],
+      "endpoint_summary": [
+        {
+          "category": "mortality",
+          "direction_de": "↔",
+          "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+          "statement_de": "Es traten keine Todesfälle auf.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "morbidity",
+          "direction_de": "↑",
+          "text_de": "Morbidität ↑ Vorteile in den Endpunkten Pruritus, körperliche Entwicklung (Körpergewicht) und Fatigue.",
+          "statement_de": "Vorteile in den Endpunkten Pruritus, körperliche Entwicklung (Körpergewicht) und Fatigue.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "Advantage"
+        },
+        {
+          "category": "health_related_quality_of_life",
+          "direction_de": "↔",
+          "text_de": "Gesundheitsbezogene ↔ Keine für die Nutzenbewertung relevanten Lebensqualität Unterschiede.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        },
+        {
+          "category": "adverse_effects",
+          "direction_de": "↔",
+          "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede. Im Detail Nachteil beim UE Diarrhö.",
+          "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede. Im Detail Nachteil beim UE Diarrhö.",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                3
+              ]
+            }
+          ],
+          "direction_en": "No relevant difference"
+        }
+      ],
+      "outcome_indices": [
+        0,
+        1
+      ],
+      "economic_row_indices": [
+        0,
+        1
+      ],
+      "economic_row_index_target": "/cost_lines"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "MARCH-PFIC",
+      "name": "MARCH-PFIC",
+      "evidence_status": "accepted_direct",
+      "role": "Placebo-controlled evidence for the magnitude of orphan-drug benefit, with limited applicability at licensed doses.",
+      "design": {
+        "phases": [
+          3
+        ],
+        "randomised": true,
+        "masking": "Double-blind",
+        "single_arm": false,
+        "eligibility": "MARCH-PFIC overall population, age 12 months to under 18 years",
+        "data_cutoff": "14 October 2022",
+        "intervention": "Maralixibat",
+        "trial_control_arms": [
+          "Placebo"
+        ],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [
+        {
+          "endpoint": "Morning caregiver ItchRO response, improvement of at least 1 point or severity at most 1",
+          "population": "MARCH-PFIC overall population, age 12 months to under 18 years",
+          "timing": "Weeks 15–26",
+          "intervention": "27 (57.5%), 45/47 with data",
+          "control": "10 (21.7%), 42/46 with data",
+          "contrast": "Risk ratio 2.64 (95% CI 1.45–4.82), p = 0.0004",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                6,
+                7,
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        },
+        {
+          "endpoint": "Weight z-score change",
+          "population": "MARCH-PFIC overall population, age 12 months to under 18 years",
+          "timing": "Weeks 18–26",
+          "intervention": "0.29",
+          "control": "0.03",
+          "contrast": "Adjusted difference 0.26 (95% CI 0.09–0.44), p = 0.0031",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                4
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10,
+                11
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        }
+      ],
+      "safety": [
+        {
+          "endpoint": "Diarrhoea",
+          "population": "MARCH-PFIC overall population, age 12 months to under 18 years",
+          "timing": "Double-blind period",
+          "intervention": "29/47 (61.7%)",
+          "control": "9/46 (19.6%)",
+          "contrast": "Risk ratio 3.15 (95% CI 1.68–5.91), p < 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        },
+        {
+          "endpoint": "Serious adverse events",
+          "population": "MARCH-PFIC overall population, age 12 months to under 18 years",
+          "timing": "Double-blind period",
+          "intervention": "5/47 (10.6%)",
+          "control": "3/46 (6.5%)",
+          "contrast": "Risk ratio 1.63 (95% CI 0.41–6.43), p = 0.4814",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                6
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                10
+              ]
+            }
+          ],
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        }
+      ],
+      "patient_reported_outcomes": [
+        {
+          "endpoint": "PedsQL Fatigue, parent report",
+          "population": "MARCH-PFIC children aged at least two years. The eligible denominator was unclear.",
+          "timing": "Weeks 18–26",
+          "intervention": "Change 18.84",
+          "control": "Change 1.77",
+          "contrast": "Difference 17.07 (95% CI 8.86–25.28), p = 0.0001",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5,
+                8
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                8,
+                10,
+                11
+              ]
+            }
+          ],
+          "respondent": "Parent, self-reports excluded because of response rates",
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        },
+        {
+          "endpoint": "PedsQL quality of life",
+          "population": "MARCH-PFIC overall population, age 12 months to under 18 years",
+          "timing": "Weeks 18–26",
+          "intervention": null,
+          "control": null,
+          "contrast": "Difference 6.73 (95% CI −1.39 to 14.86), p = 0.1031",
+          "references": [
+            {
+              "source": "decision",
+              "pdf_pages": [
+                5
+              ]
+            },
+            {
+              "source": "reasons",
+              "pdf_pages": [
+                9,
+                10
+              ]
+            }
+          ],
+          "respondent": "Parent",
+          "group_ids": [
+            "DE-GBA-2024-08-01-D-1087-01"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            4,
+            5,
+            6,
+            8,
+            9,
+            10,
+            11
+          ]
+        }
+      ],
+      "duration": "26 weeks",
+      "links": {
+        "publication": "https://pubmed.ncbi.nlm.nih.gov/38723644/",
+        "publication_title": "Maralixibat in progressive familial intrahepatic cholestasis (MARCH-PFIC): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial.",
+        "registry_id": "NCT03905330",
+        "registry": "https://clinicaltrials.gov/study/NCT03905330",
+        "verification_access": "ClinicalTrials.gov and NLM PubMed metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    },
+    {
+      "trial_id": "RISE",
+      "name": "RISE",
+      "evidence_status": "supplementary",
+      "role": "Uncontrolled infant data presented separately.",
+      "design": {
+        "phases": [
+          2
+        ],
+        "randomised": false,
+        "masking": "Open-label",
+        "single_arm": true,
+        "eligibility": "Infants under 12 months",
+        "data_cutoff": "28 June 2023 interim analysis",
+        "intervention": "Maralixibat",
+        "trial_control_arms": [],
+        "randomised_n": null,
+        "treated_n": null
+      },
+      "primary_endpoints": [],
+      "secondary_endpoints": [],
+      "results": [],
+      "safety": [],
+      "patient_reported_outcomes": [],
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            6,
+            7
+          ]
+        },
+        {
+          "source": "reasons",
+          "pdf_pages": [
+            5,
+            6
+          ]
+        }
+      ],
+      "links": {
+        "publication": null,
+        "publication_title": null,
+        "registry_id": "NCT04729751",
+        "registry": "https://clinicaltrials.gov/study/NCT04729751",
+        "verification_access": "ClinicalTrials.gov metadata",
+        "use": "Study identification only. A publication may refer to a different analysis, population or data cut-off."
+      }
+    }
+  ],
+  "additional_evidence": {
+    "summary": null,
+    "references": []
+  },
+  "economic_evidence": [
+    {
+      "group_id": "DE-GBA-2024-08-01-D-1087-01",
+      "comparator": null,
+      "currency": "EUR",
+      "price_date": "2025-01-01",
+      "unit": "per_patient_per_year",
+      "intervention": {
+        "name": "Maralixibat",
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": [
+          {
+            "line_index": 0,
+            "alternative_de": "Maralixibat",
+            "label_de": "Maralixibat",
+            "subheading_de": null,
+            "period_de": null,
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 77628.46,
+            "high": 337314.14,
+            "value_de": "77 628,46 € - 337 314,14 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          },
+          {
+            "line_index": 1,
+            "alternative_de": "Maralixibat",
+            "label_de": "Maralixibat",
+            "subheading_de": "Maralixibat",
+            "period_de": "≥ 3 Monate bis < 5 Jahre",
+            "stratum_or_period_de": null,
+            "unit": "per_patient_per_year",
+            "row_type": "price_line",
+            "value_status": "range",
+            "amount": null,
+            "low": 202388.49,
+            "high": 2023884.85,
+            "value_de": "202 388,49 € - 2 023 884,85 €",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  9
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "comparator_cost": {
+        "name": null,
+        "amount": null,
+        "low": null,
+        "high": null,
+        "headline_line_index": null,
+        "options": []
+      },
+      "additional_statutory_services": "See separate service rows and pricing inputs.",
+      "basis": "The G-BA uses an annual per-patient cost table. Preserve published totals and ranges. Individual lines may be components of a regimen, alternatives or different strata.",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "cost_effectiveness": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "model_type": null,
+        "modelled_comparator": null,
+        "perspective": null,
+        "scenario": null,
+        "time_horizon_years": null,
+        "discount_rate_costs": null,
+        "discount_rate_effects": null,
+        "utility_sources": null,
+        "extrapolation": null,
+        "incremental_cost": null,
+        "incremental_life_years": null,
+        "incremental_qalys": null,
+        "icer": null,
+        "icer_range": null,
+        "icer_unit": null,
+        "dominance": null,
+        "threshold": null,
+        "sensitivity_analysis": null,
+        "uncertainty": null,
+        "agency_judgement": null
+      },
+      "budget_impact": {
+        "availability": "not_reported_in_gba_decision_or_reasons",
+        "population_size": null,
+        "uptake": null,
+        "time_horizon_years": null,
+        "annual_net_cost": null,
+        "cumulative_net_cost": null,
+        "assumptions": null
+      }
+    }
+  ],
+  "cost_lines": [
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab einem Alter von 3 Monaten mit progressiver familiärer intrahepatischer Cholestase",
+      "alternative_de": "Maralixibat",
+      "label_de": "Maralixibat",
+      "subheading_de": null,
+      "row_de": "Maralixibat                                       77 628,46 € - 337 314,14 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 77628.46,
+      "high": 337314.14,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "77 628,46 € - 337 314,14 €",
+      "unit": "per_patient_per_year",
+      "period_de": null,
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 39,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1087-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 0
+    },
+    {
+      "role": "intervention",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab einem Alter von 3 Monaten mit progressiver familiärer intrahepatischer Cholestase",
+      "alternative_de": "Maralixibat",
+      "label_de": "Maralixibat",
+      "subheading_de": "Maralixibat",
+      "row_de": "202 388,49 € - 2 023 884,85 €",
+      "row_type": "price_line",
+      "amount": null,
+      "low": 202388.49,
+      "high": 2023884.85,
+      "currency": "EUR",
+      "value_status": "range",
+      "value_de": "202 388,49 € - 2 023 884,85 €",
+      "unit": "per_patient_per_year",
+      "period_de": "≥ 3 Monate bis < 5 Jahre",
+      "price_date": "2025-01-01",
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 42,
+      "row_page": 9,
+      "row_source": "decision",
+      "version_status": "decision",
+      "group_ids": [
+        "DE-GBA-2024-08-01-D-1087-01"
+      ],
+      "group_link_basis": "single_assessment_group",
+      "line_index": 1
+    }
+  ],
+  "service_rows": [
+    {
+      "role": "unspecified",
+      "group_labels_de": [],
+      "population_de": "Erwachsene, Jugendliche und Kinder ab einem Alter von 3 Monaten mit progressiver familiärer intrahepatischer Cholestase",
+      "alternative_de": null,
+      "label_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_de": "Kosten für zusätzlich notwendige GKV-Leistungen: entfällt",
+      "row_type": "service_note",
+      "amount": null,
+      "low": null,
+      "high": null,
+      "unit": null,
+      "currency": null,
+      "period_de": null,
+      "price_date": null,
+      "references": [
+        {
+          "source": "decision",
+          "pdf_pages": [
+            9
+          ]
+        }
+      ],
+      "line": 46,
+      "value_de": null,
+      "value_status": "text_only",
+      "version_status": "decision"
+    }
+  ],
+  "reported_consumption": {
+    "source": "reasons",
+    "note": "G-BA costing assumptions. Consult the original PDF for table alignment and footnotes. Later amendments govern affected rows.",
+    "pages": [
+      {
+        "pdf_page": 14,
+        "table_layout_de": "Verbrauch:\nFür die Kostendarstellung werden nur die Dosierungen des Regelfalls betrachtet.\nPatientenindividuelle Dosisanpassungen, z.B. aufgrund von Nebenwirkungen oder\nKomorbiditäten, werden bei der rechnerischen Darstellung der Jahrestherapiekosten nicht\nberücksichtigt.\nGenerell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es\nsich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem\nTherapiebedarf handelt und in der Regel nach initialer Titration keine erneute Titration bzw.\nDosisanpassung erforderlich ist.\n\n\n2\n   Beiträge zur Gesundheitsberichterstattung des Bundes. Referenzperzentile für anthropometrische Maßzahlen und\nBlutdruck aus der Studie zur Gesundheit von Kindern und Jugendlichen in Deutschland (KiGGS) (2013, beide Geschlechter, ab\nGeburt), https://edoc.rki.de/handle/176904/3254\n3 Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2017, beide Geschlechter, ab\n\n1 Jahr), www.gbe-bund.de\n4 Gesundheitsberichterstattung des Bundes. Durchschnittliche Körpermaße der Bevölkerung (2021, beide Geschlechter, ab\n\n15 Jahren), www.gbe-bund.de"
+      },
+      {
+        "pdf_page": 15,
+        "table_layout_de": "Laut den Angaben in der Fachinformation muss das Arzneimittel nach Anbruch der Flasche\ninnerhalb von 130 Tagen verwendet werden. Auf Grund der gewichtsabhängigen Dosierung\nkommt es deshalb bei einigen Patientinnen und Patienten zum frühzeitigen Verwurf der\nFlasche und es ergibt sich ein Jahresdurchschnittsverbrauch in Abhängigkeit der maximalen\nHaltbarkeit nach Anbruch der Flasche.\n\n\nBezeichnung     Dosierung/          Dosis/       Verbrauch     Behand-     Jahresdurch-\nder Therapie    Anwendung           Patientin    nach          lungstage   schnitts-\n                                    bzw.         Wirkstärke/   /           verbrauch\n                                    Patient/     Behand-       Patientin   nach\n                                    Behand-      lungstag      bzw.        Wirkstärke\n                                    lungstage                  Patient/\n                                                               Jahr\n\nZu bewertendes Arzneimittel\nMaralixibat                                      1,67 mg =\n                1 -2 x täglich\n(Kinder ≥ 3                        1,67 mg –     0,15 ml –                 54,8 ml –\n                je 285 µg/kg                                     365,0\nMonate bis                         10,72 mg      10,72 mg =                365 ml\n                1,67 mg – 10,72 mg\n< 5 Jahre)                                       1 ml\nMaralixibat     1 x täglich\n                                                 5,93 mg =\n(Kinder ≥ 5     je 285 µg/kg –\n                                    5,93 mg –    0,6 ml –                  219 ml –\nJahre und       2 x täglich                                      365,0\n                                    57,0 mg      57,0 mg =                 2190 ml\nErwachsene)     je 570 µg/kg\n                                                 6 ml\n                5,93 mg – 57,0 mg"
+      }
+    ],
+    "references": [
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          14,
+          15
+        ]
+      }
+    ]
+  },
+  "pricing": {
+    "decision_dates": [
+      "2025-01-01"
+    ],
+    "reasons_medicine_dates": [
+      "2025-01-01"
+    ],
+    "service_pack_dates": [],
+    "fee_schedule_quarters": [],
+    "inputs": [
+      {
+        "component": "decision_medicine",
+        "date": "2025-01-01",
+        "anchor_de": "Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Januar 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_calculation",
+        "date": "2025-01-01",
+        "anchor_de": "Lauer-Taxe (Stand: 1. Januar 2025).",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "component": "medicine_table",
+        "date": "2025-01-01",
+        "anchor_de": "Stand Lauer-Taxe: 1. Januar 2025",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              16
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "cost_period": {
+    "unit": "per_patient_per_year",
+    "assessment": "annual_heading",
+    "interpretation": null,
+    "headings": [
+      {
+        "anchor_de": "4. Therapiekosten",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Jahrestherapiekosten:",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_de": "Bezeichnung der Therapie Jahrestherapiekosten/ Patientin bzw. Patient",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Erwachsene, Jugendliche und Kinder ab einem Alter von 3 Monaten mit progressiver familiärer intrahepatischer Cholestase",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "≥ 3 Monate bis < 5 Jahre Maralixibat",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "≥ 5 Jahre bis ≥ 18 Jahre Kosten nach Abzug gesetzlich vorgeschriebener Rabatte (Stand Lauer-Taxe: 1. Januar 2025)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "annual_calculation"
+        ],
+        "anchor_de": "Behandlungsdauer rechnerisch ein Jahr (365 Tage) angenommen, auch wenn die tatsächliche Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Therapiedauer patientenindividuell unterschiedlich und/oder durchschnittlich kürzer ist. Für die Berechnung der „Anzahl Behandlungen/Patient/Jahr“, Zeitintervalle zwischen einzelnen",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              13
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "in Abhängigkeit des Körpergewichtes wurden für Kinder ab 3 Monaten die durchschnittlichen Körpermaße aus der „Studie zur Gesundheit von Kindern und Jugendlichen in Deutschland",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "bis und ab 5 Jahren die durchschnittlichen Körpermaße aus der amtlichen Repräsentativstatistik „Mikrozensus 2017 – Körpermaße der Bevölkerung“ 3",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "(durchschnittliches Körpergewicht eines Kindes bis 5 Jahre: 18,8 kg, durchschnittliches Körpergewicht eines Kindes ab 5 Jahren: 20,8 kg) sowie für Erwachsene aus dem „Mikrozensus",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Körpergewicht eines Kindes ab 5 Jahren: 20,8 kg) sowie für Erwachsene aus dem „Mikrozensus 2021 – Körpermaße der Bevölkerung“ 4 (durchschnittliches Körpergewicht 77,7 kg) zugrunde",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Die empfohlene Höchstdosis von Livmarli bei PFIC-Patienten unter 5 Jahren beträgt aufgrund des Propylenglycol-Gehalts 285 μg/kg zweimal täglich. Auf Grund dieser Einschränkung",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "≥ 3 Monate bis < 5 Jahre; Kinder ≥ 5 Jahre und Erwachsene) gebildet.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "schedule"
+        ],
+        "anchor_de": "Maralixibat 365 - 730 1 365",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "maintenance"
+        ],
+        "anchor_de": "Generell bleiben initiale Induktionsschemata für die Kostendarstellung unberücksichtigt, da es sich bei der vorliegenden Indikation um eine chronische Erkrankung mit kontinuierlichem",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "15 Jahren), www.gbe-bund.de 14",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              14
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "innerhalb von 130 Tagen verwendet werden. Auf Grund der gewichtsabhängigen Dosierung kommt es deshalb bei einigen Patientinnen und Patienten zum frühzeitigen Verwurf der",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "Flasche und es ergibt sich ein Jahresdurchschnittsverbrauch in Abhängigkeit der maximalen Haltbarkeit nach Anbruch der Flasche.",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      },
+      {
+        "kind": [
+          "duration_text"
+        ],
+        "anchor_de": "< 5 Jahre) 1 ml Maralixibat 1 x täglich",
+        "references": [
+          {
+            "source": "reasons",
+            "pdf_pages": [
+              15
+            ]
+          }
+        ]
+      }
+    ],
+    "references": [
+      {
+        "source": "decision",
+        "pdf_pages": [
+          9
+        ]
+      },
+      {
+        "source": "reasons",
+        "pdf_pages": [
+          13,
+          14
+        ]
+      }
+    ],
+    "includes_first_year_text": false,
+    "includes_subsequent_year_text": false,
+    "includes_induction_note": true
+  },
+  "reimbursement": {
+    "status": null
+  },
+  "decision_results": {
+    "sections": [
+      {
+        "section_id": "1106-D001",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studienergebnisse nach Endpunkten: 1",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1106-D002",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "summary",
+        "heading_de": "Zusammenfassung der Ergebnisse relevanter klinischer Endpunkte",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3
+            ]
+          }
+        ],
+        "domains": [
+          {
+            "category": "mortality",
+            "direction_de": "↔",
+            "text_de": "Mortalität ↔ Es traten keine Todesfälle auf.",
+            "statement_de": "Es traten keine Todesfälle auf.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "morbidity",
+            "direction_de": "↑",
+            "text_de": "Morbidität ↑ Vorteile in den Endpunkten Pruritus, körperliche Entwicklung (Körpergewicht) und Fatigue.",
+            "statement_de": "Vorteile in den Endpunkten Pruritus, körperliche Entwicklung (Körpergewicht) und Fatigue.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "health_related_quality_of_life",
+            "direction_de": "↔",
+            "text_de": "Gesundheitsbezogene ↔ Keine für die Nutzenbewertung relevanten Lebensqualität Unterschiede.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          },
+          {
+            "category": "adverse_effects",
+            "direction_de": "↔",
+            "text_de": "Nebenwirkungen ↔ Keine für die Nutzenbewertung relevanten Unterschiede. Im Detail Nachteil beim UE Diarrhö.",
+            "statement_de": "Keine für die Nutzenbewertung relevanten Unterschiede. Im Detail Nachteil beim UE Diarrhö.",
+            "references": [
+              {
+                "source": "decision",
+                "pdf_pages": [
+                  3
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1106-D003",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie MARCH-PFIC: doppelblinde RCT der Phase III, Kinder ab 12 Monaten und Jugendliche",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              3,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1106-D004",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D005",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              4,
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQL- 30/ 58,29 29/ 18,84 31/ 67,03 29/ 1,77 17,07"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D006",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "instrument_mentions": [
+          "PedsQLi 41/ 58,70 39/ 11,93 44/ 65,06 40/ 5,20 6,73"
+        ],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5,
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+            "line": 47,
+            "page": 5
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [
+          0,
+          1
+        ],
+        "extraction": "partial_numeric_index"
+      },
+      {
+        "section_id": "1106-D008",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "context",
+        "heading_de": "Studie RISE (ergänzend dargestellt)",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1106-D009",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "mortality",
+        "heading_de": "Mortalität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D010",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "morbidity",
+        "heading_de": "Morbidität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "Pruritus mittels klinischer Kratzskalac (ergänzend dargestellt)",
+            "line": 11,
+            "page": 7
+          }
+        ],
+        "summary_direction_de": "↑",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D011",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "heading_de": "Gesundheitsbezogene Lebensqualität",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [
+          "Es liegen keine Daten vor."
+        ],
+        "supplementary_mentions": [],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D012",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "adverse_effects",
+        "heading_de": "Nebenwirkungen",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              7
+            ]
+          }
+        ],
+        "instrument_mentions": [],
+        "availability_statements_de": [],
+        "supplementary_mentions": [
+          {
+            "text_de": "(ergänzend dargestellt)",
+            "line": 38,
+            "page": 7
+          }
+        ],
+        "summary_direction_de": "↔",
+        "outcome_indices": [],
+        "extraction": "source_excerpt_only"
+      },
+      {
+        "section_id": "1106-D013",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "notes",
+        "heading_de": "a. p-Wert berechnet mittels Barnard‘s exaktem Test.",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "outcomes": [
+      {
+        "endpoint_de": "Unerwünschte Ereignisse gesamt (ergänzend dargestellt)",
+        "arm_columns": [
+          {
+            "N": 47,
+            "events": 47,
+            "percent": 100.0
+          },
+          {
+            "N": 46,
+            "events": 43,
+            "percent": 93.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 1.07,
+          "ci95": [
+            0.98,
+            1.17
+          ],
+          "p_value": 0.0767,
+          "p_operator": "="
+        },
+        "supplementary": true,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 5,
+            "first_line": 47,
+            "last_line": 49,
+            "text_de": "  Unerwünschte Ereignisse gesamt (ergänzend dargestellt)\n                              47               47 (100)            46            43 (93,5)          1,07 [0,98; 1,17];\n                                                                                                         0,0767"
+          }
+        ],
+        "header": [
+          {
+            "page": 5,
+            "first_line": 41,
+            "last_line": 46,
+            "text_de": "  Endpunkt                               Maralixibat                      Placebo                   Maralixibat vs.\n                                                                                                      Placebo\n                              N           Patientinnen und         N         Patientinnen             RR [95%-KI];\n                                           Patienten mit                    und Patienten               p-Wert\n                                            Ereignis n (%)                  mit Ereignis n\n                                                                                  (%)"
+          }
+        ],
+        "section_id": "1106-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      },
+      {
+        "endpoint_de": "Schwere unerwünschte Ereignisse j",
+        "arm_columns": [
+          {
+            "N": 47,
+            "events": 3,
+            "percent": 6.4
+          },
+          {
+            "N": 46,
+            "events": 3,
+            "percent": 6.5
+          }
+        ],
+        "effect": {
+          "measure": "risk_ratio",
+          "estimate": 0.98,
+          "ci95": [
+            0.21,
+            4.6
+          ],
+          "p_value": 0.9784,
+          "p_operator": "="
+        },
+        "supplementary": null,
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              6
+            ]
+          }
+        ],
+        "row": [
+          {
+            "page": 6,
+            "first_line": 14,
+            "last_line": 16,
+            "text_de": "  Schwere unerwünschte Ereignisse j\n                            47         3 (6,4)              46           3 (6,5)      0,98 [0,21; 4,60];\n                                                                                           0,9784"
+          }
+        ],
+        "header": [
+          {
+            "page": 6,
+            "first_line": 6,
+            "last_line": 11,
+            "text_de": "  Endpunkt                       Maralixibat                       Placebo             Maralixibat vs.\n                                                                                         Placebo\n                            N     Patientinnen und           N        Patientinnen       RR [95%-KI];\n                                   Patienten mit                     und Patienten         p-Wert\n                                    Ereignis n (%)                   mit Ereignis n\n                                                                           (%)"
+          }
+        ],
+        "section_id": "1106-D007",
+        "group_label": null,
+        "group_id": "DE-GBA-2024-08-01-D-1087-01",
+        "trial_id": null,
+        "category": "adverse_effects"
+      }
+    ],
+    "patient_reported_outcome_mentions": [
+      {
+        "section_id": "1106-D005",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "morbidity",
+        "line": 15,
+        "mention_de": "PedsQL- 30/ 58,29 29/ 18,84 31/ 67,03 29/ 1,77 17,07",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      },
+      {
+        "section_id": "1106-D006",
+        "group_label": null,
+        "group_id": null,
+        "trial_id": null,
+        "category": "health_related_quality_of_life",
+        "line": 34,
+        "mention_de": "PedsQLi 41/ 58,70 39/ 11,93 44/ 65,06 40/ 5,20 6,73",
+        "references": [
+          {
+            "source": "decision",
+            "pdf_pages": [
+              5
+            ]
+          }
+        ]
+      }
+    ],
+    "usage": "Original German table extract for checking context and footnotes. It can include supplementary and unusable rows. Use the English evidence roles for analysis."
+  },
+  "trial_source_variants": [],
+  "amendments": [],
+  "applied_replacements": [],
+  "superseded_rows": [],
+  "replacement_within_decision": null,
+  "inconsistency_policy": "1.0",
+  "source_inconsistencies": [],
+  "extraction_errors": [],
+  "publication_check": {
+    "human_source_verification": "pending",
+    "released": false,
+    "publication_approved_on": "2026-12-15",
+    "independent_ai_review": "G-BA findings only",
+    "review_flags": [],
+    "clinical_claim_review": "pending_full_verification",
+    "held_fields": [],
+    "warning_ids": [],
+    "open_error_ids": []
+  },
+  "sources": {
+    "procedure": {
+      "url": "https://www.g-ba.de/bewertungsverfahren/nutzenbewertung/1106/",
+      "sha256": "6eb27c6caa6257b19daeaac0afcf08b479dc89769451ec996e450648dc2e4e8e"
+    },
+    "decision": {
+      "url": "https://www.g-ba.de/downloads/39-261-7061/2025-02-06_AM-RL-XII_Maralixibat_D-1087_BAnz.pdf",
+      "sha256": "ff34fd71258d16b235e1bad31b7cad681af0c006da2e4e1cc7a769cdead13d29",
+      "pages": 10
+    },
+    "reasons": {
+      "url": "https://www.g-ba.de/downloads/40-268-11186/2025-02-06_AM-RL-XII_Maralixibat_D-1087_TrG.pdf",
+      "sha256": "260857829ca9185c25ee0616a47ef8a21e06492d1d81d160dea3f3c5f640da32",
+      "pages": 21
+    }
+  }
+}
