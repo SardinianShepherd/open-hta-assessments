@@ -1,12 +1,10 @@
 # Open HTA Assessments
 
-A free, independent dataset of health technology assessments (HTA) for medicines. It covers **683 assessments** by Germany’s Federal Joint Committee (G-BA), with findings for **1,033 patient groups**.
+A free, independent collection of health technology assessments (HTA) for medicines. It includes **683 assessments** by Germany’s Federal Joint Committee (G-BA). Each JSON file pairs the original German findings with an English summary for one indication.
 
 **[Browse assessments](docs/assessments.md)** · [Download ZIP](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json) · [Data dictionary](docs/data-dictionary.md)
 
 ## What you can do
-
-Each JSON file covers one indication in one G-BA procedure. The findings for each patient group include the original German rating and an English explanation of the decision.
 
 - Check whether the trial control matched the G-BA’s chosen comparator.
 - See which clinical endpoints, safety findings and patient-reported outcomes influenced the decision and why the committee excluded some results.
@@ -16,25 +14,25 @@ Each JSON file covers one indication in one G-BA procedure. The findings for eac
 
 ## Browse by decision year
 
-Select a year, then a medicine to open its JSON file or a date to read the official G-BA decision.
+Select a year to browse the assessments. Each medicine links to its JSON file and each date to the official G-BA decision.
 
-| Decision year | Assessments | Patient groups |
+| Decision year | Published assessments | Total in project inventory |
 | --- | ---: | ---: |
-| [2026 pilot](docs/assessments.md#year-2026) | 10 | 10 |
-| [2025](docs/assessments.md#year-2025) | 126 | 198 |
-| [2024](docs/assessments.md#year-2024) | 97 | 135 |
-| [2023](docs/assessments.md#year-2023) | 109 | 157 |
-| [2022](docs/assessments.md#year-2022) | 120 | 196 |
-| [2021](docs/assessments.md#year-2021) | 137 | 214 |
-| [2020](docs/assessments.md#year-2020) | 84 | 123 |
+| [2026](docs/assessments.md#year-2026) | 10 | 120 |
+| [2025](docs/assessments.md#year-2025) | 126 | 132 |
+| [2024](docs/assessments.md#year-2024) | 97 | 115 |
+| [2023](docs/assessments.md#year-2023) | 109 | 119 |
+| [2022](docs/assessments.md#year-2022) | 120 | 126 |
+| [2021](docs/assessments.md#year-2021) | 137 | 142 |
+| [2020](docs/assessments.md#year-2020) | 84 | 88 |
 
-As of 15 December 2026, the dataset includes 673 of 722 procedures identified for 2020–2025. The other 49 await review. The index flags 58 of the published decisions as `historical_only`. For 2026, only the ten pilot assessments are available.
+As of 15 December 2026, the project has published the ten pilot assessments for 2026. The other 110 are in preparation. For 2020–2025, 49 assessments await review.
 
 ## Use the data
 
-The [index](data/index.json) lists each assessment and its file path under [`data/DE/assessments/`](data/DE/assessments/). Use `record_id` to identify a procedure and `group_id` to match a patient group to its costs.
+The [index](data/index.json) lists each published assessment by medicine, indication and decision date. Use `record_id` to distinguish procedures for the same medicine. The `path` field points to the full JSON file. The index flags historical decisions with `historical_only`.
 
-To find the groups for which the G-BA reported **major added benefit** in 2025, download the ZIP, extract it and run this Python example from the repository root.
+To list the 2026 assessments and their official decisions, download the ZIP, extract it and run this Python example from the repository root.
 
 ```python
 import json
@@ -42,15 +40,9 @@ from pathlib import Path
 
 index = json.loads(Path("data/index.json").read_text(encoding="utf-8"))
 for entry in index:
-    if not entry["decision_date"].startswith("2025"):
-        continue
-    record = json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
-    for group in record["patient_groups"]:
-        if group["hta_conclusion"]["extent"] == "major":
-            print(entry["product"], group["population"])
+    if entry["decision_date"].startswith("2026"):
+        print(entry["product"], entry["indication"], entry["decision_url"])
 ```
-
-This returns two patient groups, one from the [Kaftrio assessment for cystic fibrosis](data/DE/assessments/DE-GBA-2025-05-01-D-1194-kaftrio.json) and one from the [Retsevmo assessment for medullary thyroid cancer](data/DE/assessments/DE-GBA-2025-06-01-D-1204-retsevmo.json).
 
 ## Sources and review
 
