@@ -22,12 +22,6 @@ The 2020–2025 collection includes 673 of the 722 procedures in the project inv
 
 **Reading the warnings.** The [source register](docs/source-inconsistencies.md) records 40 audit notes, 5 official corrections and 322 warnings for 2020–2025. The warnings affect 205 procedures. One procedure can have several notes. The [handling policy](docs/inconsistency-handling.md) explains how we preserve the G-BA's reported figures and conclusions. The ten pilot records predate this policy.
 
-## Why the indication matters
-
-For Blincyto, the G-BA found an **indication of major added benefit** in children with a high-risk first relapse and a **hint of considerable added benefit** in newly diagnosed adults. The populations, comparators and levels of confidence differ. Each assessment gets a separate file. Patient groups within one assessment keep their own comparators, evidence and conclusions.
-
-[Follow the adult survival result from the JSON to the G-BA tables](docs/workflow.md#worked-example)
-
 ## Explore the 2026 pilot
 
 Each medicine links to its JSON. The last column opens the official decision page. The table abbreviates eligibility criteria. Use the full population in each record for analysis.
