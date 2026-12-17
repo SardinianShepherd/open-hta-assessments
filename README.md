@@ -44,15 +44,42 @@ You can review an example of a G-BA assessment below to have a better idea of th
 
 **Open HTA Assessments** is thought to be used primarily through LLMs and should work best with a desktop app.
 
-1. **Get the data** — Download the ZIP file or ask your LLM to connect to the GitHub repository.
-2. **Start a query** — Open HTA Assessments should be usable from the moment you obtain the data. It is designed for flexibility, so you can ask any question.
+### Get the data
 
-**Try the following**
+Download the ZIP file or ask your LLM to connect to the GitHub repository.
 
-- Which product was considered the relevant comparator in the last 3 assessments for [indication]?
-- In the last 5 assessments for [indication], was endpoint [X] considered patient-relevant?
-- In which assessment did the G-BA accept an ITC, and why was it accepted?
-- Find all assessments of a medicine.
+### Start a query
+
+Open HTA Assessments should be usable from the moment you obtain the data. It is designed for flexibility, so you can ask any question.
+
+## What you can do
+
+> “Which product was considered the relevant comparator in the last 3 assessments for [indication]?”
+
+> “In the last 5 assessments for [indication], was endpoint [X] considered patient-relevant?”
+
+> “In which assessment did the G-BA accept an ITC, and why was it accepted?”
+
+<details>
+<summary>Python example · Find all assessments of a medicine</summary>
+
+Run this from the extracted repository folder with Python 3.
+
+```python
+import json
+from pathlib import Path
+
+index = json.loads(Path("data/index.json").read_text(encoding="utf-8"))
+for entry in index:
+    if entry["product"].casefold() == "zynyz":
+        record = json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
+        print(entry["record_id"], entry["indication"])
+        for group in record["patient_groups"]:
+            print(group["hta_conclusion"]["rating_de"])
+        print(entry["decision_url"])
+```
+
+</details>
 
 ## How it was built
 
