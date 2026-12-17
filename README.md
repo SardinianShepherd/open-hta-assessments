@@ -42,44 +42,16 @@ You can review an example of a G-BA assessment below to have a better idea of th
 
 ## How to use it
 
-**Open HTA Assessments** is thought to be used primarily through LLMs and should work best with a desktop app.
+**Open HTA Assessments is thought to be used primarily through LLM, and should be work at best with desktop app**
 
-### Get the data
+- **Get the data:** Download the Zip file or ask you LLM to connect the github repository
+- **Start query:** Open HTA Assessments should be useble from the momont, once obtianited data you can start to query, and desing for flexiblity as ask any question, try the following:
 
-Download the ZIP file or ask your LLM to connect to the GitHub repository.
+  > Which product were consider the relevant comparator in the last 3 assessment in [indication]
 
-### Start a query
+  > **In the last 5 assessment [indication] endpoint [X] was consider patient releant**
 
-Open HTA Assessments should be usable from the moment you obtain the data. It is designed for flexibility, so you can ask any question.
-
-## What you can do
-
-> “Which product was considered the relevant comparator in the last 3 assessments for [indication]?”
-
-> “In the last 5 assessments for [indication], was endpoint [X] considered patient-relevant?”
-
-> “In which assessment did the G-BA accept an ITC, and why was it accepted?”
-
-<details>
-<summary>Python example · Find all assessments of a medicine</summary>
-
-Run this from the extracted repository folder with Python 3.
-
-```python
-import json
-from pathlib import Path
-
-index = json.loads(Path("data/index.json").read_text(encoding="utf-8"))
-for entry in index:
-    if entry["product"].casefold() == "zynyz":
-        record = json.loads(Path(entry["path"]).read_text(encoding="utf-8"))
-        print(entry["record_id"], entry["indication"])
-        for group in record["patient_groups"]:
-            print(group["hta_conclusion"]["rating_de"])
-        print(entry["decision_url"])
-```
-
-</details>
+  > In what assessment the G-BA accepted an ITC, why it was accespted?
 
 ## How it was built
 
