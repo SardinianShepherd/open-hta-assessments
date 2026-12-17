@@ -1,28 +1,27 @@
 # Open HTA Assessments
 
-A free, open-source repository of health technology assessments (HTA) for medicines in Europe. Explore **775 German assessments** from 2020 to 2026, with English summaries and links to official decisions.
+A free, open-source repository for health technology assessments (HTA) and reimbursement decisions across Europe. Medicines from all therapeutic areas are in scope, including originator biologics. We exclude generics and biosimilars.
 
 **[Browse assessments](docs/assessments.md)** · [Read an example](docs/zynyz-example.md) · [Download the dataset](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip) · [JSON index](https://raw.githubusercontent.com/SardinianShepherd/open-hta-assessments/main/data/index.json)
 
 ## About
 
-Our goal is to build an open-source alternative to tools such as IQVIA HTA Accelerator, covering HTA and reimbursement decisions in all 27 EU countries and the UK. The JSON files are designed for quick searches and comparisons, whether you use a script or a large language model (LLM). Page references let you check the findings against the original documents.
-
-- **Audience** — HTA professionals, researchers and students. This project does not offer treatment advice to patients.
-- **Sources** — Official agency decisions, written reasons and amendments determine the findings. Links to clinical trial papers and registries let readers check the underlying studies.
+- **Goal** — Build an open-source alternative to tools such as IQVIA HTA Accelerator for all 27 EU countries and the UK. We structure the data so teams can use large language models (LLMs) to quickly find and compare previous HTA decisions.
+- **Audience** — HTA professionals, researchers and students. The repository is intended for research and education and does not provide treatment guidance for patients.
+- **Sources** — We use official agency decisions, written reasons and amendments. Where available, we link to the published results of the clinical trials.
 
 ## Coverage and roadmap
 
-The German pilot covers benefit assessments by the Federal Joint Committee (G-BA). It includes originator biologics and excludes generics and biosimilars. The published data do not yet include separate reimbursement decisions.
+We aim to collect decisions from 2020 onwards in every EU country and the UK. We’re expanding in phases as we refine how our AI agents collect, extract and review the evidence.
 
-| Country | Phase | Status | Published assessments |
-| --- | --- | --- | ---: |
-| Germany | Pilot | Published | [775](docs/assessments.md) |
-| France | I | HAS pilot in progress | 0 |
-| United Kingdom | I | Planned | 0 |
-| Spain | II | Planned | 0 |
-| Italy | II | Planned | 0 |
-| Remaining 23 EU countries | III | Planned | 0 |
+The German pilot includes benefit assessments by the Federal Joint Committee (G-BA). We plan to add reimbursement decisions separately.
+
+| Country | Phase | Status | Published assessments | Years covered |
+| --- | --- | --- | ---: | --- |
+| Germany | Pilot | Published | [775](docs/assessments.md) | 2020–2026 |
+| France | I | Planned | 0 | — |
+| UK, Spain, Italy | II | Planned | 0 | — |
+| Remaining 23 EU countries | III | Planned | 0 | — |
 
 <details>
 <summary>German assessments by decision year</summary>
@@ -44,7 +43,7 @@ Counts reflect the project inventory on 15 December 2026. Reassessments count as
 
 ## Format
 
-Each JSON file covers one indication in one assessment procedure. A medicine can have several records. Use `record_id` to distinguish them.
+Each JSON file summarises one HTA for one indication. The [data dictionary](docs/data-dictionary.md) explains the individual fields.
 
 | Section | What you can check |
 | --- | --- |
@@ -55,15 +54,28 @@ Each JSON file covers one indication in one assessment procedure. A medicine can
 | Economics | Treatment costs, currency, price date, time period and assumptions |
 | Sources and review | Official documents, PDF pages, amendments and discrepancies |
 
-**Example · Zynyz (retifanlimab)** — Why did the G-BA rate the added benefit in advanced anal cancer as minor despite a 10.6-month difference in median overall survival? [Read the assessment as a table](docs/zynyz-example.md), [inspect the JSON](data/DE/assessments/DE-GBA-2026-04-01-D-1287-zynyz.json) or [check the G-BA’s reasoning on page 7](https://www.g-ba.de/downloads/40-268-12999/2026-10-01_AM-RL-XII_Retifanlimab_D-1287_TrG.pdf#page=7).
+### Example · Zynyz (retifanlimab) in advanced anal cancer
+
+Explore the G-BA assessment to see how the trial results, committee rationale and final rating appear in the same record.
+
+[Read the assessment as a table](docs/zynyz-example.md), [inspect the JSON](data/DE/assessments/DE-GBA-2026-04-01-D-1287-zynyz.json) or [check the G-BA’s reasoning on page 7](https://www.g-ba.de/downloads/40-268-12999/2026-10-01_AM-RL-XII_Retifanlimab_D-1287_TrG.pdf#page=7).
 
 ## How to use it
 
-- **Look up a medicine.** Search the [assessment directory](docs/assessments.md) by name or indication. Select the medicine for its JSON file or the date for the official decision.
-- **Compare assessments.** Download the ZIP and open the [index](data/index.json). Each `path` points to a full record. Check the [data dictionary](docs/data-dictionary.md) before comparing ratings or costs. Exclude `historical_only` records when studying current decisions.
-- **Use an LLM.** Attach the relevant JSON files and try this prompt. Check the answer against the cited pages.
+Open HTA Assessments is designed primarily for use with an LLM. We recommend a desktop app that can read local files or connect to GitHub.
 
-> Which clinical outcomes drove each decision? Give the comparator, result in each arm, main uncertainty and source page. Flag missing data and keep the agency’s original rating.
+1. **Get the data.** [Download the ZIP](https://github.com/SardinianShepherd/open-hta-assessments/archive/refs/heads/main.zip), extract it and give your app access to the folder. If your app supports GitHub, you can connect it directly to [this repository](https://github.com/SardinianShepherd/open-hta-assessments).
+2. **Find the relevant assessments.** Ask the model to search [`data/index.json`](data/index.json) by medicine or indication, sort by `decision_date` and open the full records listed under `path`.
+3. **Ask your question.** Request the assessment ID, decision date and source page for each finding. Check the cited pages before using the results.
+
+### Questions to try
+
+| Topic | Prompt |
+| --- | --- |
+| Comparators | In the three most recent assessments for [indication], which treatments did the G-BA consider appropriate comparators? How did they compare with the trial controls? |
+| Patient-relevant endpoints | In the five most recent assessments for [indication], did the G-BA consider [endpoint] relevant to patients? Explain its reasoning in each case and flag any assessment where it gave no view. |
+| Indirect treatment comparisons (ITCs) | In which assessments did the G-BA accept an indirect treatment comparison? For which outcomes, and why? |
+| Medicine history | Find all assessments of [medicine]. List each indication, decision date, benefit rating and level of certainty. Flag any decisions that have since been superseded. |
 
 <details>
 <summary>Python example · Find all assessments of a medicine</summary>
